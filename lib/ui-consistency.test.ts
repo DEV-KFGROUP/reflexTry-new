@@ -40,6 +40,11 @@ const FORBIDDEN_PATTERNS: Array<{ label: string; regex: RegExp }> = [
     regex: /bg-slate-50 dark:bg-slate-900/,
   },
   { label: "neon cyan gradient", regex: /from-cyan-/ },
+  { label: "legacy violet gradient", regex: /from-violet-/ },
+  { label: "legacy purple gradient", regex: /from-purple-/ },
+  { label: "legacy fuchsia gradient", regex: /from-fuchsia-/ },
+  { label: "legacy violet UI accent text-violet-600", regex: /\btext-violet-600\b/ },
+  { label: "legacy fuchsia UI accent text-fuchsia-600", regex: /\btext-fuchsia-600\b/ },
   { label: "iframe-unsafe window.alert", regex: /\bwindow\.alert\s*\(/ },
   { label: "iframe-unsafe window.open", regex: /\bwindow\.open\s*\(/ },
 ];
@@ -105,4 +110,35 @@ test("shared navigation popovers, hero, and stat widgets use unified Clinical Li
     `Shared chrome Clinical Light violations:\n${violations.join("\n")}`
   );
 });
+
+test("critical layout CSS scopes fixed positioning strictly to site navbar and globals.css avoids dead esports bloat", () => {
+  const layoutSrc = fs.readFileSync(path.join(ROOT, "app/layout.tsx"), "utf8");
+  assert.equal(
+    /\n\s*header\s*\{\s*position:\s*fixed/.test(layoutSrc),
+    false,
+    "app/layout.tsx must NEVER apply unscoped `header { position: fixed }` (breaks page mastheads)"
+  );
+  assert.match(
+    layoutSrc,
+    /header\[data-site-navbar="true"\]/,
+    "app/layout.tsx must scope fixed navbar CSS to header[data-site-navbar=\"true\"]"
+  );
+
+  const navbarSrc = fs.readFileSync(path.join(ROOT, "components/Navbar.tsx"), "utf8");
+  assert.match(
+    navbarSrc,
+    /data-site-navbar="true"/,
+    "components/Navbar.tsx must mark its top header with data-site-navbar=\"true\""
+  );
+
+  const globalsCss = fs.readFileSync(path.join(ROOT, "app/globals.css"), "utf8");
+  for (const deadSelector of [".title-esports", ".neon-border", ".scanline-overlay", ".game-particles"]) {
+    assert.equal(
+      globalsCss.includes(deadSelector),
+      false,
+      `app/globals.css should not include dead legacy selector ${deadSelector}`
+    );
+  }
+});
+
 

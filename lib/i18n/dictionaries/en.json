@@ -457,16 +457,16 @@
       "desc": "Test dynamic visual attention and spatial tracking. Follow multiple moving target spheres among distractors in this science-backed cognitive test."
     },
     "n-back": {
-      "title": "N",
+      "title": "N-Back Test",
       "desc": "Train working memory with the classic N-Back task. Match letters that appeared N steps ago, track hits and accuracy, and push from 1-back to 3-back."
     },
     "reaction-time": {
       "title": "Reaction Time Test",
-      "desc": "Test and improve your visual reaction time in milliseconds. Take our free millisecond reaction test, benchmark against pro gamers, and track your reflex progress."
+      "desc": "Test and improve your visual reaction time in milliseconds. Take our free millisecond reaction test, benchmark against your baseline, and track your reflex progress."
     },
     "reaction": {
-      "title": "Esports Gamer Reaction Test",
-      "desc": "Test competitive combat reflexes, quick-time event (QTE) parry timing, and esports reaction speeds in millisecond-accurate simulated combat scenarios."
+      "title": "Reaction Time Test",
+      "desc": "Test and improve your visual reaction time in milliseconds. Measure visual reflex latency across five difficulty tiers with honest local timing."
     },
     "sound-reaction": {
       "title": "Audio Reaction Time Test",
@@ -501,7 +501,7 @@
       "desc": "Test keyboard response speed and spatial decision-making. Press arrow keys matching rapid directional prompts to improve cognitive processing and reflex agility."
     },
     "multi-stimulus": {
-      "title": "Multi",
+      "title": "Multi-Stimulus Test",
       "desc": "Test choice reaction time and selective attention. Process multiple visual and audio stimuli simultaneously to measure split-second decision-making speed."
     },
     "sequence-reaction": {
@@ -509,8 +509,8 @@
       "desc": "Combine memory recall with rapid motor reflexes. Follow fast-paced light sequences and execute rapid combos to train rhythmic response times and speed."
     },
     "whack-a-mole": {
-      "title": "Whack",
-      "desc": "Play classic Whack-a-Mole online for free. Tap popping moles as fast as possible to measure reaction speed, precision clicking, and motor agility."
+      "title": "Whack-a-Mole Reflex",
+      "desc": "Play classic Whack-a-Mole online for free. Tap popping targets as fast as possible to measure reaction speed, precision clicking, and motor agility."
     },
     "color-switch": {
       "title": "Color Switch Reflex Test",
@@ -521,7 +521,7 @@
       "desc": "Test your internal clock and temporal estimation. Hold and release the button to accurately produce target time intervals down to the millisecond."
     },
     "go-no-go": {
-      "title": "Go / No",
+      "title": "Go / No-Go Test",
       "desc": "Measure response inhibition with a Go/No-Go task. Press on green Go trials, withhold on red No-Go trials, and track accuracy plus reaction time."
     },
     "flanker": {

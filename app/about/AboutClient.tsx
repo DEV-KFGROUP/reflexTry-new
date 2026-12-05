@@ -92,30 +92,35 @@ export default function AboutClient() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#FAF9F6] text-[#161614] py-12 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-5xl mx-auto space-y-12">
-        {/* Header */}
-        <header className="space-y-4 pb-8 border-b border-[#E6E3DB]">
-          <p className="text-xs font-mono font-semibold uppercase tracking-widest text-[#1E40AF]">
-            {t("about.identityProfile", "About Reflextry")}
-          </p>
-          <h1 className="font-serif text-4xl sm:text-5xl font-semibold tracking-tight text-[#161614] leading-tight">
-            {t("about.heroTitle", "About")}{" "}
-            {t("about.heroTitleHighlight", "Us")}
-          </h1>
-          <p className="text-base sm:text-lg text-[#4A4842] max-w-2xl leading-relaxed">
-            {t(
-              "about.heroSubtitle",
-              "A no-nonsense platform for measuring and pushing your mechanical limits. Built by competitive players for anyone who wants to get sharper."
-            )}
-          </p>
-        </header>
+    <div className="min-h-screen bg-[#FAF9F6] text-[#161614] pb-16">
+      {/* Precision Masthead Band */}
+      <div className="bg-lab-grid border-b border-[#E6E3DB] py-10 sm:py-12 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-5xl mx-auto">
+          <header className="space-y-3.5 max-w-3xl">
+            <div className="inline-flex items-center gap-2 text-[11px] font-mono font-semibold uppercase tracking-[0.14em] text-[#57554E]">
+              <span className="h-[1px] w-5 bg-[#1E40AF]" aria-hidden="true" />
+              <span>{t("about.identityProfile", "About Reflextry")}</span>
+            </div>
+            <h1 className="font-serif text-4xl sm:text-5xl font-medium tracking-[-0.02em] text-[#161614] leading-[1.08] [text-wrap:balance]">
+              {t("about.heroTitle", "About")}{" "}
+              {t("about.heroTitleHighlight", "Us")}
+            </h1>
+            <p className="text-base sm:text-lg text-[#57554E] max-w-2xl leading-relaxed">
+              {t(
+                "about.heroSubtitle",
+                "A no-nonsense platform for measuring and pushing your mechanical limits. Built by competitive players for anyone who wants to get sharper."
+              )}
+            </p>
+          </header>
+        </div>
+      </div>
 
+      <div className="max-w-5xl mx-auto pt-10 px-4 sm:px-6 lg:px-8 space-y-12">
         {/* Mission & Story */}
         <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-8 space-y-4">
+          <div className="surface-elevated rounded-2xl p-6 sm:p-8 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-[#F3F1EB] border border-[#E6E3DB] flex items-center justify-center text-[#161614]">
+              <div className="w-10 h-10 rounded-xl bg-[#FAF9F6] border border-[#E6E3DB] flex items-center justify-center text-[#1E40AF]">
                 <Compass className="w-5 h-5" aria-hidden="true" />
               </div>
               <div>
@@ -135,9 +140,9 @@ export default function AboutClient() {
             </p>
           </div>
 
-          <div className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-8 space-y-4">
+          <div className="surface-elevated rounded-2xl p-6 sm:p-8 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-[#F3F1EB] border border-[#E6E3DB] flex items-center justify-center text-[#161614]">
+              <div className="w-10 h-10 rounded-xl bg-[#FAF9F6] border border-[#E6E3DB] flex items-center justify-center text-[#1E40AF]">
                 <Globe className="w-5 h-5" aria-hidden="true" />
               </div>
               <div>
@@ -186,16 +191,16 @@ export default function AboutClient() {
             {values.map((value) => (
               <div
                 key={value.title}
-                className="bg-white border border-[#E6E3DB] rounded-2xl p-6 flex items-start gap-4"
+                className="surface-elevated rounded-2xl p-6 flex items-start gap-4"
               >
-                <div className="w-10 h-10 rounded-xl bg-[#F3F1EB] border border-[#E6E3DB] flex items-center justify-center shrink-0 text-[#1E40AF]">
+                <div className="w-10 h-10 rounded-xl bg-[#FAF9F6] border border-[#E6E3DB] flex items-center justify-center shrink-0 text-[#1E40AF]">
                   <value.icon className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div className="space-y-1.5">
                   <h3 className="text-base font-semibold text-[#161614]">
                     {value.title}
                   </h3>
-                  <p className="text-sm text-[#4A4842] leading-relaxed">
+                  <p className="text-sm text-[#57554E] leading-relaxed">
                     {value.description}
                   </p>
                 </div>
@@ -207,24 +212,24 @@ export default function AboutClient() {
         {/* What We Offer */}
         <section className="space-y-5">
           <div className="flex items-baseline justify-between border-b border-[#E6E3DB] pb-3">
-            <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-[#161614]">
+            <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#161614]">
               What Reflextry Offers
             </h2>
-            <span className="text-xs font-mono text-[#6A675F] uppercase tracking-wider">
+            <span className="text-xs font-mono text-[#78756C] uppercase tracking-wider">
               Platform capabilities
             </span>
           </div>
-          <div className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="surface-elevated rounded-2xl p-6 sm:p-8 grid grid-cols-1 md:grid-cols-2 gap-6">
             {offerings.map((item) => (
               <div key={item.title} className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-xl bg-[#F3F1EB] border border-[#E6E3DB] flex items-center justify-center shrink-0 text-[#161614]">
+                <div className="w-10 h-10 rounded-xl bg-[#FAF9F6] border border-[#E6E3DB] flex items-center justify-center shrink-0 text-[#161614]">
                   <item.icon className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-base font-semibold text-[#161614]">
                     {item.title}
                   </h3>
-                  <p className="text-sm text-[#4A4842] leading-relaxed">
+                  <p className="text-sm text-[#57554E] leading-relaxed">
                     {item.description}
                   </p>
                 </div>
@@ -236,14 +241,14 @@ export default function AboutClient() {
         {/* Team */}
         <section className="space-y-5">
           <div className="flex items-baseline justify-between border-b border-[#E6E3DB] pb-3">
-            <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-[#161614]">
+            <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#161614]">
               Meet the Team
             </h2>
-            <span className="text-xs font-mono text-[#6A675F] uppercase tracking-wider">
+            <span className="text-xs font-mono text-[#78756C] uppercase tracking-wider">
               Independent team
             </span>
           </div>
-          <div className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-8 space-y-8">
+          <div className="surface-elevated rounded-2xl p-6 sm:p-8 space-y-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5 text-center sm:text-left">
                 <div className="relative w-28 h-28 rounded-2xl overflow-hidden border border-[#E6E3DB] shrink-0 bg-[#F3F1EB]">
@@ -316,14 +321,14 @@ export default function AboutClient() {
 
         {/* Methodology & Contact */}
         <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-8 space-y-3">
-            <p className="text-xs font-mono uppercase tracking-wider text-[#6A675F]">
+          <div className="surface-elevated rounded-2xl p-6 sm:p-8 space-y-3">
+            <p className="text-xs font-mono uppercase tracking-wider text-[#78756C]">
               Methodology
             </p>
-            <h2 className="font-serif text-2xl font-semibold text-[#161614]">
+            <h2 className="font-serif text-2xl font-medium text-[#161614]">
               How We Build &amp; Score Tests
             </h2>
-            <div className="space-y-3 text-sm text-[#4A4842] leading-relaxed">
+            <div className="space-y-3 text-sm text-[#57554E] leading-relaxed">
               <p>
                 Each tool uses an explicit scoring rule—reaction time in
                 milliseconds, memory span, accuracy percentage, or completion
@@ -351,14 +356,14 @@ export default function AboutClient() {
             </div>
           </div>
 
-          <div className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-8 space-y-4">
-            <p className="text-xs font-mono uppercase tracking-wider text-[#6A675F]">
+          <div className="surface-elevated rounded-2xl p-6 sm:p-8 space-y-4">
+            <p className="text-xs font-mono uppercase tracking-wider text-[#78756C]">
               Contact &amp; Legal
             </p>
-            <h2 className="font-serif text-2xl font-semibold text-[#161614]">
+            <h2 className="font-serif text-2xl font-medium text-[#161614]">
               Reach the Team
             </h2>
-            <ul className="space-y-2 text-sm text-[#4A4842] leading-relaxed">
+            <ul className="space-y-2 text-sm text-[#57554E] leading-relaxed">
               <li>
                 <span className="font-semibold text-[#161614]">Email:</span>{" "}
                 <a
@@ -387,19 +392,19 @@ export default function AboutClient() {
               </span>
               <Link
                 href={getLocalizedHref("/privacy")}
-                className="text-[#4A4842] hover:text-[#161614] hover:underline"
+                className="text-[#57554E] hover:text-[#161614] hover:underline"
               >
                 {t("footer.privacy", "Privacy Policy")}
               </Link>
               <Link
                 href={getLocalizedHref("/terms")}
-                className="text-[#4A4842] hover:text-[#161614] hover:underline"
+                className="text-[#57554E] hover:text-[#161614] hover:underline"
               >
                 {t("footer.terms", "Terms of Service")}
               </Link>
               <Link
                 href={getLocalizedHref("/cookies")}
-                className="text-[#4A4842] hover:text-[#161614] hover:underline"
+                className="text-[#57554E] hover:text-[#161614] hover:underline"
               >
                 {t("footer.cookies", "Cookie Policy")}
               </Link>
@@ -408,13 +413,13 @@ export default function AboutClient() {
         </section>
 
         {/* Bottom CTA */}
-        <section className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <section className="surface-elevated rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div className="space-y-1.5 max-w-xl">
-            <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#6A675F]">
-              <Shield className="w-3.5 h-3.5" aria-hidden="true" />
+            <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#78756C]">
+              <Shield className="w-3.5 h-3.5 text-[#1E40AF]" aria-hidden="true" />
               <span>Free browser benchmarks</span>
             </div>
-            <h2 className="font-serif text-2xl font-semibold text-[#161614]">
+            <h2 className="font-serif text-2xl font-medium text-[#161614]">
               {t("about.ctaTitle", "Ready to Test Your Limits?")}
             </h2>
             <p className="text-sm text-[#4A4842] leading-relaxed">

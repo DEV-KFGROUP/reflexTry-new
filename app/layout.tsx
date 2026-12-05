@@ -180,6 +180,7 @@ export default function RootLayout({
                 -webkit-font-smoothing: antialiased;
                 -moz-osx-font-smoothing: grayscale;
                 text-size-adjust: 100%;
+                text-rendering: optimizeLegibility;
               }
               body {
                 margin: 0;
@@ -192,13 +193,13 @@ export default function RootLayout({
                 font-family: var(--font-plus-jakarta, system-ui, -apple-system, sans-serif);
                 line-height: 1.55;
               }
-              header {
+              header[data-site-navbar="true"] {
                 position: fixed;
                 top: 0;
                 left: 0;
                 right: 0;
                 z-index: 50;
-                background-color: rgba(250, 249, 246, 0.95);
+                background-color: rgba(250, 249, 246, 0.94);
                 border-bottom: 1px solid #E6E3DB;
               }
               main {

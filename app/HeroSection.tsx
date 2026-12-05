@@ -2,10 +2,15 @@
 
 import { useState, useRef, useEffect, useCallback } from "react";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, RotateCcw } from "lucide-react";
+import { ArrowRight, ArrowUpRight, RotateCcw, Zap } from "lucide-react";
 import { TOOL_COUNT } from "@/config/tool-mapping";
 import { useTranslation } from "@/lib/i18n/context";
 import { ToolIcon } from "@/components/ToolIcon";
+import {
+    EditorialScribbleUnderline,
+    InteractiveDotCanvas,
+    SpotlightSurface,
+} from "@/components/motion/MotionPrimitives";
 
 type QuickPhase = "idle" | "waiting" | "ready" | "early" | "result";
 
@@ -13,25 +18,25 @@ const QUICK_LAUNCH_TOOLS = [
     {
         id: "queens",
         label: "Queens",
-        meta: "Daily Logic",
+        meta: "Daily Logic · 1,200+ levels",
         href: "/puzzles/queens",
     },
     {
         id: "sequence",
         label: "Sequence Memory",
-        meta: "Working Span",
+        meta: "Working Span Benchmark",
         href: "/memory/sequence",
     },
     {
         id: "typing",
         label: "Typing Speed",
-        meta: "WPM Benchmark",
+        meta: "WPM & Accuracy",
         href: "/speed/typing",
     },
     {
         id: "aim",
         label: "Aim Trainer",
-        meta: "Mouse Control",
+        meta: "Mouse Control Drill",
         href: "/gaming/aim",
     },
 ] as const;
@@ -103,32 +108,52 @@ export function HeroSection() {
     const bestMs = attempts.length > 0 ? Math.min(...attempts) : null;
 
     const padStyles: Record<QuickPhase, string> = {
-        idle: "bg-[#FAF9F6] hover:bg-[#F3F1EB] border-[#E6E3DB] text-[#161614]",
+        idle: "bg-[#FAF9F6] hover:bg-[#F3F1EB] border-[#E6E3DB] hover:border-[#D0CBC0] text-[#161614]",
         waiting: "bg-[#FFFBEB] border-amber-300 text-amber-950",
         ready: "bg-emerald-600 hover:bg-emerald-700 border-emerald-700 text-white",
         early: "bg-rose-50 border-rose-300 text-rose-900",
-        result: "bg-[#FAF9F6] hover:bg-[#F3F1EB] border-[#E6E3DB] text-[#161614]",
+        result: "bg-[#FAF9F6] hover:bg-[#F3F1EB] border-[#D8D4C9] text-[#161614]",
+    };
+
+    const statusLabel: Record<QuickPhase, string> = {
+        idle: "Standby",
+        waiting: "Armed",
+        ready: "Signal Active",
+        early: "Early Tap",
+        result: "Recorded",
     };
 
     return (
-        <section className="relative bg-[#FAF9F6] border-b border-[#E6E3DB]">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-14 sm:pt-14 sm:pb-16">
+        <section className="relative bg-[#FAF9F6] border-b border-[#E6E3DB] overflow-hidden">
+            {/* Pointer-reactive architectural dot field (Framer Dot-Grid inspired, zero idle CPU) */}
+            <InteractiveDotCanvas />
+            {/* Soft radial paper wash so the editorial typography stays crisp */}
+            <div
+                className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(250,249,246,0.9)_0%,rgba(250,249,246,0.35)_52%,rgba(250,249,246,0.92)_100%)]"
+                aria-hidden="true"
+            />
+
+            <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-14 sm:pt-14 sm:pb-16">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
                     {/* Left Editorial Column */}
                     <div className="lg:col-span-5 flex flex-col justify-center items-start text-left gap-6 min-w-0">
-                        <p className="text-xs font-medium tracking-[0.14em] uppercase text-[#78756C]">
-                            {t("home.heroBadge", "Independent Cognitive & Puzzle Lab")}
-                        </p>
+                        <div className="inline-flex items-center gap-2 text-[11px] font-mono font-semibold tracking-[0.14em] uppercase text-[#57554E]">
+                            <span className="h-[1px] w-5 bg-[#1E40AF]" aria-hidden="true" />
+                            <span>{t("home.heroBadge", "Independent Cognitive & Puzzle Lab")}</span>
+                        </div>
 
-                        <h1 className="font-serif text-4xl sm:text-5xl lg:text-[3.35rem] font-medium tracking-[-0.02em] text-[#161614] leading-[1.06] [text-wrap:balance]">
-                            {t("home.heroTitle", "Test Your")}{" "}
-                            <em className="italic font-normal text-[#1E40AF]">
-                                {t("home.heroTitleHighlight", "Reaction Time")}
-                            </em>{" "}
-                            &amp; {t("nav.reflex", "Reflexes")}
+                        <h1 className="font-serif text-4xl sm:text-5xl lg:text-[3.4rem] font-medium tracking-[-0.025em] text-[#161614] leading-[1.05] [text-wrap:balance]">
+                            {t("home.heroTitle", "Measure & Train Your")}{" "}
+                            <span className="relative inline-block">
+                                <em className="italic font-normal text-[#1E40AF]">
+                                    {t("home.heroTitleHighlight", "Brain Speed")}
+                                </em>
+                                <EditorialScribbleUnderline className="absolute -bottom-1.5 left-0 w-full h-3" />
+                            </span>{" "}
+                            &amp; {t("nav.reflex", "Reflex")}
                         </h1>
 
-                        <p className="text-[#57554E] text-base sm:text-[17px] leading-relaxed max-w-lg">
+                        <p className="text-[#57554E] text-base sm:text-[17px] leading-[1.6] max-w-lg">
                             <strong className="font-semibold text-[#161614]">
                                 {TOOL_COUNT} free browser tools
                             </strong>{" "}
@@ -139,14 +164,14 @@ export function HeroSection() {
                         <div className="flex flex-wrap items-center gap-3 pt-1">
                             <Link
                                 href={getLocalizedHref("/reflex/reaction")}
-                                className="inline-flex items-center gap-2 min-h-[48px] px-6 py-3 rounded-lg text-sm font-semibold bg-[#161614] hover:bg-[#2C2B27] text-[#FAF9F6] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E40AF] focus-visible:ring-offset-2 whitespace-nowrap touch-manipulation"
+                                className="inline-flex items-center gap-2 min-h-[48px] px-6 py-3 rounded-xl text-sm font-semibold bg-[#161614] hover:bg-[#2C2B27] text-[#FAF9F6] shadow-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E40AF] focus-visible:ring-offset-2 whitespace-nowrap touch-manipulation"
                             >
-                                <span>{t("home.startTesting", "Test Reaction Time")}</span>
+                                <span>{t("home.startTesting", "Start First Test")}</span>
                                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
                             </Link>
                             <Link
                                 href={getLocalizedHref("/puzzles")}
-                                className="inline-flex items-center gap-2 min-h-[48px] px-5 py-3 rounded-lg text-sm font-semibold border border-[#D8D4C9] bg-white text-[#161614] hover:bg-[#F3F1EC] hover:border-[#161614] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E40AF] focus-visible:ring-offset-2 whitespace-nowrap touch-manipulation"
+                                className="inline-flex items-center gap-2 min-h-[48px] px-5 py-3 rounded-xl text-sm font-semibold border border-[#D8D4C9] bg-white text-[#161614] hover:bg-[#F3F1EC] hover:border-[#161614] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E40AF] focus-visible:ring-offset-2 whitespace-nowrap touch-manipulation"
                             >
                                 <span>9 Logic Puzzles</span>
                             </Link>
@@ -159,20 +184,20 @@ export function HeroSection() {
                         </div>
 
                         {/* Unboxed Hairline-Divided Key Figures */}
-                        <dl className="w-full pt-5 mt-1 border-t border-[#E6E3DB] grid grid-cols-3 gap-3 sm:gap-4">
+                        <dl className="w-full pt-5 mt-1 border-t border-[#DCD8CE] grid grid-cols-3 gap-3 sm:gap-4">
                             {[
-                                { val: "ms", label: t("home.statReaction", "Honest timing") },
-                                { val: String(TOOL_COUNT), label: t("home.statTools", "Interactive tools") },
-                                { val: "10,800+", label: "Logic levels" },
+                                { val: "ms", label: t("home.statReaction", "Reaction Time Scores") },
+                                { val: String(TOOL_COUNT), label: t("home.statTools", "Interactive Tools") },
+                                { val: "10,800+", label: "Logic Levels" },
                             ].map((stat, idx) => (
                                 <div
                                     key={stat.label}
-                                    className={idx > 0 ? "border-l border-[#E6E3DB] pl-3 sm:pl-4 min-w-0" : "min-w-0"}
+                                    className={idx > 0 ? "border-l border-[#DCD8CE] pl-3 sm:pl-4 min-w-0" : "min-w-0"}
                                 >
-                                    <dt className="text-xs text-[#78756C] leading-snug">
+                                    <dt className="text-[11px] font-medium text-[#78756C] leading-snug">
                                         {stat.label}
                                     </dt>
-                                    <dd className="text-base sm:text-xl font-mono font-semibold text-[#161614] tabular-nums mt-0.5">
+                                    <dd className="text-lg sm:text-2xl font-mono font-semibold text-[#161614] tabular-nums mt-0.5 tracking-tight">
                                         {stat.val}
                                     </dd>
                                 </div>
@@ -182,15 +207,18 @@ export function HeroSection() {
 
                     {/* Right Interactive Reaction Bench & Quick Launch */}
                     <div className="lg:col-span-7 w-full min-w-0 flex">
-                        <div className="w-full bg-white border border-[#E6E3DB] rounded-2xl flex flex-col justify-between overflow-hidden">
+                        <SpotlightSurface className="surface-elevated w-full rounded-2xl flex flex-col justify-between overflow-hidden">
                             {/* Top Bench Header */}
-                            <div className="px-5 sm:px-6 py-4 border-b border-[#F0EDE6] flex flex-wrap items-center justify-between gap-2">
+                            <div className="px-5 sm:px-6 py-3.5 border-b border-[#EFECE4] bg-[#FAF9F6]/70 flex flex-wrap items-center justify-between gap-2">
                                 <div className="flex items-center gap-2 text-xs text-[#57554E]">
+                                    <Zap className="w-3.5 h-3.5 text-[#1E40AF] shrink-0" aria-hidden="true" />
                                     <span className="font-semibold text-[#161614]">
-                                        Quick Reaction Check
+                                        Quick Reaction Bench
                                     </span>
-                                    <span aria-hidden="true">·</span>
-                                    <span>Browser millisecond timer</span>
+                                    <span className="text-[#C9C4B8]" aria-hidden="true">·</span>
+                                    <span className="font-mono text-[11px] uppercase tracking-wider text-[#78756C]">
+                                        {statusLabel[phase]}
+                                    </span>
                                 </div>
                                 <div className="flex items-center gap-3 text-xs font-mono tabular-nums text-[#78756C]">
                                     <span>
@@ -199,7 +227,7 @@ export function HeroSection() {
                                             {bestMs !== null ? `${bestMs} ms` : "—"}
                                         </strong>
                                     </span>
-                                    <span aria-hidden="true">/</span>
+                                    <span className="text-[#D8D4C9]" aria-hidden="true">/</span>
                                     <span>
                                         Avg{" "}
                                         <strong className="text-[#161614]">
@@ -211,7 +239,7 @@ export function HeroSection() {
                                             type="button"
                                             onClick={resetSession}
                                             aria-label="Reset quick reaction trials"
-                                            className="inline-flex items-center gap-1 text-[#57554E] hover:text-[#161614] transition-colors cursor-pointer"
+                                            className="inline-flex items-center justify-center p-1 rounded-md text-[#57554E] hover:text-[#161614] hover:bg-[#EFECE4] transition-colors cursor-pointer"
                                         >
                                             <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
                                         </button>
@@ -225,11 +253,14 @@ export function HeroSection() {
                                     type="button"
                                     onPointerDown={handlePadInteract}
                                     data-testid="hero-quick-reaction-pad"
-                                    className={`w-full min-h-[210px] sm:min-h-[240px] rounded-xl border px-5 py-7 flex flex-col items-center justify-center text-center gap-2 transition-colors cursor-pointer select-none touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E40AF] focus-visible:ring-offset-2 ${padStyles[phase]}`}
+                                    className={`w-full min-h-[215px] sm:min-h-[245px] rounded-xl border px-5 py-7 flex flex-col items-center justify-center text-center gap-2.5 transition-colors duration-150 cursor-pointer select-none touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E40AF] focus-visible:ring-offset-2 ${padStyles[phase]}`}
                                 >
                                     {phase === "idle" && (
                                         <>
-                                            <span className="font-serif text-2xl sm:text-3xl font-medium tracking-tight">
+                                            <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#78756C]">
+                                                Interactive Calibration Pad
+                                            </span>
+                                            <span className="font-serif text-2xl sm:text-[1.85rem] font-medium tracking-tight text-[#161614]">
                                                 Click or tap to measure your reflex
                                             </span>
                                             <span className="text-sm text-[#57554E] max-w-md">
@@ -240,6 +271,9 @@ export function HeroSection() {
 
                                     {phase === "waiting" && (
                                         <>
+                                            <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-amber-800">
+                                                Armed
+                                            </span>
                                             <span className="font-serif text-2xl sm:text-3xl font-medium tracking-tight">
                                                 Wait for green...
                                             </span>
@@ -251,6 +285,9 @@ export function HeroSection() {
 
                                     {phase === "ready" && (
                                         <>
+                                            <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-emerald-100">
+                                                Signal Active
+                                            </span>
                                             <span className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight">
                                                 Tap now
                                             </span>
@@ -262,6 +299,9 @@ export function HeroSection() {
 
                                     {phase === "early" && (
                                         <>
+                                            <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-rose-700">
+                                                False Start
+                                            </span>
                                             <span className="font-serif text-2xl sm:text-3xl font-medium tracking-tight">
                                                 Too early
                                             </span>
@@ -273,6 +313,9 @@ export function HeroSection() {
 
                                     {phase === "result" && lastMs !== null && (
                                         <>
+                                            <span className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#1E40AF]">
+                                                Trial {attempts.length} of 5
+                                            </span>
                                             <span className="font-mono text-4xl sm:text-5xl font-bold tabular-nums tracking-tight text-[#161614]">
                                                 {lastMs}{" "}
                                                 <span className="text-xl sm:text-2xl font-medium text-[#78756C]">
@@ -281,18 +324,24 @@ export function HeroSection() {
                                             </span>
                                             <span className="text-sm text-[#57554E]">
                                                 Tap anywhere to run another trial
-                                                {attempts.length > 0 ? ` (${attempts.length}/5 recent)` : ""}
                                             </span>
                                         </>
                                     )}
                                 </button>
 
-                                <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[#78756C]">
-                                    <span className="font-mono tabular-nums">
-                                        {attempts.length > 0
-                                            ? `Recent: ${attempts.map((ms) => `${ms}ms`).join(" · ")}`
-                                            : "Measured locally with high-resolution performance.now()"}
-                                    </span>
+                                <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 text-xs text-[#78756C]">
+                                    <div className="flex items-center gap-2 font-mono tabular-nums">
+                                        {attempts.length > 0 ? (
+                                            <span>
+                                                Recent:{" "}
+                                                <strong className="text-[#3F3E39]">
+                                                    {attempts.map((ms) => `${ms}ms`).join(" · ")}
+                                                </strong>
+                                            </span>
+                                        ) : (
+                                            <span>Measured locally via performance.now()</span>
+                                        )}
+                                    </div>
                                     <Link
                                         href={getLocalizedHref("/reflex/reaction")}
                                         className="inline-flex items-center gap-1 font-semibold text-[#1E40AF] hover:text-[#161614] transition-colors whitespace-nowrap"
@@ -304,33 +353,39 @@ export function HeroSection() {
                             </div>
 
                             {/* Hairline-Divided Quick Launch Strip */}
-                            <div className="border-t border-[#E6E3DB] grid grid-cols-2 bg-[#FAF9F6]/60">
+                            <div className="border-t border-[#E6E3DB] grid grid-cols-2 bg-[#FAF9F6]/70">
                                 {QUICK_LAUNCH_TOOLS.map((tool, index) => (
                                     <Link
                                         key={tool.id}
                                         href={getLocalizedHref(tool.href)}
-                                        className={`group p-3.5 sm:px-4 sm:py-3.5 flex items-center gap-3 hover:bg-white transition-colors min-w-0 ${
+                                        className={`group p-3.5 sm:px-4 sm:py-3.5 flex items-center justify-between gap-3 hover:bg-white transition-colors min-w-0 ${
                                             index % 2 === 1 ? "border-l border-[#E6E3DB]" : ""
                                         } ${index >= 2 ? "border-t border-[#E6E3DB]" : ""}`}
                                     >
-                                        <ToolIcon
-                                            toolId={tool.id}
-                                            variant="3d"
-                                            size="sm"
-                                            title={tool.label}
-                                        />
-                                        <div className="min-w-0">
-                                            <p className="text-xs font-semibold text-[#161614] group-hover:text-[#1E40AF] truncate transition-colors">
-                                                {tool.label}
-                                            </p>
-                                            <p className="text-[11px] text-[#78756C] truncate">
-                                                {tool.meta}
-                                            </p>
+                                        <div className="flex items-center gap-3 min-w-0">
+                                            <ToolIcon
+                                                toolId={tool.id}
+                                                variant="3d"
+                                                size="sm"
+                                                title={tool.label}
+                                            />
+                                            <div className="min-w-0">
+                                                <p className="text-xs font-semibold text-[#161614] group-hover:text-[#1E40AF] truncate transition-colors">
+                                                    {tool.label}
+                                                </p>
+                                                <p className="text-[11px] text-[#78756C] truncate">
+                                                    {tool.meta}
+                                                </p>
+                                            </div>
                                         </div>
+                                        <ArrowUpRight
+                                            className="w-3.5 h-3.5 text-[#A8A49A] group-hover:text-[#1E40AF] shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                                            aria-hidden="true"
+                                        />
                                     </Link>
                                 ))}
                             </div>
-                        </div>
+                        </SpotlightSurface>
                     </div>
                 </div>
             </div>

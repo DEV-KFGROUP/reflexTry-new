@@ -47,7 +47,7 @@ export function FlagshipPageFrame({ id, backHref, backLabel, locale = "en", chil
     const faqSchema = generateFAQPageSchema(meta.faqs);
 
     return (
-        <div className="min-h-screen bg-[#FAF9F6] text-[#161614] pt-8 pb-20 px-4 sm:px-6 lg:px-8">
+        <div className="min-h-screen bg-[#FAF9F6] text-[#161614] pb-20">
             <SchemaInjector
                 schemas={[
                     toolSchema,
@@ -57,38 +57,42 @@ export function FlagshipPageFrame({ id, backHref, backLabel, locale = "en", chil
                     ...(faqSchema ? [faqSchema] : []),
                 ]}
             />
-            <div className="max-w-5xl mx-auto space-y-8">
-                <header className="space-y-2.5 pb-6 border-b border-[#E6E3DB]">
-                    <Link
-                        href={backHref}
-                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#78756C] hover:text-[#161614] transition-colors"
-                    >
-                        <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
-                        <span>{backLabel}</span>
-                    </Link>
-                    <div className="flex items-start gap-3 sm:gap-4 min-w-0">
-                        <ToolIcon
-                            toolId={String(id)}
-                            variant="3d-pedestal"
-                            size="lg"
-                            interactive
-                            title={meta.shortTitle}
-                            className="mt-0.5 shrink-0"
-                        />
-                        <div className="space-y-1.5 min-w-0 flex-1">
-                            <h1 className="font-serif text-3xl sm:text-4xl font-medium tracking-[-0.02em] text-[#161614] leading-[1.1] [text-wrap:balance] break-words">
-                                {meta.shortTitle}
-                            </h1>
-                            <p className="text-sm sm:text-base text-[#57554E] max-w-3xl leading-relaxed hero-subtitle">
-                                {meta.description}
-                            </p>
+            <div className="bg-lab-grid border-b border-[#E6E3DB] pt-7 pb-8 px-4 sm:px-6 lg:px-8">
+                <div className="max-w-5xl mx-auto">
+                    <header className="space-y-3">
+                        <Link
+                            href={backHref}
+                            className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold uppercase tracking-[0.1em] text-[#78756C] hover:text-[#1E40AF] transition-colors"
+                        >
+                            <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
+                            <span>{backLabel}</span>
+                        </Link>
+                        <div className="flex items-start gap-3 sm:gap-4 min-w-0">
+                            <ToolIcon
+                                toolId={String(id)}
+                                variant="3d-pedestal"
+                                size="lg"
+                                interactive
+                                title={meta.shortTitle}
+                                className="mt-0.5 shrink-0"
+                            />
+                            <div className="space-y-1.5 min-w-0 flex-1">
+                                <h1 className="font-serif text-3xl sm:text-4xl font-medium tracking-[-0.02em] text-[#161614] leading-[1.1] [text-wrap:balance] break-words">
+                                    {meta.shortTitle}
+                                </h1>
+                                <p className="text-sm sm:text-base text-[#57554E] max-w-3xl leading-relaxed hero-subtitle">
+                                    {meta.description}
+                                </p>
+                            </div>
                         </div>
-                    </div>
-                </header>
+                    </header>
+                </div>
+            </div>
 
+            <div className="max-w-5xl mx-auto space-y-8 pt-8 px-4 sm:px-6 lg:px-8">
                 <div className="w-full min-w-0">{children}</div>
 
-                <section className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-7 space-y-3">
+                <section className="surface-elevated rounded-2xl p-6 sm:p-7 space-y-3">
                     <h2 className="font-serif text-xl font-medium text-[#161614]">Quick Tips &amp; Features</h2>
                     <ul className="space-y-2 text-sm text-[#57554E] list-disc pl-5 leading-relaxed">
                         {meta.guidePoints.map((pt, i) => (
@@ -101,7 +105,7 @@ export function FlagshipPageFrame({ id, backHref, backLabel, locale = "en", chil
                 {meta.faqs.length > 0 && (
                     <section
                         aria-labelledby="flagship-faq-heading"
-                        className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-7 space-y-4"
+                        className="surface-elevated rounded-2xl p-6 sm:p-7 space-y-4"
                     >
                         <h2 id="flagship-faq-heading" className="font-serif text-xl font-medium text-[#161614]">
                             {meta.shortTitle} Frequently Asked Questions
@@ -133,7 +137,7 @@ export function FlagshipPageFrame({ id, backHref, backLabel, locale = "en", chil
                             <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                         </Link>
                     </div>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-[#E6E3DB] bg-white">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-[#E6E3DB] bg-white rounded-2xl overflow-hidden shadow-[0_1px_2px_rgba(22,22,20,0.03)]">
                         {siblingTools.map(([key, item]) => (
                             <Link
                                 key={key}

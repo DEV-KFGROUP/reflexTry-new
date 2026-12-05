@@ -45,7 +45,7 @@ export default async function PuzzlesHubPage() {
     const faqSchema = generateFAQPageSchema(PUZZLES_HUB_FAQS);
 
     return (
-        <div className="min-h-screen bg-[#FAF9F6] text-[#161614] pt-10 pb-20 px-4 sm:px-6 lg:px-8">
+        <div className="min-h-screen bg-[#FAF9F6] text-[#161614] pb-20">
             <SchemaInjector
                 schemas={[
                     breadcrumbSchema,
@@ -54,27 +54,29 @@ export default async function PuzzlesHubPage() {
                     ...(faqSchema ? [faqSchema] : []),
                 ]}
             />
-            <div className="max-w-7xl mx-auto space-y-14">
+            <div className="space-y-14">
                 <PuzzlesHubClient />
 
-                <section
-                    aria-labelledby="puzzles-hub-faq"
-                    className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-8 space-y-5"
-                >
-                    <h2 id="puzzles-hub-faq" className="font-serif text-2xl font-medium text-[#161614]">
-                        Frequently Asked Questions
-                    </h2>
-                    <dl className="divide-y divide-[#F0EDE6]">
-                        {PUZZLES_HUB_FAQS.map((faq, idx) => (
-                            <div key={idx} className={idx === 0 ? "pb-4" : "pt-4 pb-4 last:pb-0"}>
-                                <dt className="text-sm font-semibold text-[#161614]">{faq.question}</dt>
-                                <dd className="mt-1.5 text-sm text-[#57554E] leading-relaxed aeo-answer">
-                                    {faq.answer}
-                                </dd>
-                            </div>
-                        ))}
-                    </dl>
-                </section>
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <section
+                        aria-labelledby="puzzles-hub-faq"
+                        className="surface-elevated rounded-2xl p-6 sm:p-8 space-y-5"
+                    >
+                        <h2 id="puzzles-hub-faq" className="font-serif text-2xl font-medium text-[#161614]">
+                            Frequently Asked Questions
+                        </h2>
+                        <dl className="divide-y divide-[#F0EDE6]">
+                            {PUZZLES_HUB_FAQS.map((faq, idx) => (
+                                <div key={idx} className={idx === 0 ? "pb-4" : "pt-4 pb-4 last:pb-0"}>
+                                    <dt className="text-sm font-semibold text-[#161614]">{faq.question}</dt>
+                                    <dd className="mt-1.5 text-sm text-[#57554E] leading-relaxed aeo-answer">
+                                        {faq.answer}
+                                    </dd>
+                                </div>
+                            ))}
+                        </dl>
+                    </section>
+                </div>
             </div>
         </div>
     );

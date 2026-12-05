@@ -8,7 +8,6 @@
 @source "../config/**/*.{ts,tsx}";
 @source "../content/**/*.mdx";
 
-
 @plugin "tailwindcss-animate";
 @plugin "@tailwindcss/typography";
 
@@ -35,20 +34,13 @@
   --color-input: hsl(var(--input));
   --color-ring: hsl(var(--ring));
 
-  /* Semantic Colors */
+  /* Semantic Lab Accents */
   --color-reflex: hsl(var(--reflex));
   --color-speed: hsl(var(--speed));
   --color-accuracy: hsl(var(--accuracy));
   --color-memory: hsl(var(--memory));
   --color-wisdom: hsl(var(--wisdom));
   --color-info: hsl(var(--info));
-
-  /* Game Arena Colors */
-  --color-arena-memory: hsl(var(--arena-memory));
-  --color-arena-reflex: hsl(var(--arena-reflex));
-  --color-arena-speed: hsl(var(--arena-speed));
-  --color-arena-gaming: hsl(var(--arena-gaming));
-  --color-arena-accuracy: hsl(var(--arena-accuracy));
 
   --radius-lg: var(--radius);
   --radius-md: calc(var(--radius) - 2px);
@@ -65,7 +57,6 @@
     from {
       height: 0;
     }
-
     to {
       height: var(--radix-accordion-content-height);
     }
@@ -75,29 +66,65 @@
     from {
       height: var(--radix-accordion-content-height);
     }
-
     to {
       height: 0;
     }
   }
 }
 
-/*
-  The default border color has changed to `currentColor` in Tailwind CSS v4,
-  so we've added these compatibility styles to sure everything still looks
-  correct as you migrate.
-*/
-@layer base {
+:root,
+.light {
+  /* EDITORIAL WARM PAPER & PRECISION INK SYSTEM */
+  --background: 45 25% 97%;
+  --foreground: 40 7% 9%;
+  --card: 0 0% 100%;
+  --card-foreground: 40 7% 9%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 40 7% 9%;
+  --primary: 40 7% 9%;
+  --primary-foreground: 45 25% 97%;
+  --secondary: 40 16% 94%;
+  --secondary-foreground: 40 7% 9%;
+  --muted: 40 16% 94%;
+  --muted-foreground: 36 6% 36%;
+  --accent: 40 16% 92%;
+  --accent-foreground: 40 7% 9%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 45 25% 97%;
 
+  --border: 38 15% 88%;
+  --input: 38 15% 88%;
+  --ring: 221 63% 40%;
+  --radius: 0.75rem;
+
+  /* Calibrated Laboratory Semantics */
+  --reflex: 221 63% 40%;
+  --speed: 215 25% 27%;
+  --accuracy: 160 84% 31%;
+  --memory: 221 39% 34%;
+  --wisdom: 32 95% 44%;
+  --info: 221 63% 40%;
+}
+
+@layer base {
   *,
   ::after,
   ::before,
   ::backdrop,
   ::file-selector-button {
-    border-color: var(--color-stone-200, currentColor);
+    border-color: #E6E3DB;
   }
 
-  /* Ensure gradient text renders with WebKit background-clip across all browsers */
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  ::selection {
+    background-color: rgba(30, 64, 175, 0.14);
+    color: #161614;
+  }
+
   .bg-clip-text {
     -webkit-background-clip: text;
     background-clip: text;
@@ -109,709 +136,151 @@
   margin-inline: auto;
   padding-inline: 2rem;
 
-  @media (width >=--theme(--breakpoint-sm)) {
+  @media (width >= --theme(--breakpoint-sm)) {
     max-width: none;
   }
 
-  @media (width >=1400px) {
+  @media (width >= 1400px) {
     max-width: 1400px;
   }
 }
 
-:root {
-  /* EDITORIAL WARM PAPER & INK THEME */
-  --background: 45 25% 97%;
-  --foreground: 40 7% 9%;
-  --card: 0 0% 100%;
-  --card-foreground: 40 7% 9%;
-  --popover: 0 0% 100%;
-  --popover-foreground: 40 7% 9%;
-  --primary: 40 7% 9%;
-  --primary-foreground: 45 25% 97%;
-  --secondary: 40 16% 94%;
-  --secondary-foreground: 40 7% 9%;
-  --muted: 40 16% 94%;
-  --muted-foreground: 36 6% 36%;
-
-  --accent: 40 16% 92%;
-  --accent-foreground: 40 7% 9%;
-  --destructive: 0 72% 51%;
-  --destructive-foreground: 45 25% 97%;
-
-  --border: 38 15% 88%;
-  --input: 38 15% 88%;
-  --ring: 221 63% 40%;
-  --radius: 0.75rem;
-
-  /* Soft neutral semantic colors */
-  --reflex: 221 39% 34%;
-  --speed: 215 25% 27%;
-  --accuracy: 199 18% 40%;
-  --memory: 215 18% 42%;
-  --wisdom: 220 9% 46%;
-  --info: 221 63% 40%;
-
-  --arena-memory: 215 16% 47%;
-  --arena-reflex: 221 39% 34%;
-  --arena-speed: 215 25% 27%;
-  --arena-gaming: 220 9% 46%;
-  --arena-accuracy: 199 18% 40%;
-
-  --game-glow: 215 16% 47%;
-  --game-surface: 45 25% 97%;
-  --game-border: 38 15% 88%;
-  --game-highlight: 215 25% 27%;
+/* Precision Architectural Surfaces */
+.bg-lab-grid {
+  background-image:
+    linear-gradient(to right, rgba(22, 22, 20, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 22, 20, 0.032) 1px, transparent 1px);
+  background-size: 32px 32px;
 }
 
-.light {
-  --background: 45 25% 97%;
-  --foreground: 40 7% 9%;
-  --card: 0 0% 100%;
-  --card-foreground: 40 7% 9%;
-  --popover: 0 0% 100%;
-  --popover-foreground: 40 7% 9%;
-  --primary: 40 7% 9%;
-  --primary-foreground: 45 25% 97%;
-  --secondary: 40 16% 94%;
-  --secondary-foreground: 40 7% 9%;
-  --muted: 40 16% 94%;
-  --muted-foreground: 36 6% 36%;
-  --accent: 40 16% 92%;
-  --accent-foreground: 40 7% 9%;
-  --destructive: 0 84.2% 60.2%;
-  --destructive-foreground: 45 25% 97%;
-  --border: 38 15% 88%;
-  --input: 38 15% 88%;
-  --ring: 221 63% 40%;
+.bg-lab-dots {
+  background-image: radial-gradient(rgba(22, 22, 20, 0.085) 1px, transparent 1px);
+  background-size: 20px 20px;
 }
 
-@layer base {
-  * {
-    @apply border-border;
-  }
-
-  body {
-    @apply bg-background text-foreground;
-  }
+.surface-elevated {
+  background-color: #FFFFFF;
+  border: 1px solid #E6E3DB;
+  box-shadow:
+    0 1px 2px rgba(22, 22, 20, 0.03),
+    0 8px 24px -16px rgba(22, 22, 20, 0.08);
 }
 
-/* ========================================
-   GAME THEME STYLES - "THE ARENA"
-   ======================================== */
-
-/* Game Keyframe Animations */
-@keyframes game-glow {
-
-  0%,
-  100% {
-    box-shadow: 0 0 5px currentColor, 0 0 20px currentColor, 0 0 40px currentColor;
-  }
-
-  50% {
-    box-shadow: 0 0 10px currentColor, 0 0 30px currentColor, 0 0 60px currentColor;
-  }
+/* Framer-Inspired Tactile Motion & Vector Primitives (Compositor-Only, 0ms TBT) */
+.spotlight-surface {
+  --spot-x: 50%;
+  --spot-y: 50%;
+  transition:
+    transform 260ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-@keyframes game-pulse {
-
-  0%,
-  100% {
-    transform: scale(1);
-    opacity: 1;
-  }
-
-  50% {
-    transform: scale(1.05);
-    opacity: 0.9;
-  }
-}
-
-@keyframes game-shimmer {
-  0% {
-    background-position: -200% center;
-  }
-
-  100% {
-    background-position: 200% center;
-  }
-}
-
-@keyframes game-float {
-
-  0%,
-  100% {
-    transform: translateY(0px);
-  }
-
-  50% {
-    transform: translateY(-10px);
-  }
-}
-
-@keyframes game-float-slow {
-
-  0%,
-  100% {
-    transform: translateY(0px) rotate(0deg);
-  }
-
-  50% {
-    transform: translateY(-20px) rotate(5deg);
-  }
-}
-
-@keyframes particle-drift {
-  0% {
-    transform: translateY(0) translateX(0) rotate(0deg);
-    opacity: 0;
-  }
-
-  10% {
-    opacity: 0.5;
-  }
-
-  90% {
-    opacity: 0.3;
-  }
-
-  100% {
-    transform: translateY(-100vh) translateX(50px) rotate(360deg);
-    opacity: 0;
-  }
-}
-
-@keyframes grid-pulse {
-
-  0%,
-  100% {
-    opacity: 0.03;
-  }
-
-  50% {
-    opacity: 0.08;
-  }
-}
-
-@keyframes holographic {
-  0% {
-    background-position: 0% 50%;
-  }
-
-  50% {
-    background-position: 100% 50%;
-  }
-
-  100% {
-    background-position: 0% 50%;
-  }
-}
-
-@keyframes power-up {
-  0% {
-    transform: scale(1);
-    box-shadow: 0 0 0 0 currentColor;
-  }
-
-  50% {
-    transform: scale(1.1);
-    box-shadow: 0 0 20px 10px transparent;
-  }
-
-  100% {
-    transform: scale(1);
-    box-shadow: 0 0 0 0 transparent;
-  }
-}
-
-@keyframes level-up {
-  0% {
-    transform: scale(1) rotate(0deg);
-    filter: brightness(1);
-  }
-
-  25% {
-    transform: scale(1.2) rotate(-5deg);
-    filter: brightness(1.5);
-  }
-
-  50% {
-    transform: scale(1.3) rotate(5deg);
-    filter: brightness(2);
-  }
-
-  75% {
-    transform: scale(1.2) rotate(-3deg);
-    filter: brightness(1.5);
-  }
-
-  100% {
-    transform: scale(1) rotate(0deg);
-    filter: brightness(1);
-  }
-}
-
-@keyframes scanline {
-  0% {
-    transform: translateY(-100%);
-  }
-
-  100% {
-    transform: translateY(100vh);
-  }
-}
-
-/* Glassmorphism Utilities */
-@utility glass {
-  background: rgba(15, 23, 42, 0.7);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-@utility glass-strong {
-  background: rgba(15, 23, 42, 0.85);
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-}
-
-@utility glass-light {
-  background: rgba(15, 23, 42, 0.4);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-/* Game Animation Utilities */
-@utility animate-glow {
-  animation: game-glow 2s ease-in-out infinite;
-}
-
-@utility animate-pulse-game {
-  animation: game-pulse 2s ease-in-out infinite;
-}
-
-@utility animate-shimmer {
-  background: linear-gradient(90deg,
-      transparent 0%,
-      rgba(255, 255, 255, 0.2) 50%,
-      transparent 100%);
-  background-size: 200% 100%;
-  animation: game-shimmer 3s linear infinite;
-}
-
-@utility animate-float {
-  animation: game-float 3s ease-in-out infinite;
-}
-
-@utility animate-float-slow {
-  animation: game-float-slow 6s ease-in-out infinite;
-}
-
-@utility animate-level-up {
-  animation: level-up 0.6s ease-out;
-}
-
-@utility animate-power-up {
-  animation: power-up 0.4s ease-out;
-}
-
-/* Holographic Border Effect */
-@utility holo-border {
-  position: relative;
-  background: linear-gradient(135deg,
-      hsl(var(--arena-speed)),
-      hsl(var(--arena-reflex)),
-      hsl(var(--arena-memory)),
-      hsl(var(--arena-speed)));
-  background-size: 300% 300%;
-  animation: holographic 4s ease infinite;
-  padding: 2px;
+.spotlight-surface::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
   border-radius: inherit;
+  opacity: 0;
+  transition: opacity 240ms cubic-bezier(0.16, 1, 0.3, 1);
+  background: radial-gradient(
+    280px circle at var(--spot-x) var(--spot-y),
+    rgba(30, 64, 175, 0.075),
+    transparent 65%
+  );
+  z-index: 1;
 }
 
-@layer utilities {
-  .holo-border>* {
-    background: hsl(var(--card));
-    border-radius: inherit;
-  }
+.spotlight-surface:hover::after {
+  opacity: 1;
 }
 
-/* Game Background - Animated Grid */
-@utility game-grid-bg {
-  position: relative;
+.spotlight-tilt {
+  transform: var(--card-tilt, perspective(900px) rotateX(0deg) rotateY(0deg));
+  will-change: transform;
 }
 
-@layer utilities {
-  .game-grid-bg::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background-image:
-      linear-gradient(rgba(6, 182, 212, 0.03) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(6, 182, 212, 0.03) 1px, transparent 1px);
-    background-size: 50px 50px;
-    animation: grid-pulse 4s ease-in-out infinite;
-    pointer-events: none;
-    z-index: 0;
-  }
+.card-lift {
+  transition:
+    transform 240ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 200ms ease,
+    box-shadow 240ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Neon Text Glow */
-@utility text-glow-cyan {
-  text-shadow: 0 0 10px hsl(var(--speed)), 0 0 20px hsl(var(--speed)), 0 0 40px hsl(var(--speed));
-}
-
-@utility text-glow-purple {
-  text-shadow: 0 0 10px hsl(var(--reflex)), 0 0 20px hsl(var(--reflex)), 0 0 40px hsl(var(--reflex));
-}
-
-@utility text-glow-pink {
-  text-shadow: 0 0 10px hsl(var(--memory)), 0 0 20px hsl(var(--memory)), 0 0 40px hsl(var(--memory));
-}
-
-@utility text-glow-green {
-  text-shadow: 0 0 10px hsl(var(--accuracy)), 0 0 20px hsl(var(--accuracy)), 0 0 40px hsl(var(--accuracy));
-}
-
-@utility text-glow-orange {
-  text-shadow: 0 0 10px hsl(var(--wisdom)), 0 0 20px hsl(var(--wisdom)), 0 0 40px hsl(var(--wisdom));
-}
-
-/* Game Card Styles */
-@utility game-card {
-  background: rgba(15, 23, 42, 0.6);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  transition: all 0.3s ease;
-  position: relative;
-  overflow: hidden;
-}
-
-@layer utilities {
-  .game-card::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(135deg,
-        transparent 0%,
-        rgba(255, 255, 255, 0.03) 50%,
-        transparent 100%);
-    opacity: 0;
-    transition: opacity 0.3s ease;
-  }
-
-  .game-card:hover {
-    border-color: rgba(6, 182, 212, 0.5);
-    box-shadow: 0 0 30px rgba(6, 182, 212, 0.15);
-    transform: translateY(-2px);
-  }
-
-  .game-card:hover::before {
-    opacity: 1;
-  }
-}
-
-/* Quest Card Corner Accent */
-@utility quest-corner {
-  position: relative;
-}
-
-@layer utilities {
-  .quest-corner::after {
-    content: '';
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 40px;
-    height: 40px;
-    background: linear-gradient(135deg, transparent 50%, currentColor 50%);
-    opacity: 0.2;
-    border-radius: 0 inherit 0 0;
-  }
-}
-
-/* Scanline Effect (Retro CRT feel) */
-@utility scanlines {
-  position: relative;
-}
-
-@layer utilities {
-  .scanlines::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(transparent 50%,
-        rgba(0, 0, 0, 0.02) 50%);
-    background-size: 100% 4px;
-    pointer-events: none;
-  }
-}
-
-/* Game Button Variants */
-@utility btn-game {
-  position: relative;
-  overflow: hidden;
-  transition: all 0.3s ease;
-}
-
-@layer utilities {
-  .btn-game::before {
-    content: '';
-    position: absolute;
-    inset: -2px;
-    background: linear-gradient(45deg,
-        hsl(var(--speed)),
-        hsl(var(--reflex)),
-        hsl(var(--memory)),
-        hsl(var(--speed)));
-    background-size: 400% 400%;
-    animation: holographic 3s ease infinite;
-    z-index: -1;
-    filter: blur(8px);
-    opacity: 0;
-    transition: opacity 0.3s ease;
-  }
-
-  .btn-game:hover::before {
-    opacity: 0.7;
-  }
-}
-
-/* Arena-specific accent colors */
-@utility arena-memory {
-  --arena-color: var(--arena-memory);
-}
-
-@utility arena-reflex {
-  --arena-color: var(--arena-reflex);
-}
-
-@utility arena-speed {
-  --arena-color: var(--arena-speed);
-}
-
-@utility arena-gaming {
-  --arena-color: var(--arena-gaming);
-}
-
-@utility arena-accuracy {
-  --arena-color: var(--arena-accuracy);
-}
-
-/* Particle Background Layer */
-.game-particles {
-  position: fixed;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  z-index: 0;
-}
-
-.game-particles::before,
-.game-particles::after {
-  content: '';
-  position: absolute;
-  width: 4px;
-  height: 4px;
-  background: hsl(var(--speed));
-  border-radius: 50%;
+.card-lift:hover {
+  transform: translateY(-2px);
+  border-color: #CFCAC0;
   box-shadow:
-    100px 200px 0 hsl(var(--reflex)),
-    200px 400px 0 hsl(var(--memory)),
-    300px 100px 0 hsl(var(--speed)),
-    400px 300px 0 hsl(var(--accuracy)),
-    500px 500px 0 hsl(var(--reflex)),
-    600px 200px 0 hsl(var(--memory)),
-    700px 400px 0 hsl(var(--speed)),
-    800px 600px 0 hsl(var(--accuracy)),
-    150px 350px 0 hsl(var(--wisdom)),
-    250px 550px 0 hsl(var(--speed)),
-    350px 150px 0 hsl(var(--reflex)),
-    450px 450px 0 hsl(var(--memory)),
-    550px 250px 0 hsl(var(--accuracy)),
-    650px 650px 0 hsl(var(--speed)),
-    750px 350px 0 hsl(var(--wisdom));
-  animation: particle-drift 20s linear infinite;
-  opacity: 0.3;
+    0 2px 4px rgba(22, 22, 20, 0.04),
+    0 14px 32px -18px rgba(22, 22, 20, 0.14);
 }
 
-.game-particles::after {
-  animation-delay: -10s;
-  animation-duration: 25s;
-}
-
-/* Level/XP Progress Bar */
-@utility xp-bar {
-  position: relative;
-  height: 8px;
-  background: rgba(255, 255, 255, 0.1);
-  border-radius: 4px;
-  overflow: hidden;
-}
-
-@layer utilities {
-  .xp-bar::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(90deg,
-        hsl(var(--speed)),
-        hsl(var(--reflex)));
-    transform-origin: left;
-    transition: transform 0.5s ease;
+@keyframes scribble-stroke {
+  from {
+    stroke-dashoffset: 230;
+  }
+  to {
+    stroke-dashoffset: 0;
   }
 }
 
-/* Score Display */
-@utility score-display {
-  font-family: 'Outfit', sans-serif;
-  font-weight: 800;
-  font-variant-numeric: tabular-nums;
+.scribble-draw {
+  stroke-dashoffset: 0;
+  animation: scribble-stroke 750ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.scribble-draw-delayed {
+  stroke-dashoffset: 0;
+  animation: scribble-stroke 850ms cubic-bezier(0.16, 1, 0.3, 1) 140ms both;
+}
+
+.motion-path-draw {
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 650ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.group:hover .motion-path-draw {
+  animation: scribble-stroke 800ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Shared game shell: compact controls, stable arena, and accessible state feedback. */
+.game-tool {
+  border-radius: 16px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.game-tool h1 {
   letter-spacing: -0.02em;
-  background: linear-gradient(135deg, hsl(var(--speed)), hsl(var(--reflex)));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
 }
-
-/* Game HUD Frame */
-@utility hud-frame {
-  border: 2px solid rgba(6, 182, 212, 0.3);
-  background: rgba(2, 6, 23, 0.8);
-  backdrop-filter: blur(8px);
-  position: relative;
+.game-tool .game-columns,
+.game-tool .game-arena {
+  min-width: 0;
+  max-width: 100%;
 }
-
-@layer utilities {
-
-  .hud-frame::before,
-  .hud-frame::after {
-    content: '';
-    position: absolute;
-    width: 20px;
-    height: 20px;
-    border: 2px solid hsl(var(--speed));
-  }
-
-  .hud-frame::before {
-    top: -2px;
-    left: -2px;
-    border-right: none;
-    border-bottom: none;
-  }
-
-  .hud-frame::after {
-    bottom: -2px;
-    right: -2px;
-    border-left: none;
-    border-top: none;
-  }
-}
-
-/* ========================================
-   ESPORTS TYPOGRAPHY SYSTEM
-   ======================================== */
-
-/* Esports Title - Large, impactful gradient headings */
-@utility title-esports {
-  font-size: clamp(2.5rem, 8vw, 5rem);
-  font-weight: 900;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
-  text-transform: uppercase;
-  background: linear-gradient(135deg,
-      hsl(var(--speed)) 0%,
-      hsl(var(--reflex)) 50%,
-      hsl(var(--memory)) 100%);
-  background-size: 200% 200%;
-  animation: holographic 4s ease infinite;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  filter: drop-shadow(0 0 20px hsl(var(--speed) / 0.5));
-}
-
-/* Stat Display - Monospace, glowing numbers */
-@utility stat-display {
-  font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0.05em;
-  color: white;
-  text-shadow:
-    0 0 10px hsl(var(--speed) / 0.8),
-    0 0 20px hsl(var(--speed) / 0.4),
-    0 0 40px hsl(var(--speed) / 0.2);
-}
-
-/* HUD Label - Uppercase, tracking-wide, muted */
-@utility label-hud {
-  font-size: 0.75rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
-  color: hsl(var(--muted-foreground));
-}
-
-/* Large Score/Timer Display */
-@utility score-lg {
-  font-size: clamp(3rem, 10vw, 6rem);
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
-  font-weight: 900;
-  font-variant-numeric: tabular-nums;
-  color: white;
-  text-shadow:
-    0 0 20px currentColor,
-    0 0 40px currentColor;
-}
-
-/* Neon animated border for containers */
-@utility neon-border {
-  position: relative;
-  border: 2px solid transparent;
-  background: linear-gradient(hsl(var(--card)), hsl(var(--card))) padding-box,
-    linear-gradient(135deg, hsl(var(--speed)), hsl(var(--reflex)), hsl(var(--memory))) border-box;
-  background-size: 100% 100%, 300% 300%;
-  animation: holographic 4s linear infinite;
-}
-
-/* Intense glow effect for interactive elements */
-@utility glow-intense {
-  box-shadow:
-    0 0 10px hsl(var(--speed) / 0.5),
-    0 0 20px hsl(var(--speed) / 0.3),
-    0 0 40px hsl(var(--speed) / 0.2),
-    0 0 80px hsl(var(--speed) / 0.1);
-}
-
-/* Animated scanline overlay */
-.scanline-overlay::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: repeating-linear-gradient(0deg,
-      transparent,
-      transparent 2px,
-      rgba(0, 0, 0, 0.03) 2px,
-      rgba(0, 0, 0, 0.03) 4px);
-  pointer-events: none;
-  animation: scanline 8s linear infinite;
-}
-/* Shared game shell: compact controls, a stable arena and readable state feedback. */
-.game-tool { border-radius: 16px; max-width: 100%; box-sizing: border-box; }
-.game-tool h1 { letter-spacing: -.02em; text-wrap: balance; overflow-wrap: anywhere; }
-.game-tool .game-columns, .game-tool .game-arena { min-width: 0; max-width: 100%; }
-.game-tool button:focus-visible, .game-tool input:focus-visible,
-.game-tool textarea:focus-visible, .game-tool select:focus-visible {
+.game-tool button:focus-visible,
+.game-tool input:focus-visible,
+.game-tool textarea:focus-visible,
+.game-tool select:focus-visible {
   outline: 2px solid #1E40AF;
   outline-offset: 2px;
 }
-.game-tool button { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-.game-tool .game-difficulty button { min-height: 48px; }
-.game-tool .game-difficulty p { font-size: .8125rem; line-height: 1.45; }
-.game-tool input[type="range"] { touch-action: pan-y; }
+.game-tool button {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+.game-tool .game-difficulty button {
+  min-height: 48px;
+}
+.game-tool .game-difficulty p {
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+.game-tool input[type="range"] {
+  touch-action: pan-y;
+}
 .game-tool input[type="range"]::-webkit-slider-thumb {
   width: 28px;
   height: 28px;
@@ -821,86 +290,203 @@
   height: 28px;
 }
 .game-progress-feedback {
-  position: relative; z-index: 1; width: 100%; max-width: 64rem;
-  margin: 0 auto 1rem; padding: 1rem; border-radius: 12px;
-  background: #F3F1EB; color: #161614; border: 1px solid #D8D4C9;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 64rem;
+  margin: 0 auto 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+  background: #F3F1EB;
+  color: #161614;
+  border: 1px solid #D8D4C9;
 }
-.dark .game-progress-feedback { background: #1c1b18; color: #FAF9F6; border-color: #3f3e39; }
-/* Custom game panels share the same surface contract as the common dashboard. */
-.dark .game-tool .bg-white { background-color: #0f172a; }
-.dark .game-tool .bg-slate-50 { background-color: #1e293b; }
-.dark .game-tool .text-slate-800, .dark .game-tool .text-slate-900 { color: #f1f5f9; }
-.dark .game-tool .text-slate-700, .dark .game-tool .text-slate-600 { color: #cbd5e1; }
-.game-tool input, .game-tool textarea { max-width: 100%; }
-.game-tool canvas, .game-tool svg { max-width: 100%; }
+.game-tool input,
+.game-tool textarea {
+  max-width: 100%;
+}
+.game-tool canvas,
+.game-tool svg {
+  max-width: 100%;
+}
+
 @media (max-width: 1023px) {
-  .game-tool { padding: 1rem .75rem; max-width: 100%; }
-  .game-tool > div { max-width: 100%; min-width: 0; }
-  .game-tool .inline-flex { max-width: 100%; min-width: 0; flex-wrap: wrap; gap: .75rem; }
-  .game-tool .inline-flex > div { min-width: 0; max-width: 100%; }
-  .game-tool .inline-flex p { letter-spacing: .08em; overflow-wrap: anywhere; }
-  .game-tool h1 { font-size: 1.75rem; }
-  .game-tool .game-columns { display: flex; flex-direction: column; gap: 1rem; }
-  .game-tool .game-settings { display: contents; }
-  .game-tool .game-difficulty { order: 0; width: 100%; padding: 0; border: 0; background: transparent; box-shadow: none; }
-  .game-tool .game-difficulty > div:first-child { display: none; }
-  .game-tool .game-difficulty > div:last-child { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; }
-  .game-tool .game-difficulty button { min-height: 48px; padding: .625rem .375rem; border-width: 1.5px; border-radius: 12px; text-align: center; }
+  .game-tool {
+    padding: 1rem 0.75rem;
+    max-width: 100%;
+  }
+  .game-tool > div {
+    max-width: 100%;
+    min-width: 0;
+  }
+  .game-tool .inline-flex {
+    max-width: 100%;
+    min-width: 0;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  .game-tool .inline-flex > div {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .game-tool .inline-flex p {
+    letter-spacing: 0.08em;
+    overflow-wrap: anywhere;
+  }
+  .game-tool h1 {
+    font-size: 1.75rem;
+  }
+  .game-tool .game-columns {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .game-tool .game-settings {
+    display: contents;
+  }
+  .game-tool .game-difficulty {
+    order: 0;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  .game-tool .game-difficulty > div:first-child {
+    display: none;
+  }
+  .game-tool .game-difficulty > div:last-child {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+  .game-tool .game-difficulty button {
+    min-height: 48px;
+    padding: 0.625rem 0.375rem;
+    border-width: 1.5px;
+    border-radius: 12px;
+    text-align: center;
+  }
   .game-tool .game-difficulty button p,
   .game-tool .game-difficulty button span:not(:first-child),
   .game-tool .game-difficulty button svg,
-  .game-tool .game-difficulty .difficulty-icon { display: none; }
+  .game-tool .game-difficulty .difficulty-icon {
+    display: none;
+  }
   .game-tool .game-difficulty button > div,
   .game-tool .game-difficulty button > div > div,
-  .game-tool .game-difficulty button > div > div > div { display: block; padding: 0; }
-  .game-tool .game-difficulty button > div > div:last-child { display: block; }
-  .game-tool .game-difficulty button span { font-family: inherit; font-size: .75rem; font-weight: 700; letter-spacing: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .game-tool .game-arena { order: 1; width: 100%; max-width: 100%; min-width: 0; }
-  .game-tool .game-stats { order: 2; width: 100%; max-width: 100%; min-width: 0; }
-  .game-tool .game-stats button { min-height: 48px; }
-  .game-tool .game-arena > div:first-child { border-radius: 16px; min-height: min(440px, 66dvh); max-width: 100%; }
-  .game-tool .game-arena > div:first-child > div[class*="p-6"] { padding: 1rem; min-height: min(440px, 66dvh); }
-  .game-tool .game-arena [class*="min-w-[280px]"] { min-width: 0; width: 100%; }
-  .game-tool .game-arena [class*="text-6xl"] { font-size: 2.5rem; overflow-wrap: anywhere; }
-  .game-tool .game-arena button:not(.game-target-dot) { min-height: 44px; }
+  .game-tool .game-difficulty button > div > div > div {
+    display: block;
+    padding: 0;
+  }
+  .game-tool .game-difficulty button > div > div:last-child {
+    display: block;
+  }
+  .game-tool .game-difficulty button span {
+    font-family: inherit;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .game-tool .game-arena {
+    order: 1;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .game-tool .game-stats {
+    order: 2;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .game-tool .game-stats button {
+    min-height: 48px;
+  }
+  .game-tool .game-arena > div:first-child {
+    border-radius: 16px;
+    min-height: min(440px, 66dvh);
+    max-width: 100%;
+  }
+  .game-tool .game-arena > div:first-child > div[class*="p-6"] {
+    padding: 1rem;
+    min-height: min(440px, 66dvh);
+  }
+  .game-tool .game-arena [class*="min-w-[280px]"] {
+    min-width: 0;
+    width: 100%;
+  }
+  .game-tool .game-arena [class*="text-6xl"] {
+    font-size: 2.5rem;
+    overflow-wrap: anywhere;
+  }
+  .game-tool .game-arena button:not(.game-target-dot) {
+    min-height: 44px;
+  }
   .game-tool .game-arena button[class*="px-10"],
-  .game-tool .game-arena button[class*="px-12"] { padding-inline: 1.25rem; }
-  .game-tool textarea, .game-tool input[type="text"], .game-tool input[type="number"] { font-size: 16px; scroll-margin-block: 6rem; }
-}
-@media (max-height: 500px) and (orientation: landscape) {
-  .game-tool .game-arena > div:first-child,
-  .game-tool .game-arena > div:first-child > div[class*="p-6"] { min-height: 280px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: .01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: .01ms !important;
-    scroll-behavior: auto !important;
+  .game-tool .game-arena button[class*="px-12"] {
+    padding-inline: 1.25rem;
+  }
+  .game-tool textarea,
+  .game-tool input[type="text"],
+  .game-tool input[type="number"] {
+    font-size: 16px;
+    scroll-margin-block: 6rem;
+  }
+  .game-tool h1 + div {
+    display: none;
+  }
+  .game-tool .game-arena .game-start-icon {
+    display: none;
+  }
+  .game-tool .game-arena .space-y-8 > :not(:first-child) {
+    margin-top: 1rem;
+  }
+  .game-tool .game-arena .game-progress-feedback {
+    margin-bottom: 0.75rem;
+  }
+  .game-tool[data-idle="true"] .game-arena > div:first-child,
+  .game-tool[data-idle="true"] .game-arena > div:first-child > div[class*="p-6"] {
+    min-height: 0;
+  }
+  .game-tool[data-idle="true"] .game-arena h2 {
+    display: none;
+  }
+  .game-tool[data-idle="true"] .game-arena p {
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+  .game-tool[data-idle="true"] .game-arena button {
+    min-height: 52px;
   }
 }
-@media (max-width: 1023px) {
-  .game-tool h1 + div { display: none; }
-  .game-tool .game-arena .game-start-icon { display: none; }
-  .game-tool .game-arena .space-y-8 > :not(:first-child) { margin-top: 1rem; }
-  .game-tool .game-arena .game-progress-feedback { margin-bottom: .75rem; }
-}
-@media (max-width: 1023px) {
-  .game-tool[data-idle="true"] .game-arena > div:first-child,
-  .game-tool[data-idle="true"] .game-arena > div:first-child > div[class*="p-6"] { min-height: 0; }
-  .game-tool[data-idle="true"] .game-arena h2 { display: none; }
-  .game-tool[data-idle="true"] .game-arena p { font-size: .875rem; line-height: 1.5; }
-  .game-tool[data-idle="true"] .game-arena button { min-height: 52px; }
-}
+
 @media (max-height: 500px) and (orientation: landscape) {
-  .game-tool .game-difficulty > div:last-child { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .game-tool .game-arena > div:first-child,
+  .game-tool .game-arena > div:first-child > div[class*="p-6"] {
+    min-height: 280px;
+  }
+  .game-tool .game-difficulty > div:last-child {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
 }
-.dark .game-tool [class~="bg-white/70"] { background-color: #0f172a; }
-.dark .game-tool .text-violet-600 { color: #a78bfa; }
-.dark .game-tool .text-cyan-600, .dark .game-tool .text-sky-600 { color: #38bdf8; }
-.dark .game-tool .text-emerald-600 { color: #34d399; }
-.dark .game-tool .text-orange-600 { color: #fb923c; }
-.dark .game-tool .text-rose-600 { color: #fb7185; }
+
 @media (max-width: 639px) {
-  .game-tool[data-idle="true"] .game-level-description { display: none; }
+  .game-tool[data-idle="true"] .game-level-description {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

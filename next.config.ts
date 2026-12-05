@@ -55,7 +55,7 @@ const nextConfig: import('next').NextConfig = {
 
 
 
-  // Canonicalization: Redirect non-www to www
+  // Canonicalization & legacy 404 recovery redirects (single-hop permanent)
   async redirects() {
     return [
       {
@@ -69,6 +69,35 @@ const nextConfig: import('next').NextConfig = {
         destination: 'https://www.reflextry.com/:path*',
         permanent: true,
       },
+      // Legacy deleted hubs & sub-routes
+      { source: '/games-2d', destination: '/classics', permanent: true },
+      { source: '/games-2d/:path*', destination: '/puzzles', permanent: true },
+      { source: '/games-3d', destination: '/lab-3d', permanent: true },
+      { source: '/games-3d/:path*', destination: '/lab-3d', permanent: true },
+      // Common legacy / shorthand paths that crawlers or bookmarks may hit
+      { source: '/home', destination: '/', permanent: true },
+      { source: '/tests', destination: '/tools', permanent: true },
+      { source: '/games', destination: '/tools', permanent: true },
+      { source: '/stats', destination: '/statistics', permanent: true },
+      { source: '/daily', destination: '/challenges', permanent: true },
+      { source: '/reaction', destination: '/reflex/reaction', permanent: true },
+      { source: '/reaction-time', destination: '/reflex/reaction', permanent: true },
+      { source: '/cps', destination: '/speed/click', permanent: true },
+      { source: '/cps-test', destination: '/speed/click', permanent: true },
+      { source: '/typing', destination: '/speed/typing', permanent: true },
+      { source: '/typing-test', destination: '/speed/typing', permanent: true },
+      { source: '/aim', destination: '/gaming/aim', permanent: true },
+      { source: '/aim-trainer', destination: '/gaming/aim', permanent: true },
+      { source: '/wordle', destination: '/classics/wordle', permanent: true },
+      { source: '/tetris', destination: '/classics/tetris', permanent: true },
+      { source: '/chess', destination: '/classics/chess', permanent: true },
+      { source: '/queens', destination: '/puzzles/queens', permanent: true },
+      { source: '/tango', destination: '/puzzles/tango', permanent: true },
+      { source: '/zip', destination: '/puzzles/zip', permanent: true },
+      { source: '/sudoku', destination: '/puzzles/mini-sudoku', permanent: true },
+      { source: '/privacy-policy', destination: '/privacy', permanent: true },
+      { source: '/terms-of-service', destination: '/terms', permanent: true },
+      { source: '/cookie-policy', destination: '/cookies', permanent: true },
     ];
   },
 

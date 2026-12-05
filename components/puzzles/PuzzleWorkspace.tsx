@@ -217,9 +217,9 @@ export function PuzzleWorkspace({
             </div>
 
             {/* Main Studio Workspace Card (single-elevation architectural surface) */}
-            <div className="bg-white border border-[#E6E3DB] rounded-2xl overflow-hidden">
+            <div className="surface-elevated rounded-2xl overflow-hidden">
                 {/* Editorial Header & Live Tabular HUD */}
-                <div className="px-5 sm:px-7 py-5 border-b border-[#F0EDE6] flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                <div className="px-5 sm:px-7 py-5 border-b border-[#E6E3DB] bg-lab-dots bg-white flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                     <div className="flex items-start gap-3.5">
                         <ToolIcon
                             toolId={gameId}

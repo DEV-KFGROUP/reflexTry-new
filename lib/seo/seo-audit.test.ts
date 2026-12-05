@@ -19,9 +19,18 @@ import {
     generateWebsiteStructuredData,
     safeJsonLdStringify,
 } from "@/lib/structured-data";
+import {
+    getHreflangAlternatesForRoute,
+    getTranslatedLocalesForRoute,
+    isRouteTranslatedInLocale,
+    resolveCanonicalAndAlternates,
+} from "@/lib/seo/indexing-policy";
+import sitemap from "@/app/sitemap";
+import { getDailyChallengeForDate } from "@/utils/dailyChallenge";
+import { extractLocaleFromPath } from "@/lib/i18n/config";
 
 const ROOT = process.cwd();
-const INTENTIONAL_NOINDEX_ROUTES = new Set(["/achievements", "/challenges", "/statistics"]);
+const INTENTIONAL_NOINDEX_ROUTES = new Set<string>();
 
 function walkPageFiles(dir: string, acc: string[] = []): string[] {
     for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -151,7 +160,11 @@ describe("Full-Site Technical & On-Page SEO Audit", () => {
 
         const langs = homeMeta.alternates?.languages as Record<string, string> | undefined;
         assert.ok(langs, "Home hreflang alternates missing");
-        assert.equal(Object.keys(langs).length, 17, "Expected 16 locales + x-default hreflang alternates");
+        assert.deepEqual(
+            langs,
+            getHreflangAlternatesForRoute("/"),
+            "Home hreflang alternates must strictly match verified translated locales"
+        );
         assert.ok(langs["x-default"], "Missing x-default hreflang");
 
         const siteLd = generateWebsiteStructuredData("en");
@@ -342,6 +355,116 @@ describe("Full-Site Technical & On-Page SEO Audit", () => {
             /\beager3D\s*=\s*false\b/,
             "components/ToolIcon.tsx must default eager3D to false to eliminate main-thread WebGL Total Blocking Time on page load"
         );
+    });
+
+    it("enforces Search Console indexing health: zero untranslated sitemap duplicates, reciprocal canonicals/hreflang, zero Soft 404 loading gates, and zero public noindex routes", async () => {
+        // 1. No public app route (outside catch-block 404s) should emit robots: { index: false }
+        for (const publicRoute of ["app/statistics/page.tsx", "app/challenges/page.tsx", "app/achievements/page.tsx"]) {
+            const src = fs.readFileSync(path.join(ROOT, publicRoute), "utf8");
+            assert.doesNotMatch(
+                src,
+                /index:\s*false/,
+                `${publicRoute} must be indexable to resolve GSC 'Excluded by noindex tag' failures`
+            );
+        }
+
+        // 2. Soft 404 guardrails: DailyChallenge works deterministically on SSR and key pages never render loading/empty Soft 404 copy
+        const daily = getDailyChallengeForDate(new Date("2026-12-05T12:00:00Z"));
+        assert.ok(daily && daily.toolId && daily.target > 0, "getDailyChallengeForDate must return a deterministic challenge on server");
+
+        const challengesClientSrc = fs.readFileSync(path.join(ROOT, "app/challenges/ChallengesClient.tsx"), "utf8");
+        assert.doesNotMatch(
+            challengesClientSrc,
+            /Loading today&apos;s challenge|Loading today's challenge/i,
+            "ChallengesClient must not render an empty loading placeholder on SSR"
+        );
+
+        const statsClientSrc = fs.readFileSync(path.join(ROOT, "app/statistics/StatisticsClient.tsx"), "utf8");
+        assert.doesNotMatch(
+            statsClientSrc,
+            /No benchmark scores recorded yet|No deep work sessions logged yet/i,
+            "StatisticsClient must use constructive onboarding copy instead of Soft-404-like empty placeholders"
+        );
+
+        // 3. Translation & canonical policy accuracy
+        assert.equal(isRouteTranslatedInLocale("/reflex/reaction", "es"), true, "/reflex/reaction should be translated in es");
+        assert.equal(isRouteTranslatedInLocale("/puzzles/queens", "es"), false, "/puzzles/queens has no Spanish SSR translation");
+        assert.equal(isRouteTranslatedInLocale("/about", "de"), false, "/about has no German SSR translation");
+
+        const untranslatedCanonical = resolveCanonicalAndAlternates("/puzzles/queens", "es");
+        assert.equal(untranslatedCanonical.canonicalPath, "/puzzles/queens", "Untranslated localized URL must canonicalize to English");
+        assert.equal(untranslatedCanonical.canonicalLocale, "en");
+        assert.deepEqual(Object.keys(untranslatedCanonical.hreflangAlternates).sort(), ["en", "x-default"]);
+
+        const translatedCanonical = resolveCanonicalAndAlternates("/reflex/reaction", "es");
+        assert.equal(translatedCanonical.canonicalPath, "/es/reflex/reaction", "Translated localized URL must be self-canonical");
+        assert.equal(translatedCanonical.canonicalLocale, "es");
+        assert.ok(translatedCanonical.translatedLocales.length >= 15, "Core translated tool should include translated locales");
+
+        // 4. Sitemap hygiene: every entry is www HTTPS, zero /en prefix, zero trailing slash, self-canonical, and strictly reciprocal hreflang
+        const entries = await sitemap();
+        assert.ok(entries.length >= 500 && entries.length <= 1500, `Expected pruned sitemap size between 500 and 1500 URLs, got ${entries.length}`);
+
+        const urlSet = new Set(entries.map((e) => e.url));
+        assert.equal(urlSet.size, entries.length, "Sitemap must not contain duplicate URLs");
+
+        for (const forbidden of [
+            "https://www.reflextry.com/es/puzzles/queens",
+            "https://www.reflextry.com/de/about",
+            "https://www.reflextry.com/fr/classics/wordle",
+            "https://www.reflextry.com/es/statistics",
+            "https://www.reflextry.com/es",
+        ]) {
+            assert.ok(!urlSet.has(forbidden), `Untranslated duplicate URL must not appear in sitemap: ${forbidden}`);
+        }
+
+        for (const required of [
+            "https://www.reflextry.com",
+            "https://www.reflextry.com/statistics",
+            "https://www.reflextry.com/challenges",
+            "https://www.reflextry.com/achievements",
+            "https://www.reflextry.com/puzzles/queens",
+            "https://www.reflextry.com/es/reflex/reaction",
+        ]) {
+            assert.ok(urlSet.has(required), `Required canonical URL missing from sitemap: ${required}`);
+        }
+
+        for (const entry of entries) {
+            assert.ok(entry.url.startsWith("https://www.reflextry.com"), `Non-canonical origin in sitemap: ${entry.url}`);
+            assert.ok(!entry.url.includes("/en/") && !entry.url.endsWith("/en"), `Redirecting /en URL in sitemap: ${entry.url}`);
+            assert.ok(entry.url === "https://www.reflextry.com" || !entry.url.endsWith("/"), `Trailing slash URL in sitemap: ${entry.url}`);
+
+            const pathname = new URL(entry.url).pathname;
+            const { locale, cleanPath } = extractLocaleFromPath(pathname);
+            const resolved = resolveCanonicalAndAlternates(cleanPath, locale);
+            assert.equal(
+                resolved.canonicalUrl,
+                entry.url,
+                `Sitemap URL ${entry.url} is not self-canonical (resolved to ${resolved.canonicalUrl})`
+            );
+
+            const altLangs = entry.alternates?.languages as Record<string, string> | undefined;
+            if (altLangs) {
+                for (const altUrl of Object.values(altLangs)) {
+                    assert.ok(
+                        urlSet.has(altUrl),
+                        `Non-reciprocal hreflang target ${altUrl} on ${entry.url} is missing from sitemap`
+                    );
+                }
+            }
+        }
+
+        // 5. Legacy 404 recovery redirects exist in next.config.ts
+        const nextConfigSrc = fs.readFileSync(path.join(ROOT, "next.config.ts"), "utf8");
+        for (const legacyPath of ["/games-2d", "/games-3d", "/privacy-policy", "/stats", "/daily", "/reaction", "/cps", "/typing", "/aim"]) {
+            assert.ok(nextConfigSrc.includes(`source: '${legacyPath}'`), `Missing legacy 404 recovery redirect for ${legacyPath} in next.config.ts`);
+        }
+
+        // 6. Parity check: verify Indonesian missing tool routes are properly excluded from indexing-policy
+        assert.equal(isRouteTranslatedInLocale("/reflex/reaction", "id"), false, "/reflex/reaction has no Indonesian tool-content translation");
+        assert.equal(isRouteTranslatedInLocale("/accuracy/precision-click", "it"), false, "/accuracy/precision-click has no Italian tool-content translation");
+        assert.equal(isRouteTranslatedInLocale("/accuracy/data", "tr"), false, "/accuracy/data has no Turkish tool-content translation");
+        assert.equal(getTranslatedLocalesForRoute("/about")[0], "en");
     });
 });
 

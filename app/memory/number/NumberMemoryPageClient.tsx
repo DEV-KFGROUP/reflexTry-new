@@ -16,11 +16,11 @@ import { useCallback, useEffect, useRef, useState } from "react";
    INLINE GRADIENT MAP (avoids Tailwind purging)
 ───────────────────────────────────────────── */
 const DIFF_GRADIENT: Record<string, string> = {
-  beginner:     "linear-gradient(135deg, #34d399, #14b8a6)",
-  easy:         "linear-gradient(135deg, #38bdf8, #3b82f6)",
-  normal:       "linear-gradient(135deg, #8b5cf6, #9333ea)",
-  hard:         "linear-gradient(135deg, #fb923c, #ef4444)",
-  professional: "linear-gradient(135deg, #f43f5e, #ec4899)",
+  beginner:     "linear-gradient(135deg, #047857, #065f46)",
+  easy:         "linear-gradient(135deg, #0369a1, #075985)",
+  normal:       "linear-gradient(135deg, #1E40AF, #1E3A8A)",
+  hard:         "linear-gradient(135deg, #b45309, #92400e)",
+  professional: "linear-gradient(135deg, #161614, #2C2B27)",
 };
 
 /* ─────────────────────────────────────────────
@@ -68,7 +68,7 @@ const DIFFICULTIES: Record<DiffId, DiffConfig> = {
     startDigits: 4, digitsPerLevel: 1, baseDisplayMs: 2000, msPerDigit: 450,
     lives: 1, groupDigits: false, groupSize: 0, includeDecimals: false, includeNegatives: false,
     hasInputTimer: false, inputTimerSec: 0,
-    icon: Zap, textColor: "text-violet-600", borderColor: "border-violet-500",
+    icon: Zap, textColor: "text-[#1E40AF]", borderColor: "border-[#1E40AF]",
   },
   hard: {
     id: "hard", label: "Hard", description: "Decimals & negatives · Short display · 1 life · Input timer",
@@ -159,7 +159,7 @@ function DifficultyCard({
               </span>
             )}
           </div>
-          <p className="text-[11px] text-[#57554E] dark:text-slate-300 mt-0.5 leading-tight">{d.description}</p>
+          <p className="text-[11px] text-[#57554E] mt-0.5 leading-tight">{d.description}</p>
           {highScore > 0 && (
             <p className={`text-[11px] font-mono font-bold mt-1 ${d.textColor}`}>Best: {highScore} digits</p>
           )}
@@ -356,7 +356,7 @@ export default function NumberMemoryPageClient() {
             <div className="text-left">
               <h1 className="font-serif text-3xl md:text-4xl font-semibold tracking-tight text-[#161614]">Number Memory</h1>
           <div className="flex items-center gap-2 mt-1">
-            <p className="text-xs font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-[0.2em]">COGNITIVE DIGIT CALIBRATION</p>
+            <p className="text-xs font-mono font-medium text-[#57554E] uppercase tracking-[0.2em]">COGNITIVE DIGIT CALIBRATION</p>
           </div>
             </div>
           </div>
@@ -369,8 +369,8 @@ export default function NumberMemoryPageClient() {
           <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.1 }} className="game-settings flex flex-col gap-4">
 
             {/* Difficulty Selector */}
-            <div className="game-difficulty bg-white border border-[#E6E3DB] rounded-2xl p-4">
-              <div className="text-xs font-mono font-semibold text-[#57554E] dark:text-slate-300 uppercase tracking-widest mb-3">Difficulty Level</div>
+            <div className="game-difficulty surface-elevated rounded-2xl p-4">
+              <div className="text-xs font-mono font-semibold text-[#57554E] uppercase tracking-widest mb-3">Difficulty Level</div>
               <div className="flex flex-col gap-2">
                 {DIFF_ORDER.map(key => (
                   <DifficultyCard
@@ -386,19 +386,19 @@ export default function NumberMemoryPageClient() {
             </div>
 
             {/* Stats Panel */}
-            <div className="game-stats bg-white border border-[#E6E3DB] rounded-2xl p-4">
-              <div className="text-xs font-mono font-semibold text-[#57554E] dark:text-slate-300 uppercase tracking-widest mb-3">Session Stats</div>
+            <div className="game-stats surface-elevated rounded-2xl p-4">
+              <div className="text-xs font-mono font-semibold text-[#57554E] uppercase tracking-widest mb-3">Session Stats</div>
               <div className="grid grid-cols-2 gap-3">
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Level</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Level</div>
                   <div className="text-2xl font-mono font-bold text-[#161614] mt-0.5">{level < 10 ? `0${level}` : level}</div>
                 </div>
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Digits</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Digits</div>
                   <div className={`text-2xl font-mono font-bold mt-0.5 ${diff.textColor}`}>{currentDigits}</div>
                 </div>
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Lives</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Lives</div>
                   <div className="flex gap-1 mt-1.5 flex-wrap">
                     {Array.from({ length: diff.lives }).map((_, i) => (
                       <Heart key={i} className={`w-4 h-4 ${i < livesLeft ? "text-rose-500 fill-rose-500" : "text-slate-200 fill-slate-200"}`} />
@@ -406,7 +406,7 @@ export default function NumberMemoryPageClient() {
                   </div>
                 </div>
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Streak</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Streak</div>
                   <div className={`text-xl font-mono font-bold mt-0.5 ${streak >= 3 ? "text-orange-500" : "text-[#161614]"}`}>
                     {streak >= 3 ? `🔥x${streak}` : `x${streak}`}
                   </div>
@@ -418,7 +418,7 @@ export default function NumberMemoryPageClient() {
                 <div className="mt-3 bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3 flex items-center gap-2">
                   <Trophy className={`w-4 h-4 ${diff.textColor}`} />
                   <div>
-                    <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Best ({diff.label})</div>
+                    <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Best ({diff.label})</div>
                     <div className={`text-sm font-mono font-bold ${diff.textColor}`}>{highScores[diffId]} digits</div>
                   </div>
                 </div>
@@ -428,7 +428,7 @@ export default function NumberMemoryPageClient() {
               {diff.hasInputTimer && phase === "input" && inputTimeLeft > 0 && (
                 <motion.div className="mt-3" initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
                   <div className="flex justify-between items-center mb-1">
-                    <span className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Time Left</span>
+                    <span className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Time Left</span>
                     <span className={`text-sm font-mono font-bold ${inputTimeLeft <= 4 ? "text-red-500" : "text-[#3F3E39]"}`}>{inputTimeLeft}s</span>
                   </div>
                   <div className="h-2 bg-[#F3F1EB] rounded-full overflow-hidden">
@@ -445,7 +445,7 @@ export default function NumberMemoryPageClient() {
               {/* Mute */}
               <button
                 onClick={() => setMuted(m => !m)}
-                className={`mt-3 w-full p-2.5 rounded-xl border transition-all cursor-pointer flex items-center justify-center gap-2 ${muted ? "bg-red-50 border-red-200 text-red-600" : "bg-[#FAF9F6] border-[#E6E3DB] text-[#78756C] hover:border-violet-200 hover:text-violet-600"}`}
+                className={`mt-3 w-full p-2.5 rounded-xl border transition-all cursor-pointer flex items-center justify-center gap-2 ${muted ? "bg-red-50 border-red-200 text-red-600" : "bg-[#FAF9F6] border-[#E6E3DB] text-[#78756C] hover:border-[#D8D4C9] hover:text-[#1E40AF]"}`}
               >
                 {muted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
                 <span className="text-xs font-mono font-medium uppercase tracking-widest">{muted ? "Unmute" : "Sound On"}</span>
@@ -455,15 +455,15 @@ export default function NumberMemoryPageClient() {
 
           {/* ═══ RIGHT PANEL: Game Console ═══ */}
           <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.15 }} className="game-arena flex flex-col gap-4">
-            <div className="relative bg-white border border-[#E6E3DB] rounded-2xl overflow-hidden">
+            <div className="relative surface-elevated rounded-2xl overflow-hidden">
               {/* Corner decals */}
 
 
 
-              <div className="absolute top-4 left-10 text-[10px] font-mono text-[#78756C] dark:text-slate-400 tracking-widest hidden sm:block">
+              <div className="absolute top-4 left-10 text-[10px] font-mono text-[#78756C] tracking-widest hidden sm:block">
                 {diff.label} Mode
               </div>
-              <div className="absolute top-4 right-10 text-[10px] font-mono text-[#78756C] dark:text-slate-400 tracking-widest hidden sm:block">
+              <div className="absolute top-4 right-10 text-[10px] font-mono text-[#78756C] tracking-widest hidden sm:block">
                 {currentDigits} DIGITS
               </div>
               <div className="absolute inset-0 pointer-events-none opacity-[0.02] bg-[linear-gradient(rgba(148,163,184,0)_50%,rgba(148,163,184,0.15)_50%)] bg-[size:100%_4px]" />
@@ -474,22 +474,19 @@ export default function NumberMemoryPageClient() {
                   {/* ── 1. SELECT SCREEN ── */}
                   {phase === "select" && (
                     <motion.div key="select" initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, transition: { duration: 0 } }} className="flex flex-col items-center justify-center space-y-8 text-center w-full max-w-md">
-                      <div className="game-start-icon relative w-24 h-24 mx-auto flex items-center justify-center">
-                        <div className="absolute inset-0 border border-dashed border-violet-400/20 rounded-full animate-[spin_20s_linear_infinite]" />
-                        <div className="absolute inset-2 border border-dashed border-violet-400/30 rounded-full animate-[spin_12s_linear_infinite_reverse]" />
-                        <div className="absolute inset-4 border border-violet-400/10 rounded-full animate-pulse bg-violet-400/[0.04] flex items-center justify-center">
-                          <Hash className="w-10 h-10 text-violet-600" />
+                      <div className="game-start-icon relative w-16 h-16 mx-auto flex items-center justify-center">
+                        <div className="w-16 h-16 rounded-2xl bg-[#FAF9F6] border border-[#E6E3DB] shadow-xs flex items-center justify-center">
+                          <Hash className="w-10 h-10 text-[#1E40AF]" />
                         </div>
                       </div>
                       <div className="space-y-2">
                         <h2 className="text-xl md:text-2xl font-mono font-bold text-[#161614] uppercase tracking-wider">Digit Calibration</h2>
-                        <p className="text-xs text-[#57554E] dark:text-slate-400 max-w-xs mx-auto leading-relaxed">
+                        <p className="text-xs text-[#57554E] max-w-xs mx-auto leading-relaxed">
                           A number will flash on screen. Memorize it, then type it back. Select your difficulty on the left.
                         </p>
                         <p className={`game-level-description text-xs font-mono font-semibold ${diff.textColor} mt-1`}>{diff.label}: {diff.description}</p>
                       </div>
                       <motion.button whileHover={{ translateY: -2 }} whileTap={{ translateY: 6 }} onClick={startGame} className="relative group cursor-pointer focus:outline-none select-none">
-                        <div className="absolute inset-0 rounded-xl translate-y-1.5 opacity-70 blur-sm" style={{ background: DIFF_GRADIENT[diffId] }} />
                         <div className="relative px-10 py-4 rounded-xl text-white font-mono font-bold tracking-widest text-sm flex items-center justify-center gap-2 group-active:translate-y-1.5 shadow-lg" style={{ background: DIFF_GRADIENT[diffId] }}>
                           <Play className="w-4 h-4 fill-current" />
                           Play
@@ -536,7 +533,7 @@ export default function NumberMemoryPageClient() {
                             transition={{ duration: displayMs / 1000, ease: "linear" }}
                           />
                         </div>
-                        <p className="text-[11px] font-mono text-[#57554E] dark:text-slate-400">{currentDigits} digit{currentDigits !== 1 ? "s" : ""} · Level {level}</p>
+                        <p className="text-[11px] font-mono text-[#57554E]">{currentDigits} digit{currentDigits !== 1 ? "s" : ""} · Level {level}</p>
                       </div>
                     </motion.div>
                   )}
@@ -546,7 +543,7 @@ export default function NumberMemoryPageClient() {
                     <motion.form key="input" onSubmit={handleSubmit} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} className="space-y-6 w-full max-w-md text-center">
                       <div className="space-y-1">
                         <label className="text-lg font-mono font-bold text-[#3F3E39] block uppercase tracking-wider">Type the Number</label>
-                        <span className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider block">
+                        <span className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider block">
                           {currentDigits} digits · {diff.hasInputTimer ? `${diff.inputTimerSec}s limit` : "no time limit"}
                         </span>
                       </div>
@@ -561,7 +558,7 @@ export default function NumberMemoryPageClient() {
                           value={userInput}
                           onChange={e => { setUserInput(e.target.value); playSound("click"); }}
                           placeholder="···"
-                          className="relative w-full text-center text-4xl sm:text-5xl bg-white border border-[#E6E3DB] rounded-2xl py-5 px-4 focus:border-violet-400 focus:outline-none focus:ring-2 focus:ring-violet-400/20 text-[#161614] tracking-widest font-mono shadow-sm placeholder:text-slate-200"
+                          className="relative w-full text-center text-4xl sm:text-5xl bg-white border border-[#E6E3DB] rounded-2xl py-5 px-4 focus:border-[#1E40AF] focus:outline-none focus:ring-2 focus:ring-violet-400/20 text-[#161614] tracking-widest font-mono shadow-sm placeholder:text-slate-200"
                           autoFocus
                         />
                       </div>
@@ -581,7 +578,6 @@ export default function NumberMemoryPageClient() {
                         whileTap={{ translateY: 6 }}
                         className="relative group cursor-pointer focus:outline-none select-none w-full"
                       >
-                        <div className="absolute inset-0 rounded-xl translate-y-1.5 opacity-80" style={{ background: DIFF_GRADIENT[diffId], filter: "brightness(0.7)" }} />
                         <div className="relative py-4 rounded-xl text-white font-mono font-bold tracking-widest text-sm flex items-center justify-center gap-2 group-active:translate-y-1.5 shadow-lg" style={{ background: DIFF_GRADIENT[diffId] }}>
                           Submit Answer
                           <ChevronRight className="w-4 h-4" />
@@ -611,7 +607,7 @@ export default function NumberMemoryPageClient() {
                             <p className="text-xs text-[#78756C] font-mono">Level {level} cleared · {currentDigits} digits</p>
                           </div>
                           <div className="bg-emerald-50 border border-emerald-100 rounded-xl p-4">
-                            <div className="text-[11px] font-mono text-[#57554E] dark:text-slate-400 uppercase mb-1">You recalled</div>
+                            <div className="text-[11px] font-mono text-[#57554E] uppercase mb-1">You recalled</div>
                             <div className="text-2xl font-mono font-bold text-emerald-600 break-all tracking-widest">{currentNumber}</div>
                           </div>
                           <motion.button whileHover={{ translateY: -2 }} whileTap={{ translateY: 6 }} onClick={handleProceed} className="relative group cursor-pointer focus:outline-none select-none w-full">
@@ -624,7 +620,7 @@ export default function NumberMemoryPageClient() {
                         </>
                       ) : (
                         <>
-                          <div className="relative w-16 h-16 mx-auto flex items-center justify-center bg-red-50 border border-red-100 rounded-2xl animate-pulse">
+                          <div className="relative w-16 h-16 mx-auto flex items-center justify-center bg-rose-50 border border-rose-200 rounded-2xl">
                             <AlertTriangle className="w-8 h-8 text-red-500" />
                           </div>
                           <div className="space-y-1">
@@ -637,7 +633,7 @@ export default function NumberMemoryPageClient() {
                           {/* Comparison */}
                           <div className="grid grid-cols-2 gap-3 text-left">
                             <div className="bg-emerald-50 border border-emerald-100 rounded-xl p-3">
-                              <div className="text-[11px] font-mono text-[#57554E] dark:text-slate-400 uppercase mb-1">Correct</div>
+                              <div className="text-[11px] font-mono text-[#57554E] uppercase mb-1">Correct</div>
                               <div
                                 className="font-mono font-bold break-all leading-tight"
                                 style={{ fontSize: currentNumber.length > 10 ? "1rem" : "1.25rem", color: "#059669" }}
@@ -660,7 +656,7 @@ export default function NumberMemoryPageClient() {
                           {diff.id === "beginner" && (
                             <button
                               onClick={() => setShowReveal(r => !r)}
-                              className="flex items-center gap-1.5 text-xs font-mono text-[#57554E] dark:text-slate-400 hover:text-violet-500 transition-colors cursor-pointer mx-auto"
+                              className="flex items-center gap-1.5 text-xs font-mono text-[#57554E] hover:text-[#1E40AF] transition-colors cursor-pointer mx-auto"
                             >
                               {showReveal ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
                               {showReveal ? "Hide" : "Show"} correct number
@@ -693,7 +689,7 @@ export default function NumberMemoryPageClient() {
                   {/* ── 5. GAME OVER SCREEN ── */}
                   {phase === "gameover" && (
                     <motion.div key="gameover" initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, transition: { duration: 0 } }} className="flex flex-col items-center justify-center text-center space-y-6 w-full max-w-sm">
-                      <div className="relative w-16 h-16 mx-auto flex items-center justify-center bg-red-50 border border-red-100 rounded-2xl animate-pulse">
+                      <div className="relative w-16 h-16 mx-auto flex items-center justify-center bg-rose-50 border border-rose-200 rounded-2xl">
                         <AlertTriangle className="w-8 h-8 text-red-500" />
                       </div>
                       <div className="space-y-2">
@@ -738,7 +734,7 @@ export default function NumberMemoryPageClient() {
               <div className="flex justify-end">
                 <button onClickCapture={() => window.dispatchEvent(new Event("game_abort_requested"))}
                   onClick={() => { stopInputTimer(); setPhase("gameover"); }}
-                  className="text-xs font-mono font-medium text-[#57554E] dark:text-slate-400 hover:text-red-500 transition-colors cursor-pointer"
+                  className="text-xs font-mono font-medium text-[#57554E] hover:text-red-500 transition-colors cursor-pointer"
                 >
                   End round ×
                 </button>

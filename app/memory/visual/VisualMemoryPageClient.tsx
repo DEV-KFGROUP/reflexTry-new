@@ -16,11 +16,11 @@ import { useCallback, useEffect, useRef, useState } from "react";
    GRADIENT MAP (inline — avoids Tailwind purge)
 ───────────────────────────────────────────── */
 const DIFF_GRADIENT: Record<string, string> = {
-  beginner:     "linear-gradient(135deg, #34d399, #14b8a6)",
-  easy:         "linear-gradient(135deg, #38bdf8, #3b82f6)",
-  normal:       "linear-gradient(135deg, #8b5cf6, #9333ea)",
-  hard:         "linear-gradient(135deg, #fb923c, #ef4444)",
-  professional: "linear-gradient(135deg, #f43f5e, #ec4899)",
+  beginner:     "linear-gradient(135deg, #047857, #065f46)",
+  easy:         "linear-gradient(135deg, #0369a1, #075985)",
+  normal:       "linear-gradient(135deg, #1E40AF, #1E3A8A)",
+  hard:         "linear-gradient(135deg, #b45309, #92400e)",
+  professional: "linear-gradient(135deg, #161614, #2C2B27)",
 };
 
 /* ─────────────────────────────────────────────
@@ -71,7 +71,7 @@ const DIFFICULTIES: Record<DiffId, DiffConfig> = {
     baseShowMs: 1800, msPerTile: 250,
     lives: 1, penaltyOnWrong: true, hasInputTimer: false, inputTimerSec: 0,
     tileRevealOnFail: false,
-    icon: Zap, textColor: "text-violet-600", borderColor: "border-violet-500",
+    icon: Zap, textColor: "text-[#1E40AF]", borderColor: "border-[#1E40AF]",
   },
   hard: {
     id: "hard", label: "Hard", description: "5×5 grid · Short reveal · 1 life · Input timer · No pattern hint",
@@ -142,7 +142,7 @@ function DifficultyCard({ diffKey, selected, onSelect, highScore, disabled }: {
               <span className="text-[10px] font-mono px-2 py-0.5 rounded-full text-white" style={{ background: DIFF_GRADIENT[diffKey] }}>ACTIVE</span>
             )}
           </div>
-          <p className="text-[11px] text-[#57554E] dark:text-slate-300 mt-0.5 leading-tight">{d.description}</p>
+          <p className="text-[11px] text-[#57554E] mt-0.5 leading-tight">{d.description}</p>
           {highScore > 0 && <p className={`text-[11px] font-mono font-bold mt-1 ${d.textColor}`}>Best: Level {highScore}</p>}
         </div>
       </div>
@@ -327,7 +327,7 @@ export default function VisualMemoryPageClient() {
             <div className="text-left">
               <h1 className="font-serif text-3xl md:text-4xl font-semibold tracking-tight text-[#161614]">Visual Memory</h1>
           <div className="flex items-center gap-2 mt-1">
-            <p className="text-xs font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-[0.2em]">SPATIAL PATTERN CALIBRATION</p>
+            <p className="text-xs font-mono font-medium text-[#57554E] uppercase tracking-[0.2em]">SPATIAL PATTERN CALIBRATION</p>
           </div>
             </div>
           </div>
@@ -340,8 +340,8 @@ export default function VisualMemoryPageClient() {
           <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.1 }} className="game-settings flex flex-col gap-4">
 
             {/* Difficulty Selector */}
-            <div className="game-difficulty bg-white border border-[#E6E3DB] rounded-2xl p-4">
-              <div className="text-xs font-mono font-semibold text-[#57554E] dark:text-slate-300 uppercase tracking-widest mb-3">Difficulty Level</div>
+            <div className="game-difficulty surface-elevated rounded-2xl p-4">
+              <div className="text-xs font-mono font-semibold text-[#57554E] uppercase tracking-widest mb-3">Difficulty Level</div>
               <div className="flex flex-col gap-2">
                 {DIFF_ORDER.map(key => (
                   <DifficultyCard
@@ -355,19 +355,19 @@ export default function VisualMemoryPageClient() {
             </div>
 
             {/* Stats */}
-            <div className="game-stats bg-white border border-[#E6E3DB] rounded-2xl p-4">
-              <div className="text-xs font-mono font-semibold text-[#57554E] dark:text-slate-300 uppercase tracking-widest mb-3">Session Stats</div>
+            <div className="game-stats surface-elevated rounded-2xl p-4">
+              <div className="text-xs font-mono font-semibold text-[#57554E] uppercase tracking-widest mb-3">Session Stats</div>
               <div className="grid grid-cols-2 gap-3">
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Level</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Level</div>
                   <div className="text-2xl font-mono font-bold text-[#161614] mt-0.5">{level < 10 ? `0${level}` : level}</div>
                 </div>
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Grid</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Grid</div>
                   <div className={`text-2xl font-mono font-bold mt-0.5 ${diff.textColor}`}>{gridSize}×{gridSize}</div>
                 </div>
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Lives</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Lives</div>
                   <div className="flex gap-1 mt-1.5 flex-wrap">
                     {Array.from({ length: diff.lives }).map((_, i) => (
                       <Heart key={i} className={`w-4 h-4 ${i < livesLeft ? "text-rose-500 fill-rose-500" : "text-slate-200 fill-slate-200"}`} />
@@ -375,7 +375,7 @@ export default function VisualMemoryPageClient() {
                   </div>
                 </div>
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Streak</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Streak</div>
                   <div className={`text-xl font-mono font-bold mt-0.5 ${streak >= 3 ? "text-orange-500" : "text-[#161614]"}`}>
                     {streak >= 3 ? `🔥x${streak}` : `x${streak}`}
                   </div>
@@ -386,7 +386,7 @@ export default function VisualMemoryPageClient() {
                 <div className="mt-3 bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3 flex items-center gap-2">
                   <Trophy className={`w-4 h-4 ${diff.textColor}`} />
                   <div>
-                    <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Best ({diff.label})</div>
+                    <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Best ({diff.label})</div>
                     <div className={`text-sm font-mono font-bold ${diff.textColor}`}>Level {highScores[diffId]}</div>
                   </div>
                 </div>
@@ -396,8 +396,8 @@ export default function VisualMemoryPageClient() {
               {phase === "input" && (
                 <div className="mt-3">
                   <div className="flex justify-between items-center mb-1">
-                    <span className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Found</span>
-                    <span className="text-[11px] font-mono text-[#57554E] dark:text-slate-400 font-bold">{userPattern.length} / {pattern.length}</span>
+                    <span className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Found</span>
+                    <span className="text-[11px] font-mono text-[#57554E] font-bold">{userPattern.length} / {pattern.length}</span>
                   </div>
                   <div className="h-2 bg-[#F3F1EB] rounded-full overflow-hidden">
                     <motion.div
@@ -414,7 +414,7 @@ export default function VisualMemoryPageClient() {
               {diff.hasInputTimer && phase === "input" && inputTimeLeft > 0 && (
                 <motion.div className="mt-3" initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
                   <div className="flex justify-between items-center mb-1">
-                    <span className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Time Left</span>
+                    <span className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Time Left</span>
                     <span className={`text-sm font-mono font-bold ${inputTimeLeft <= 4 ? "text-red-500" : "text-[#3F3E39]"}`}>{inputTimeLeft}s</span>
                   </div>
                   <div className="h-2 bg-[#F3F1EB] rounded-full overflow-hidden">
@@ -431,7 +431,7 @@ export default function VisualMemoryPageClient() {
               {/* Mute */}
               <button
                 onClick={() => setMuted(m => !m)}
-                className={`mt-3 w-full p-2.5 rounded-xl border transition-all cursor-pointer flex items-center justify-center gap-2 ${muted ? "bg-red-50 border-red-200 text-red-600" : "bg-[#FAF9F6] border-[#E6E3DB] text-[#78756C] hover:border-violet-200 hover:text-violet-600"}`}
+                className={`mt-3 w-full p-2.5 rounded-xl border transition-all cursor-pointer flex items-center justify-center gap-2 ${muted ? "bg-red-50 border-red-200 text-red-600" : "bg-[#FAF9F6] border-[#E6E3DB] text-[#78756C] hover:border-[#D8D4C9] hover:text-[#1E40AF]"}`}
               >
                 {muted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
                 <span className="text-xs font-mono font-medium uppercase tracking-widest">{muted ? "Unmute" : "Sound On"}</span>
@@ -441,15 +441,15 @@ export default function VisualMemoryPageClient() {
 
           {/* ═══ RIGHT PANEL: Game Console ═══ */}
           <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.15 }} className="game-arena flex flex-col gap-4">
-            <div className="relative bg-white border border-[#E6E3DB] rounded-2xl overflow-hidden">
+            <div className="relative surface-elevated rounded-2xl overflow-hidden">
               {/* Corner decals */}
 
 
 
-              <div className="absolute top-4 left-10 text-[10px] font-mono text-[#78756C] dark:text-slate-400 tracking-widest hidden sm:block">
+              <div className="absolute top-4 left-10 text-[10px] font-mono text-[#78756C] tracking-widest hidden sm:block">
                 {diff.label} Mode
               </div>
-              <div className="absolute top-4 right-10 text-[10px] font-mono text-[#78756C] dark:text-slate-400 tracking-widest hidden sm:block">
+              <div className="absolute top-4 right-10 text-[10px] font-mono text-[#78756C] tracking-widest hidden sm:block">
                 {gridSize}×{gridSize} · {currentTiles} TILES
               </div>
               <div className="absolute inset-0 pointer-events-none opacity-[0.02] bg-[linear-gradient(rgba(148,163,184,0)_50%,rgba(148,163,184,0.15)_50%)] bg-[size:100%_4px]" />
@@ -460,22 +460,19 @@ export default function VisualMemoryPageClient() {
                   {/* ── 1. SELECT ── */}
                   {phase === "select" && (
                     <motion.div key="select" initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, transition: { duration: 0 } }} className="flex flex-col items-center justify-center space-y-8 text-center w-full max-w-md">
-                      <div className="game-start-icon relative w-24 h-24 mx-auto flex items-center justify-center">
-                        <div className="absolute inset-0 border border-dashed border-violet-400/20 rounded-full animate-[spin_20s_linear_infinite]" />
-                        <div className="absolute inset-2 border border-dashed border-violet-400/30 rounded-full animate-[spin_12s_linear_infinite_reverse]" />
-                        <div className="absolute inset-4 border border-violet-400/10 rounded-full animate-pulse bg-violet-400/[0.04] flex items-center justify-center">
-                          <Eye className="w-10 h-10 text-violet-600" />
+                      <div className="game-start-icon relative w-16 h-16 mx-auto flex items-center justify-center">
+                        <div className="w-16 h-16 rounded-2xl bg-[#FAF9F6] border border-[#E6E3DB] shadow-xs flex items-center justify-center">
+                          <Eye className="w-10 h-10 text-[#1E40AF]" />
                         </div>
                       </div>
                       <div className="space-y-2">
                         <h2 className="text-xl md:text-2xl font-mono font-bold text-[#161614] uppercase tracking-wider">Retinal Calibration</h2>
-                        <p className="text-xs text-[#57554E] dark:text-slate-400 max-w-xs mx-auto leading-relaxed">
+                        <p className="text-xs text-[#57554E] max-w-xs mx-auto leading-relaxed">
                           Memorize the highlighted tiles on the grid, then click them from memory when the pattern hides.
                         </p>
                         <p className={`game-level-description text-xs font-mono font-semibold ${diff.textColor} mt-1`}>{diff.label}: {diff.description}</p>
                       </div>
                       <motion.button whileHover={{ translateY: -2 }} whileTap={{ translateY: 6 }} onClick={startGame} className="relative group cursor-pointer focus:outline-none select-none">
-                        <div className="absolute inset-0 rounded-xl translate-y-1.5 opacity-70 blur-sm" style={{ background: DIFF_GRADIENT[diffId] }} />
                         <div className="relative px-10 py-4 rounded-xl text-white font-mono font-bold tracking-widest text-sm flex items-center justify-center gap-2 group-active:translate-y-1.5 shadow-lg" style={{ background: DIFF_GRADIENT[diffId] }}>
                           <Play className="w-4 h-4 fill-current" />
                           Play
@@ -492,7 +489,7 @@ export default function VisualMemoryPageClient() {
                             [ MEMORIZE {currentTiles} TILES ]
                           </span>
                         ) : (
-                          <span className="text-xs font-mono text-[#57554E] dark:text-slate-400 uppercase tracking-widest">
+                          <span className="text-xs font-mono text-[#57554E] uppercase tracking-widest">
                             Click the {pattern.length - userPattern.length} remaining tiles
                           </span>
                         )}
@@ -576,7 +573,7 @@ export default function VisualMemoryPageClient() {
                   {/* ── 3. GAME OVER ── */}
                   {phase === "gameover" && (
                     <motion.div key="gameover" initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, transition: { duration: 0 } }} className="flex flex-col items-center justify-center text-center space-y-6 w-full max-w-sm">
-                      <div className="relative w-16 h-16 mx-auto flex items-center justify-center bg-red-50 border border-red-100 rounded-2xl animate-pulse">
+                      <div className="relative w-16 h-16 mx-auto flex items-center justify-center bg-rose-50 border border-rose-200 rounded-2xl">
                         <AlertTriangle className="w-8 h-8 text-red-500" />
                       </div>
                       <div className="space-y-2">
@@ -625,7 +622,7 @@ export default function VisualMemoryPageClient() {
               <div className="flex justify-end">
                 <button onClickCapture={() => window.dispatchEvent(new Event("game_abort_requested"))}
                   onClick={() => { stopInputTimer(); saveHighScore(level); setPhase("gameover"); }}
-                  className="text-xs font-mono font-medium text-[#57554E] dark:text-slate-400 hover:text-red-500 transition-colors cursor-pointer"
+                  className="text-xs font-mono font-medium text-[#57554E] hover:text-red-500 transition-colors cursor-pointer"
                 >
                   End round ×
                 </button>

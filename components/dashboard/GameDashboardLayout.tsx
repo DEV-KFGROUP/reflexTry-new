@@ -42,11 +42,11 @@ export function GameDashboardLayout({
   return (
     <div
       data-idle={isIdle}
-      className="game-tool w-full bg-[#FAF9F6] text-[#161614] font-sans py-6 sm:py-8 px-4 sm:px-6 lg:px-8 mb-6"
+      className="game-tool w-full bg-[#FAF9F6] text-[#161614] font-sans pb-6 mb-6"
     >
-      <div className="max-w-6xl mx-auto flex flex-col items-center space-y-6">
-        {/* Clean Editorial Header with Interactive 3D Tool Emblem */}
-        <header className="w-full flex flex-col items-center text-center space-y-2.5 pb-5 border-b border-[#E6E3DB]">
+      {/* Precision Masthead Strip */}
+      <div className="bg-lab-grid border-b border-[#E6E3DB] py-5 sm:py-6 px-4 sm:px-6 lg:px-8 mb-6">
+        <header className="max-w-6xl mx-auto flex flex-col items-center text-center space-y-2">
           <div className="flex flex-wrap sm:flex-nowrap items-center justify-center gap-3 sm:gap-3.5 max-w-full min-w-0">
             <ToolIcon
               toolId={resolvedToolId}
@@ -55,30 +55,32 @@ export function GameDashboardLayout({
               interactive
               title={title}
             />
-            <h1 className="font-serif text-3xl sm:text-4xl md:text-[2.65rem] font-medium tracking-[-0.02em] text-[#161614] leading-[1.1] [text-wrap:balance] min-w-0 max-w-full">
+            <h1 className="font-serif text-2xl sm:text-3xl md:text-[2.35rem] font-medium tracking-[-0.02em] text-[#161614] leading-[1.1] [text-wrap:balance] min-w-0 max-w-full">
               {title}
             </h1>
           </div>
-          <p className="text-sm sm:text-[15px] text-[#57554E] max-w-2xl mx-auto leading-relaxed">
+          <p className="text-sm text-[#57554E] max-w-2xl mx-auto leading-relaxed">
             {subtitle}
           </p>
         </header>
+      </div>
 
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center">
         {/* Layout Grid — preserves verified mobile CSS hooks */}
-        <div className="game-columns w-full grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-5 items-start">
+        <div className="game-columns w-full grid grid-cols-1 lg:grid-cols-[296px_1fr] gap-5 items-start">
           {/* Left Panel */}
           <div className="game-settings flex flex-col gap-4">
             {/* Difficulty Selector */}
-            <div className="game-difficulty bg-white border border-[#E6E3DB] rounded-2xl p-4">
-              <div className="text-[11px] font-semibold text-[#78756C] uppercase tracking-[0.12em] mb-3">
+            <div className="game-difficulty surface-elevated rounded-2xl p-4">
+              <div className="text-[11px] font-mono font-semibold text-[#78756C] uppercase tracking-[0.12em] mb-3">
                 {t("game.difficultyLevel", "Difficulty Level")}
               </div>
               <div className="flex flex-col gap-2">{difficultySelector}</div>
             </div>
 
             {/* Stats Panel */}
-            <div className="game-stats bg-white border border-[#E6E3DB] rounded-2xl p-4">
-              <div className="text-[11px] font-semibold text-[#78756C] uppercase tracking-[0.12em] mb-3">
+            <div className="game-stats surface-elevated rounded-2xl p-4">
+              <div className="text-[11px] font-mono font-semibold text-[#78756C] uppercase tracking-[0.12em] mb-3">
                 {t("game.sessionStats", "Session Stats")}
               </div>
 
@@ -110,10 +112,10 @@ export function GameDashboardLayout({
 
           {/* Right Panel: Interactive Game Console */}
           <div className="game-arena flex flex-col gap-4 w-full min-w-0 max-w-full h-full">
-            <div className="relative bg-white border border-[#E6E3DB] rounded-2xl overflow-hidden h-full min-h-[440px] sm:min-h-[500px] flex flex-col w-full min-w-0">
+            <div className="relative surface-elevated rounded-2xl overflow-hidden h-full min-h-[440px] sm:min-h-[500px] flex flex-col w-full min-w-0">
               {/* Top Status Strip */}
               {(arenaHeaderLeft || arenaHeaderRight) && (
-                <div className="hidden sm:flex items-center justify-between gap-4 px-5 py-3 border-b border-[#F0EDE6] bg-[#FAF9F6] text-[11px] font-mono text-[#78756C] tabular-nums">
+                <div className="hidden sm:flex items-center justify-between gap-4 px-5 py-3 border-b border-[#E6E3DB] bg-lab-dots bg-[#FAF9F6] text-[11px] font-mono text-[#78756C] tabular-nums">
                   <div className="truncate">{arenaHeaderLeft}</div>
                   <div className="truncate text-right">{arenaHeaderRight}</div>
                 </div>

@@ -15,7 +15,7 @@ export default function CookiesPolicyClient() {
             Cookie Policy
           </h1>
           <p className="text-xs font-mono text-[#6A675F]">
-            Last updated: February 2024
+            Last updated: November 2026
           </p>
         </header>
 
@@ -73,18 +73,36 @@ export default function CookiesPolicyClient() {
 
           <section className="space-y-3">
             <h2 className="font-serif text-xl font-semibold text-[#161614] border-b border-[#E6E3DB] pb-2">
-              3. Third-Party Cookies
+              3. Local Browser Storage (localStorage)
             </h2>
             <p>
-              Google AdSense and Google Analytics may place third-party cookies
-              when you browse Reflextry to report traffic statistics and serve
-              advertisements.
+              Reflextry is designed as a local-first cognitive benchmark suite with
+              no mandatory account registration. Your personal high scores,
+              session history charts, daily challenge streaks, unlocked milestone
+              badges, language preference, and Pomodoro Deep Work logs are stored
+              exclusively in your browser&apos;s <code className="font-mono text-xs bg-[#F3F1EB] px-1.5 py-0.5 rounded">localStorage</code>{" "}
+              rather than transmitted as tracking cookies. You can export your
+              history as JSON from the Statistics page or wipe all locally saved
+              records at any time by clearing site data in your browser settings.
             </p>
           </section>
 
           <section className="space-y-3">
             <h2 className="font-serif text-xl font-semibold text-[#161614] border-b border-[#E6E3DB] pb-2">
-              4. Managing Cookies &amp; Opt-Out
+              4. Third-Party Cookies &amp; Consent Mode
+            </h2>
+            <p>
+              Google AdSense and Google Analytics may place third-party cookies
+              when you browse Reflextry to measure aggregate traffic trends and
+              deliver advertisements. You can update your analytics and
+              advertising consent preferences at any time via the Cookie
+              Preferences control in the site footer.
+            </p>
+          </section>
+
+          <section className="space-y-3">
+            <h2 className="font-serif text-xl font-semibold text-[#161614] border-b border-[#E6E3DB] pb-2">
+              5. Managing Cookies &amp; Opt-Out
             </h2>
             <p>
               You can clear or block cookies at any time through your browser
@@ -126,7 +144,7 @@ export default function CookiesPolicyClient() {
 
           <section className="space-y-3">
             <h2 className="font-serif text-xl font-semibold text-[#161614] border-b border-[#E6E3DB] pb-2">
-              5. Contact Us
+              6. Contact Us
             </h2>
             <p>
               Questions about this Cookie Policy can be sent to{" "}

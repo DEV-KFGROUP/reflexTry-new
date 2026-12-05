@@ -34,6 +34,12 @@ import {
 } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/context";
 import { ToolIcon } from "@/components/ToolIcon";
+import {
+    ExpandableShowcaseDeck,
+    SpotlightSurface,
+    type ShowcaseDeckItem,
+} from "@/components/motion/MotionPrimitives";
+import { ToolPreviewArt } from "@/components/graphics/ToolPreviewArt";
 
 interface ToolItem {
     id: string;
@@ -243,6 +249,53 @@ const FLAGSHIP_PUZZLE_LINKS = [
     { name: "Crossclimb", href: "/puzzles/crossclimb", note: "Word ladder" },
 ];
 
+const SHOWCASE_DECK_ITEMS: ShowcaseDeckItem[] = [
+    {
+        id: "puzzles-deck",
+        indexLabel: "01 · PUZZLES",
+        title: "Logic Puzzles",
+        kicker: "Mensa",
+        summary: "Nine deterministic logic and word games with 1,200+ uniquely verified levels each, conflict hints, and zero sign-up friction.",
+        stat: "10,800+ lvl",
+        href: "/puzzles",
+        artId: "queens",
+        ctaLabel: "Explore",
+    },
+    {
+        id: "reflex-deck",
+        indexLabel: "02 · REFLEX",
+        title: "Reflex Lab",
+        kicker: "Speed",
+        summary: "Measure visual response latency, Go/No-Go inhibition, auditory reaction, and peripheral detection down to the millisecond.",
+        stat: "13 tests",
+        href: "/reflex",
+        artId: "reflex",
+        ctaLabel: "Open Lab",
+    },
+    {
+        id: "classics-deck",
+        indexLabel: "03 · CLASSICS",
+        title: "Classics",
+        kicker: "Boards",
+        summary: "Full-rules classic boards with 60fps SRS Tetris ghost-drop preview, daily Wordle deduction, and an Alpha-Beta chess engine.",
+        stat: "3 games",
+        href: "/classics",
+        artId: "chess",
+        ctaLabel: "Play Now",
+    },
+    {
+        id: "stem-deck",
+        indexLabel: "04 · STEM & WORK",
+        title: "Study & STEM",
+        kicker: "Tools",
+        summary: "Interactive function graphing, orbital gravity simulators, mirror optics benches, and spaced-repetition flashcards in one workspace.",
+        stat: "13 tools",
+        href: "/productivity",
+        artId: "productivity",
+        ctaLabel: "Launch",
+    },
+];
+
 export default function HomeClient() {
     const { t, getLocalizedHref } = useTranslation();
     const [activeArena, setActiveArena] = useState<string>("all");
@@ -259,8 +312,8 @@ export default function HomeClient() {
                 <section aria-labelledby="front-page-editions" className="space-y-6">
                     <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-4 border-b border-[#E6E3DB]">
                         <div>
-                            <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#78756C]">
-                                Featured Collections
+                            <p className="text-[11px] font-mono font-semibold uppercase tracking-[0.14em] text-[#78756C]">
+                                Interactive Showcase · Featured Editions
                             </p>
                             <h2
                                 id="front-page-editions"
@@ -278,12 +331,15 @@ export default function HomeClient() {
                         </Link>
                     </div>
 
-                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                    {/* Framer-Inspired Interactive Expandable Visual Showcase */}
+                    <ExpandableShowcaseDeck items={SHOWCASE_DECK_ITEMS} />
+
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-2">
                         {/* Primary Lead Feature (7 cols): Mensa Logic & Word Puzzles */}
-                        <div className="lg:col-span-7 bg-white border border-[#E6E3DB] rounded-xl p-6 sm:p-8 flex flex-col justify-between gap-6">
+                        <SpotlightSurface className="lg:col-span-7 surface-elevated rounded-2xl p-6 sm:p-8 flex flex-col justify-between gap-6">
                             <div className="space-y-3">
                                 <div className="flex items-center justify-between gap-4 text-xs text-[#78756C]">
-                                    <span className="font-semibold uppercase tracking-[0.12em] text-[#1E40AF]">
+                                    <span className="font-mono font-semibold uppercase tracking-[0.12em] text-[#1E40AF]">
                                         Daily Logic Edition
                                     </span>
                                     <span className="font-mono tabular-nums">9 Games · 10,800+ Levels</span>
@@ -296,7 +352,7 @@ export default function HomeClient() {
                                 </p>
                             </div>
 
-                            <div className="grid grid-cols-2 sm:grid-cols-3 border-t border-l border-[#E6E3DB]">
+                            <div className="grid grid-cols-2 sm:grid-cols-3 border-t border-l border-[#E6E3DB] rounded-xl overflow-hidden bg-white">
                                 {FLAGSHIP_PUZZLE_LINKS.map((puzzle) => (
                                     <Link
                                         key={puzzle.href}
@@ -326,80 +382,86 @@ export default function HomeClient() {
                                     <ArrowRight className="w-4 h-4" aria-hidden="true" />
                                 </Link>
                             </div>
-                        </div>
+                        </SpotlightSurface>
 
                         {/* Secondary Stacked Column (5 cols): Classics + Study & Work Suite */}
                         <div className="lg:col-span-5 flex flex-col gap-6">
                             {/* Flagship Classics */}
-                            <div className="bg-white border border-[#E6E3DB] rounded-xl p-6 flex flex-col justify-between gap-5 flex-1">
-                                <div className="space-y-2.5">
-                                    <div className="flex items-center justify-between text-xs text-[#78756C]">
-                                        <span className="font-semibold uppercase tracking-[0.12em]">
-                                            Flagship Classics
-                                        </span>
-                                        <span className="font-mono">3 Full-Rules Games</span>
+                            <SpotlightSurface className="group surface-elevated rounded-2xl overflow-hidden flex flex-col justify-between flex-1">
+                                <ToolPreviewArt artId="tetris" className="h-28" badge="60FPS · FULL RULES" />
+                                <div className="p-6 flex flex-col justify-between gap-5 flex-1">
+                                    <div className="space-y-2">
+                                        <div className="flex items-center justify-between text-xs text-[#78756C]">
+                                            <span className="font-mono font-semibold uppercase tracking-[0.12em]">
+                                                Flagship Classics
+                                            </span>
+                                            <span className="font-mono">3 Full-Rules Games</span>
+                                        </div>
+                                        <h3 className="font-serif text-xl font-medium text-[#161614]">
+                                            Wordle, Classic Tetris &amp; Chess vs AI
+                                        </h3>
+                                        <p className="text-sm text-[#57554E] leading-relaxed">
+                                            Authentic rules, fast keyboard play, and distraction-free boards—daily Wordle, 60fps SRS Tetris with ghost drop, and 8×8 Chess against an Alpha-Beta engine.
+                                        </p>
                                     </div>
-                                    <h3 className="font-serif text-xl font-medium text-[#161614]">
-                                        Wordle, Classic Tetris &amp; Chess vs AI
-                                    </h3>
-                                    <p className="text-sm text-[#57554E] leading-relaxed">
-                                        Authentic rules, fast keyboard play, and distraction-free boards—daily Wordle, 60fps SRS Tetris with ghost drop, and 8×8 Chess against an Alpha-Beta engine.
-                                    </p>
-                                </div>
 
-                                <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-3 border-t border-[#F0EDE6]">
-                                    <Link href="/classics/wordle" className="text-sm font-semibold text-[#161614] hover:text-[#1E40AF] underline underline-offset-4 decoration-[#D8D4C9] hover:decoration-[#1E40AF]">
-                                        Wordle
-                                    </Link>
-                                    <Link href="/classics/tetris" className="text-sm font-semibold text-[#161614] hover:text-[#1E40AF] underline underline-offset-4 decoration-[#D8D4C9] hover:decoration-[#1E40AF]">
-                                        Tetris
-                                    </Link>
-                                    <Link href="/classics/chess" className="text-sm font-semibold text-[#161614] hover:text-[#1E40AF] underline underline-offset-4 decoration-[#D8D4C9] hover:decoration-[#1E40AF]">
-                                        Chess vs AI
-                                    </Link>
-                                    <Link href="/classics" className="ml-auto inline-flex items-center gap-1 text-xs font-semibold text-[#1E40AF] hover:underline">
-                                        <span>All Classics</span>
-                                        <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-                                    </Link>
+                                    <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-3 border-t border-[#F0EDE6]">
+                                        <Link href="/classics/wordle" className="text-sm font-semibold text-[#161614] hover:text-[#1E40AF] underline underline-offset-4 decoration-[#D8D4C9] hover:decoration-[#1E40AF]">
+                                            Wordle
+                                        </Link>
+                                        <Link href="/classics/tetris" className="text-sm font-semibold text-[#161614] hover:text-[#1E40AF] underline underline-offset-4 decoration-[#D8D4C9] hover:decoration-[#1E40AF]">
+                                            Tetris
+                                        </Link>
+                                        <Link href="/classics/chess" className="text-sm font-semibold text-[#161614] hover:text-[#1E40AF] underline underline-offset-4 decoration-[#D8D4C9] hover:decoration-[#1E40AF]">
+                                            Chess vs AI
+                                        </Link>
+                                        <Link href="/classics" className="ml-auto inline-flex items-center gap-1 text-xs font-semibold text-[#1E40AF] hover:underline">
+                                            <span>All Classics</span>
+                                            <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                                        </Link>
+                                    </div>
                                 </div>
-                            </div>
+                            </SpotlightSurface>
 
                             {/* Student & Work Utilities */}
-                            <div className="bg-white border border-[#E6E3DB] rounded-xl p-6 flex flex-col justify-between gap-5 flex-1">
-                                <div className="space-y-2.5">
-                                    <div className="flex items-center justify-between text-xs text-[#78756C]">
-                                        <span className="font-semibold uppercase tracking-[0.12em]">
-                                            Student &amp; Work Suite
-                                        </span>
-                                        <span className="font-mono">7 Practical Utilities</span>
+                            <SpotlightSurface className="group surface-elevated rounded-2xl overflow-hidden flex flex-col justify-between flex-1">
+                                <ToolPreviewArt artId="stem" className="h-28" badge="MATH · OPTICS · STUDY" />
+                                <div className="p-6 flex flex-col justify-between gap-5 flex-1">
+                                    <div className="space-y-2">
+                                        <div className="flex items-center justify-between text-xs text-[#78756C]">
+                                            <span className="font-mono font-semibold uppercase tracking-[0.12em]">
+                                                Student &amp; Work Suite
+                                            </span>
+                                            <span className="font-mono">7 Practical Utilities</span>
+                                        </div>
+                                        <h3 className="font-serif text-xl font-medium text-[#161614]">
+                                            Graphing Calculator, Unit Solver, GPA &amp; Flashcards
+                                        </h3>
+                                        <p className="text-sm text-[#57554E] leading-relaxed">
+                                            Everyday browser instruments for plotting functions, converting physics units, calculating exam grades, and reviewing spaced-repetition decks.
+                                        </p>
                                     </div>
-                                    <h3 className="font-serif text-xl font-medium text-[#161614]">
-                                        Graphing Calculator, Unit Solver, GPA &amp; Flashcards
-                                    </h3>
-                                    <p className="text-sm text-[#57554E] leading-relaxed">
-                                        Everyday browser instruments for plotting functions, converting physics units, calculating exam grades, and reviewing spaced-repetition decks.
-                                    </p>
-                                </div>
 
-                                <div className="flex flex-wrap items-center gap-x-4 gap-y-2 pt-3 border-t border-[#F0EDE6]">
-                                    <Link href={getLocalizedHref("/productivity/graphing-calculator")} className="text-sm font-semibold text-[#161614] hover:text-[#1E40AF] underline underline-offset-4 decoration-[#D8D4C9] hover:decoration-[#1E40AF]">
-                                        Graphing
-                                    </Link>
-                                    <Link href={getLocalizedHref("/productivity/unit-converter")} className="text-sm font-semibold text-[#161614] hover:text-[#1E40AF] underline underline-offset-4 decoration-[#D8D4C9] hover:decoration-[#1E40AF]">
-                                        Units
-                                    </Link>
-                                    <Link href={getLocalizedHref("/productivity/gpa-calculator")} className="text-sm font-semibold text-[#161614] hover:text-[#1E40AF] underline underline-offset-4 decoration-[#D8D4C9] hover:decoration-[#1E40AF]">
-                                        GPA
-                                    </Link>
-                                    <Link href={getLocalizedHref("/productivity/flashcards")} className="text-sm font-semibold text-[#161614] hover:text-[#1E40AF] underline underline-offset-4 decoration-[#D8D4C9] hover:decoration-[#1E40AF]">
-                                        Flashcards
-                                    </Link>
-                                    <Link href={getLocalizedHref("/productivity")} className="ml-auto inline-flex items-center gap-1 text-xs font-semibold text-[#1E40AF] hover:underline">
-                                        <span>Open Suite</span>
-                                        <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-                                    </Link>
+                                    <div className="flex flex-wrap items-center gap-x-4 gap-y-2 pt-3 border-t border-[#F0EDE6]">
+                                        <Link href={getLocalizedHref("/productivity/graphing-calculator")} className="text-sm font-semibold text-[#161614] hover:text-[#1E40AF] underline underline-offset-4 decoration-[#D8D4C9] hover:decoration-[#1E40AF]">
+                                            Graphing
+                                        </Link>
+                                        <Link href={getLocalizedHref("/productivity/unit-converter")} className="text-sm font-semibold text-[#161614] hover:text-[#1E40AF] underline underline-offset-4 decoration-[#D8D4C9] hover:decoration-[#1E40AF]">
+                                            Units
+                                        </Link>
+                                        <Link href={getLocalizedHref("/productivity/gpa-calculator")} className="text-sm font-semibold text-[#161614] hover:text-[#1E40AF] underline underline-offset-4 decoration-[#D8D4C9] hover:decoration-[#1E40AF]">
+                                            GPA
+                                        </Link>
+                                        <Link href={getLocalizedHref("/productivity/flashcards")} className="text-sm font-semibold text-[#161614] hover:text-[#1E40AF] underline underline-offset-4 decoration-[#D8D4C9] hover:decoration-[#1E40AF]">
+                                            Flashcards
+                                        </Link>
+                                        <Link href={getLocalizedHref("/productivity")} className="ml-auto inline-flex items-center gap-1 text-xs font-semibold text-[#1E40AF] hover:underline">
+                                            <span>Open Suite</span>
+                                            <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                                        </Link>
+                                    </div>
                                 </div>
-                            </div>
+                            </SpotlightSurface>
                         </div>
                     </div>
                 </section>
@@ -516,7 +578,7 @@ export default function HomeClient() {
                                 </div>
 
                                 {/* Hairline-Divided Catalog Grid (Zero Rainbow Boxes) */}
-                                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 border-t border-l border-[#E6E3DB] bg-white">
+                                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 border-t border-l border-[#E6E3DB] bg-white rounded-2xl overflow-hidden shadow-[0_1px_2px_rgba(22,22,20,0.03)]">
                                     {category.tools.map((tool) => {
                                         return (
                                             <Link

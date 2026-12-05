@@ -156,7 +156,7 @@ export default function LeaderboardClient() {
                                         <div className="py-6 flex items-center gap-2.5 text-[#78756C]">
                                             <Activity className="w-4 h-4" aria-hidden="true" />
                                             <span className="text-sm">
-                                                {t("leaderboard.noScoresYet", "No recorded score yet")}
+                                                {t("leaderboard.readyToBenchmark", "Play to set your local baseline")}
                                             </span>
                                         </div>
                                     )}
@@ -277,8 +277,8 @@ export default function LeaderboardClient() {
                     </div>
                 </section>
 
-                {/* Editorial Context */}
-                <section className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-8 space-y-4">
+                {/* Editorial Context & Reference Ranges */}
+                <section className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-8 space-y-6">
                     <h2 className="font-serif text-2xl font-medium text-[#161614] tracking-tight">
                         How the Reflextry Leaderboard Works
                     </h2>
@@ -294,6 +294,30 @@ export default function LeaderboardClient() {
                             <p>
                                 Monitor refresh rate (60Hz vs. 240Hz), mouse polling rate, and touchscreen latency measurably affect reaction speed. Always compare your own results using the same device and setup.
                             </p>
+                        </div>
+                    </div>
+
+                    <div className="pt-5 border-t border-[#E6E3DB] space-y-3">
+                        <h3 className="text-xs font-mono font-semibold uppercase tracking-[0.12em] text-[#78756C]">
+                            Reference Human Benchmark Ranges
+                        </h3>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
+                            {[
+                                { name: "Reaction Time", typical: "220–280 ms", strong: "< 200 ms" },
+                                { name: "Sequence Memory", typical: "7–9 levels", strong: "12+ levels" },
+                                { name: "Number Memory", typical: "7–9 digits", strong: "11+ digits" },
+                                { name: "Typing Speed", typical: "40–60 WPM", strong: "85+ WPM" },
+                                { name: "Click Speed", typical: "6–8 CPS", strong: "10+ CPS" },
+                            ].map((ref) => (
+                                <div
+                                    key={ref.name}
+                                    className="p-3.5 rounded-xl bg-[#FAF9F6] border border-[#E6E3DB] space-y-1"
+                                >
+                                    <p className="font-semibold text-[#161614]">{ref.name}</p>
+                                    <p className="text-[#57554E] font-mono tabular-nums">Typical: {ref.typical}</p>
+                                    <p className="text-[#1E40AF] font-mono font-semibold tabular-nums">Strong: {ref.strong}</p>
+                                </div>
+                            ))}
                         </div>
                     </div>
                 </section>

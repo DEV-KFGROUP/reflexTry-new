@@ -17,12 +17,16 @@ export function middleware(request: NextRequest) {
     const firstSegment = segments[0];
     const isLocale = firstSegment && isSupportedLocale(firstSegment);
 
-    // 1. Canonicalize apex domain to www
+    // 1. Canonicalize apex domain to www (collapsing /en prefix in one single hop)
     if (isApex) {
         const url = request.nextUrl.clone();
         url.hostname = 'www.reflextry.com';
         url.protocol = 'https:';
         url.port = '';
+        if (isLocale && firstSegment === DEFAULT_LOCALE) {
+            const remaining = segments.slice(1).join('/');
+            url.pathname = remaining ? `/${remaining}` : '/';
+        }
         return NextResponse.redirect(url, 308);
     }
 

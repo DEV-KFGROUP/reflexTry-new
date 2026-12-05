@@ -161,115 +161,120 @@ export default function StatisticsClient() {
     };
 
     return (
-        <div className="bg-[#FAF9F6] text-[#161614] py-10 px-4 sm:px-6 lg:px-8 min-h-screen">
-            <div className="max-w-7xl mx-auto space-y-8">
-                {/* Editorial Header */}
-                <header className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-[#E6E3DB]">
-                    <div className="space-y-2 max-w-2xl">
-                        <p className="text-xs font-mono font-semibold uppercase tracking-widest text-[#1E40AF]">
-                            Performance Analytics
-                        </p>
-                        <h1 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-[#161614]">
-                            {t("statistics.heroTitle", "Your Statistics")}
-                        </h1>
-                        <p className="text-sm sm:text-base text-[#4A4842] leading-relaxed">
-                            {t(
-                                "statistics.heroSubtitle",
-                                "Track your recorded sessions, deep work Pomodoro focus blocks, and comparable performance trends."
-                            )}
-                        </p>
-                    </div>
+        <div className="bg-[#FAF9F6] text-[#161614] pb-16 min-h-screen">
+            {/* Precision Analytics Masthead */}
+            <div className="bg-lab-grid border-b border-[#E6E3DB] py-10 sm:py-12 px-4 sm:px-6 lg:px-8">
+                <div className="max-w-7xl mx-auto">
+                    <header className="flex flex-col md:flex-row md:items-end justify-between gap-4">
+                        <div className="space-y-3 max-w-2xl">
+                            <div className="inline-flex items-center gap-2 text-[11px] font-mono font-semibold uppercase tracking-[0.14em] text-[#57554E]">
+                                <span className="h-[1px] w-5 bg-[#1E40AF]" aria-hidden="true" />
+                                <span>Performance Analytics</span>
+                            </div>
+                            <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-[-0.02em] text-[#161614] leading-[1.08]">
+                                {t("statistics.heroTitle", "Your Statistics")}
+                            </h1>
+                            <p className="text-sm sm:text-base text-[#57554E] leading-relaxed">
+                                {t(
+                                    "statistics.heroSubtitle",
+                                    "Track your recorded sessions, deep work Pomodoro focus blocks, and comparable performance trends."
+                                )}
+                            </p>
+                        </div>
 
-                    {hasExportableData && (
-                        <Button
-                            variant="outline"
-                            size="sm"
-                            onClick={handleExport}
-                            className="self-start md:self-auto"
-                        >
-                            <Download className="w-4 h-4" aria-hidden="true" />
-                            <span>{t("statistics.downloadData", "Export JSON")}</span>
-                        </Button>
-                    )}
-                </header>
+                        {hasExportableData && (
+                            <Button
+                                variant="outline"
+                                size="sm"
+                                onClick={handleExport}
+                                className="self-start md:self-auto"
+                            >
+                                <Download className="w-4 h-4" aria-hidden="true" />
+                                <span>{t("statistics.downloadData", "Export JSON")}</span>
+                            </Button>
+                        )}
+                    </header>
+                </div>
+            </div>
 
+            <div className="max-w-7xl mx-auto pt-10 px-4 sm:px-6 lg:px-8 space-y-8">
                 {/* Primary 4-Column KPI Summary Strip */}
                 <section
                     aria-label="Session summary"
                     className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"
                 >
-                    <div className="bg-white border border-[#E6E3DB] rounded-2xl p-6 flex items-start justify-between">
+                    <div className="surface-elevated rounded-2xl p-6 flex items-start justify-between">
                         <div className="space-y-1">
-                            <p className="text-xs font-semibold uppercase tracking-wider text-[#6A675F]">
+                            <p className="text-[11px] font-mono font-semibold uppercase tracking-[0.1em] text-[#78756C]">
                                 {t("statistics.totalSessions", "Benchmark Runs")}
                             </p>
                             <p className="text-3xl font-mono font-bold text-[#161614] tabular-nums">
                                 {totalGames.toLocaleString()}
                             </p>
-                            <p className="text-xs text-[#6A675F] font-mono tabular-nums">
+                            <p className="text-xs text-[#78756C] font-mono tabular-nums">
                                 {tools.length} tools practiced
                             </p>
                         </div>
-                        <div className="w-10 h-10 rounded-xl bg-[#F3F1EB] border border-[#E6E3DB] flex items-center justify-center shrink-0">
+                        <div className="w-10 h-10 rounded-xl bg-[#FAF9F6] border border-[#E6E3DB] flex items-center justify-center shrink-0">
                             <Activity className="w-5 h-5 text-[#1E40AF]" aria-hidden="true" />
                         </div>
                     </div>
 
-                    <div className="bg-white border border-[#E6E3DB] rounded-2xl p-6 flex items-start justify-between">
+                    <div className="surface-elevated rounded-2xl p-6 flex items-start justify-between">
                         <div className="space-y-1">
-                            <p className="text-xs font-semibold uppercase tracking-wider text-[#6A675F]">
+                            <p className="text-[11px] font-mono font-semibold uppercase tracking-[0.1em] text-[#78756C]">
                                 Deep Work Logged
                             </p>
                             <p className="text-3xl font-mono font-bold text-[#161614] tabular-nums">
                                 {formatDurationHuman(deepWorkStats.totalSeconds)}
                             </p>
-                            <p className="text-xs text-[#6A675F] font-mono tabular-nums">
+                            <p className="text-xs text-[#78756C] font-mono tabular-nums">
                                 {deepWorkStats.totalSessions} focus{" "}
                                 {deepWorkStats.totalSessions === 1 ? "session" : "sessions"}
                             </p>
                         </div>
-                        <div className="w-10 h-10 rounded-xl bg-[#F3F1EB] border border-[#E6E3DB] flex items-center justify-center shrink-0">
+                        <div className="w-10 h-10 rounded-xl bg-[#FAF9F6] border border-[#E6E3DB] flex items-center justify-center shrink-0">
                             <Timer className="w-5 h-5 text-[#1E40AF]" aria-hidden="true" />
                         </div>
                     </div>
 
-                    <div className="bg-white border border-[#E6E3DB] rounded-2xl p-6 flex items-start justify-between">
+                    <div className="surface-elevated rounded-2xl p-6 flex items-start justify-between">
                         <div className="space-y-1">
-                            <p className="text-xs font-semibold uppercase tracking-wider text-[#6A675F]">
+                            <p className="text-[11px] font-mono font-semibold uppercase tracking-[0.1em] text-[#78756C]">
                                 Today&apos;s Focus
                             </p>
                             <p className="text-3xl font-mono font-bold text-[#161614] tabular-nums">
                                 {formatDurationHuman(deepWorkStats.todaySeconds)}
                             </p>
-                            <p className="text-xs text-[#6A675F] font-mono tabular-nums">
+                            <p className="text-xs text-[#78756C] font-mono tabular-nums">
                                 {deepWorkStats.completedSessions} full blocks completed
                             </p>
                         </div>
-                        <div className="w-10 h-10 rounded-xl bg-[#F3F1EB] border border-[#E6E3DB] flex items-center justify-center shrink-0">
+                        <div className="w-10 h-10 rounded-xl bg-[#FAF9F6] border border-[#E6E3DB] flex items-center justify-center shrink-0">
                             <Trophy className="w-5 h-5 text-[#B45309]" aria-hidden="true" />
                         </div>
                     </div>
 
-                    <div className="bg-white border border-[#E6E3DB] rounded-2xl p-6 flex items-start justify-between">
+                    <div className="surface-elevated rounded-2xl p-6 flex items-start justify-between">
                         <div className="space-y-1">
-                            <p className="text-xs font-semibold uppercase tracking-wider text-[#6A675F]">
+                            <p className="text-[11px] font-mono font-semibold uppercase tracking-[0.1em] text-[#78756C]">
                                 Total Practice Time
                             </p>
                             <p className="text-3xl font-mono font-bold text-[#161614] tabular-nums">
                                 {formatDurationHuman(totalPracticeSeconds)}
                             </p>
-                            <p className="text-xs text-[#6A675F]">
+                            <p className="text-xs text-[#78756C]">
                                 Benchmarks + deep work
                             </p>
                         </div>
-                        <div className="w-10 h-10 rounded-xl bg-[#F3F1EB] border border-[#E6E3DB] flex items-center justify-center shrink-0">
+                        <div className="w-10 h-10 rounded-xl bg-[#FAF9F6] border border-[#E6E3DB] flex items-center justify-center shrink-0">
                             <Clock className="w-5 h-5 text-[#047857]" aria-hidden="true" />
                         </div>
                     </div>
                 </section>
 
                 {/* Deep Work Pomodoro Analytics Section */}
-                <section className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-8 space-y-6">
+                <section className="surface-elevated rounded-2xl p-6 sm:p-8 space-y-6">
                     <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b border-[#E6E3DB]">
                         <div className="space-y-1">
                             <p className="text-xs font-mono font-semibold uppercase tracking-wider text-[#1E40AF]">
@@ -293,7 +298,7 @@ export default function StatisticsClient() {
                         <div className="py-8 px-4 text-center bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl space-y-2">
                             <Timer className="w-6 h-6 text-[#6A675F] mx-auto" aria-hidden="true" />
                             <h3 className="text-sm font-semibold text-[#161614]">
-                                No deep work sessions logged yet
+                                Start your first Pomodoro Deep Work block
                             </h3>
                             <p className="text-xs sm:text-sm text-[#57554E] max-w-md mx-auto">
                                 Open the Pomodoro timer in the top header and click Start Deep Work. Your completed blocks and early-logged sessions will chart here automatically.
@@ -451,15 +456,15 @@ export default function StatisticsClient() {
 
                 {/* Benchmark Empty State OR Interactive Trend Chart + Tool Cards */}
                 {tools.length === 0 ? (
-                    <section className="bg-white border border-[#E6E3DB] rounded-2xl p-10 sm:p-14 text-center space-y-5">
-                        <div className="w-12 h-12 rounded-xl bg-[#F3F1EB] border border-[#E6E3DB] flex items-center justify-center mx-auto">
-                            <BarChart3 className="w-6 h-6 text-[#6A675F]" aria-hidden="true" />
+                    <section className="surface-elevated rounded-2xl p-10 sm:p-14 text-center space-y-5">
+                        <div className="w-12 h-12 rounded-xl bg-[#FAF9F6] border border-[#E6E3DB] flex items-center justify-center mx-auto">
+                            <BarChart3 className="w-6 h-6 text-[#1E40AF]" aria-hidden="true" />
                         </div>
                         <div className="space-y-2 max-w-md mx-auto">
-                            <h2 className="font-serif text-2xl font-semibold text-[#161614]">
-                                No benchmark scores recorded yet
+                            <h2 className="font-serif text-2xl font-medium text-[#161614]">
+                                Ready to record your first benchmark baseline
                             </h2>
-                            <p className="text-sm text-[#4A4842] leading-relaxed">
+                            <p className="text-sm text-[#57554E] leading-relaxed">
                                 {t(
                                     "statistics.noData",
                                     "Complete any benchmark to save your local baseline. Your score history and trend charts will appear here automatically."
@@ -487,7 +492,7 @@ export default function StatisticsClient() {
                     <>
                         {/* Interactive Recharts Trend Panel */}
                         {activeToolId && activeStats && (
-                            <section className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-8 space-y-6">
+                            <section className="surface-elevated rounded-2xl p-6 sm:p-8 space-y-6">
                                 <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-[#E6E3DB]">
                                     <div className="flex items-start gap-4">
                                         <ToolIcon

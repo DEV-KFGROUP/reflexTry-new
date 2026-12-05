@@ -208,7 +208,7 @@ export default function MiniSudokuGame() {
                     aria-pressed={notesMode}
                     className={`inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold rounded-lg border transition-colors whitespace-nowrap ${
                         notesMode
-                            ? "bg-violet-50 text-violet-800 border-violet-300"
+                            ? "bg-blue-50 text-[#1E40AF] border-blue-200"
                             : "bg-white text-[#57554E] border-[#E6E3DB] hover:bg-[#FAF9F6]"
                     }`}
                 >
@@ -245,10 +245,10 @@ export default function MiniSudokuGame() {
                         const thickTop = r === 2 || r === 4;
                         const thickLeft = c === 3;
 
-                        let bg = boxShade ? "#F1F5F9" : "#FFFFFF";
-                        if (isSamePeer) bg = boxShade ? "#E8EEF8" : "#F5F3FF";
-                        if (isSameDigit) bg = "#DDD6FE";
-                        if (isSelected) bg = "#C4B5FD";
+                        let bg = boxShade ? "#F3F1EB" : "#FFFFFF";
+                        if (isSamePeer) bg = boxShade ? "#E8EEF8" : "#F0F5FF";
+                        if (isSameDigit) bg = "#DBEAFE";
+                        if (isSelected) bg = "#BFDBFE";
                         if (isConflict) bg = "#FEE2E2";
 
                         return (
@@ -260,11 +260,11 @@ export default function MiniSudokuGame() {
                                     playPuzzleTone("tap");
                                 }}
                                 aria-label={`Row ${r + 1} Column ${c + 1} ${val ? `value ${val}` : "empty"}`}
-                                className="w-full aspect-square relative flex items-center justify-center transition-colors focus-visible:outline-none focus-visible:z-10 focus-visible:ring-2 focus-visible:ring-violet-700"
+                                className="w-full aspect-square relative flex items-center justify-center transition-colors focus-visible:outline-none focus-visible:z-10 focus-visible:ring-2 focus-visible:ring-[#1E40AF]"
                                 style={{
                                     backgroundColor: bg,
-                                    borderTop: thickTop ? "2px solid #0F172A" : "1px solid #CBD5E1",
-                                    borderLeft: thickLeft ? "2px solid #0F172A" : "1px solid #CBD5E1",
+                                    borderTop: thickTop ? "2px solid #161614" : "1px solid #D8D4C9",
+                                    borderLeft: thickLeft ? "2px solid #161614" : "1px solid #D8D4C9",
                                     boxShadow: isHint ? "inset 0 0 0 2.5px #D97706" : undefined,
                                 }}
                             >
@@ -275,7 +275,7 @@ export default function MiniSudokuGame() {
                                                 ? "font-extrabold text-rose-700"
                                                 : isGiven
                                                   ? "font-extrabold text-[#161614]"
-                                                  : "font-bold text-violet-700"
+                                                  : "font-bold text-[#1E40AF]"
                                         }`}
                                     >
                                         {val}
@@ -305,7 +305,7 @@ export default function MiniSudokuGame() {
                         type="button"
                         disabled={!selected || session.solved}
                         onClick={() => enterDigit(num)}
-                        className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl border border-[#E6E3DB] bg-white hover:bg-violet-50 hover:border-violet-300 text-lg font-extrabold text-[#161614] tabular-nums transition-colors disabled:opacity-40"
+                        className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl border border-[#E6E3DB] bg-white hover:bg-blue-50 hover:border-blue-300 text-lg font-extrabold text-[#161614] tabular-nums transition-colors disabled:opacity-40 cursor-pointer touch-manipulation"
                     >
                         {num}
                     </button>

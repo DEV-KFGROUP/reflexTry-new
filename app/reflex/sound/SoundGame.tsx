@@ -17,11 +17,11 @@ import { useCallback, useEffect, useRef, useState } from "react";
    INLINE GRADIENT MAP (avoids Tailwind purging)
 ───────────────────────────────────────────── */
 const DIFF_GRADIENT: Record<string, string> = {
-  beginner:     "linear-gradient(135deg, #34d399, #14b8a6)",
-  easy:         "linear-gradient(135deg, #38bdf8, #3b82f6)",
-  normal:       "linear-gradient(135deg, #8b5cf6, #9333ea)",
-  hard:         "linear-gradient(135deg, #fb923c, #ef4444)",
-  professional: "linear-gradient(135deg, #f43f5e, #ec4899)",
+  beginner:     "linear-gradient(135deg, #047857, #065f46)",
+  easy:         "linear-gradient(135deg, #0369a1, #075985)",
+  normal:       "linear-gradient(135deg, #1E40AF, #1E3A8A)",
+  hard:         "linear-gradient(135deg, #b45309, #92400e)",
+  professional: "linear-gradient(135deg, #161614, #2C2B27)",
 };
 
 /* ─────────────────────────────────────────────
@@ -61,7 +61,7 @@ const DIFFICULTIES: Record<DiffId, DiffConfig> = {
     id: "normal", label: "Normal", description: "Standard tone · Faster delay · 5 attempts · Misfires count",
     minDelayMs: 1500, maxDelayMs: 4000, attemptsCount: 5, earlyClickPenalty: true,
     hasFauxTones: false, dualTaskInstruction: false,
-    icon: Zap, textColor: "text-violet-600", borderColor: "border-violet-500",
+    icon: Zap, textColor: "text-[#1E40AF]", borderColor: "border-[#1E40AF]",
   },
   hard: {
     id: "hard", label: "Hard", description: "Auditory discrimination · Ignore low pitch tones · 1 life penalty",
@@ -116,7 +116,7 @@ function DifficultyCard({
               </span>
             )}
           </div>
-          <p className="text-[11px] text-[#57554E] dark:text-slate-300 mt-0.5 leading-tight">{d.description}</p>
+          <p className="text-[11px] text-[#57554E] mt-0.5 leading-tight">{d.description}</p>
           {highScore > 0 && highScore !== 999 && (
             <p className={`text-[11px] font-mono font-bold mt-1 ${d.textColor}`}>Best Avg: {highScore}ms</p>
           )}
@@ -323,7 +323,7 @@ export default function SoundReactionGame() {
             <div className="text-left">
               <h1 className="font-serif text-3xl md:text-4xl font-semibold tracking-tight text-[#161614]">Audio Test</h1>
           <div className="flex items-center gap-2 mt-1">
-            <p className="text-xs font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-[0.2em]">AUDITORY LATENCY STABILITY</p>
+            <p className="text-xs font-mono font-medium text-[#57554E] uppercase tracking-[0.2em]">AUDITORY LATENCY STABILITY</p>
           </div>
             </div>
           </div>
@@ -336,8 +336,8 @@ export default function SoundReactionGame() {
           <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.1 }} className="game-settings flex flex-col gap-4">
 
             {/* Difficulty Selector */}
-            <div className="game-difficulty bg-white border border-[#E6E3DB] rounded-2xl p-4">
-              <div className="text-xs font-mono font-semibold text-[#57554E] dark:text-slate-300 uppercase tracking-widest mb-3">Difficulty Level</div>
+            <div className="game-difficulty surface-elevated rounded-2xl p-4">
+              <div className="text-xs font-mono font-semibold text-[#57554E] uppercase tracking-widest mb-3">Difficulty Level</div>
               <div className="flex flex-col gap-2">
                 {DIFF_ORDER.map(key => (
                   <DifficultyCard
@@ -353,29 +353,29 @@ export default function SoundReactionGame() {
             </div>
 
             {/* Stats Panel */}
-            <div className="game-stats bg-white border border-[#E6E3DB] rounded-2xl p-4">
-              <div className="text-xs font-mono font-semibold text-[#57554E] dark:text-slate-300 uppercase tracking-widest mb-3">Session Stats</div>
+            <div className="game-stats surface-elevated rounded-2xl p-4">
+              <div className="text-xs font-mono font-semibold text-[#57554E] uppercase tracking-widest mb-3">Session Stats</div>
               <div className="grid grid-cols-2 gap-3">
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Attempt</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Attempt</div>
                   <div className="text-xl font-mono font-bold text-[#161614] mt-0.5">
                     {currentAttempt}/{diff.attemptsCount}
                   </div>
                 </div>
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Avg Latency</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Avg Latency</div>
                   <div className="text-xl font-mono font-bold text-[#161614] mt-0.5">
                     {averageScore > 0 ? `${averageScore}ms` : "—"}
                   </div>
                 </div>
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Best Click</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Best Click</div>
                   <div className="text-xl font-mono font-bold text-emerald-600 mt-0.5">
                     {bestScore > 0 ? `${bestScore}ms` : "—"}
                   </div>
                 </div>
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Penalty</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Penalty</div>
                   <div className="text-xs font-mono font-bold text-red-500 mt-1">
                     {diff.earlyClickPenalty ? "1000ms" : "NONE"}
                   </div>
@@ -387,7 +387,7 @@ export default function SoundReactionGame() {
                 <div className="mt-3 bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3 flex items-center gap-2">
                   <Trophy className={`w-4 h-4 ${diff.textColor}`} />
                   <div>
-                    <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Best Avg ({diff.label})</div>
+                    <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Best Avg ({diff.label})</div>
                     <div className={`text-sm font-mono font-bold ${diff.textColor}`}>{highScores[diffId]}ms</div>
                   </div>
                 </div>
@@ -396,7 +396,7 @@ export default function SoundReactionGame() {
               {/* Mute */}
               <button
                 onClick={() => setMuted(m => !m)}
-                className={`mt-3 w-full p-2.5 rounded-xl border transition-all cursor-pointer flex items-center justify-center gap-2 ${muted ? "bg-red-50 border-red-200 text-red-600" : "bg-[#FAF9F6] border-[#E6E3DB] text-[#78756C] hover:border-violet-200 hover:text-violet-600"}`}
+                className={`mt-3 w-full p-2.5 rounded-xl border transition-all cursor-pointer flex items-center justify-center gap-2 ${muted ? "bg-red-50 border-red-200 text-red-600" : "bg-[#FAF9F6] border-[#E6E3DB] text-[#78756C] hover:border-[#D8D4C9] hover:text-[#1E40AF]"}`}
               >
                 {muted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
                 <span className="text-xs font-mono font-medium uppercase tracking-widest">{muted ? "Unmute" : "Sound On"}</span>
@@ -406,15 +406,15 @@ export default function SoundReactionGame() {
 
           {/* ═══ RIGHT PANEL: Game Console ═══ */}
           <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.15 }} className="game-arena flex flex-col gap-4">
-            <div className="relative bg-white border border-[#E6E3DB] rounded-2xl overflow-hidden">
+            <div className="relative surface-elevated rounded-2xl overflow-hidden">
 
 
 
 
-              <div className="absolute top-4 left-10 text-[10px] font-mono text-[#78756C] dark:text-slate-400 tracking-widest hidden sm:block">
+              <div className="absolute top-4 left-10 text-[10px] font-mono text-[#78756C] tracking-widest hidden sm:block">
                 {diff.label} Mode
               </div>
-              <div className="absolute top-4 right-10 text-[10px] font-mono text-[#78756C] dark:text-slate-400 tracking-widest hidden sm:block">
+              <div className="absolute top-4 right-10 text-[10px] font-mono text-[#78756C] tracking-widest hidden sm:block">
                 TONES: {diff.hasFauxTones ? "HIGH + LOW" : "HIGH ONLY"}
               </div>
 
@@ -424,22 +424,19 @@ export default function SoundReactionGame() {
                   {/* ── 1. SELECT SCREEN ── */}
                   {phase === "select" && (
                     <motion.div key="select" initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, transition: { duration: 0 } }} className="flex flex-col items-center justify-center space-y-8 text-center w-full max-w-md">
-                      <div className="game-start-icon relative w-24 h-24 mx-auto flex items-center justify-center">
-                        <div className="absolute inset-0 border border-dashed border-violet-400/20 rounded-full animate-[spin_20s_linear_infinite]" />
-                        <div className="absolute inset-2 border border-dashed border-violet-400/30 rounded-full animate-[spin_12s_linear_infinite_reverse]" />
-                        <div className="absolute inset-4 border border-violet-400/10 rounded-full animate-pulse bg-violet-400/[0.04] flex items-center justify-center">
-                          <Volume2 className="w-10 h-10 text-violet-600" />
+                      <div className="game-start-icon relative w-16 h-16 mx-auto flex items-center justify-center">
+                        <div className="w-16 h-16 rounded-2xl bg-[#FAF9F6] border border-[#E6E3DB] shadow-xs flex items-center justify-center">
+                          <Volume2 className="w-10 h-10 text-[#1E40AF]" />
                         </div>
                       </div>
                       <div className="space-y-2">
                         <h2 className="text-xl md:text-2xl font-mono font-bold text-[#161614] uppercase tracking-wider">Auditory Calibration</h2>
-                        <p className="text-xs text-[#57554E] dark:text-slate-400 max-w-xs mx-auto leading-relaxed">
+                        <p className="text-xs text-[#57554E] max-w-xs mx-auto leading-relaxed">
                           Listen carefully and tap immediately when the target audio tone plays. Use headphones for best results.
                         </p>
                         <p className={`game-level-description text-xs font-mono font-semibold ${diff.textColor} mt-1`}>{diff.label}: {diff.description}</p>
                       </div>
                       <motion.button whileHover={{ translateY: -2 }} whileTap={{ translateY: 6 }} onClick={handleAction} className="relative group cursor-pointer focus:outline-none select-none">
-                        <div className="absolute inset-0 rounded-xl translate-y-1.5 opacity-70 blur-sm" style={{ background: DIFF_GRADIENT[diffId] }} />
                         <div className="relative px-10 py-4 rounded-xl text-white font-mono font-bold tracking-widest text-sm flex items-center justify-center gap-2 group-active:translate-y-1.5 shadow-lg" style={{ background: DIFF_GRADIENT[diffId] }}>
                           <Play className="w-4 h-4 fill-current" />
                           Play
@@ -506,7 +503,7 @@ export default function SoundReactionGame() {
                         <div className="text-center space-y-4">
                           <span className="inline-block w-4 h-4 rounded-full bg-amber-500 animate-ping" />
                           <h3 className="text-sm font-mono font-bold text-amber-600 uppercase tracking-widest">[ SYNCHRONIZING DECK TONE ]</h3>
-                          <p className="text-[11px] font-mono text-[#57554E] dark:text-slate-400">DO NOT CLICK YET — LISTEN CAREFULLY</p>
+                          <p className="text-[11px] font-mono text-[#57554E]">DO NOT CLICK YET — LISTEN CAREFULLY</p>
                         </div>
                       )}
 
@@ -534,11 +531,11 @@ export default function SoundReactionGame() {
 
                       {phase === "result" && (
                         <div className="text-center space-y-4">
-                          <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Auditory Latency</div>
+                          <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Auditory Latency</div>
                           <div className="bg-white border border-[#E6E3DB] p-4 px-8 rounded-2xl shadow-sm inline-block">
-                            <span className="text-4xl font-mono font-black text-fuchsia-600">{reactionTime}ms</span>
+                            <span className="text-4xl font-mono font-black text-[#1E40AF]">{reactionTime}ms</span>
                           </div>
-                          <p className="text-[11px] font-mono text-[#57554E] dark:text-slate-400">[ TAP ANYWHERE TO CONTINUE ]</p>
+                          <p className="text-[11px] font-mono text-[#57554E]">[ TAP ANYWHERE TO CONTINUE ]</p>
                         </div>
                       )}
 
@@ -548,28 +545,28 @@ export default function SoundReactionGame() {
                   {/* ── 3. SUMMARY SCREEN ── */}
                   {phase === "summary" && (
                     <motion.div key="summary" initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, transition: { duration: 0 } }} className="text-center space-y-6 w-full max-w-md">
-                      <div className="relative w-16 h-16 mx-auto flex items-center justify-center bg-emerald-50 border border-emerald-100 rounded-2xl animate-pulse">
+                      <div className="relative w-16 h-16 mx-auto flex items-center justify-center bg-emerald-50 border border-emerald-200 rounded-2xl">
                         <Trophy className="w-8 h-8 text-emerald-500" />
                       </div>
                       <div className="space-y-1">
-                        <div className="text-2xl font-mono font-black text-emerald-600 tracking-wider">SESSION_COMPLETE</div>
+                        <div className="text-2xl font-mono font-black text-emerald-600 tracking-wider">Session Complete</div>
                         <p className="text-xs font-mono text-[#78756C]">{diff.label} mode average latency</p>
                       </div>
 
                       <div className="grid grid-cols-2 gap-4 text-left max-w-sm mx-auto">
                         <div className="bg-[#FAF9F6] border border-[#E6E3DB] rounded-xl p-4 shadow-sm">
-                          <div className="text-[11px] font-mono text-[#57554E] dark:text-slate-400 uppercase mb-1">Average Latency</div>
-                          <div className="text-2xl text-fuchsia-600 font-mono font-black">{averageScore}ms</div>
+                          <div className="text-[11px] font-mono text-[#57554E] uppercase mb-1">Average Latency</div>
+                          <div className="text-2xl text-[#1E40AF] font-mono font-black">{averageScore}ms</div>
                         </div>
                         <div className="bg-[#FAF9F6] border border-[#E6E3DB] rounded-xl p-4 shadow-sm">
-                          <div className="text-[11px] font-mono text-[#57554E] dark:text-slate-400 uppercase mb-1">Fastest Latency</div>
+                          <div className="text-[11px] font-mono text-[#57554E] uppercase mb-1">Fastest Latency</div>
                           <div className="text-2xl text-emerald-600 font-mono font-black">{bestScore}ms</div>
                         </div>
                       </div>
 
                       {/* Display attempt lists */}
                       <div className="bg-[#FAF9F6] border border-slate-250 rounded-xl p-3 text-left">
-                        <div className="text-[11px] font-mono text-[#57554E] dark:text-slate-400 uppercase mb-2">auditory latency logs</div>
+                        <div className="text-[11px] font-mono text-[#57554E] uppercase mb-2">auditory latency logs</div>
                         <div className="grid grid-cols-5 gap-2 text-center">
                           {attempts.slice(0, 5).map((time, idx) => (
                             <div key={idx} className="bg-white border border-[#E6E3DB] p-2 rounded-lg font-mono text-xs text-[#3F3E39]">
@@ -584,7 +581,6 @@ export default function SoundReactionGame() {
 
                       <div className="flex gap-3 w-full justify-center">
                         <motion.button whileHover={{ translateY: -2 }} whileTap={{ translateY: 6 }} onClick={() => { setPhase("idle"); setCurrentAttempt(1); setAttempts([]); startWaiting(); }} className="relative group cursor-pointer focus:outline-none select-none flex-1">
-                          <div className="absolute inset-0 rounded-xl translate-y-1.5 opacity-80" style={{ background: DIFF_GRADIENT[diffId], filter: "brightness(0.7)" }} />
                           <div className="relative py-3.5 rounded-xl text-white font-mono font-bold tracking-widest text-xs flex items-center justify-center gap-2 group-active:translate-y-1.5 shadow-md" style={{ background: DIFF_GRADIENT[diffId] }}>
                             <RotateCcw className="w-3.5 h-3.5" />
                             Recalibrate
@@ -613,7 +609,7 @@ export default function SoundReactionGame() {
               <div className="flex justify-end">
                 <button onClickCapture={() => window.dispatchEvent(new Event("game_abort_requested"))}
                   onClick={() => { if (timerRef.current) clearTimeout(timerRef.current); setPhase("summary"); }}
-                  className="text-xs font-mono font-medium text-[#57554E] dark:text-slate-400 hover:text-red-500 transition-colors cursor-pointer"
+                  className="text-xs font-mono font-medium text-[#57554E] hover:text-red-500 transition-colors cursor-pointer"
                 >
                   End round ×
                 </button>

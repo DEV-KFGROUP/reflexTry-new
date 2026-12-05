@@ -39,10 +39,11 @@ export function Footer() {
     return (
         <footer className="cv-auto mt-20 bg-white border-t border-[#E6E3DB] text-[#161614] font-sans">
             {/* Quick-Access Popular Tools Strip */}
-            <div className="border-b border-[#E6E3DB] bg-[#FAF9F6]">
+            <div className="border-b border-[#E6E3DB] bg-lab-dots bg-[#FAF9F6]">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-wrap items-center gap-x-6 gap-y-2">
-                    <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#78756C] shrink-0">
-                        Popular Tools
+                    <span className="inline-flex items-center gap-2 text-[11px] font-mono font-semibold uppercase tracking-[0.14em] text-[#78756C] shrink-0">
+                        <span className="h-[1px] w-3.5 bg-[#1E40AF]" aria-hidden="true" />
+                        <span>Popular Tools</span>
                     </span>
                     <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
                         {FEATURED_FLAGSHIP_LINKS.map((item) => (
@@ -68,7 +69,7 @@ export function Footer() {
                             href={getLocalizedHref("/")}
                             className="inline-flex items-center gap-2.5 group w-fit min-h-[44px] touch-manipulation"
                         >
-                            <div className="relative w-9 h-9 flex items-center justify-center overflow-hidden rounded-md border border-[#161614] bg-[#161614] shrink-0">
+                            <div className="relative w-9 h-9 flex items-center justify-center overflow-hidden rounded-lg border border-[#161614] bg-[#161614] shadow-[0_2px_6px_rgba(22,22,20,0.12)] group-hover:scale-[1.03] transition-transform shrink-0">
                                 <Image
                                     src="/logo-80x80.png"
                                     alt="Reflextry"

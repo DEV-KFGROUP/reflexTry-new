@@ -3,55 +3,35 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { Calendar, Flame, Trophy, Target, ArrowRight, CheckCircle2 } from "lucide-react";
-import { DailyChallenge } from "@/utils/dailyChallenge";
+import { DailyChallenge, DAILY_CHALLENGE_POOL, getDailyChallengeForDate } from "@/utils/dailyChallenge";
 import { TOOL_MAPPING } from "@/config/tool-mapping";
 import { useTranslation } from "@/lib/i18n/context";
 
-export default function ChallengesClient() {
+interface ChallengesClientProps {
+    initialChallenge?: DailyChallenge;
+}
+
+export default function ChallengesClient({ initialChallenge }: ChallengesClientProps) {
     const { t, getLocalizedHref } = useTranslation();
-    const [challenge, setChallenge] = useState<DailyChallenge | null>(null);
+    const [challenge, setChallenge] = useState<DailyChallenge>(
+        () => initialChallenge ?? getDailyChallengeForDate()
+    );
     const [isCompleted, setIsCompleted] = useState(false);
     const [streak, setStreak] = useState(0);
 
     useEffect(() => {
-        const todayChallenge = DailyChallenge.getToday();
-        setChallenge(todayChallenge);
+        setChallenge(DailyChallenge.getToday());
         setIsCompleted(DailyChallenge.isCompleted());
         setStreak(DailyChallenge.getStreak());
     }, []);
 
-    if (!challenge) {
-        return (
-            <div className="bg-[#FAF9F6] text-[#161614] py-12 px-4 sm:px-6 lg:px-8 min-h-screen">
-                <div className="max-w-4xl mx-auto space-y-8">
-                    <header className="space-y-3 border-b border-[#D8D4C9] pb-8">
-                        <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#78756C]">
-                            Daily Routine
-                        </p>
-                        <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-[-0.02em] text-[#161614]">
-                            {t("challenges.heroTitle", "Daily Challenge")}
-                        </h1>
-                        <p className="text-sm sm:text-base text-[#57554E] max-w-2xl leading-relaxed">
-                            {t(
-                                "challenges.heroSubtitle",
-                                "Complete today's target benchmark to build your daily streak. Challenges reset at midnight in your local timezone."
-                            )}
-                        </p>
-                    </header>
-                    <div className="bg-white border border-[#E6E3DB] rounded-2xl p-8 text-center">
-                        <p className="text-sm text-[#78756C]">Loading today&apos;s challenge...</p>
-                    </div>
-                </div>
-            </div>
-        );
-    }
-
     const toolPath = TOOL_MAPPING[challenge.toolId] || `/${challenge.toolId}`;
-    const formattedDate = new Date(`${challenge.date}T00:00:00`).toLocaleDateString(undefined, {
+    const formattedDate = new Date(`${challenge.date}T00:00:00Z`).toLocaleDateString("en-US", {
         weekday: "long",
         year: "numeric",
         month: "long",
         day: "numeric",
+        timeZone: "UTC",
     });
 
     return (
@@ -192,8 +172,8 @@ export default function ChallengesClient() {
                     )}
                 </section>
 
-                {/* Editorial Context */}
-                <section className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-8 space-y-5">
+                {/* Editorial Context & Rotating Pool */}
+                <section className="bg-white border border-[#E6E3DB] rounded-2xl p-6 sm:p-8 space-y-6">
                     <h2 className="font-serif text-2xl font-medium text-[#161614] tracking-tight">
                         How Daily Challenges Work
                     </h2>
@@ -209,6 +189,32 @@ export default function ChallengesClient() {
                             <p>
                                 A focused 5-to-10 minute daily session provides cleaner session-to-session trend data on your Statistics page than occasional marathon sessions.
                             </p>
+                        </div>
+                    </div>
+
+                    <div className="pt-5 border-t border-[#E6E3DB] space-y-3">
+                        <h3 className="text-xs font-mono font-semibold uppercase tracking-[0.12em] text-[#78756C]">
+                            Rotating Daily Benchmarks
+                        </h3>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            {DAILY_CHALLENGE_POOL.map((item) => (
+                                <Link
+                                    key={item.id}
+                                    href={getLocalizedHref(item.path)}
+                                    className="group flex items-center justify-between gap-3 p-4 rounded-xl bg-[#FAF9F6] border border-[#E6E3DB] hover:border-[#161614] transition-colors"
+                                >
+                                    <div className="space-y-0.5 min-w-0">
+                                        <p className="text-sm font-semibold text-[#161614] group-hover:text-[#1E40AF] transition-colors">
+                                            {item.label}
+                                        </p>
+                                        <p className="text-xs text-[#57554E]">{item.description}</p>
+                                    </div>
+                                    <span className="text-xs font-mono font-semibold text-[#161614] shrink-0 tabular-nums">
+                                        {item.unit === "ms" ? "≤ " : "≥ "}
+                                        {item.target} {item.unit}
+                                    </span>
+                                </Link>
+                            ))}
                         </div>
                     </div>
                 </section>

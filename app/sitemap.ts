@@ -1,12 +1,16 @@
 import { MetadataRoute } from 'next';
 import { getContentSlugs, getContentBySlug } from '@/lib/content/loader';
 import { getBaseUrl } from '@/lib/base-url';
-import { getHreflangAlternates, TARGET_LOCALES } from '@/lib/international-seo';
+import {
+    getHreflangAlternatesForRoute,
+    getTranslatedLocalesForRoute,
+} from '@/lib/seo/indexing-policy';
+import { DEFAULT_LOCALE, getLocalizedPath } from '@/lib/i18n/config';
 import type { Article } from '@/lib/content/types';
 
 export const dynamic = 'force-static';
 
-// All routes in the application
+// All public static routes in the application
 const STATIC_ROUTES = [
     '', // Home
     '/about',
@@ -21,6 +25,9 @@ const STATIC_ROUTES = [
     '/training-programs',
     '/tools',
     '/leaderboard',
+    '/statistics',
+    '/challenges',
+    '/achievements',
 ];
 
 const GAME_ROUTES = [
@@ -129,29 +136,30 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const allRoutes = [...STATIC_ROUTES, ...GAME_ROUTES];
 
     // Core tools and category pages audited and updated in the recent release
-    const CORE_PAGES_LASTMOD = new Date('2026-11-20T00:00:00.000Z');
+    const CORE_PAGES_LASTMOD = new Date('2026-12-05T00:00:00.000Z');
 
     const entries: MetadataRoute.Sitemap = [];
 
     for (const route of allRoutes) {
         const isHome = route === '';
+        const routePath = isHome ? '/' : route;
         const priority = isHome ? 1.0 : route.split('/').length === 2 ? 0.9 : 0.8;
-        const canonicalUrl = `${siteUrl}${route}`;
-        const alternates = {
-            languages: getHreflangAlternates(canonicalUrl),
-        };
+        const translatedLocales = getTranslatedLocalesForRoute(routePath);
+        const hasLocalizedAlternates = translatedLocales.length > 1;
+        const alternates = hasLocalizedAlternates
+            ? { languages: getHreflangAlternatesForRoute(routePath, siteUrl) }
+            : undefined;
 
-        for (const target of TARGET_LOCALES) {
-            const localizedUrl = target.lang === 'en'
-                ? canonicalUrl
-                : `${siteUrl}/${target.lang}${route}`;
+        for (const loc of translatedLocales) {
+            const localizedPath = getLocalizedPath(routePath, loc);
+            const localizedUrl = localizedPath === '/' ? siteUrl : `${siteUrl}${localizedPath}`;
 
             entries.push({
                 url: localizedUrl,
                 lastModified: CORE_PAGES_LASTMOD,
                 changeFrequency: isHome ? 'daily' : 'weekly',
-                priority,
-                alternates,
+                priority: loc === DEFAULT_LOCALE ? priority : Math.max(0.5, Number((priority - 0.1).toFixed(1))),
+                ...(alternates ? { alternates } : {}),
             });
         }
     }
@@ -159,7 +167,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const blogSlugs = await getContentSlugs('blog');
     for (const file of blogSlugs) {
         const cleanSlug = file.replace(/\.mdx?$/, '');
-        const canonicalBlogUrl = `${siteUrl}/blog/${cleanSlug}`;
+        const routePath = `/blog/${cleanSlug}`;
         let lastModified = CORE_PAGES_LASTMOD;
         try {
             const { meta } = await getContentBySlug<Article>('blog', cleanSlug);
@@ -168,21 +176,22 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
             // fallback to default lastmod
         }
 
-        const alternates = {
-            languages: getHreflangAlternates(canonicalBlogUrl),
-        };
+        const translatedLocales = getTranslatedLocalesForRoute(routePath);
+        const hasLocalizedAlternates = translatedLocales.length > 1;
+        const alternates = hasLocalizedAlternates
+            ? { languages: getHreflangAlternatesForRoute(routePath, siteUrl) }
+            : undefined;
 
-        for (const target of TARGET_LOCALES) {
-            const localizedBlogUrl = target.lang === 'en'
-                ? canonicalBlogUrl
-                : `${siteUrl}/${target.lang}/blog/${cleanSlug}`;
+        for (const loc of translatedLocales) {
+            const localizedPath = getLocalizedPath(routePath, loc);
+            const localizedBlogUrl = `${siteUrl}${localizedPath}`;
 
             entries.push({
                 url: localizedBlogUrl,
                 lastModified,
                 changeFrequency: 'weekly',
-                priority: 0.7,
-                alternates,
+                priority: loc === DEFAULT_LOCALE ? 0.7 : 0.6,
+                ...(alternates ? { alternates } : {}),
             });
         }
     }

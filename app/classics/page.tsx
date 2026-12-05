@@ -5,6 +5,8 @@ import { ArrowUpRight } from "lucide-react";
 import { getCategoryMetadata } from "@/lib/seo-utils";
 import { SchemaInjector } from "@/components/SchemaInjector";
 import { ToolIcon } from "@/components/ToolIcon";
+import { ToolPreviewArt } from "@/components/graphics/ToolPreviewArt";
+import { SpotlightSurface } from "@/components/motion/MotionPrimitives";
 import {
     generateBreadcrumbStructuredData,
     generateItemListSchema,
@@ -68,10 +70,12 @@ export default async function ClassicsHubPage() {
     );
 
     return (
-        <div className="min-h-screen bg-[#FAF9F6] text-[#161614] py-12 px-4 sm:px-6 lg:px-8">
+        <div className="min-h-screen bg-[#FAF9F6] text-[#161614]">
             <SchemaInjector schemas={[breadcrumbSchema, webPageSchema, itemListSchema]} />
-            <div className="max-w-7xl mx-auto space-y-12">
-                <header className="border-b border-[#D8D4C9] pb-10">
+
+            {/* Full-Bleed Architectural Masthead */}
+            <div className="bg-lab-grid border-b border-[#E6E3DB] py-10 sm:py-12 px-4 sm:px-6 lg:px-8">
+                <header className="max-w-7xl mx-auto">
                     <div className="flex items-start gap-4 sm:gap-5 max-w-3xl">
                         <ToolIcon
                             toolId="classics"
@@ -82,9 +86,10 @@ export default async function ClassicsHubPage() {
                             className="hidden sm:inline-flex mt-1"
                         />
                         <div className="space-y-3">
-                            <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#78756C]">
-                                Hand-Crafted Classics · 3 Complete-Rules Games
-                            </p>
+                            <div className="inline-flex items-center gap-2 text-[11px] font-mono font-semibold uppercase tracking-[0.14em] text-[#57554E]">
+                                <span className="h-[1px] w-5 bg-[#1E40AF]" aria-hidden="true" />
+                                <span>Hand-Crafted Classics · 3 Complete-Rules Games</span>
+                            </div>
                             <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-[-0.02em] text-[#161614] leading-[1.08] [text-wrap:balance]">
                                 Flagship Classic Games
                             </h1>
@@ -94,34 +99,43 @@ export default async function ClassicsHubPage() {
                         </div>
                     </div>
                 </header>
+            </div>
 
-                <section className="grid grid-cols-1 md:grid-cols-3 border-t border-l border-[#E6E3DB] bg-white">
+            <div className="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8 space-y-12">
+                {/* Framer-Inspired Visual Classic Preview Cards */}
+                <section className="grid grid-cols-1 md:grid-cols-3 gap-6">
                     {CLASSICS.map((item) => (
-                        <Link
+                        <SpotlightSurface
                             key={item.slug}
-                            href={item.href}
-                            className="group border-r border-b border-[#E6E3DB] hover:bg-[#FAF9F6] p-7 flex flex-col justify-between gap-6 transition-colors"
+                            className="surface-elevated card-lift rounded-2xl overflow-hidden flex flex-col"
                         >
-                            <div className="space-y-4">
-                                <div className="flex items-center justify-between gap-2">
-                                    <ToolIcon toolId={item.slug} variant="3d" size="lg" title={item.title} />
-                                    <span className="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#78756C] text-right">
-                                        {item.kicker}
-                                    </span>
+                            <Link
+                                href={item.href}
+                                className="group flex flex-col justify-between h-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#1E40AF]"
+                            >
+                                <div>
+                                    <ToolPreviewArt
+                                        artId={item.slug}
+                                        className="h-44"
+                                        badge={item.kicker}
+                                    />
+                                    <div className="p-6 space-y-2.5">
+                                        <div className="flex items-center gap-2.5">
+                                            <ToolIcon toolId={item.slug} variant="3d" size="sm" title={item.title} />
+                                            <h2 className="font-serif text-2xl font-medium text-[#161614] group-hover:text-[#1E40AF] transition-colors">
+                                                {item.title}
+                                            </h2>
+                                        </div>
+                                        <p className="text-sm text-[#57554E] leading-relaxed">{item.desc}</p>
+                                    </div>
                                 </div>
-                                <div className="space-y-2">
-                                    <h2 className="font-serif text-2xl font-medium text-[#161614] group-hover:text-[#1E40AF] transition-colors">
-                                        {item.title}
-                                    </h2>
-                                    <p className="text-sm text-[#57554E] leading-relaxed">{item.desc}</p>
-                                </div>
-                            </div>
 
-                            <div className="pt-4 border-t border-[#F0EDE6] flex items-center justify-between text-xs font-medium text-[#78756C] group-hover:text-[#1E40AF] transition-colors">
-                                <span>Play {item.title}</span>
-                                <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
-                            </div>
-                        </Link>
+                                <div className="px-6 pb-5 pt-4 border-t border-[#F0EDE6] flex items-center justify-between text-xs font-semibold text-[#57554E] group-hover:text-[#1E40AF] transition-colors bg-white">
+                                    <span>Play {item.title}</span>
+                                    <ArrowUpRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+                                </div>
+                            </Link>
+                        </SpotlightSurface>
                     ))}
                 </section>
 
@@ -129,7 +143,7 @@ export default async function ClassicsHubPage() {
                     <h2 className="font-serif text-xl font-medium text-[#161614]">
                         Explore Related Arenas
                     </h2>
-                    <div className="grid grid-cols-1 md:grid-cols-3 border-t border-l border-[#E6E3DB] bg-white">
+                    <div className="grid grid-cols-1 md:grid-cols-3 border-t border-l border-[#E6E3DB] bg-white rounded-2xl overflow-hidden shadow-[0_1px_2px_rgba(22,22,20,0.03)]">
                         <Link href="/productivity" className="group border-r border-b border-[#E6E3DB] hover:bg-[#FAF9F6] p-5 flex items-center justify-between gap-3 transition-colors">
                             <div className="flex items-center gap-3">
                                 <ToolIcon toolId="productivity" variant="3d" size="sm" title="Student & Work Tools" />

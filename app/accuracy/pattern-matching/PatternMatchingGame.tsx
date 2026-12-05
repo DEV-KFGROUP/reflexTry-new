@@ -16,11 +16,11 @@ import { useCallback, useEffect, useRef, useState } from "react";
    INLINE GRADIENT MAP (avoids Tailwind purging)
 ───────────────────────────────────────────── */
 const DIFF_GRADIENT: Record<string, string> = {
-  beginner:     "linear-gradient(135deg, #34d399, #14b8a6)",
-  easy:         "linear-gradient(135deg, #38bdf8, #3b82f6)",
-  normal:       "linear-gradient(135deg, #8b5cf6, #9333ea)",
-  hard:         "linear-gradient(135deg, #fb923c, #ef4444)",
-  professional: "linear-gradient(135deg, #f43f5e, #ec4899)",
+  beginner:     "linear-gradient(135deg, #047857, #065f46)",
+  easy:         "linear-gradient(135deg, #0369a1, #075985)",
+  normal:       "linear-gradient(135deg, #1E40AF, #1E3A8A)",
+  hard:         "linear-gradient(135deg, #b45309, #92400e)",
+  professional: "linear-gradient(135deg, #161614, #2C2B27)",
 };
 
 /* ─────────────────────────────────────────────
@@ -56,7 +56,7 @@ const DIFFICULTIES: Record<DiffId, DiffConfig> = {
   normal: {
     id: "normal", label: "Normal", description: "6-length (●/○/▲) · 1.4s exposure · 4 options · 3 lives limit",
     symbols: ["●", "○", "▲"], patternLength: 6, exposureMs: 1400, optionsCount: 4, maxMistakes: 3,
-    icon: Zap, textColor: "text-violet-600", borderColor: "border-violet-500",
+    icon: Zap, textColor: "text-[#1E40AF]", borderColor: "border-[#1E40AF]",
   },
   hard: {
     id: "hard", label: "Hard", description: "7-length (●/○/▲/■) · 1.0s exposure · 6 options grid · 3 lives limit",
@@ -109,7 +109,7 @@ function DifficultyCard({
               </span>
             )}
           </div>
-          <p className="text-[11px] text-[#57554E] dark:text-slate-300 mt-0.5 leading-tight">{d.description}</p>
+          <p className="text-[11px] text-[#57554E] mt-0.5 leading-tight">{d.description}</p>
           {highScore > 0 && (
             <p className={`text-[11px] font-mono font-bold mt-1 ${d.textColor}`}>Best: {highScore}/10 Match</p>
           )}
@@ -266,7 +266,7 @@ export default function PatternMatchingGame() {
             <div className="text-left">
               <h1 className="font-serif text-3xl md:text-4xl font-semibold tracking-tight text-[#161614]">Pattern Matching</h1>
           <div className="flex items-center gap-2 mt-1">
-            <p className="text-xs font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-[0.2em]">SPATIAL PRECISION CALIBRATION</p>
+            <p className="text-xs font-mono font-medium text-[#57554E] uppercase tracking-[0.2em]">SPATIAL PRECISION CALIBRATION</p>
           </div>
             </div>
           </div>
@@ -279,8 +279,8 @@ export default function PatternMatchingGame() {
           <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.1 }} className="game-settings flex flex-col gap-4">
 
             {/* Difficulty Selector */}
-            <div className="game-difficulty bg-white border border-[#E6E3DB] rounded-2xl p-4">
-              <div className="text-xs font-mono font-semibold text-[#57554E] dark:text-slate-300 uppercase tracking-widest mb-3">Difficulty Level</div>
+            <div className="game-difficulty surface-elevated rounded-2xl p-4">
+              <div className="text-xs font-mono font-semibold text-[#57554E] uppercase tracking-widest mb-3">Difficulty Level</div>
               <div className="flex flex-col gap-2">
                 {DIFF_ORDER.map(key => (
                   <DifficultyCard
@@ -296,25 +296,25 @@ export default function PatternMatchingGame() {
             </div>
 
             {/* Stats Panel */}
-            <div className="game-stats bg-white border border-[#E6E3DB] rounded-2xl p-4">
-              <div className="text-xs font-mono font-semibold text-[#57554E] dark:text-slate-300 uppercase tracking-widest mb-3">Session Stats</div>
+            <div className="game-stats surface-elevated rounded-2xl p-4">
+              <div className="text-xs font-mono font-semibold text-[#57554E] uppercase tracking-widest mb-3">Session Stats</div>
               <div className="grid grid-cols-2 gap-3">
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Matched Rounds</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Matched Rounds</div>
                   <div className="text-xl font-mono font-bold text-[#161614] mt-0.5">{score}/10</div>
                 </div>
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider font-bold">Accuracy</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider font-bold">Accuracy</div>
                   <div className="text-xl font-mono font-bold text-[#161614] mt-0.5">{accuracy}%</div>
                 </div>
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Remaining Lives</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Remaining Lives</div>
                   <div className="text-sm font-mono font-bold text-red-500 mt-1.5 animate-pulse">
                     {diff.maxMistakes === 999 ? "∞" : `${diff.maxMistakes - mistakes} ❤️`}
                   </div>
                 </div>
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider font-bold">Exposure Speed</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider font-bold">Exposure Speed</div>
                   <div className="text-xl font-mono font-bold text-[#161614] mt-0.5">{diff.exposureMs}ms</div>
                 </div>
               </div>
@@ -324,7 +324,7 @@ export default function PatternMatchingGame() {
                 <div className="mt-3 bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3 flex items-center gap-2">
                   <Trophy className={`w-4 h-4 ${diff.textColor}`} />
                   <div>
-                    <div className="text-[11px] font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase tracking-wider">Best Score ({diff.label})</div>
+                    <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Best Score ({diff.label})</div>
                     <div className={`text-sm font-mono font-bold ${diff.textColor}`}>{highScores[diffId]}/10 match</div>
                   </div>
                 </div>
@@ -333,7 +333,7 @@ export default function PatternMatchingGame() {
               {/* Mute */}
               <button
                 onClick={() => setMuted(m => !m)}
-                className={`mt-3 w-full min-h-[48px] px-4 py-3 rounded-xl border transition-all cursor-pointer flex items-center justify-center gap-2 touch-manipulation ${muted ? "bg-red-50 border-red-200 text-red-600" : "bg-[#FAF9F6] border-[#E6E3DB] text-[#57554E] hover:border-violet-200 hover:text-violet-600"}`}
+                className={`mt-3 w-full min-h-[48px] px-4 py-3 rounded-xl border transition-all cursor-pointer flex items-center justify-center gap-2 touch-manipulation ${muted ? "bg-red-50 border-red-200 text-red-600" : "bg-[#FAF9F6] border-[#E6E3DB] text-[#57554E] hover:border-[#D8D4C9] hover:text-[#1E40AF]"}`}
               >
                 {muted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
                 <span className="text-sm sm:text-xs font-mono font-medium uppercase tracking-widest">{muted ? "Unmute" : "Sound On"}</span>
@@ -343,15 +343,15 @@ export default function PatternMatchingGame() {
 
           {/* ═══ RIGHT PANEL: Game Console ═══ */}
           <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.15 }} className="game-arena flex flex-col gap-4">
-            <div className="relative bg-white border border-[#E6E3DB] rounded-2xl overflow-hidden">
+            <div className="relative surface-elevated rounded-2xl overflow-hidden">
 
 
 
 
-              <div className="absolute top-4 left-10 text-[10px] font-mono text-[#78756C] dark:text-slate-400 tracking-widest hidden sm:block">
+              <div className="absolute top-4 left-10 text-[10px] font-mono text-[#78756C] tracking-widest hidden sm:block">
                 {diff.label} Mode
               </div>
-              <div className="absolute top-4 right-10 text-[10px] font-mono text-[#78756C] dark:text-slate-400 tracking-widest hidden sm:block">
+              <div className="absolute top-4 right-10 text-[10px] font-mono text-[#78756C] tracking-widest hidden sm:block">
                 SYMBOLS COUNT: {diff.symbols.length}
               </div>
 
@@ -361,22 +361,19 @@ export default function PatternMatchingGame() {
                   {/* ── 1. SELECT SCREEN ── */}
                   {phase === "idle" && (
                     <motion.div key="select" initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, transition: { duration: 0 } }} className="flex flex-col items-center justify-center space-y-8 text-center w-full max-w-md">
-                      <div className="game-start-icon relative w-24 h-24 mx-auto flex items-center justify-center">
-                        <div className="absolute inset-0 border border-dashed border-violet-400/20 rounded-full animate-[spin_20s_linear_infinite]" />
-                        <div className="absolute inset-2 border border-dashed border-violet-400/30 rounded-full animate-[spin_12s_linear_infinite_reverse]" />
-                        <div className="absolute inset-4 border border-violet-400/10 rounded-full animate-pulse bg-violet-400/[0.04] flex items-center justify-center">
-                          <Eye className="w-10 h-10 text-violet-600" />
+                      <div className="game-start-icon relative w-16 h-16 mx-auto flex items-center justify-center">
+                        <div className="w-16 h-16 rounded-2xl bg-[#FAF9F6] border border-[#E6E3DB] shadow-xs flex items-center justify-center">
+                          <Eye className="w-10 h-10 text-[#1E40AF]" />
                         </div>
                       </div>
                       <div className="space-y-2">
                         <h2 className="text-xl md:text-2xl font-mono font-bold text-[#161614] uppercase tracking-wider">Pattern Matching</h2>
-                        <p className="text-xs text-[#57554E] dark:text-slate-400 max-w-xs mx-auto leading-relaxed">
+                        <p className="text-xs text-[#57554E] max-w-xs mx-auto leading-relaxed">
                           A spatial symbol pattern will appear briefly. Memorize and select the matching configuration among similar distractors.
                         </p>
                         <p className={`game-level-description text-xs font-mono font-semibold ${diff.textColor} mt-1`}>{diff.label}: {diff.description}</p>
                       </div>
                       <motion.button whileHover={{ translateY: -2 }} whileTap={{ translateY: 6 }} onClick={startGame} className="relative group cursor-pointer focus:outline-none select-none w-full sm:w-auto min-w-[200px] touch-manipulation">
-                        <div className="absolute inset-0 rounded-xl translate-y-1.5 opacity-70 blur-sm" style={{ background: DIFF_GRADIENT[diffId] }} />
                         <div className="relative min-h-[52px] px-10 py-4 rounded-xl text-white font-mono font-bold tracking-widest text-sm flex items-center justify-center gap-2 group-active:translate-y-1.5 shadow-lg" style={{ background: DIFF_GRADIENT[diffId] }}>
                           <Play className="w-4 h-4 fill-current" />
                           Play
@@ -396,7 +393,7 @@ export default function PatternMatchingGame() {
                     >
                       <div className="space-y-1 text-center">
                         <div className="text-[10px] font-mono text-cyan-600 uppercase tracking-[0.25em] font-bold">Calibration Code Projection</div>
-                        <h2 className="text-[11px] text-[#57554E] dark:text-slate-400 font-mono tracking-widest uppercase">MEMORIZE CONFIG</h2>
+                        <h2 className="text-[11px] text-[#57554E] font-mono tracking-widest uppercase">MEMORIZE CONFIG</h2>
                       </div>
 
                       {/* Prompt well */}
@@ -477,7 +474,7 @@ export default function PatternMatchingGame() {
                   {/* ── 4. SUCCESS SCREEN ── */}
                   {phase === "result" && (
                     <motion.div key="result" initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, transition: { duration: 0 } }} className="flex flex-col items-center justify-center text-center space-y-6 w-full max-w-sm mx-auto">
-                      <div className="relative w-16 h-16 mx-auto flex items-center justify-center bg-emerald-50 border border-emerald-100 rounded-2xl animate-pulse">
+                      <div className="relative w-16 h-16 mx-auto flex items-center justify-center bg-emerald-50 border border-emerald-200 rounded-2xl">
                         <Trophy className="w-8 h-8 text-emerald-500" />
                       </div>
                       <div className="space-y-1">
@@ -493,11 +490,11 @@ export default function PatternMatchingGame() {
 
                       <div className="bg-[#FAF9F6] border border-[#E6E3DB] rounded-xl p-4 shadow-sm w-full grid grid-cols-2 gap-3 text-left">
                         <div>
-                          <div className="text-xs font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase mb-1">Cleared Matches</div>
-                          <div className="text-2xl text-fuchsia-600 font-mono font-black">{score}/10</div>
+                          <div className="text-xs font-mono font-medium text-[#57554E] uppercase mb-1">Cleared Matches</div>
+                          <div className="text-2xl text-[#1E40AF] font-mono font-black">{score}/10</div>
                         </div>
                         <div>
-                          <div className="text-xs font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase mb-1">Accuracy Rating</div>
+                          <div className="text-xs font-mono font-medium text-[#57554E] uppercase mb-1">Accuracy Rating</div>
                           <div className="text-xl text-[#3F3E39] font-mono font-bold">{accuracy}% Acc</div>
                         </div>
                       </div>
@@ -527,7 +524,7 @@ export default function PatternMatchingGame() {
                   {/* ── 5. FAILED SCREEN ── */}
                   {phase === "failed" && (
                     <motion.div key="failed" initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} className="flex flex-col items-center justify-center text-center space-y-6 w-full max-w-sm mx-auto">
-                      <div className="relative w-16 h-16 mx-auto flex items-center justify-center bg-red-50 border border-red-100 rounded-2xl animate-pulse">
+                      <div className="relative w-16 h-16 mx-auto flex items-center justify-center bg-rose-50 border border-rose-200 rounded-2xl">
                         <AlertTriangle className="w-8 h-8 text-red-550" />
                       </div>
                       <div className="space-y-1">
@@ -537,11 +534,11 @@ export default function PatternMatchingGame() {
 
                       <div className="bg-[#FAF9F6] border border-[#E6E3DB] rounded-xl p-4 shadow-sm w-full grid grid-cols-2 gap-3 text-left">
                         <div>
-                          <div className="text-xs font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase mb-1">Final Score</div>
+                          <div className="text-xs font-mono font-medium text-[#57554E] uppercase mb-1">Final Score</div>
                           <div className="text-2xl text-slate-805 font-mono font-bold">{score}/10</div>
                         </div>
                         <div>
-                          <div className="text-xs font-mono font-medium text-[#57554E] dark:text-slate-400 uppercase mb-1">Accuracy Rating</div>
+                          <div className="text-xs font-mono font-medium text-[#57554E] uppercase mb-1">Accuracy Rating</div>
                           <div className="text-xl text-[#3F3E39] font-mono font-bold">{accuracy}% Acc</div>
                         </div>
                       </div>
@@ -577,7 +574,7 @@ export default function PatternMatchingGame() {
               <div className="flex justify-end">
                 <button onClickCapture={() => window.dispatchEvent(new Event("game_abort_requested"))}
                   onClick={() => setPhase("idle")}
-                  className="min-h-[44px] min-w-[128px] px-4 py-2.5 rounded-xl border border-[#E6E3DB] dark:border-slate-700 bg-white dark:bg-slate-900 text-xs sm:text-sm font-mono font-semibold text-[#3F3E39] dark:text-slate-300 hover:border-red-300 hover:bg-red-50 hover:text-red-600 transition-colors cursor-pointer touch-manipulation"
+                  className="min-h-[44px] min-w-[128px] px-4 py-2.5 rounded-xl border border-[#E6E3DB] dark:border-slate-700 bg-white dark:bg-slate-900 text-xs sm:text-sm font-mono font-semibold text-[#3F3E39] hover:border-red-300 hover:bg-red-50 hover:text-red-600 transition-colors cursor-pointer touch-manipulation"
                 >
                   End round ×
                 </button>

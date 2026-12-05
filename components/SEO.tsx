@@ -1,10 +1,10 @@
 import { Metadata } from "next";
 import { getBaseUrl, getBaseUrlObject } from "@/lib/base-url";
-import { getHreflangAlternates, TARGET_LOCALES } from "@/lib/international-seo";
+import { TARGET_LOCALES } from "@/lib/international-seo";
+import { resolveCanonicalAndAlternates } from "@/lib/seo/indexing-policy";
 import {
     DEFAULT_LOCALE,
     LOCALES_METADATA,
-    getLocalizedPath,
     isSupportedLocale,
     type Locale,
 } from "@/lib/i18n/config";
@@ -107,7 +107,6 @@ export function generateSEOMetadata({
     const baseUrl = getBaseUrl();
     const activeLocale: Locale =
         locale && isSupportedLocale(locale) ? locale : DEFAULT_LOCALE;
-    const localeMeta = LOCALES_METADATA[activeLocale];
 
     // Clean English base path
     let cleanPath = url || "";
@@ -119,30 +118,30 @@ export function generateSEOMetadata({
     }
     const basePath = cleanPath || "/";
 
-    // Self-referencing canonical path for the active locale
-    // English: "/" or "/reflex/reaction"
-    // Non-English: "/es" or "/es/reflex/reaction"
-    const localizedPath = getLocalizedPath(basePath, activeLocale);
-    const canonicalUrl = `${baseUrl}${localizedPath === "/" ? "" : localizedPath}`;
-    const englishCanonicalUrl = `${baseUrl}${basePath === "/" ? "" : basePath}`;
+    // Resolve canonical locale & strictly reciprocal hreflang alternates
+    // - Translated routes (e.g. /es/reflex/reaction) are self-canonical with reciprocal hreflangs
+    // - Untranslated localized URLs (e.g. /es/puzzles/queens, /de/about) canonicalize to English
+    const resolved = resolveCanonicalAndAlternates(basePath, activeLocale, baseUrl);
+    const canonicalLocale = resolved.canonicalLocale;
+    const localeMeta = LOCALES_METADATA[canonicalLocale];
+    const canonicalPath = resolved.canonicalPath;
+    const canonicalUrl = resolved.canonicalUrl;
     const fullImageUrl = image.startsWith("http") ? image : `${baseUrl}${image}`;
 
     // Single brand suffix, SERP-safe length
-    const maxTitleLen = activeLocale === "en" ? 60 : 65;
+    const maxTitleLen = canonicalLocale === "en" ? 60 : 65;
     const fullTitle = formatSeoTitle(title, maxTitleLen);
     const safeDescription = fitMetaDescription(description, 158);
 
-    // Complete reciprocal hreflang alternates across all 16 published locales + x-default
-    const hreflangAlternates = getHreflangAlternates(englishCanonicalUrl);
-
+    const translatedLocaleSet = new Set<Locale>(resolved.translatedLocales);
     const alternateOgLocales = TARGET_LOCALES
-        .filter((l) => l.ogLocale !== localeMeta.ogLocale)
+        .filter((l) => translatedLocaleSet.has(l.lang) && l.ogLocale !== localeMeta.ogLocale)
         .map((l) => l.ogLocale);
 
     const openGraphBase = {
         type,
         locale: localeMeta.ogLocale,
-        alternateLocale: alternateOgLocales,
+        ...(alternateOgLocales.length > 0 ? { alternateLocale: alternateOgLocales } : {}),
         url: canonicalUrl,
         title: fullTitle,
         description: safeDescription,
@@ -191,11 +190,11 @@ export function generateSEOMetadata({
             creator: "@reflextry",
         },
         alternates: {
-            canonical: localizedPath,
-            ...(isNoIndex ? {} : { languages: hreflangAlternates }),
+            canonical: canonicalPath,
+            ...(isNoIndex ? {} : { languages: resolved.hreflangAlternates }),
         },
         other: {
-            "content-language": activeLocale,
+            "content-language": canonicalLocale,
         },
     };
 }

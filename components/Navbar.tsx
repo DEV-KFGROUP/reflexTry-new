@@ -17,6 +17,7 @@ import Image from "next/image";
 import { useTranslation } from "@/lib/i18n/context";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { PomodoroTimer } from "@/components/PomodoroTimer";
+import { ScrollProgressLine } from "@/components/motion/MotionPrimitives";
 import { TOOL_COUNT } from "@/config/tool-mapping";
 import {
     SITE_CATEGORIES,
@@ -116,7 +117,8 @@ export function Navbar() {
     return (
         <header
             ref={headerRef}
-            className="fixed top-0 left-0 right-0 z-50 bg-[#FAF9F6]/95 backdrop-blur-md border-b border-[#E6E3DB]"
+            data-site-navbar="true"
+            className="fixed top-0 left-0 right-0 z-50 bg-[#FAF9F6]/94 backdrop-blur-md border-b border-[#E6E3DB] shadow-[0_1px_0_rgba(255,255,255,0.8)]"
         >
             <nav
                 aria-label="Primary navigation"
@@ -128,18 +130,18 @@ export function Navbar() {
                         href={getLocalizedHref("/")}
                         className="flex items-center gap-2.5 min-h-[44px] py-1 shrink-0 group touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E40AF] focus-visible:ring-offset-2 rounded-lg"
                     >
-                        <div className="relative w-8 h-8 rounded-md overflow-hidden bg-[#161614] border border-[#161614] flex items-center justify-center shrink-0">
+                        <div className="relative w-8 h-8 rounded-lg overflow-hidden bg-[#161614] border border-[#161614] shadow-xs flex items-center justify-center shrink-0 transition-transform duration-150 group-hover:scale-[1.03]">
                             <Image
                                 src="/logo-80x80.png"
                                 alt="Reflextry"
-                                width={26}
-                                height={26}
+                                width={24}
+                                height={24}
                                 referrerPolicy="no-referrer"
                                 className="object-contain"
                                 priority
                             />
                         </div>
-                        <span className="font-serif text-lg sm:text-xl font-semibold tracking-tight text-[#161614] whitespace-nowrap">
+                        <span className="font-serif text-lg sm:text-[1.3rem] font-semibold tracking-[-0.02em] text-[#161614] whitespace-nowrap">
                             Reflextry
                         </span>
                     </Link>
@@ -161,7 +163,7 @@ export function Navbar() {
                                 >
                                     {link.name}
                                     {active && (
-                                        <span className="absolute bottom-1.5 left-3.5 right-3.5 h-[2px] bg-[#161614] rounded-full" />
+                                        <span className="absolute bottom-1 left-3.5 right-3.5 h-[2px] bg-[#1E40AF] rounded-full" />
                                     )}
                                 </Link>
                             );
@@ -220,6 +222,7 @@ export function Navbar() {
                     </div>
                 </div>
             </nav>
+            <ScrollProgressLine />
 
             {/* Desktop Full-Site "All Pages" Editorial Directory Panel */}
             {megaOpen && (

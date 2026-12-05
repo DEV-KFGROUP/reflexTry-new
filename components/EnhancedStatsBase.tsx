@@ -144,7 +144,7 @@ export function EnhancedStats({ toolId, currentScore, unit, className = "" }: En
             {/* Global Comparison */}
             <div className="bg-white border border-[#E6E3DB] rounded-xl p-4">
                 <div className="flex items-center gap-1.5 mb-2">
-                    <Target className="w-3.5 h-3.5 text-violet-600" aria-hidden="true" />
+                    <Target className="w-3.5 h-3.5 text-[#1E40AF]" aria-hidden="true" />
                     <div className="text-xs font-semibold text-[#78756C] uppercase tracking-wider">
                         vs Baseline
                     </div>

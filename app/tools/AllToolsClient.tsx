@@ -39,7 +39,9 @@ import {
   ArrowUpDown,
 } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/context";
-import { ToolIcon, type ToolIconVariant } from "@/components/ToolIcon";
+import { ToolIcon } from "@/components/ToolIcon";
+import { ToolPreviewArt } from "@/components/graphics/ToolPreviewArt";
+import { SpotlightSurface } from "@/components/motion/MotionPrimitives";
 
 interface ToolItem {
   id: string;
@@ -54,10 +56,6 @@ interface CategoryConfig {
   label: string;
   shortLabel: string;
   icon: React.ElementType;
-  color: string;
-  bg: string;
-  border: string;
-  hoverBorder: string;
   tools: ToolItem[];
 }
 
@@ -67,10 +65,6 @@ const CATEGORIES: CategoryConfig[] = [
     label: "Mensa Logic & Word Puzzles",
     shortLabel: "Logic Puzzles",
     icon: Crown,
-    color: "text-indigo-700",
-    bg: "bg-indigo-50",
-    border: "border-indigo-200",
-    hoverBorder: "hover:border-indigo-300",
     tools: [
       { id: "queens", href: "/puzzles/queens", icon: Crown, title: "Queens (1,200+ Levels)", desc: "Place one queen per row, column, and colored region with zero touching diagonals." },
       { id: "tango", href: "/puzzles/tango", icon: Sun, title: "Tango (1,200+ Levels)", desc: "Balance equal Suns and Moons per row and column with no three adjacent." },
@@ -88,10 +82,6 @@ const CATEGORIES: CategoryConfig[] = [
     label: "Reflex Arena",
     shortLabel: "Reflex",
     icon: Zap,
-    color: "text-amber-700",
-    bg: "bg-amber-50",
-    border: "border-amber-200",
-    hoverBorder: "hover:border-amber-300",
     tools: [
       { id: "reaction", href: "/reflex/reaction", icon: Zap, title: "Reaction Time", desc: "Test visual reflex triggers and physical click response speeds." },
       { id: "time-perception", href: "/reflex/time-perception", icon: Activity, title: "Time Perception", desc: "Estimate target durations using only your internal clock." },
@@ -113,10 +103,6 @@ const CATEGORIES: CategoryConfig[] = [
     label: "Memory Arena",
     shortLabel: "Memory",
     icon: Brain,
-    color: "text-violet-700",
-    bg: "bg-violet-50",
-    border: "border-violet-200",
-    hoverBorder: "hover:border-violet-300",
     tools: [
       { id: "chimp-test", href: "/memory/chimp-test", icon: Brain, title: "Chimp Test", desc: "Recall number positions after they vanish — classic working memory challenge." },
       { id: "verbal-memory", href: "/memory/verbal-memory", icon: Type, title: "Verbal Memory", desc: "Identify seen vs new words to measure linguistic retention." },
@@ -137,10 +123,6 @@ const CATEGORIES: CategoryConfig[] = [
     label: "Speed Arena",
     shortLabel: "Speed",
     icon: Keyboard,
-    color: "text-cyan-700",
-    bg: "bg-cyan-50",
-    border: "border-cyan-200",
-    hoverBorder: "hover:border-cyan-300",
     tools: [
       { id: "cps", href: "/speed/click", icon: MousePointer2, title: "Click Speed", desc: "Calibrate your clicks-per-second (CPS) efficiency limits." },
       { id: "schulte-table", href: "/speed/schulte-table", icon: Grid3X3, title: "Schulte Table", desc: "Click shuffled numbers in order to train visual scanning speed." },
@@ -157,10 +139,6 @@ const CATEGORIES: CategoryConfig[] = [
     label: "Gaming Arena",
     shortLabel: "Gaming",
     icon: Gamepad2,
-    color: "text-rose-700",
-    bg: "bg-rose-50",
-    border: "border-rose-200",
-    hoverBorder: "hover:border-rose-300",
     tools: [
       { id: "aim", href: "/gaming/aim", icon: Target, title: "Aim Trainer", desc: "Test micro-flicks and visual scan timing on target points." },
       { id: "rpg", href: "/gaming/reaction", icon: Zap, title: "RPG Reaction", desc: "Block attacks from directions with dedicated combat buttons." },
@@ -176,10 +154,6 @@ const CATEGORIES: CategoryConfig[] = [
     label: "Accuracy Arena",
     shortLabel: "Accuracy",
     icon: Target,
-    color: "text-emerald-700",
-    bg: "bg-emerald-50",
-    border: "border-emerald-200",
-    hoverBorder: "hover:border-emerald-300",
     tools: [
       { id: "image", href: "/accuracy/image-recognition", icon: Eye, title: "Image Recognition", desc: "Identify distorted visuals under blurs and rotations." },
       { id: "data", href: "/accuracy/data", icon: Keyboard, title: "Data Entry", desc: "Type complex code blocks and alphanumeric strings accurately." },
@@ -196,10 +170,6 @@ const CATEGORIES: CategoryConfig[] = [
     label: "STEM & Physics Lab",
     shortLabel: "STEM Lab",
     icon: Atom,
-    color: "text-indigo-700",
-    bg: "bg-indigo-50",
-    border: "border-indigo-200",
-    hoverBorder: "hover:border-indigo-300",
     tools: [
       { id: "gravity-lab", href: "/stem/gravity-lab", icon: Orbit, title: "Gravity & Orbit Lab", desc: "Compare free-fall across planets with air drag or launch stable orbits." },
       { id: "laser-reflection", href: "/stem/laser-reflection", icon: Sparkles, title: "Laser Reflection Optics", desc: "Rotate mirrors to bounce lasers into sensors and verify θi = θr." },
@@ -212,10 +182,6 @@ const CATEGORIES: CategoryConfig[] = [
     label: "3D Interactive Lab",
     shortLabel: "3D Lab",
     icon: Orbit,
-    color: "text-sky-700",
-    bg: "bg-sky-50",
-    border: "border-sky-200",
-    hoverBorder: "hover:border-sky-300",
     tools: [
       { id: "solar-gravity-3d", href: "/lab-3d/solar-gravity", icon: Orbit, title: "3D Solar Gravity Simulator", desc: "Explore a live 3D spacetime gravity well and launch orbital satellites." },
       { id: "spatial-aim-3d", href: "/lab-3d/spatial-aim", icon: Crosshair, title: "3D Spatial Aim Arena", desc: "Strike composite 3D drone targets across near, mid, and far depth planes." },
@@ -226,10 +192,6 @@ const CATEGORIES: CategoryConfig[] = [
     label: "2-Player Battle Arena",
     shortLabel: "2-Player",
     icon: Swords,
-    color: "text-orange-700",
-    bg: "bg-orange-50",
-    border: "border-orange-200",
-    hoverBorder: "hover:border-orange-300",
     tools: [
       { id: "reaction-duel-2p", href: "/multiplayer/reaction-duel", icon: Zap, title: "2-Player Reaction Duel", desc: "Best-of-5 millisecond reflex battle on one keyboard or touchscreen." },
       { id: "math-tug-of-war", href: "/multiplayer/math-tug-of-war", icon: Calculator, title: "Math Tug-of-War", desc: "Solve rapid arithmetic faster than your rival to pull the rope across." },
@@ -241,10 +203,6 @@ const CATEGORIES: CategoryConfig[] = [
     label: "Student & Work Suite",
     shortLabel: "Study & Work",
     icon: BookOpenCheck,
-    color: "text-teal-700",
-    bg: "bg-teal-50",
-    border: "border-teal-200",
-    hoverBorder: "hover:border-teal-300",
     tools: [
       { id: "graphing-calculator", href: "/productivity/graphing-calculator", icon: Calculator, title: "Graphing & Scientific Calculator", desc: "Plot multiple y = f(x) curves with cursor inspection and scientific keypad." },
       { id: "unit-converter", href: "/productivity/unit-converter", icon: Scale, title: "Unit Converter & Formula Solver", desc: "Convert 7 scientific unit categories plus Kinetic Energy & Ohm's Law solvers." },
@@ -260,10 +218,6 @@ const CATEGORIES: CategoryConfig[] = [
     label: "Flagship Classics",
     shortLabel: "Classics",
     icon: Gamepad2,
-    color: "text-blue-700",
-    bg: "bg-blue-50",
-    border: "border-blue-200",
-    hoverBorder: "hover:border-blue-300",
     tools: [
       { id: "wordle", href: "/classics/wordle", icon: Type, title: "Wordle (Daily & Unlimited)", desc: "Authentic 6-try, 5-letter word puzzle with streak stats and emoji sharing." },
       { id: "tetris", href: "/classics/tetris", icon: Grid3X3, title: "Classic Tetris", desc: "60fps falling blocks with SRS wall kicks, ghost landing preview, and Hold slot." },
@@ -278,7 +232,6 @@ export default function AllToolsClient() {
   const { t, getLocalizedHref } = useTranslation();
   const [searchQuery, setSearchQuery] = useState("");
   const [activeCategory, setActiveCategory] = useState<string>("all");
-  const [iconVariant, setIconVariant] = useState<ToolIconVariant>("3d");
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -316,78 +269,98 @@ export default function AllToolsClient() {
   const hasFilters = activeCategory !== "all" || searchQuery.trim().length > 0;
 
   return (
-    <div className="bg-[#FAF9F6] text-[#161614] py-12 px-4 sm:px-6 lg:px-8 min-h-screen">
-      <div className="max-w-7xl mx-auto space-y-10">
-        {/* Clean Editorial Header */}
-        <header className="space-y-3 max-w-3xl border-b border-[#D8D4C9] pb-8">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#78756C]">
-            Directory · {TOTAL_TOOL_COUNT} Interactive Tools &amp; Benchmarks
-          </p>
-          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-[-0.02em] text-[#161614] leading-[1.08] [text-wrap:balance]">
-            {t("allTools.title", "All Training Tools")}
-          </h1>
-          <p className="text-base sm:text-lg text-[#57554E] leading-relaxed">
-            {t(
-              "allTools.subtitle",
-              "Real daily utilities for students and professionals, hand-crafted classic games (Wordle, Tetris, Chess), PhET-style STEM visualizers, and precision human benchmarks."
-            )}
-          </p>
-        </header>
+    <div className="bg-[#FAF9F6] text-[#161614] min-h-screen">
+      {/* Precision Masthead Band */}
+      <div className="bg-lab-grid border-b border-[#E6E3DB] py-10 sm:py-12 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <header className="space-y-3 max-w-3xl">
+            <div className="inline-flex items-center gap-2 text-[11px] font-mono font-semibold uppercase tracking-[0.14em] text-[#57554E]">
+              <span className="h-[1px] w-5 bg-[#1E40AF]" aria-hidden="true" />
+              <span>{`Directory · ${TOTAL_TOOL_COUNT} Interactive Tools & Benchmarks`}</span>
+            </div>
+            <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-[-0.02em] text-[#161614] leading-[1.08] [text-wrap:balance]">
+              {t("allTools.title", "All Training Tools")}
+            </h1>
+            <p className="text-base sm:text-lg text-[#57554E] leading-relaxed">
+              {t(
+                "allTools.subtitle",
+                "Real daily utilities for students and professionals, hand-crafted classic games (Wordle, Tetris, Chess), PhET-style STEM visualizers, and precision human benchmarks."
+              )}
+            </p>
+          </header>
+        </div>
+      </div>
 
-        {/* Quick Portals: Logic Puzzles, Study Utilities & Flagship Classics */}
-        <div className="grid grid-cols-1 md:grid-cols-3 border-t border-l border-[#E6E3DB] bg-white">
-          <Link
-            href="/puzzles"
-            className="group border-r border-b border-[#E6E3DB] hover:bg-[#FAF9F6] p-6 flex items-center justify-between gap-4 transition-colors"
-          >
-            <div className="flex items-start gap-3.5">
-              <ToolIcon toolId="puzzles" variant={iconVariant === "flat" ? "flat" : "3d-pedestal"} size="md" title="Daily Logic & Word Puzzles" />
-              <div>
-                <p className="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#78756C]">9 Mensa Puzzles · 10,800+ Levels</p>
-                <h2 className="font-serif text-lg font-medium text-[#161614] group-hover:text-[#1E40AF] mt-0.5 transition-colors">
-                  Daily Logic &amp; Word Puzzles
-                </h2>
-                <p className="text-xs text-[#57554E] mt-1 leading-relaxed">Queens, Tango, Zip, Mini Sudoku, Patches, Sumbreak, Wend, Pinpoint &amp; Crossclimb</p>
-              </div>
-            </div>
-            <ArrowRight className="w-4 h-4 text-[#78756C] group-hover:text-[#1E40AF] shrink-0" aria-hidden="true" />
-          </Link>
-          <Link
-            href={getLocalizedHref("/productivity")}
-            className="group border-r border-b border-[#E6E3DB] hover:bg-[#FAF9F6] p-6 flex items-center justify-between gap-4 transition-colors"
-          >
-            <div className="flex items-start gap-3.5">
-              <ToolIcon toolId="productivity" variant={iconVariant === "flat" ? "flat" : "3d-pedestal"} size="md" title="Student & Work Productivity Suite" />
-              <div>
-                <p className="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#78756C]">7 Daily Utilities</p>
-                <h2 className="font-serif text-lg font-medium text-[#161614] group-hover:text-[#1E40AF] mt-0.5 transition-colors">
-                  Student &amp; Work Productivity Suite
-                </h2>
-                <p className="text-xs text-[#57554E] mt-1 leading-relaxed">Graphing Calculator, Unit Solver, GPA, Flashcards, Speed Reading &amp; Focus</p>
-              </div>
-            </div>
-            <ArrowRight className="w-4 h-4 text-[#78756C] group-hover:text-[#1E40AF] shrink-0" aria-hidden="true" />
-          </Link>
-          <Link
-            href="/classics"
-            className="group border-r border-b border-[#E6E3DB] hover:bg-[#FAF9F6] p-6 flex items-center justify-between gap-4 transition-colors"
-          >
-            <div className="flex items-start gap-3.5">
-              <ToolIcon toolId="classics" variant={iconVariant === "flat" ? "flat" : "3d-pedestal"} size="md" title="Flagship Classics" />
-              <div>
-                <p className="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#78756C]">3 Hand-Crafted Classics</p>
-                <h2 className="font-serif text-lg font-medium text-[#161614] group-hover:text-[#1E40AF] mt-0.5 transition-colors">
-                  Wordle, Classic Tetris &amp; Chess vs AI
-                </h2>
-                <p className="text-xs text-[#57554E] mt-1 leading-relaxed">Full authentic rules, keyboard &amp; touch controls, zero filler</p>
-              </div>
-            </div>
-            <ArrowRight className="w-4 h-4 text-[#78756C] group-hover:text-[#1E40AF] shrink-0" aria-hidden="true" />
-          </Link>
+      <div className="max-w-7xl mx-auto py-10 px-4 sm:px-6 lg:px-8 space-y-10">
+        {/* Framer-Inspired Visual Quick Portals */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          {[
+            {
+              href: "/puzzles",
+              artId: "zip",
+              badge: "9 PUZZLES · 10,800+ LVL",
+              kicker: "9 Mensa Puzzles · 10,800+ Levels",
+              kickerAccent: true,
+              title: "Daily Logic & Word Puzzles",
+              desc: "Queens, Tango, Zip, Mini Sudoku, Patches, Sumbreak, Wend, Pinpoint & Crossclimb",
+            },
+            {
+              href: getLocalizedHref("/productivity"),
+              artId: "productivity",
+              badge: "7 STUDY & WORK TOOLS",
+              kicker: "7 Daily Utilities",
+              kickerAccent: false,
+              title: "Student & Work Productivity Suite",
+              desc: "Graphing Calculator, Unit Solver, GPA, Flashcards, Speed Reading & Focus",
+            },
+            {
+              href: "/classics",
+              artId: "wordle",
+              badge: "3 HAND-CRAFTED CLASSICS",
+              kicker: "3 Hand-Crafted Classics",
+              kickerAccent: false,
+              title: "Wordle, Classic Tetris & Chess vs AI",
+              desc: "Full authentic rules, keyboard & touch controls, zero filler",
+            },
+          ].map((portal) => (
+            <SpotlightSurface
+              key={portal.href}
+              className="surface-elevated card-lift rounded-2xl overflow-hidden flex flex-col"
+            >
+              <Link
+                href={portal.href}
+                className="group flex flex-col justify-between h-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#1E40AF]"
+              >
+                <div>
+                  <ToolPreviewArt artId={portal.artId} className="h-36" badge={portal.badge} />
+                  <div className="p-5 space-y-1.5">
+                    <p
+                      className={`text-[11px] font-mono font-semibold uppercase tracking-[0.1em] ${
+                        portal.kickerAccent ? "text-[#1E40AF]" : "text-[#78756C]"
+                      }`}
+                    >
+                      {portal.kicker}
+                    </p>
+                    <h2 className="font-serif text-lg font-medium text-[#161614] group-hover:text-[#1E40AF] transition-colors">
+                      {portal.title}
+                    </h2>
+                    <p className="text-xs text-[#57554E] leading-relaxed">{portal.desc}</p>
+                  </div>
+                </div>
+                <div className="px-5 pb-4 pt-3 border-t border-[#F0EDE6] flex items-center justify-between text-xs font-semibold text-[#57554E] group-hover:text-[#1E40AF] transition-colors">
+                  <span>Open collection</span>
+                  <ArrowRight
+                    className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5"
+                    aria-hidden="true"
+                  />
+                </div>
+              </Link>
+            </SpotlightSurface>
+          ))}
         </div>
 
         {/* Search & Segmented Category Filter Toolbar */}
-        <div className="bg-white border border-[#E6E3DB] rounded-2xl p-4 sm:p-5 space-y-4">
+        <div className="surface-elevated rounded-2xl p-4 sm:p-5 space-y-4">
           <div className="flex flex-col md:flex-row md:items-center gap-3 justify-between">
             {/* Search Input */}
             <div className="relative flex-1 max-w-md">
@@ -401,7 +374,7 @@ export default function AllToolsClient() {
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search tools by name or skill..."
                 aria-label="Search tools"
-                className="w-full pl-10 pr-9 py-2.5 text-sm bg-[#FAF9F6] border border-[#E6E3DB] rounded-xl text-[#161614] placeholder:text-[#78756C] focus:outline-none focus:bg-white focus:ring-2 focus:ring-[#1E40AF]/20 focus:border-[#1E40AF] transition-colors"
+                className="w-full min-h-[44px] pl-10 pr-9 py-2.5 text-sm bg-[#FAF9F6] border border-[#E6E3DB] rounded-xl text-[#161614] placeholder:text-[#78756C] focus:outline-none focus:bg-white focus:ring-2 focus:ring-[#1E40AF]/20 focus:border-[#1E40AF] transition-colors"
               />
               {searchQuery && (
                 <button
@@ -415,38 +388,8 @@ export default function AllToolsClient() {
               )}
             </div>
 
-            {/* Live Results Counter + 3D / Minimal Icon Style Switcher */}
+            {/* Live Results Counter */}
             <div className="flex flex-wrap items-center justify-between md:justify-end gap-3 text-xs font-mono text-[#78756C] tabular-nums">
-              <div
-                className="inline-flex items-center p-0.5 bg-[#F3F1EB] border border-[#E6E3DB] rounded-lg font-sans"
-                role="group"
-                aria-label="Icon display style"
-              >
-                <button
-                  type="button"
-                  onClick={() => setIconVariant("3d")}
-                  aria-pressed={iconVariant === "3d"}
-                  className={`px-2.5 py-1 rounded-md text-xs font-semibold transition-colors whitespace-nowrap cursor-pointer ${
-                    iconVariant === "3d"
-                      ? "bg-white text-[#161614] shadow-xs"
-                      : "text-[#57554E] hover:text-[#161614]"
-                  }`}
-                >
-                  3D Icons
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setIconVariant("flat")}
-                  aria-pressed={iconVariant === "flat"}
-                  className={`px-2.5 py-1 rounded-md text-xs font-semibold transition-colors whitespace-nowrap cursor-pointer ${
-                    iconVariant === "flat"
-                      ? "bg-white text-[#161614] shadow-xs"
-                      : "text-[#57554E] hover:text-[#161614]"
-                  }`}
-                >
-                  Minimal
-                </button>
-              </div>
               <span>
                 Showing <strong className="text-[#161614]">{visibleCount}</strong> of {TOTAL_TOOL_COUNT} tools
               </span>
@@ -459,7 +402,7 @@ export default function AllToolsClient() {
                   }}
                   className="text-[#1E40AF] hover:text-[#161614] font-sans font-semibold underline underline-offset-2 cursor-pointer"
                 >
-                  Reset
+                  Reset filters
                 </button>
               )}
             </div>
@@ -476,10 +419,10 @@ export default function AllToolsClient() {
               role="tab"
               aria-selected={activeCategory === "all"}
               onClick={() => setActiveCategory("all")}
-              className={`px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+              className={`min-h-[38px] px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer touch-manipulation ${
                 activeCategory === "all"
                   ? "bg-[#161614] text-[#FAF9F6]"
-                  : "bg-[#F3F1EB] text-[#57554E] hover:bg-[#E6E3DB] hover:text-[#161614]"
+                  : "bg-[#FAF9F6] border border-[#E6E3DB] text-[#57554E] hover:border-[#161614] hover:text-[#161614]"
               }`}
             >
               All <span className="font-mono opacity-75 ml-1">{TOTAL_TOOL_COUNT}</span>
@@ -493,14 +436,14 @@ export default function AllToolsClient() {
                   role="tab"
                   aria-selected={isSelected}
                   onClick={() => setActiveCategory(cat.id)}
-                  className={`px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+                  className={`min-h-[38px] px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer touch-manipulation ${
                     isSelected
                       ? "bg-[#161614] text-[#FAF9F6]"
-                      : "bg-[#F3F1EB] text-[#57554E] hover:bg-[#E6E3DB] hover:text-[#161614]"
+                      : "bg-[#FAF9F6] border border-[#E6E3DB] text-[#57554E] hover:border-[#161614] hover:text-[#161614]"
                   }`}
                 >
                   {cat.shortLabel}{" "}
-                  <span className="font-mono opacity-75 ml-1">{cat.tools.length}</span>
+                  <span className="font-mono opacity-75 ml-1 tabular-nums">{cat.tools.length}</span>
                 </button>
               );
             })}
@@ -509,7 +452,7 @@ export default function AllToolsClient() {
 
         {/* Filtered Category Sections */}
         {filteredCategories.length === 0 ? (
-          <div className="bg-white border border-[#E6E3DB] rounded-2xl p-12 text-center space-y-4">
+          <div className="surface-elevated rounded-2xl p-12 text-center space-y-4">
             <div className="w-12 h-12 rounded-xl bg-[#FAF9F6] border border-[#E6E3DB] flex items-center justify-center mx-auto">
               <Search className="w-5 h-5 text-[#78756C]" aria-hidden="true" />
             </div>
@@ -538,7 +481,7 @@ export default function AllToolsClient() {
                   <div className="flex items-center gap-3.5">
                     <ToolIcon
                       toolId={category.id}
-                      variant={iconVariant === "flat" ? "flat" : "3d-pedestal"}
+                      variant="3d-pedestal"
                       size="sm"
                       title={t(`categories.${category.id}.title`, category.label)}
                     />
@@ -561,7 +504,7 @@ export default function AllToolsClient() {
                   </Link>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 border-t border-l border-[#E6E3DB] bg-white">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 border-t border-l border-[#E6E3DB] bg-white rounded-2xl overflow-hidden shadow-[0_1px_2px_rgba(22,22,20,0.03)]">
                   {category.tools.map((tool) => {
                     const localizedTitle = t(`tools.${tool.id}.title`, tool.title);
                     return (
@@ -574,9 +517,9 @@ export default function AllToolsClient() {
                         <div className="space-y-3.5">
                           <ToolIcon
                             toolId={tool.href}
-                            variant={iconVariant}
+                            variant="3d"
                             size="md"
-                            interactive={iconVariant !== "flat"}
+                            interactive
                             title={localizedTitle}
                           />
                           <div>
@@ -591,7 +534,7 @@ export default function AllToolsClient() {
 
                         <div className="flex items-center justify-between pt-3.5 mt-4 border-t border-[#F0EDE6]">
                           <span className="text-xs font-medium text-[#78756C] group-hover:text-[#1E40AF] transition-colors">
-                            Open benchmark
+                            Open tool
                           </span>
                           <ArrowRight
                             className="w-3.5 h-3.5 text-[#78756C] group-hover:text-[#1E40AF] group-hover:translate-x-0.5 transition-all"
