@@ -5,6 +5,7 @@ import { SchemaInjector } from '@/components/SchemaInjector';
 import { generateToolStructuredData, generateBreadcrumbStructuredData, generateWebPageSchema } from '@/lib/structured-data';
 import { ToolContent } from '@/components/ToolContent';
 import { getToolContent } from '@/lib/tool-content';
+import { QuickHowItWorksBar } from '@/components/QuickHowItWorksBar';
 
 import { AEOAnswerBlock } from '@/components/AEOAnswerBlock';
 import { AEO_DEFINITIONS } from '@/lib/aeo-definitions';
@@ -47,8 +48,11 @@ export default async function Page() {
 
     return (
         <div className="min-h-screen bg-[#FAF9F6] text-[#161614] pt-6 pb-16 px-4 sm:px-6 lg:px-8">
-            <div className="max-w-7xl mx-auto space-y-8 flex flex-col items-center">
+            <div className="max-w-7xl mx-auto space-y-6 flex flex-col items-center">
                 <SchemaInjector schemas={[structuredData, breadcrumbSchema, webPageSchema]} />
+                <div className="w-full max-w-5xl">
+                    <QuickHowItWorksBar href="/reflex/reaction" />
+                </div>
                 <ReactionGame />
 
                 <div className="w-full max-w-5xl">

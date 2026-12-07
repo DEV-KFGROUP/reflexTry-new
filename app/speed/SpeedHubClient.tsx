@@ -47,6 +47,12 @@ const SPEED_CONFIG: ArenaHubConfig = {
     ],
     tools: [
         {
+            title: "120s Mental Math Sprint",
+            desc: "Zero-latency auto-advancing arithmetic sprint with Standard & Quant modes.",
+            icon: Calculator,
+            href: "/speed/mental-math-sprint",
+        },
+        {
             title: "Click Speed (CPS)",
             desc: "Calibrate your clicks-per-second click rate across timed intervals.",
             icon: MousePointer2,

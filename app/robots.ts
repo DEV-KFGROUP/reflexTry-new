@@ -10,12 +10,16 @@ export default function robots(): MetadataRoute.Robots {
         rules: [
             {
                 userAgent: '*',
-                // Allow all pages and static assets
-                allow: '/',
+                // Allow all public pages, CSS/JS chunks, images, and Next.js rendering payloads
+                // so Googlebot Smartphone (WRS) renders every mobile page with zero blocked resources.
+                allow: [
+                    '/',
+                    '/_next/static/',
+                    '/_next/image',
+                ],
                 disallow: [
                     '/api/',      // API endpoints (private)
                     '/admin/',    // Admin routes (if any)
-                    '/*?_rsc=*',  // Prevent search bots from wasting crawl budget on Next.js RSC flight payloads
                 ],
             },
             {
@@ -34,13 +38,15 @@ export default function robots(): MetadataRoute.Robots {
                 ],
                 allow: [
                     '/',
+                    '/_next/static/',
+                    '/_next/image',
                     '/llms.txt',
                     '/llms-full.txt',
                     '/ai.txt',
                 ],
                 disallow: [
                     '/api/',
-                    '/*?_rsc=*',
+                    '/admin/',
                 ],
             },
         ],

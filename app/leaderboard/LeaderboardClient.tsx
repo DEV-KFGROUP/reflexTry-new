@@ -59,7 +59,7 @@ export default function LeaderboardClient() {
                 {/* Editorial Header + View Mode Switch */}
                 <header className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-[#D8D4C9]">
                     <div className="space-y-3 max-w-2xl">
-                        <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#78756C]">
+                        <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#78756C]">
                             Benchmarks &amp; Rankings
                         </p>
                         <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-[-0.02em] text-[#161614]">
@@ -84,7 +84,7 @@ export default function LeaderboardClient() {
                             role="tab"
                             aria-selected={viewMode === "local"}
                             onClick={() => setViewMode("local")}
-                            className={`inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+                            className={`inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer touch-manipulation ${
                                 viewMode === "local"
                                     ? "bg-[#161614] text-[#FAF9F6]"
                                     : "text-[#57554E] hover:text-[#161614]"
@@ -98,7 +98,7 @@ export default function LeaderboardClient() {
                             role="tab"
                             aria-selected={viewMode === "global"}
                             onClick={() => setViewMode("global")}
-                            className={`inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+                            className={`inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer touch-manipulation ${
                                 viewMode === "global"
                                     ? "bg-[#161614] text-[#FAF9F6]"
                                     : "text-[#57554E] hover:text-[#161614]"
@@ -167,7 +167,7 @@ export default function LeaderboardClient() {
                                         </span>
                                         <Link
                                             href={getLocalizedHref(tool.path)}
-                                            className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1E40AF] hover:text-[#161614] transition-colors"
+                                            className="inline-flex items-center gap-1.5 min-h-[44px] py-1 text-xs font-semibold text-[#1E40AF] hover:text-[#161614] transition-colors touch-manipulation"
                                         >
                                             <span>{t("leaderboard.testNow", "Play benchmark")}</span>
                                             <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -202,7 +202,7 @@ export default function LeaderboardClient() {
                                         </div>
                                         <Link
                                             href={getLocalizedHref(tool.path)}
-                                            className="inline-flex items-center gap-1 text-xs font-semibold text-[#1E40AF] hover:text-[#161614] transition-colors"
+                                            className="inline-flex items-center gap-1 min-h-[44px] px-2 text-xs font-semibold text-[#1E40AF] hover:text-[#161614] transition-colors touch-manipulation"
                                         >
                                             <span>Play</span>
                                             <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />

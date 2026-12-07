@@ -122,35 +122,113 @@ export function detectAiAssistantTraffic(
 }
 
 /**
+ * ISO 3166-1 alpha-2 country codes for the European Economic Area (27 EU + IS, LI, NO),
+ * the United Kingdom (GB), and Switzerland (CH). Visitors in these regions default to
+ * strict opt-in (`denied`) under GDPR / ePrivacy / Google EU User Consent Policy.
+ */
+export const GDPR_CONSENT_REGIONS = [
+    "AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR",
+    "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL",
+    "PL", "PT", "RO", "SK", "SI", "ES", "SE",
+    "IS", "LI", "NO",
+    "GB", "CH",
+] as const;
+
+/**
+ * Pure resolver for a serialized localStorage consent value, used both by unit tests
+ * and mirrored inside the inline GA4 bootstrap snippet.
+ */
+export function parseStoredConsentSignals(raw: string | null | undefined): {
+    hasSavedChoice: boolean;
+    analytics: "granted" | "denied";
+    advertising: "granted" | "denied";
+} {
+    if (raw === "accepted") {
+        return { hasSavedChoice: true, analytics: "granted", advertising: "granted" };
+    }
+    if (raw && raw !== "customized") {
+        try {
+            const parsed = JSON.parse(raw) as { analytics?: unknown; advertising?: unknown };
+            if (
+                parsed &&
+                typeof parsed === "object" &&
+                typeof parsed.analytics === "boolean" &&
+                typeof parsed.advertising === "boolean"
+            ) {
+                return {
+                    hasSavedChoice: true,
+                    analytics: parsed.analytics ? "granted" : "denied",
+                    advertising: parsed.advertising ? "granted" : "denied",
+                };
+            }
+        } catch {
+            // Ignore corrupted storage entries
+        }
+    }
+    return { hasSavedChoice: false, analytics: "denied", advertising: "denied" };
+}
+
+/**
  * Builds the standard Google tag (gtag.js) inline initialization snippet with
- * Google Consent Mode v2 and automatic AI assistant traffic classification.
+ * GDPR-compliant region-based Google Consent Mode v2 and automatic AI assistant
+ * traffic classification:
+ * - If the visitor has saved a preference (Accept / Reject / Customize), honor it globally.
+ * - Otherwise, default to `denied` for EEA + UK + Switzerland (`region: GDPR_CONSENT_REGIONS`)
+ *   and `granted` for non-EEA regions (e.g. India, US, Canada, Australia) so GA4 captures
+ *   full analytics data outside GDPR opt-in jurisdictions while remaining GDPR-compliant.
  */
 export function buildGaBootstrapScript(trackingId: string = GA_TRACKING_ID): string {
+    const regionsJson = JSON.stringify(GDPR_CONSENT_REGIONS);
+
     return `
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 window.gtag = gtag;
 (function() {
+  var hasSaved = false;
   var analyticsGranted = 'denied';
   var adGranted = 'denied';
   try {
     var raw = window.localStorage.getItem('${CONSENT_KEY}');
     if (raw === 'accepted') {
+      hasSaved = true;
       analyticsGranted = 'granted';
       adGranted = 'granted';
     } else if (raw && raw !== 'customized') {
       var parsed = JSON.parse(raw);
-      if (parsed && parsed.analytics === true) analyticsGranted = 'granted';
-      if (parsed && parsed.advertising === true) adGranted = 'granted';
+      if (parsed && typeof parsed.analytics === 'boolean' && typeof parsed.advertising === 'boolean') {
+        hasSaved = true;
+        analyticsGranted = parsed.analytics ? 'granted' : 'denied';
+        adGranted = parsed.advertising ? 'granted' : 'denied';
+      }
     }
   } catch (e) {}
-  gtag('consent', 'default', {
-    analytics_storage: analyticsGranted,
-    ad_storage: adGranted,
-    ad_user_data: adGranted,
-    ad_personalization: adGranted,
-    wait_for_update: 500
-  });
+  if (hasSaved) {
+    gtag('consent', 'default', {
+      analytics_storage: analyticsGranted,
+      ad_storage: adGranted,
+      ad_user_data: adGranted,
+      ad_personalization: adGranted,
+      wait_for_update: 500
+    });
+  } else {
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      region: ${regionsJson},
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', {
+      analytics_storage: 'granted',
+      ad_storage: 'granted',
+      ad_user_data: 'granted',
+      ad_personalization: 'granted',
+      wait_for_update: 500
+    });
+  }
+  gtag('set', 'url_passthrough', true);
 })();
 gtag('js', new Date());
 gtag('config', '${trackingId}');

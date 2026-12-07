@@ -28,6 +28,7 @@ const STATIC_ROUTES = [
     '/statistics',
     '/challenges',
     '/achievements',
+    '/cognitive-profile',
 ];
 
 const GAME_ROUTES = [
@@ -70,6 +71,7 @@ const GAME_ROUTES = [
     '/speed/number-rush',
     '/speed/quick-sort',
     '/speed/schulte-table',
+    '/speed/mental-math-sprint',
     // Accuracy
     '/accuracy',
     '/accuracy/pattern-matching',
@@ -80,6 +82,7 @@ const GAME_ROUTES = [
     '/accuracy/color-match',
     '/accuracy/color-blindness',
     '/accuracy/mental-rotation',
+    '/accuracy/hearing-test',
     // Gaming
     '/gaming',
     '/gaming/aim',
@@ -129,6 +132,8 @@ const GAME_ROUTES = [
     '/puzzles/wend',
     '/puzzles/pinpoint',
     '/puzzles/crossclimb',
+    '/puzzles/mini-crossword',
+    '/puzzles/connections',
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

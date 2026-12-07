@@ -37,11 +37,11 @@ export function Footer() {
     const { t, getLocalizedHref } = useTranslation();
 
     return (
-        <footer className="cv-auto mt-20 bg-white border-t border-[#E6E3DB] text-[#161614] font-sans">
+        <footer className="mt-20 bg-white border-t border-[#E6E3DB] text-[#161614] font-sans pb-24 sm:pb-8">
             {/* Quick-Access Popular Tools Strip */}
             <div className="border-b border-[#E6E3DB] bg-lab-dots bg-[#FAF9F6]">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-wrap items-center gap-x-6 gap-y-2">
-                    <span className="inline-flex items-center gap-2 text-[11px] font-mono font-semibold uppercase tracking-[0.14em] text-[#78756C] shrink-0">
+                    <span className="inline-flex items-center gap-2 text-xs font-mono font-semibold uppercase tracking-[0.12em] text-[#78756C] shrink-0">
                         <span className="h-[1px] w-3.5 bg-[#1E40AF]" aria-hidden="true" />
                         <span>Popular Tools</span>
                     </span>
@@ -51,7 +51,7 @@ export function Footer() {
                                 key={item.href}
                                 href={getLocalizedHref(item.href)}
                                 prefetch={false}
-                                className="inline-flex items-center gap-1 min-h-[44px] sm:min-h-[32px] py-1 text-xs font-medium text-[#3F3E39] hover:text-[#1E40AF] transition-colors touch-manipulation"
+                                className="inline-flex items-center gap-1 min-w-[44px] min-h-[44px] sm:min-h-[32px] py-1 text-xs font-medium text-[#3F3E39] hover:text-[#1E40AF] transition-colors touch-manipulation"
                             >
                                 <span>{item.label}</span>
                                 <ArrowUpRight className="w-3 h-3 opacity-45" aria-hidden="true" />
@@ -123,7 +123,7 @@ export function Footer() {
 
                     {/* Col 2: Cognitive Benchmarks */}
                     <div className="lg:col-span-2">
-                        <p className="text-[11px] font-semibold text-[#78756C] uppercase tracking-[0.14em] mb-4">
+                        <p className="text-xs font-semibold text-[#78756C] uppercase tracking-[0.12em] mb-4">
                             Benchmarks
                         </p>
                         <ul className="space-y-1 sm:space-y-1.5">
@@ -132,7 +132,7 @@ export function Footer() {
                                     <Link
                                         href={getLocalizedHref(link.href)}
                                         prefetch={false}
-                                        className="inline-flex items-center justify-between gap-2 w-full min-h-[44px] sm:min-h-[30px] py-1 sm:py-0.5 text-sm text-[#3F3E39] hover:text-[#1E40AF] transition-colors touch-manipulation"
+                                        className="inline-flex items-center justify-between gap-2 w-full min-w-[44px] min-h-[44px] sm:min-h-[30px] py-1 sm:py-0.5 text-sm text-[#3F3E39] hover:text-[#1E40AF] transition-colors touch-manipulation"
                                     >
                                         <span>{link.label}</span>
                                         {link.count !== undefined && (
@@ -148,7 +148,7 @@ export function Footer() {
 
                     {/* Col 3: Puzzles, Classics & Labs */}
                     <div className="lg:col-span-2">
-                        <p className="text-[11px] font-semibold text-[#78756C] uppercase tracking-[0.14em] mb-4">
+                        <p className="text-xs font-semibold text-[#78756C] uppercase tracking-[0.12em] mb-4">
                             Puzzles &amp; Labs
                         </p>
                         <ul className="space-y-1 sm:space-y-1.5">
@@ -157,7 +157,7 @@ export function Footer() {
                                     <Link
                                         href={getLocalizedHref(link.href)}
                                         prefetch={false}
-                                        className="inline-flex items-center justify-between gap-2 w-full min-h-[44px] sm:min-h-[30px] py-1 sm:py-0.5 text-sm text-[#3F3E39] hover:text-[#1E40AF] transition-colors touch-manipulation"
+                                        className="inline-flex items-center justify-between gap-2 w-full min-w-[44px] min-h-[44px] sm:min-h-[30px] py-1 sm:py-0.5 text-sm text-[#3F3E39] hover:text-[#1E40AF] transition-colors touch-manipulation"
                                     >
                                         <span>{link.label}</span>
                                         <span className="text-xs font-mono text-[#78756C] tabular-nums">
@@ -171,7 +171,7 @@ export function Footer() {
 
                     {/* Col 4: Progress & Research */}
                     <div className="lg:col-span-2">
-                        <p className="text-[11px] font-semibold text-[#78756C] uppercase tracking-[0.14em] mb-4">
+                        <p className="text-xs font-semibold text-[#78756C] uppercase tracking-[0.12em] mb-4">
                             Progress &amp; Research
                         </p>
                         <ul className="space-y-1 sm:space-y-1.5">
@@ -180,7 +180,7 @@ export function Footer() {
                                     <Link
                                         href={getLocalizedHref(link.href)}
                                         prefetch={false}
-                                        className="inline-flex items-center min-h-[44px] sm:min-h-[30px] py-1 sm:py-0.5 text-sm text-[#3F3E39] hover:text-[#1E40AF] transition-colors touch-manipulation"
+                                        className="inline-flex items-center w-full min-w-[44px] min-h-[44px] sm:min-h-[30px] py-1 sm:py-0.5 text-sm text-[#3F3E39] hover:text-[#1E40AF] transition-colors touch-manipulation"
                                     >
                                         {link.label}
                                     </Link>
@@ -191,7 +191,7 @@ export function Footer() {
 
                     {/* Col 5: About & Policies */}
                     <div className="lg:col-span-2">
-                        <p className="text-[11px] font-semibold text-[#78756C] uppercase tracking-[0.14em] mb-4">
+                        <p className="text-xs font-semibold text-[#78756C] uppercase tracking-[0.12em] mb-4">
                             About &amp; Policies
                         </p>
                         <ul className="space-y-1 sm:space-y-1.5">
@@ -200,7 +200,7 @@ export function Footer() {
                                     <Link
                                         href={getLocalizedHref(link.href)}
                                         prefetch={false}
-                                        className="inline-flex items-center min-h-[44px] sm:min-h-[30px] py-1 sm:py-0.5 text-sm text-[#3F3E39] hover:text-[#1E40AF] transition-colors touch-manipulation"
+                                        className="inline-flex items-center w-full min-w-[44px] min-h-[44px] sm:min-h-[30px] py-1 sm:py-0.5 text-sm text-[#3F3E39] hover:text-[#1E40AF] transition-colors touch-manipulation"
                                     >
                                         {link.label}
                                     </Link>

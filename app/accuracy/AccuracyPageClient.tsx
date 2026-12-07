@@ -1,6 +1,6 @@
 "use client";
 
-import { Target, Keyboard, Crosshair, Palette, Eye, Brain, Shapes, Compass } from "lucide-react";
+import { Target, Keyboard, Crosshair, Palette, Eye, Brain, Shapes, Compass, Volume2 } from "lucide-react";
 import { ArenaHubLayout, type ArenaHubConfig } from "@/components/ArenaHubLayout";
 
 const ACCURACY_CONFIG: ArenaHubConfig = {
@@ -38,6 +38,12 @@ const ACCURACY_CONFIG: ArenaHubConfig = {
         },
     ],
     tools: [
+        {
+            title: "Hearing & Pitch Ear Test",
+            desc: "Safe 8–19 kHz high-frequency hearing sweep and adaptive cent-level pitch ear trainer.",
+            icon: Volume2,
+            href: "/accuracy/hearing-test",
+        },
         {
             title: "Image Recognition",
             desc: "Scan and identify blurred, rotated, and distorted visual targets.",

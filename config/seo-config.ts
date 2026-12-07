@@ -1015,6 +1015,54 @@ export const SEO_CONFIGS = {
       "rhythm reflex trainer"
     ],
   },
+  "mental-math-sprint": {
+    title: "120s Mental Math Sprint - Quant Speed Drill | Reflextry",
+    description:
+      "Train rapid mental arithmetic with zero-latency auto-advancing problems. Customize 60s, 120s, or 180s sprints, Standard or Quant ranges, and operations.",
+    keywords: [
+      "mental math sprint",
+      "zetamac style math test",
+      "120 second arithmetic drill",
+      "quant mental math practice",
+      "fast mental arithmetic online"
+    ],
+  },
+  "hearing-test": {
+    title: "Hearing Frequency & Pitch Ear Test Online | Reflextry",
+    description:
+      "Test your high-frequency hearing range from 8 kHz to 19 kHz and train musical pitch discrimination down to 2 cents using safe pure Web Audio.",
+    keywords: [
+      "online hearing frequency test",
+      "high frequency hearing sweep",
+      "pitch discrimination ear test",
+      "musical ear trainer online",
+      "hearing age test khz"
+    ],
+  },
+  "mini-crossword": {
+    title: "5x5 Daily Mini Crossword - Free Word Game | Reflextry",
+    description:
+      "Solve a crisp 5x5 Daily Mini Crossword right in your browser. Keyboard and tap controls, Across and Down clues, hints, timer, and shareable solve card.",
+    keywords: [
+      "5x5 mini crossword",
+      "daily mini crossword online",
+      "free mini crossword puzzle",
+      "quick crossword browser game",
+      "daily word puzzle"
+    ],
+  },
+  "connections": {
+    title: "Connections 4x4 Word Grouping Puzzle | Reflextry",
+    description:
+      "Group 16 words into four hidden categories of four in Reflextry Connections. Instant One Away hints, multiple editions, and shareable emoji results.",
+    keywords: [
+      "connections word game online",
+      "4x4 word grouping puzzle",
+      "daily connections puzzle",
+      "word association category game",
+      "free connections game"
+    ],
+  },
   ...NEW_PACKS_SEO,
   ...FLAGSHIP_SEO_MAP,
   ...PUZZLE_SEO_MAP,

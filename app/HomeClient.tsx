@@ -40,6 +40,9 @@ import {
     type ShowcaseDeckItem,
 } from "@/components/motion/MotionPrimitives";
 import { ToolPreviewArt } from "@/components/graphics/ToolPreviewArt";
+import { ReturnEngagementSection } from "@/components/ReturnEngagementSection";
+import { ToolFinderSection } from "@/components/ToolFinderSection";
+import { getToolClarity } from "@/lib/tool-clarity";
 
 interface ToolItem {
     id: string;
@@ -76,6 +79,8 @@ const ARENA_DIRECTORY: ArenaDirectorySection[] = [
             { id: "wend", titleFallback: "Wend", href: "/puzzles/wend", icon: Compass, difficulty: "Medium", desc: "Weave through connected letters so every tile in the grid is used exactly once." },
             { id: "pinpoint", titleFallback: "Pinpoint", href: "/puzzles/pinpoint", icon: Target, difficulty: "Hard", desc: "Deduce the shared category behind up to five progressive clue words." },
             { id: "crossclimb", titleFallback: "Crossclimb", href: "/puzzles/crossclimb", icon: ArrowUpDown, difficulty: "Hard", desc: "Solve and order one-letter-different ladder words to unlock top and bottom clues." },
+            { id: "mini-crossword", titleFallback: "5×5 Mini Crossword", href: "/puzzles/mini-crossword", icon: Grid3X3, difficulty: "Easy", desc: "Solve a crisp daily 5×5 crossword with Across & Down clues and shareable solve times." },
+            { id: "connections", titleFallback: "Connections 4×4", href: "/puzzles/connections", icon: LayoutGrid, difficulty: "Medium", desc: "Sort 16 words into four hidden categories with One Away hints and emoji grids." },
         ],
     },
     {
@@ -148,6 +153,7 @@ const ARENA_DIRECTORY: ArenaDirectorySection[] = [
             { id: "grid", titleFallback: "Grid Clear", href: "/speed/grid", icon: Grid3X3, difficulty: "Hard", desc: "Clear all active cells across the board as quickly as possible." },
             { id: "number-rush", titleFallback: "Number Rush", href: "/speed/number-rush", icon: Target, difficulty: "Medium", desc: "Click scattered numbers in strict ascending sequence." },
             { id: "quick-sort", titleFallback: "Quick Sort", href: "/speed/quick-sort", icon: ArrowRight, difficulty: "Medium", desc: "Classify incoming items left or right under time pressure." },
+            { id: "mental-math-sprint", titleFallback: "120s Mental Math Sprint", href: "/speed/mental-math-sprint", icon: Calculator, difficulty: "Hard", desc: "Zero-latency auto-advancing arithmetic sprint with Standard and Quant ranges." },
         ],
     },
     {
@@ -165,6 +171,7 @@ const ARENA_DIRECTORY: ArenaDirectorySection[] = [
             { id: "precision-click", titleFallback: "Precision Click", href: "/accuracy/precision-click", icon: Target, difficulty: "Medium", desc: "Strike shrinking micro-targets cleanly without misclicks." },
             { id: "angle-estimation", titleFallback: "Angle Estimation", href: "/accuracy/angle-estimation", icon: Target, difficulty: "Hard", desc: "Estimate visual angles to within a few degrees." },
             { id: "color-match", titleFallback: "RGB Color Match", href: "/accuracy/color-match", icon: Activity, difficulty: "Medium", desc: "Tune color sliders to match a target swatch accurately." },
+            { id: "hearing-test", titleFallback: "Hearing & Pitch Test", href: "/accuracy/hearing-test", icon: Activity, difficulty: "Medium", desc: "Safe 8–19 kHz hearing sweep and adaptive cent-level pitch discrimination lab." },
         ],
     },
     {
@@ -259,6 +266,7 @@ const SHOWCASE_DECK_ITEMS: ShowcaseDeckItem[] = [
         stat: "10,800+ lvl",
         href: "/puzzles",
         artId: "queens",
+        sketchId: "puzzles",
         ctaLabel: "Explore",
     },
     {
@@ -270,6 +278,7 @@ const SHOWCASE_DECK_ITEMS: ShowcaseDeckItem[] = [
         stat: "13 tests",
         href: "/reflex",
         artId: "reflex",
+        sketchId: "reflex",
         ctaLabel: "Open Lab",
     },
     {
@@ -281,6 +290,7 @@ const SHOWCASE_DECK_ITEMS: ShowcaseDeckItem[] = [
         stat: "3 games",
         href: "/classics",
         artId: "chess",
+        sketchId: "classics",
         ctaLabel: "Play Now",
     },
     {
@@ -292,13 +302,14 @@ const SHOWCASE_DECK_ITEMS: ShowcaseDeckItem[] = [
         stat: "13 tools",
         href: "/productivity",
         artId: "productivity",
+        sketchId: "stem",
         ctaLabel: "Launch",
     },
 ];
 
 export default function HomeClient() {
     const { t, getLocalizedHref } = useTranslation();
-    const [activeArena, setActiveArena] = useState<string>("all");
+    const [activeArena, setActiveArena] = useState<string>("puzzles");
 
     const visibleArenas =
         activeArena === "all"
@@ -307,7 +318,13 @@ export default function HomeClient() {
 
     return (
         <div className="bg-[#FAF9F6] min-h-screen text-[#161614]">
-            <div className="w-full max-w-7xl mx-auto space-y-20 py-14 px-4 sm:px-6 lg:px-8">
+            <div className="w-full max-w-7xl mx-auto space-y-16 sm:space-y-20 py-10 sm:py-14 px-4 sm:px-6 lg:px-8">
+                {/* 0. Goal-First Plain-English Tool Finder */}
+                <ToolFinderSection initialLimit={6} />
+
+                {/* 0b. Daily Training Notebook & Return Engagement */}
+                <ReturnEngagementSection />
+
                 {/* 1. Editorial Front-Page Lead (Asymmetric 12-Col Feature Spread) */}
                 <section aria-labelledby="front-page-editions" className="space-y-6">
                     <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-4 border-b border-[#E6E3DB]">
@@ -326,7 +343,7 @@ export default function HomeClient() {
                             href={getLocalizedHref("/tools")}
                             className="inline-flex items-center gap-1.5 text-sm font-medium text-[#1E40AF] hover:underline underline-offset-4 w-fit"
                         >
-                            <span>View full 76-tool catalog</span>
+                            <span>View full 80-tool catalog</span>
                             <ArrowRight className="w-4 h-4" aria-hidden="true" />
                         </Link>
                     </div>
@@ -515,7 +532,7 @@ export default function HomeClient() {
                                         role="tab"
                                         aria-selected={selected}
                                         onClick={() => setActiveArena(arena.id)}
-                                        className={`cursor-pointer min-h-[38px] px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition-colors touch-manipulation ${
+                                        className={`cursor-pointer min-h-[44px] sm:min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition-colors touch-manipulation ${
                                             selected
                                                 ? "bg-[#161614] text-[#FAF9F6] font-semibold"
                                                 : "bg-white border border-[#E6E3DB] text-[#57554E] hover:text-[#161614] hover:border-[#161614]"
@@ -523,7 +540,7 @@ export default function HomeClient() {
                                     >
                                         <span>{arena.shortLabel}</span>
                                         <span
-                                            className={`ml-1 font-mono text-[11px] tabular-nums ${
+                                            className={`ml-1 font-mono text-xs tabular-nums ${
                                                 selected ? "text-[#FAF9F6]/70" : "text-[#78756C]"
                                             }`}
                                         >
@@ -537,10 +554,10 @@ export default function HomeClient() {
 
                     {/* Ruled Editorial Arena Sections */}
                     <div className="space-y-14">
-                        {visibleArenas.map((category, arenaIdx) => (
+                        {visibleArenas.map((category) => (
                             <div
                                 key={category.id}
-                                className={arenaIdx > 0 ? "space-y-5 cv-auto" : "space-y-5"}
+                                className="space-y-5"
                             >
                                 <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-3 border-b border-[#D8D4C9]">
                                     <div className="flex items-start gap-3.5">
@@ -570,16 +587,17 @@ export default function HomeClient() {
                                     </div>
                                     <Link
                                         href={getLocalizedHref(`/${category.id}`)}
-                                        className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#161614] hover:text-[#1E40AF] transition-colors shrink-0 w-fit"
+                                        className="inline-flex items-center gap-1.5 min-h-[44px] py-1 text-sm font-semibold text-[#161614] hover:text-[#1E40AF] transition-colors shrink-0 w-fit touch-manipulation"
                                     >
                                         <span>{t("home.enterArena", "Open arena")}</span>
                                         <ArrowRight className="w-4 h-4" aria-hidden="true" />
                                     </Link>
                                 </div>
 
-                                {/* Hairline-Divided Catalog Grid (Zero Rainbow Boxes) */}
+                                {/* Hairline-Divided Catalog Grid with Plain-English Time & Control Cues */}
                                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 border-t border-l border-[#E6E3DB] bg-white rounded-2xl overflow-hidden shadow-[0_1px_2px_rgba(22,22,20,0.03)]">
                                     {category.tools.map((tool) => {
+                                        const clarity = getToolClarity(tool.href);
                                         return (
                                             <Link
                                                 key={tool.href}
@@ -588,30 +606,33 @@ export default function HomeClient() {
                                                 className="group border-r border-b border-[#E6E3DB] p-5 hover:bg-[#FAF9F6] transition-colors flex flex-col justify-between gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#1E40AF]"
                                             >
                                                 <div className="space-y-3">
-                                                    <div className="flex items-center justify-between gap-2">
+                                                    <div className="flex items-start justify-between gap-2">
                                                         <ToolIcon
                                                             toolId={tool.href}
                                                             variant="3d"
                                                             size="md"
-                                                            title={t(`tools.${tool.id}.title`, tool.titleFallback)}
+                                                            title={clarity.title}
                                                         />
-                                                        <span className="text-[11px] font-mono text-[#78756C]">
-                                                            {t(`common.${tool.difficulty.toLowerCase()}`, tool.difficulty)}
+                                                        <span className="text-[11px] font-mono text-[#78756C] text-right leading-tight">
+                                                            {clarity.duration}
+                                                            <span className="block text-[#A8A49A]">
+                                                                {clarity.controls}
+                                                            </span>
                                                         </span>
                                                     </div>
 
                                                     <div>
                                                         <h4 className="text-[15px] font-semibold text-[#161614] group-hover:text-[#1E40AF] transition-colors mb-1">
-                                                            {t(`tools.${tool.id}.title`, tool.titleFallback)}
+                                                            {clarity.title}
                                                         </h4>
-                                                        <p className="text-xs sm:text-[13px] text-[#57554E] line-clamp-2 leading-relaxed">
-                                                            {t(`tools.${tool.id}.desc`, tool.desc)}
+                                                        <p className="text-xs sm:text-[13px] text-[#57554E] leading-relaxed">
+                                                            {clarity.plainSummary}
                                                         </p>
                                                     </div>
                                                 </div>
 
-                                                <div className="flex items-center justify-between text-xs font-medium text-[#78756C] group-hover:text-[#1E40AF] transition-colors pt-1">
-                                                    <span>Open</span>
+                                                <div className="flex items-center justify-between text-xs font-medium text-[#78756C] group-hover:text-[#1E40AF] transition-colors pt-2 border-t border-[#F3F1EB]">
+                                                    <span>Open tool</span>
                                                     <ArrowUpRight
                                                         className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                                                         aria-hidden="true"
@@ -629,10 +650,10 @@ export default function HomeClient() {
                 {/* 3. Cognitive Lab Journal (Asymmetric 2-Col Editorial Reading Band) */}
                 <section
                     aria-labelledby="journal-heading"
-                    className="cv-auto border-t border-[#D8D4C9] pt-14 grid grid-cols-1 lg:grid-cols-12 gap-10"
+                    className="border-t border-[#D8D4C9] pt-14 grid grid-cols-1 lg:grid-cols-12 gap-10"
                 >
                     <div className="lg:col-span-4 space-y-4">
-                        <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#78756C]">
+                        <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#78756C]">
                             {t("homeContent.journalBadge", "Cognitive Lab Journal")}
                         </p>
                         <h2

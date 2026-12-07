@@ -198,7 +198,7 @@ export default function QueensGame() {
                         playPuzzleTone("tap");
                     }}
                     aria-pressed={autoX}
-                    className={`inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold rounded-lg border transition-colors whitespace-nowrap ${
+                    className={`inline-flex items-center gap-1.5 min-h-[44px] px-3 py-2 text-xs font-semibold rounded-lg border transition-colors whitespace-nowrap touch-manipulation ${
                         autoX
                             ? "bg-indigo-50 text-indigo-800 border-indigo-200"
                             : "bg-white text-[#57554E] border-[#E6E3DB] hover:bg-[#FAF9F6]"

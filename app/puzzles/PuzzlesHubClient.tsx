@@ -20,6 +20,8 @@ import {
 import { ToolIcon } from "@/components/ToolIcon";
 import { ToolPreviewArt } from "@/components/graphics/ToolPreviewArt";
 import { SpotlightSurface } from "@/components/motion/MotionPrimitives";
+import { SketchBackdrop } from "@/components/graphics/SketchBackdrop";
+import { getToolClarity } from "@/lib/tool-clarity";
 
 interface GameStatSnapshot {
     solvedCount: number;
@@ -67,8 +69,9 @@ export function PuzzlesHubClient() {
     return (
         <div className="space-y-10">
             {/* Full-Bleed Editorial Header + Live Suite Metrics */}
-            <div className="bg-lab-grid border-b border-[#E6E3DB] py-10 sm:py-12 px-4 sm:px-6 lg:px-8">
-                <header className="max-w-7xl mx-auto flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+            <div className="relative overflow-hidden bg-[#FAF9F6] border-b border-[#E6E3DB] py-10 sm:py-12 px-4 sm:px-6 lg:px-8">
+                <SketchBackdrop sketch="puzzles" variant="masthead" priority />
+                <header className="relative z-10 max-w-7xl mx-auto flex flex-col lg:flex-row lg:items-end justify-between gap-8">
                     <div className="flex items-start gap-4 sm:gap-5 max-w-2xl">
                         <ToolIcon
                             toolId="puzzles"
@@ -124,6 +127,52 @@ export function PuzzlesHubClient() {
             </div>
 
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            {/* Daily Word & Board Editions: 5x5 Mini Crossword + Connections 4x4 */}
+            <section aria-label="Daily word editions" className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                {[
+                    {
+                        href: "/puzzles/mini-crossword",
+                        kicker: "Daily Edition · 5×5 Grid",
+                        title: "5×5 Daily Mini Crossword",
+                        desc: "Crisp five-by-five daily wordplay with Across & Down clues, keyboard/tap input, timer, and shareable solve card.",
+                        cta: "Solve Today's Mini",
+                    },
+                    {
+                        href: "/puzzles/connections",
+                        kicker: "Daily Edition · 16-Tile Grouping",
+                        title: "Connections 4×4",
+                        desc: "Group 16 words into four hidden categories across 4 tiers with One Away detection and colored emoji result cards.",
+                        cta: "Play Connections",
+                    },
+                ].map((edition) => (
+                    <SpotlightSurface
+                        key={edition.href}
+                        className="surface-elevated card-lift rounded-2xl overflow-hidden bg-white"
+                    >
+                        <Link
+                            href={edition.href}
+                            className="group flex flex-col justify-between h-full p-5 sm:p-6 gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#1E40AF]"
+                        >
+                            <div className="space-y-1.5">
+                                <span className="text-xs font-mono font-semibold uppercase tracking-[0.1em] text-[#1E40AF]">
+                                    {edition.kicker}
+                                </span>
+                                <h2 className="font-serif text-2xl font-medium text-[#161614] group-hover:text-[#1E40AF] transition-colors">
+                                    {edition.title}
+                                </h2>
+                                <p className="text-sm text-[#57554E] leading-relaxed">
+                                    {edition.desc}
+                                </p>
+                            </div>
+                            <div className="flex items-center justify-between text-xs font-semibold text-[#161614] group-hover:text-[#1E40AF] pt-3 border-t border-[#F0EDE6]">
+                                <span>{edition.cta}</span>
+                                <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
+                            </div>
+                        </Link>
+                    </SpotlightSurface>
+                ))}
+            </section>
+
             {/* Filter Tabs */}
             <div className="flex flex-wrap items-center justify-between gap-3">
                 <div
@@ -159,6 +208,7 @@ export function PuzzlesHubClient() {
                 {filtered.map((puzzle) => {
                     const stat = stats[puzzle.id];
                     const solvedCount = stat?.solvedCount ?? 0;
+                    const clarity = getToolClarity(puzzle.path);
                     const pct = Math.min(
                         100,
                         Math.round((solvedCount / TOTAL_LEVELS) * 100)
@@ -201,8 +251,11 @@ export function PuzzlesHubClient() {
                                                 </span>
                                             )}
                                         </div>
-                                        <p className="text-sm text-[#57554E] leading-relaxed">
-                                            {puzzle.tagline}
+                                        <p className="text-[11px] font-mono text-[#78756C]">
+                                            {clarity.duration} · {clarity.controls}
+                                        </p>
+                                        <p className="text-sm text-[#3F3E39] leading-relaxed">
+                                            {clarity.plainSummary}
                                         </p>
                                     </div>
                                 </div>

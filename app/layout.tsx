@@ -15,8 +15,14 @@ import { ThemeProvider } from "@/components/ThemeProvider";
 import { CookieBanner } from "@/components/CookieBanner";
 import { StructuredData, generateOrganizationSchema } from "@/components/StructuredData";
 import { ToolKeyboardNavigation } from "@/components/ToolKeyboardNavigation";
+import { MobileQuickNav } from "@/components/MobileQuickNav";
+import { PassportVisitTracker } from "@/components/PassportVisitTracker";
 
 export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+  viewportFit: "cover",
   themeColor: "#faf9f6",
 };
 
@@ -213,8 +219,7 @@ export default function RootLayout({
                 font-family: var(--font-ibm-plex-mono, ui-monospace, SFMono-Regular, monospace);
               }
               .cv-auto {
-                content-visibility: auto;
-                contain-intrinsic-size: auto 520px;
+                contain: layout style;
               }
             `,
           }}
@@ -228,12 +233,14 @@ export default function RootLayout({
             <ErrorBoundary>
               <NavbarDynamic />
               <main className="flex-1 pt-[68px]">
+                <MobileQuickNav />
                 <ToolKeyboardNavigation>{children}</ToolKeyboardNavigation>
               </main>
               <Footer />
               <LazyLoadedComponents />
               <CookieBanner />
               <GoogleAnalytics />
+              <PassportVisitTracker />
             </ErrorBoundary>
           </I18nProvider>
         </ThemeProvider>

@@ -150,7 +150,7 @@ export function PuzzleWorkspace({
             <div className="flex flex-wrap items-center justify-between gap-3">
                 <Link
                     href="/puzzles"
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#78756C] hover:text-[#161614] transition-colors whitespace-nowrap"
+                    className="inline-flex items-center gap-1.5 min-h-[44px] py-2 text-xs font-semibold text-[#78756C] hover:text-[#161614] transition-colors whitespace-nowrap touch-manipulation"
                 >
                     <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>All 9 Logic Puzzles</span>
@@ -170,7 +170,7 @@ export function PuzzleWorkspace({
                                 onToggleDaily(false);
                                 playPuzzleTone("tap");
                             }}
-                            className={`px-3 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap cursor-pointer ${
+                            className={`min-h-[44px] sm:min-h-[36px] px-3 py-2 text-xs font-semibold rounded-md transition-colors whitespace-nowrap cursor-pointer touch-manipulation ${
                                 !isDaily
                                     ? "bg-white text-[#161614] shadow-xs"
                                     : "text-[#57554E] hover:text-[#161614]"
@@ -186,7 +186,7 @@ export function PuzzleWorkspace({
                                 onToggleDaily(true);
                                 playPuzzleTone("tap");
                             }}
-                            className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap cursor-pointer ${
+                            className={`inline-flex items-center gap-1.5 min-h-[44px] sm:min-h-[36px] px-3 py-2 text-xs font-semibold rounded-md transition-colors whitespace-nowrap cursor-pointer touch-manipulation ${
                                 isDaily
                                     ? "bg-white text-[#161614] shadow-xs"
                                     : "text-[#57554E] hover:text-[#161614]"
@@ -205,7 +205,7 @@ export function PuzzleWorkspace({
                         onClick={toggleSound}
                         aria-label={soundOn ? "Mute sound effects" : "Enable sound effects"}
                         title={soundOn ? "Mute sound" : "Enable sound"}
-                        className="p-2 rounded-lg border border-[#E6E3DB] bg-white text-[#57554E] hover:text-[#161614] hover:bg-[#FAF9F6] transition-colors cursor-pointer"
+                        className="inline-flex items-center justify-center min-w-[44px] min-h-[44px] p-2.5 rounded-lg border border-[#E6E3DB] bg-white text-[#57554E] hover:text-[#161614] hover:bg-[#FAF9F6] transition-colors cursor-pointer touch-manipulation"
                     >
                         {soundOn ? (
                             <Volume2 className="w-4 h-4" aria-hidden="true" />
@@ -260,7 +260,7 @@ export function PuzzleWorkspace({
                                         playPuzzleTone("tap");
                                     }}
                                     aria-label="Previous level"
-                                    className="p-2 text-[#57554E] hover:text-[#161614] disabled:opacity-35 transition-colors cursor-pointer"
+                                    className="inline-flex items-center justify-center min-w-[44px] min-h-[44px] p-2.5 text-[#57554E] hover:text-[#161614] disabled:opacity-35 transition-colors cursor-pointer touch-manipulation"
                                 >
                                     <ChevronLeft className="w-4 h-4" aria-hidden="true" />
                                 </button>
@@ -270,7 +270,7 @@ export function PuzzleWorkspace({
                                         setPickerTier(tier.id);
                                         setShowLevelPicker(true);
                                     }}
-                                    className="px-3 py-1.5 text-xs font-semibold text-[#161614] hover:text-[#1E40AF] transition-colors flex items-center gap-1.5 whitespace-nowrap tabular-nums cursor-pointer"
+                                    className="min-h-[44px] px-3 py-2 text-xs font-semibold text-[#161614] hover:text-[#1E40AF] transition-colors flex items-center gap-1.5 whitespace-nowrap tabular-nums cursor-pointer touch-manipulation"
                                 >
                                     <ListFilter className="w-3.5 h-3.5 text-[#78756C]" aria-hidden="true" />
                                     <span>Level {level}</span>
@@ -286,7 +286,7 @@ export function PuzzleWorkspace({
                                         playPuzzleTone("tap");
                                     }}
                                     aria-label="Next level"
-                                    className="p-2 text-[#57554E] hover:text-[#161614] disabled:opacity-35 transition-colors cursor-pointer"
+                                    className="inline-flex items-center justify-center min-w-[44px] min-h-[44px] p-2.5 text-[#57554E] hover:text-[#161614] disabled:opacity-35 transition-colors cursor-pointer touch-manipulation"
                                 >
                                     <ChevronRight className="w-4 h-4" aria-hidden="true" />
                                 </button>
@@ -308,14 +308,14 @@ export function PuzzleWorkspace({
                 </div>
 
                 {/* Controls Toolbar */}
-                <div className="px-5 sm:px-7 py-3 bg-[#FAF9F6] border-b border-[#F0EDE6] flex flex-wrap items-center justify-between gap-2.5">
+                <div className="px-4 sm:px-7 py-3 bg-[#FAF9F6] border-b border-[#F0EDE6] flex flex-wrap items-center justify-between gap-2">
                     <div className="flex flex-wrap items-center gap-2">
                         {onUndo && (
                             <button
                                 type="button"
                                 onClick={onUndo}
                                 disabled={!canUndo || solved}
-                                className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-[#3F3E39] bg-white border border-[#E6E3DB] rounded-lg hover:bg-[#F3F1EB] disabled:opacity-40 transition-colors whitespace-nowrap cursor-pointer"
+                                className="inline-flex items-center gap-1.5 min-h-[44px] sm:min-h-[38px] px-3.5 py-2 text-xs font-semibold text-[#3F3E39] bg-white border border-[#E6E3DB] rounded-lg hover:bg-[#F3F1EB] disabled:opacity-40 transition-colors whitespace-nowrap cursor-pointer touch-manipulation"
                             >
                                 <Undo2 className="w-3.5 h-3.5" aria-hidden="true" />
                                 <span>Undo</span>
@@ -326,7 +326,7 @@ export function PuzzleWorkspace({
                                 type="button"
                                 onClick={onHint}
                                 disabled={solved}
-                                className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-amber-900 bg-amber-50 border border-amber-200 rounded-lg hover:bg-amber-100 disabled:opacity-40 transition-colors whitespace-nowrap cursor-pointer"
+                                className="inline-flex items-center gap-1.5 min-h-[44px] sm:min-h-[38px] px-3.5 py-2 text-xs font-semibold text-amber-900 bg-amber-50 border border-amber-200 rounded-lg hover:bg-amber-100 disabled:opacity-40 transition-colors whitespace-nowrap cursor-pointer touch-manipulation"
                             >
                                 <Lightbulb className="w-3.5 h-3.5" aria-hidden="true" />
                                 <span>Hint</span>
@@ -338,7 +338,7 @@ export function PuzzleWorkspace({
                                 onReset();
                                 playPuzzleTone("tap");
                             }}
-                            className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-[#3F3E39] bg-white border border-[#E6E3DB] rounded-lg hover:bg-[#F3F1EB] transition-colors whitespace-nowrap cursor-pointer"
+                            className="inline-flex items-center gap-1.5 min-h-[44px] sm:min-h-[38px] px-3.5 py-2 text-xs font-semibold text-[#3F3E39] bg-white border border-[#E6E3DB] rounded-lg hover:bg-[#F3F1EB] transition-colors whitespace-nowrap cursor-pointer touch-manipulation"
                         >
                             <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
                             <span>Reset</span>
@@ -350,7 +350,7 @@ export function PuzzleWorkspace({
                         type="button"
                         onClick={() => setShowRules((v) => !v)}
                         aria-expanded={showRules}
-                        className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-[#57554E] hover:text-[#161614] transition-colors whitespace-nowrap cursor-pointer"
+                        className="inline-flex items-center gap-1.5 min-h-[44px] sm:min-h-[38px] px-3 py-2 text-xs font-semibold text-[#57554E] hover:text-[#161614] transition-colors whitespace-nowrap cursor-pointer touch-manipulation"
                     >
                         <HelpCircle className="w-3.5 h-3.5" aria-hidden="true" />
                         <span>{showRules ? "Hide Rules" : "How to Play"}</span>

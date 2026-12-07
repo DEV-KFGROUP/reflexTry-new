@@ -7,6 +7,7 @@ import { SchemaInjector } from "@/components/SchemaInjector";
 import { ToolIcon } from "@/components/ToolIcon";
 import { ToolPreviewArt } from "@/components/graphics/ToolPreviewArt";
 import { SpotlightSurface } from "@/components/motion/MotionPrimitives";
+import { SketchBackdrop } from "@/components/graphics/SketchBackdrop";
 import {
     generateBreadcrumbStructuredData,
     generateItemListSchema,
@@ -74,8 +75,9 @@ export default async function ClassicsHubPage() {
             <SchemaInjector schemas={[breadcrumbSchema, webPageSchema, itemListSchema]} />
 
             {/* Full-Bleed Architectural Masthead */}
-            <div className="bg-lab-grid border-b border-[#E6E3DB] py-10 sm:py-12 px-4 sm:px-6 lg:px-8">
-                <header className="max-w-7xl mx-auto">
+            <div className="relative overflow-hidden bg-[#FAF9F6] border-b border-[#E6E3DB] py-10 sm:py-12 px-4 sm:px-6 lg:px-8">
+                <SketchBackdrop sketch="classics" variant="masthead" priority />
+                <header className="relative z-10 max-w-7xl mx-auto">
                     <div className="flex items-start gap-4 sm:gap-5 max-w-3xl">
                         <ToolIcon
                             toolId="classics"

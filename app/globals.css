@@ -115,6 +115,11 @@
     border-color: #E6E3DB;
   }
 
+  html,
+  body {
+    overflow-x: clip;
+  }
+
   body {
     @apply bg-background text-foreground;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
@@ -477,6 +482,23 @@
 @media (max-width: 639px) {
   .game-tool[data-idle="true"] .game-level-description {
     display: none;
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Mobile-Friendly Typography Guardrail: keep readable UI copy >= 12px on mobile viewports */
+@media (max-width: 767px) {
+  .text-\[10px\],
+  .text-\[11px\] {
+    font-size: 0.75rem;
+    line-height: 1.35;
   }
 }
 

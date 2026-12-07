@@ -62,7 +62,7 @@ export function FlagshipPageFrame({ id, backHref, backLabel, locale = "en", chil
                     <header className="space-y-3">
                         <Link
                             href={backHref}
-                            className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold uppercase tracking-[0.1em] text-[#78756C] hover:text-[#1E40AF] transition-colors"
+                            className="inline-flex items-center gap-1.5 min-h-[44px] py-1 text-xs font-mono font-semibold uppercase tracking-[0.1em] text-[#78756C] hover:text-[#1E40AF] transition-colors touch-manipulation"
                         >
                             <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
                             <span>{backLabel}</span>
@@ -131,7 +131,7 @@ export function FlagshipPageFrame({ id, backHref, backLabel, locale = "en", chil
                         </h2>
                         <Link
                             href="/puzzles"
-                            className="inline-flex items-center gap-1 text-xs font-semibold text-[#1E40AF] hover:text-[#161614] transition-colors whitespace-nowrap"
+                            className="inline-flex items-center gap-1 min-h-[44px] py-1 text-xs font-semibold text-[#1E40AF] hover:text-[#161614] transition-colors whitespace-nowrap touch-manipulation"
                         >
                             <span>Explore 9 Mensa Logic Puzzles</span>
                             <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -142,12 +142,12 @@ export function FlagshipPageFrame({ id, backHref, backLabel, locale = "en", chil
                             <Link
                                 key={key}
                                 href={item.path}
-                                className="group border-r border-b border-[#E6E3DB] hover:bg-[#FAF9F6] p-5 flex flex-col justify-between gap-2 transition-colors"
+                                className="group border-r border-b border-[#E6E3DB] hover:bg-[#FAF9F6] p-5 flex flex-col justify-between gap-2 transition-colors touch-manipulation"
                             >
                                 <div className="space-y-2.5">
                                     <ToolIcon toolId={key} variant="3d" size="sm" title={item.shortTitle} />
                                     <div className="space-y-1">
-                                        <p className="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#78756C]">
+                                        <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#78756C]">
                                             {categoryName}
                                         </p>
                                         <h3 className="text-sm font-semibold text-[#161614] group-hover:text-[#1E40AF] transition-colors">

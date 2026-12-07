@@ -45,6 +45,7 @@ export const CORE_TOOL_MAPPING: Record<string, string> = {
     "number-rush": "/speed/number-rush",
     "quick-sort": "/speed/quick-sort",
     "schulte-table": "/speed/schulte-table",
+    "mental-math-sprint": "/speed/mental-math-sprint",
 
     // Gaming tools
     "aim-trainer": "/gaming/aim",
@@ -64,6 +65,7 @@ export const CORE_TOOL_MAPPING: Record<string, string> = {
     "color-match": "/accuracy/color-match",
     "color-blindness": "/accuracy/color-blindness",
     "mental-rotation": "/accuracy/mental-rotation",
+    "hearing-test": "/accuracy/hearing-test",
 
     // STEM & Physics Lab (Pack A)
     "gravity-lab": "/stem/gravity-lab",
@@ -84,4 +86,8 @@ export const CORE_TOOL_MAPPING: Record<string, string> = {
     "speed-reading": "/productivity/speed-reading",
     "ten-key": "/productivity/ten-key",
     "focus-sprint": "/productivity/focus-sprint",
+
+    // Daily Word & Board Puzzles
+    "mini-crossword": "/puzzles/mini-crossword",
+    "connections": "/puzzles/connections",
 };

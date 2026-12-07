@@ -37,11 +37,19 @@ import {
   Route,
   Compass,
   ArrowUpDown,
+  ChevronDown,
+  ChevronUp,
+  HelpCircle,
 } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/context";
 import { ToolIcon } from "@/components/ToolIcon";
-import { ToolPreviewArt } from "@/components/graphics/ToolPreviewArt";
 import { SpotlightSurface } from "@/components/motion/MotionPrimitives";
+import { SketchArtFrame, SketchBackdrop } from "@/components/graphics/SketchBackdrop";
+import {
+  getToolClarity,
+  type ControlQuickFilter,
+  type DurationQuickFilter,
+} from "@/lib/tool-clarity";
 
 interface ToolItem {
   id: string;
@@ -75,6 +83,8 @@ const CATEGORIES: CategoryConfig[] = [
       { id: "wend", href: "/puzzles/wend", icon: Compass, title: "Wend Word Weave (1,200+)", desc: "Connect adjacent letters into themed words so every tile is used once." },
       { id: "pinpoint", href: "/puzzles/pinpoint", icon: Target, title: "Pinpoint Clues (1,200+)", desc: "Guess the shared category behind up to five clue words in minimal reveals." },
       { id: "crossclimb", href: "/puzzles/crossclimb", icon: ArrowUpDown, title: "Crossclimb Ladder (1,200+)", desc: "Order 1-letter-different trivia ladder words to unlock top and bottom clues." },
+      { id: "mini-crossword", href: "/puzzles/mini-crossword", icon: Grid3X3, title: "5×5 Daily Mini Crossword", desc: "Solve a crisp daily 5×5 crossword with Across & Down clues, hints, and shareable times." },
+      { id: "connections", href: "/puzzles/connections", icon: LayoutGrid, title: "Connections 4×4", desc: "Group 16 words into four hidden categories with One Away feedback and emoji share cards." },
     ],
   },
   {
@@ -132,6 +142,7 @@ const CATEGORIES: CategoryConfig[] = [
       { id: "grid", href: "/speed/grid", icon: Grid3X3, title: "Grid Speed", desc: "Locate and click matrix targets as fast as possible." },
       { id: "number-rush", href: "/speed/number-rush", icon: Hash, title: "Number Rush", desc: "Visual scanning test to locate numbers in sequential order." },
       { id: "quick-sort", href: "/speed/quick-sort", icon: ArrowRight, title: "Quick Sort", desc: "Categorize falling items under high speed before they overflow." },
+      { id: "mental-math-sprint", href: "/speed/mental-math-sprint", icon: Calculator, title: "120s Mental Math Sprint", desc: "Zero-latency auto-advancing Zetamac-style arithmetic sprint with Standard & Quant modes." },
     ],
   },
   {
@@ -163,6 +174,7 @@ const CATEGORIES: CategoryConfig[] = [
       { id: "color-match", href: "/accuracy/color-match", icon: Activity, title: "Color Match", desc: "Match target colors from memory after they fade." },
       { id: "color-blindness", href: "/accuracy/color-blindness", icon: Eye, title: "Color Vision", desc: "Practice identifying numbers in generated color-dot patterns." },
       { id: "mental-rotation", href: "/accuracy/mental-rotation", icon: Brain, title: "Mental Rotation", desc: "Compare rotated shapes and spot mirrored objects." },
+      { id: "hearing-test", href: "/accuracy/hearing-test", icon: Volume2, title: "Hearing & Pitch Ear Test", desc: "Safe 8–19 kHz frequency sweep and adaptive cent-level pitch discrimination lab." },
     ],
   },
   {
@@ -232,6 +244,9 @@ export default function AllToolsClient() {
   const { t, getLocalizedHref } = useTranslation();
   const [searchQuery, setSearchQuery] = useState("");
   const [activeCategory, setActiveCategory] = useState<string>("all");
+  const [controlFilter, setControlFilter] = useState<ControlQuickFilter>("all");
+  const [durationFilter, setDurationFilter] = useState<DurationQuickFilter>("all");
+  const [expandedHref, setExpandedHref] = useState<string | null>(null);
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -244,37 +259,81 @@ export default function AllToolsClient() {
     const query = searchQuery.trim().toLowerCase();
     return CATEGORIES.filter((cat) => activeCategory === "all" || cat.id === activeCategory)
       .map((cat) => {
-        if (!query) return cat;
         const matchedTools = cat.tools.filter((tool) => {
-          const localizedTitle = t(`tools.${tool.id}.title`, tool.title).toLowerCase();
-          const localizedDesc = t(`tools.${tool.id}.desc`, tool.desc).toLowerCase();
-          return (
-            localizedTitle.includes(query) ||
-            localizedDesc.includes(query) ||
-            tool.title.toLowerCase().includes(query) ||
-            tool.desc.toLowerCase().includes(query) ||
-            cat.label.toLowerCase().includes(query)
-          );
+          const clarity = getToolClarity(tool.href);
+
+          if (controlFilter === "tap") {
+            if (
+              clarity.controls !== "Tap or Click" &&
+              clarity.controls !== "Tap or Keys" &&
+              clarity.controls !== "Mouse / Touch"
+            ) {
+              return false;
+            }
+          } else if (controlFilter === "keyboard") {
+            if (clarity.controls !== "Keyboard" && clarity.controls !== "Tap or Keys") {
+              return false;
+            }
+          } else if (controlFilter === "audio") {
+            if (clarity.controls !== "Audio + Tap") return false;
+          } else if (controlFilter === "two-player") {
+            if (clarity.controls !== "2 Players") return false;
+          }
+
+          if (durationFilter === "quick") {
+            if (
+              !clarity.duration.includes("sec") &&
+              clarity.duration !== "1 min" &&
+              clarity.duration !== "1–2 min"
+            ) {
+              return false;
+            }
+          } else if (durationFilter === "utility") {
+            if (clarity.duration !== "Utility") return false;
+          }
+
+          if (!query) return true;
+
+          const haystack = [
+            tool.title,
+            tool.desc,
+            clarity.title,
+            clarity.plainSummary,
+            clarity.duration,
+            clarity.controls,
+            cat.label,
+            ...clarity.keywords,
+            ...clarity.steps,
+          ]
+            .join(" ")
+            .toLowerCase();
+
+          return query.split(/\s+/).every((token) => haystack.includes(token));
         });
         return { ...cat, tools: matchedTools };
       })
       .filter((cat) => cat.tools.length > 0);
-  }, [activeCategory, searchQuery, t]);
+  }, [activeCategory, controlFilter, durationFilter, searchQuery]);
 
   const visibleCount = useMemo(
     () => filteredCategories.reduce((sum, cat) => sum + cat.tools.length, 0),
     [filteredCategories]
   );
 
-  const hasFilters = activeCategory !== "all" || searchQuery.trim().length > 0;
+  const hasFilters =
+    activeCategory !== "all" ||
+    controlFilter !== "all" ||
+    durationFilter !== "all" ||
+    searchQuery.trim().length > 0;
 
   return (
     <div className="bg-[#FAF9F6] text-[#161614] min-h-screen">
-      {/* Precision Masthead Band */}
-      <div className="bg-lab-grid border-b border-[#E6E3DB] py-10 sm:py-12 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+      {/* Precision Masthead Band with Bespoke Sketch Backdrop */}
+      <div className="relative overflow-hidden bg-[#FAF9F6] border-b border-[#E6E3DB] py-10 sm:py-12 px-4 sm:px-6 lg:px-8">
+        <SketchBackdrop sketch="hero" variant="masthead" priority />
+        <div className="relative z-10 max-w-7xl mx-auto">
           <header className="space-y-3 max-w-3xl">
-            <div className="inline-flex items-center gap-2 text-[11px] font-mono font-semibold uppercase tracking-[0.14em] text-[#57554E]">
+            <div className="inline-flex items-center gap-2 text-xs font-mono font-semibold uppercase tracking-[0.12em] text-[#57554E]">
               <span className="h-[1px] w-5 bg-[#1E40AF]" aria-hidden="true" />
               <span>{`Directory · ${TOTAL_TOOL_COUNT} Interactive Tools & Benchmarks`}</span>
             </div>
@@ -332,10 +391,10 @@ export default function AllToolsClient() {
                 className="group flex flex-col justify-between h-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#1E40AF]"
               >
                 <div>
-                  <ToolPreviewArt artId={portal.artId} className="h-36" badge={portal.badge} />
+                  <SketchArtFrame sketch={portal.artId} label={portal.badge} className="h-36" sizes="(max-width: 768px) 100vw, 400px" />
                   <div className="p-5 space-y-1.5">
                     <p
-                      className={`text-[11px] font-mono font-semibold uppercase tracking-[0.1em] ${
+                      className={`text-xs font-mono font-semibold uppercase tracking-[0.08em] ${
                         portal.kickerAccent ? "text-[#1E40AF]" : "text-[#78756C]"
                       }`}
                     >
@@ -372,7 +431,7 @@ export default function AllToolsClient() {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search tools by name or skill..."
+                placeholder="Search in plain words: typing, ears, crossword, calculator..."
                 aria-label="Search tools"
                 className="w-full min-h-[44px] pl-10 pr-9 py-2.5 text-sm bg-[#FAF9F6] border border-[#E6E3DB] rounded-xl text-[#161614] placeholder:text-[#78756C] focus:outline-none focus:bg-white focus:ring-2 focus:ring-[#1E40AF]/20 focus:border-[#1E40AF] transition-colors"
               />
@@ -381,9 +440,9 @@ export default function AllToolsClient() {
                   type="button"
                   onClick={() => setSearchQuery("")}
                   aria-label="Clear search"
-                  className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-md text-[#78756C] hover:text-[#161614] hover:bg-[#F3F1EB] transition-colors cursor-pointer"
+                  className="absolute right-0.5 top-1/2 -translate-y-1/2 inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-md text-[#78756C] hover:text-[#161614] hover:bg-[#F3F1EB] transition-colors cursor-pointer touch-manipulation"
                 >
-                  <X className="w-3.5 h-3.5" aria-hidden="true" />
+                  <X className="w-4 h-4" aria-hidden="true" />
                 </button>
               )}
             </div>
@@ -399,8 +458,10 @@ export default function AllToolsClient() {
                   onClick={() => {
                     setSearchQuery("");
                     setActiveCategory("all");
+                    setControlFilter("all");
+                    setDurationFilter("all");
                   }}
-                  className="text-[#1E40AF] hover:text-[#161614] font-sans font-semibold underline underline-offset-2 cursor-pointer"
+                  className="inline-flex items-center min-h-[44px] px-2 text-[#1E40AF] hover:text-[#161614] font-sans font-semibold underline underline-offset-2 cursor-pointer touch-manipulation"
                 >
                   Reset filters
                 </button>
@@ -408,18 +469,61 @@ export default function AllToolsClient() {
             </div>
           </div>
 
+          {/* Quick How-You-Play Filters */}
+          <div className="flex flex-wrap items-center gap-2 pt-3 border-t border-[#F0EDE6]">
+            <span className="text-[11px] font-mono uppercase tracking-[0.1em] text-[#78756C] mr-1">
+              Quick Filter:
+            </span>
+            {(
+              [
+                { id: "quick", label: "Under 2 min", type: "duration" },
+                { id: "utility", label: "Study Utilities", type: "duration" },
+                { id: "keyboard", label: "Keyboard", type: "control" },
+                { id: "tap", label: "Tap / Click", type: "control" },
+                { id: "audio", label: "Audio", type: "control" },
+                { id: "two-player", label: "2-Player", type: "control" },
+              ] as const
+            ).map((chip) => {
+              const active =
+                chip.type === "duration"
+                  ? durationFilter === chip.id
+                  : controlFilter === chip.id;
+              return (
+                <button
+                  key={chip.id}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => {
+                    if (chip.type === "duration") {
+                      setDurationFilter(active ? "all" : chip.id);
+                    } else {
+                      setControlFilter(active ? "all" : chip.id);
+                    }
+                  }}
+                  className={`min-h-[40px] px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer touch-manipulation ${
+                    active
+                      ? "bg-[#1E40AF] text-white"
+                      : "bg-white border border-[#E6E3DB] text-[#57554E] hover:border-[#1E40AF] hover:text-[#1E40AF]"
+                  }`}
+                >
+                  {chip.label}
+                </button>
+              );
+            })}
+          </div>
+
           {/* Segmented Category Filter Tabs */}
           <div
             role="tablist"
             aria-label="Filter tools by arena"
-            className="flex flex-wrap gap-1.5 pt-3 border-t border-[#F0EDE6]"
+            className="flex flex-wrap gap-2 pt-3 border-t border-[#F0EDE6]"
           >
             <button
               type="button"
               role="tab"
               aria-selected={activeCategory === "all"}
               onClick={() => setActiveCategory("all")}
-              className={`min-h-[38px] px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer touch-manipulation ${
+              className={`min-h-[44px] sm:min-h-[38px] px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer touch-manipulation ${
                 activeCategory === "all"
                   ? "bg-[#161614] text-[#FAF9F6]"
                   : "bg-[#FAF9F6] border border-[#E6E3DB] text-[#57554E] hover:border-[#161614] hover:text-[#161614]"
@@ -436,7 +540,7 @@ export default function AllToolsClient() {
                   role="tab"
                   aria-selected={isSelected}
                   onClick={() => setActiveCategory(cat.id)}
-                  className={`min-h-[38px] px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer touch-manipulation ${
+                  className={`min-h-[44px] sm:min-h-[38px] px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer touch-manipulation ${
                     isSelected
                       ? "bg-[#161614] text-[#FAF9F6]"
                       : "bg-[#FAF9F6] border border-[#E6E3DB] text-[#57554E] hover:border-[#161614] hover:text-[#161614]"
@@ -467,8 +571,10 @@ export default function AllToolsClient() {
               onClick={() => {
                 setSearchQuery("");
                 setActiveCategory("all");
+                setControlFilter("all");
+                setDurationFilter("all");
               }}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#161614] hover:bg-[#2C2B27] text-[#FAF9F6] text-sm font-semibold transition-colors cursor-pointer"
+              className="inline-flex items-center gap-2 min-h-[44px] px-5 py-2.5 rounded-lg bg-[#161614] hover:bg-[#2C2B27] text-[#FAF9F6] text-sm font-semibold transition-colors cursor-pointer touch-manipulation"
             >
               Clear filters
             </button>
@@ -497,51 +603,90 @@ export default function AllToolsClient() {
                   <Link
                     href={getLocalizedHref(`/${category.id}`)}
                     prefetch={false}
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#57554E] hover:text-[#1E40AF] transition-colors shrink-0"
+                    className="inline-flex items-center gap-1.5 min-h-[44px] py-1 text-xs font-semibold text-[#57554E] hover:text-[#1E40AF] transition-colors shrink-0 touch-manipulation"
                   >
                     <span>{t("home.enterArena", "View Arena")}</span>
                     <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                   </Link>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 border-t border-l border-[#E6E3DB] bg-white rounded-2xl overflow-hidden shadow-[0_1px_2px_rgba(22,22,20,0.03)]">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-[#E6E3DB] bg-white rounded-2xl overflow-hidden shadow-[0_1px_2px_rgba(22,22,20,0.03)]">
                   {category.tools.map((tool) => {
-                    const localizedTitle = t(`tools.${tool.id}.title`, tool.title);
+                    const clarity = getToolClarity(tool.href);
+                    const isExpanded = expandedHref === tool.href;
                     return (
-                      <Link
+                      <article
                         key={tool.id}
-                        href={getLocalizedHref(tool.href)}
-                        prefetch={false}
-                        className="group p-5 border-r border-b border-[#E6E3DB] hover:bg-[#FAF9F6] transition-colors flex flex-col justify-between h-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#1E40AF]"
+                        className="p-5 border-r border-b border-[#E6E3DB] hover:bg-[#FAF9F6]/70 transition-colors flex flex-col justify-between gap-4 h-full"
                       >
-                        <div className="space-y-3.5">
-                          <ToolIcon
-                            toolId={tool.href}
-                            variant="3d"
-                            size="md"
-                            interactive
-                            title={localizedTitle}
-                          />
-                          <div>
-                            <h3 className="text-sm font-semibold text-[#161614] group-hover:text-[#1E40AF] transition-colors leading-snug mb-1">
-                              {localizedTitle}
-                            </h3>
-                            <p className="text-xs text-[#57554E] leading-relaxed line-clamp-2">
-                              {t(`tools.${tool.id}.desc`, tool.desc)}
-                            </p>
+                        <div className="space-y-3">
+                          <div className="flex items-start gap-3">
+                            <ToolIcon
+                              toolId={tool.href}
+                              variant="3d"
+                              size="md"
+                              interactive
+                              title={clarity.title}
+                              className="shrink-0 mt-0.5"
+                            />
+                            <div className="min-w-0 flex-1 space-y-0.5">
+                              <Link
+                                href={getLocalizedHref(tool.href)}
+                                prefetch={false}
+                                className="block text-[15px] font-semibold text-[#161614] hover:text-[#1E40AF] transition-colors leading-snug"
+                              >
+                                {clarity.title}
+                              </Link>
+                              <p className="text-[11px] font-mono text-[#78756C]">
+                                {clarity.duration} · {clarity.controls}
+                              </p>
+                            </div>
                           </div>
+
+                          <p className="text-xs sm:text-[13px] text-[#3F3E39] leading-relaxed">
+                            {clarity.plainSummary}
+                          </p>
+
+                          {isExpanded && (
+                            <ol className="pt-2.5 border-t border-[#EFECE4] space-y-1.5 text-xs text-[#57554E]">
+                              {clarity.steps.map((step, idx) => (
+                                <li key={step} className="flex items-baseline gap-2 leading-snug">
+                                  <span className="font-mono font-semibold text-[#1E40AF] tabular-nums shrink-0">
+                                    0{idx + 1}
+                                  </span>
+                                  <span className="text-[#161614]">{step}</span>
+                                </li>
+                              ))}
+                            </ol>
+                          )}
                         </div>
 
-                        <div className="flex items-center justify-between pt-3.5 mt-4 border-t border-[#F0EDE6]">
-                          <span className="text-xs font-medium text-[#78756C] group-hover:text-[#1E40AF] transition-colors">
-                            Open tool
-                          </span>
-                          <ArrowRight
-                            className="w-3.5 h-3.5 text-[#78756C] group-hover:text-[#1E40AF] group-hover:translate-x-0.5 transition-all"
-                            aria-hidden="true"
-                          />
+                        <div className="flex items-center justify-between pt-3 border-t border-[#F0EDE6] gap-2">
+                          <button
+                            type="button"
+                            onClick={() => setExpandedHref(isExpanded ? null : tool.href)}
+                            aria-expanded={isExpanded}
+                            className="inline-flex items-center gap-1 min-h-[44px] pr-2 text-xs font-medium text-[#57554E] hover:text-[#161614] transition-colors cursor-pointer touch-manipulation"
+                          >
+                            <HelpCircle className="w-3.5 h-3.5 text-[#78756C]" aria-hidden="true" />
+                            <span>{isExpanded ? "Hide steps" : "How to play"}</span>
+                            {isExpanded ? (
+                              <ChevronUp className="w-3.5 h-3.5" aria-hidden="true" />
+                            ) : (
+                              <ChevronDown className="w-3.5 h-3.5" aria-hidden="true" />
+                            )}
+                          </button>
+
+                          <Link
+                            href={getLocalizedHref(tool.href)}
+                            prefetch={false}
+                            className="inline-flex items-center gap-1 min-h-[44px] pl-2 text-xs font-semibold text-[#1E40AF] hover:text-[#161614] transition-colors whitespace-nowrap touch-manipulation"
+                          >
+                            <span>Open tool</span>
+                            <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                          </Link>
                         </div>
-                      </Link>
+                      </article>
                     );
                   })}
                 </div>

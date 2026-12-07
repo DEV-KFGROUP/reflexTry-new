@@ -11,33 +11,34 @@ import {
     InteractiveDotCanvas,
     SpotlightSurface,
 } from "@/components/motion/MotionPrimitives";
+import { SketchBackdrop } from "@/components/graphics/SketchBackdrop";
 
 type QuickPhase = "idle" | "waiting" | "ready" | "early" | "result";
 
 const QUICK_LAUNCH_TOOLS = [
     {
-        id: "queens",
-        label: "Queens",
-        meta: "Daily Logic · 1,200+ levels",
-        href: "/puzzles/queens",
+        id: "mini-crossword",
+        label: "5×5 Mini Crossword",
+        meta: "2 min · Daily word clues",
+        href: "/puzzles/mini-crossword",
     },
     {
         id: "sequence",
         label: "Sequence Memory",
-        meta: "Working Span Benchmark",
+        meta: "1 min · Repeat lit tiles",
         href: "/memory/sequence",
     },
     {
         id: "typing",
         label: "Typing Speed",
-        meta: "WPM & Accuracy",
+        meta: "30 sec · Check WPM",
         href: "/speed/typing",
     },
     {
-        id: "aim",
-        label: "Aim Trainer",
-        meta: "Mouse Control Drill",
-        href: "/gaming/aim",
+        id: "mental-math-sprint",
+        label: "Mental Math Sprint",
+        meta: "2 min · Rapid arithmetic",
+        href: "/speed/mental-math-sprint",
     },
 ] as const;
 
@@ -125,19 +126,16 @@ export function HeroSection() {
 
     return (
         <section className="relative bg-[#FAF9F6] border-b border-[#E6E3DB] overflow-hidden">
-            {/* Pointer-reactive architectural dot field (Framer Dot-Grid inspired, zero idle CPU) */}
-            <InteractiveDotCanvas />
-            {/* Soft radial paper wash so the editorial typography stays crisp */}
-            <div
-                className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(250,249,246,0.9)_0%,rgba(250,249,246,0.35)_52%,rgba(250,249,246,0.92)_100%)]"
-                aria-hidden="true"
-            />
+            {/* Bespoke architectural & scientific pen-and-ink notebook sketch background */}
+            <SketchBackdrop sketch="hero" variant="hero" priority />
+            {/* Pointer-reactive architectural dot field (zero idle CPU) */}
+            <InteractiveDotCanvas className="opacity-65" />
 
             <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-14 sm:pt-14 sm:pb-16">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
                     {/* Left Editorial Column */}
                     <div className="lg:col-span-5 flex flex-col justify-center items-start text-left gap-6 min-w-0">
-                        <div className="inline-flex items-center gap-2 text-[11px] font-mono font-semibold tracking-[0.14em] uppercase text-[#57554E]">
+                        <div className="inline-flex items-center gap-2 text-xs font-mono font-semibold tracking-[0.12em] uppercase text-[#57554E]">
                             <span className="h-[1px] w-5 bg-[#1E40AF]" aria-hidden="true" />
                             <span>{t("home.heroBadge", "Independent Cognitive & Puzzle Lab")}</span>
                         </div>
@@ -157,30 +155,30 @@ export function HeroSection() {
                             <strong className="font-semibold text-[#161614]">
                                 {TOOL_COUNT} free browser tools
                             </strong>{" "}
-                            for reaction time, working memory, typing speed, and aim—plus 9 daily logic puzzles with 10,800+ handcrafted levels.
+                            for reaction time, memory, daily puzzles, typing, math, and study—no sign-up needed. Try the reaction pad here or pick a goal below.
                         </p>
 
                         {/* Disciplined Primary + Secondary Action Hierarchy */}
                         <div className="flex flex-wrap items-center gap-3 pt-1">
                             <Link
-                                href={getLocalizedHref("/reflex/reaction")}
+                                href={getLocalizedHref("/cognitive-profile")}
                                 className="inline-flex items-center gap-2 min-h-[48px] px-6 py-3 rounded-xl text-sm font-semibold bg-[#161614] hover:bg-[#2C2B27] text-[#FAF9F6] shadow-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E40AF] focus-visible:ring-offset-2 whitespace-nowrap touch-manipulation"
                             >
-                                <span>{t("home.startTesting", "Start First Test")}</span>
+                                <span>Take 3-Min Brain Check</span>
                                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
                             </Link>
                             <Link
                                 href={getLocalizedHref("/puzzles")}
                                 className="inline-flex items-center gap-2 min-h-[48px] px-5 py-3 rounded-xl text-sm font-semibold border border-[#D8D4C9] bg-white text-[#161614] hover:bg-[#F3F1EC] hover:border-[#161614] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E40AF] focus-visible:ring-offset-2 whitespace-nowrap touch-manipulation"
                             >
-                                <span>9 Logic Puzzles</span>
+                                <span>Daily Puzzles</span>
                             </Link>
-                            <Link
-                                href={getLocalizedHref("/tools")}
+                            <a
+                                href="#tool-finder"
                                 className="inline-flex items-center gap-1.5 min-h-[44px] px-2 py-2 text-sm font-medium text-[#57554E] hover:text-[#161614] underline underline-offset-4 decoration-[#D8D4C9] hover:decoration-[#161614] transition-colors whitespace-nowrap touch-manipulation"
                             >
-                                <span>Browse all {TOOL_COUNT} tools</span>
-                            </Link>
+                                <span>Find a tool below</span>
+                            </a>
                         </div>
 
                         {/* Unboxed Hairline-Divided Key Figures */}
@@ -194,7 +192,7 @@ export function HeroSection() {
                                     key={stat.label}
                                     className={idx > 0 ? "border-l border-[#DCD8CE] pl-3 sm:pl-4 min-w-0" : "min-w-0"}
                                 >
-                                    <dt className="text-[11px] font-medium text-[#78756C] leading-snug">
+                                    <dt className="text-xs font-medium text-[#78756C] leading-snug">
                                         {stat.label}
                                     </dt>
                                     <dd className="text-lg sm:text-2xl font-mono font-semibold text-[#161614] tabular-nums mt-0.5 tracking-tight">
@@ -207,7 +205,7 @@ export function HeroSection() {
 
                     {/* Right Interactive Reaction Bench & Quick Launch */}
                     <div className="lg:col-span-7 w-full min-w-0 flex">
-                        <SpotlightSurface className="surface-elevated w-full rounded-2xl flex flex-col justify-between overflow-hidden">
+                        <SpotlightSurface className="surface-elevated bg-white/94 backdrop-blur-[2px] w-full rounded-2xl flex flex-col justify-between overflow-hidden">
                             {/* Top Bench Header */}
                             <div className="px-5 sm:px-6 py-3.5 border-b border-[#EFECE4] bg-[#FAF9F6]/70 flex flex-wrap items-center justify-between gap-2">
                                 <div className="flex items-center gap-2 text-xs text-[#57554E]">
@@ -216,7 +214,7 @@ export function HeroSection() {
                                         Quick Reaction Bench
                                     </span>
                                     <span className="text-[#C9C4B8]" aria-hidden="true">·</span>
-                                    <span className="font-mono text-[11px] uppercase tracking-wider text-[#78756C]">
+                                    <span className="font-mono text-xs uppercase tracking-wider text-[#78756C]">
                                         {statusLabel[phase]}
                                     </span>
                                 </div>
@@ -239,7 +237,7 @@ export function HeroSection() {
                                             type="button"
                                             onClick={resetSession}
                                             aria-label="Reset quick reaction trials"
-                                            className="inline-flex items-center justify-center p-1 rounded-md text-[#57554E] hover:text-[#161614] hover:bg-[#EFECE4] transition-colors cursor-pointer"
+                                            className="inline-flex items-center justify-center min-w-[44px] min-h-[44px] p-2 rounded-md text-[#57554E] hover:text-[#161614] hover:bg-[#EFECE4] transition-colors cursor-pointer touch-manipulation"
                                         >
                                             <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
                                         </button>
@@ -344,7 +342,7 @@ export function HeroSection() {
                                     </div>
                                     <Link
                                         href={getLocalizedHref("/reflex/reaction")}
-                                        className="inline-flex items-center gap-1 font-semibold text-[#1E40AF] hover:text-[#161614] transition-colors whitespace-nowrap"
+                                        className="inline-flex items-center gap-1 min-h-[44px] py-1 font-semibold text-[#1E40AF] hover:text-[#161614] transition-colors whitespace-nowrap touch-manipulation"
                                     >
                                         <span>Open full 5-round benchmark</span>
                                         <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -373,7 +371,7 @@ export function HeroSection() {
                                                 <p className="text-xs font-semibold text-[#161614] group-hover:text-[#1E40AF] truncate transition-colors">
                                                     {tool.label}
                                                 </p>
-                                                <p className="text-[11px] text-[#78756C] truncate">
+                                                <p className="text-xs text-[#78756C] truncate">
                                                     {tool.meta}
                                                 </p>
                                             </div>

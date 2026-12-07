@@ -159,16 +159,22 @@ export const PRIMARY_HEADER_LINKS: SiteNavLink[] = [
 export const FEATURED_FLAGSHIP_LINKS: SiteNavLink[] = [
     { label: "Reaction Time", href: "/reflex/reaction" },
     { label: "Queens Puzzle", href: "/puzzles/queens" },
-    { label: "Tango Puzzle", href: "/puzzles/tango" },
+    { label: "5×5 Mini Crossword", href: "/puzzles/mini-crossword" },
+    { label: "Connections 4×4", href: "/puzzles/connections" },
     { label: "Wordle", href: "/classics/wordle" },
     { label: "Chess vs AI", href: "/classics/chess" },
-    { label: "Aim Trainer", href: "/gaming/aim" },
+    { label: "Mental Math Sprint", href: "/speed/mental-math-sprint" },
+    { label: "Hearing & Pitch Test", href: "/accuracy/hearing-test" },
     { label: "Typing Speed", href: "/speed/typing" },
     { label: "Graphing Calculator", href: "/productivity/graphing-calculator" },
-    { label: "Solar Gravity 3D", href: "/lab-3d/solar-gravity" },
 ];
 
 export const PROGRESS_LINKS: SiteNavLink[] = [
+    {
+        label: "3-Min Cognitive Profile",
+        href: "/cognitive-profile",
+        description: "4-axis Reflex, Memory, Speed & Logic radar benchmark.",
+    },
     {
         label: "Personal Statistics",
         href: "/statistics",

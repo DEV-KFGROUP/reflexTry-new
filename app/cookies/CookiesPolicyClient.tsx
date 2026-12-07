@@ -94,9 +94,12 @@ export default function CookiesPolicyClient() {
             <p>
               Google AdSense and Google Analytics may place third-party cookies
               when you browse Reflextry to measure aggregate traffic trends and
-              deliver advertisements. You can update your analytics and
-              advertising consent preferences at any time via the Cookie
-              Preferences control in the site footer.
+              deliver advertisements. We use Google Consent Mode v2 with
+              region-based defaults: visitors in the European Economic Area
+              (EEA), the United Kingdom, and Switzerland default to optional
+              analytics and advertising cookies disabled until they opt in, while
+              visitors in other regions can opt out or customize preferences at
+              any time via the Cookie Preferences control in the site footer.
             </p>
           </section>
 

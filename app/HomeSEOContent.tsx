@@ -39,7 +39,7 @@ export function HomeSEOContent() {
     ];
 
     return (
-        <section className="cv-auto w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+        <section className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
             <div className="border-t border-[#D8D4C9] pt-14 grid grid-cols-1 lg:grid-cols-12 gap-12">
                 {/* Left Editorial Notes */}
                 <div className="lg:col-span-7 space-y-10 max-w-2xl">
@@ -113,7 +113,7 @@ export function HomeSEOContent() {
                 {/* Right Column: Clean Editorial FAQ */}
                 <div className="lg:col-span-5 space-y-6 lg:border-l lg:border-[#E6E3DB] lg:pl-10">
                     <div>
-                        <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#78756C]">
+                        <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#78756C]">
                             Common Questions
                         </p>
                         <h2 className="font-serif text-2xl font-medium text-[#161614] tracking-tight mt-1">

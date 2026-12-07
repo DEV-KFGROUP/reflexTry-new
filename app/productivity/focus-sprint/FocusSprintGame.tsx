@@ -2,9 +2,10 @@
 
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import Link from "next/link";
-import { ArrowLeft, Clock, Zap, Play, RotateCcw, CheckCircle2, Activity, FastForward } from "lucide-react";
+import { ArrowLeft, Clock, Zap, Play, RotateCcw, CheckCircle2, Activity, FastForward, Volume2, VolumeX } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/context";
 import { ScoreHistory } from "@/utils/scoreHistory";
+import { fillAmbientNoiseBuffer, type AmbientNoiseMode } from "@/lib/tools-suite/audio-lab";
 
 type Stage = "setup" | "preCheck" | "sprint" | "postCheck" | "summary";
 type TrialState = "ready" | "waiting" | "go" | "tooSoon";
@@ -35,10 +36,84 @@ export default function FocusSprintGame() {
     const [remainingSec, setRemainingSec] = useState<number>(60);
     const [actualSprintSec, setActualSprintSec] = useState<number>(0);
 
+    // Pure Web Audio Ambient Focus Soundscape state
+    const [ambientMode, setAmbientMode] = useState<AmbientNoiseMode>("off");
+    const [ambientVolume, setAmbientVolume] = useState<number>(35);
+    const audioCtxRef = useRef<AudioContext | null>(null);
+    const noiseNodeRef = useRef<AudioBufferSourceNode | null>(null);
+    const noiseGainRef = useRef<GainNode | null>(null);
+
     const sprintEndAtRef = useRef<number>(0);
     const sprintStartAtRef = useRef<number>(0);
     const waitTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
     const goAtRef = useRef<number>(0);
+
+    const stopAmbientNoise = useCallback(() => {
+        if (noiseNodeRef.current) {
+            try {
+                noiseNodeRef.current.stop();
+                noiseNodeRef.current.disconnect();
+            } catch {
+                // already stopped
+            }
+            noiseNodeRef.current = null;
+        }
+        noiseGainRef.current = null;
+    }, []);
+
+    const startAmbientNoise = useCallback(
+        (mode: AmbientNoiseMode, volPct: number) => {
+            stopAmbientNoise();
+            if (mode === "off" || typeof window === "undefined") return;
+
+            if (!audioCtxRef.current) {
+                const AudioCtx =
+                    window.AudioContext ||
+                    (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
+                if (!AudioCtx) return;
+                audioCtxRef.current = new AudioCtx();
+            }
+            const ctx = audioCtxRef.current;
+            if (ctx.state === "suspended") ctx.resume().catch(() => {});
+
+            const sampleRate = ctx.sampleRate || 44100;
+            const buffer = ctx.createBuffer(1, sampleRate * 3, sampleRate);
+            fillAmbientNoiseBuffer(buffer.getChannelData(0), mode);
+
+            const source = ctx.createBufferSource();
+            source.buffer = buffer;
+            source.loop = true;
+
+            const filter = ctx.createBiquadFilter();
+            filter.type = "lowpass";
+            filter.frequency.value = mode === "brown" ? 520 : mode === "rain" ? 1600 : 2800;
+
+            const gain = ctx.createGain();
+            const safeGain = Math.min(0.18, (volPct / 100) * 0.18);
+            gain.gain.setValueAtTime(safeGain, ctx.currentTime);
+
+            source.connect(filter);
+            filter.connect(gain);
+            gain.connect(ctx.destination);
+            source.start();
+
+            noiseNodeRef.current = source;
+            noiseGainRef.current = gain;
+        },
+        [stopAmbientNoise]
+    );
+
+    const handleAmbientModeChange = (mode: AmbientNoiseMode) => {
+        setAmbientMode(mode);
+        startAmbientNoise(mode, ambientVolume);
+    };
+
+    useEffect(() => {
+        if (noiseGainRef.current && audioCtxRef.current) {
+            const safeGain = Math.min(0.18, (ambientVolume / 100) * 0.18);
+            noiseGainRef.current.gain.setTargetAtTime(safeGain, audioCtxRef.current.currentTime, 0.04);
+        }
+    }, [ambientVolume]);
 
     const clearWaitTimer = () => {
         if (waitTimerRef.current) {
@@ -92,8 +167,15 @@ export default function FocusSprintGame() {
     }, [stage, startNextTrial]);
 
     useEffect(() => {
-        return () => clearWaitTimer();
-    }, []);
+        return () => {
+            clearWaitTimer();
+            stopAmbientNoise();
+            if (audioCtxRef.current) {
+                audioCtxRef.current.close().catch(() => {});
+                audioCtxRef.current = null;
+            }
+        };
+    }, [stopAmbientNoise]);
 
     const handleReactionPadClick = () => {
         if (trialState === "waiting") {
@@ -193,6 +275,59 @@ export default function FocusSprintGame() {
                         <div className="text-lg font-bold text-teal-700">{preAvgMs} ms</div>
                     </div>
                 )}
+            </div>
+
+            {/* Ambient Focus Soundscape Bar (Pure Web Audio, zero external files) */}
+            <div
+                data-testid="focus-ambient-soundscape"
+                className="bg-white border border-[#E6E3DB] rounded-2xl p-4 sm:px-6 flex flex-col md:flex-row md:items-center justify-between gap-3"
+            >
+                <div className="flex flex-wrap items-center gap-2">
+                    <span className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold uppercase tracking-wider text-[#57554E] mr-1">
+                        {ambientMode === "off" ? (
+                            <VolumeX className="w-4 h-4 text-[#78756C]" aria-hidden="true" />
+                        ) : (
+                            <Volume2 className="w-4 h-4 text-teal-700" aria-hidden="true" />
+                        )}
+                        <span>Focus Audio:</span>
+                    </span>
+                    {(
+                        [
+                            { id: "off", label: "Off" },
+                            { id: "brown", label: "Brown Noise" },
+                            { id: "pink", label: "Pink Noise" },
+                            { id: "rain", label: "Soft Rain" },
+                        ] as { id: AmbientNoiseMode; label: string }[]
+                    ).map((opt) => (
+                        <button
+                            key={opt.id}
+                            type="button"
+                            onClick={() => handleAmbientModeChange(opt.id)}
+                            data-testid={`ambient-mode-${opt.id}`}
+                            aria-pressed={ambientMode === opt.id}
+                            className={`cursor-pointer min-h-[40px] px-3.5 py-1.5 rounded-xl border text-xs font-semibold transition-colors touch-manipulation ${
+                                ambientMode === opt.id
+                                    ? "bg-[#161614] text-[#FAF9F6] border-[#161614]"
+                                    : "bg-[#FAF9F6] text-[#57554E] border-[#E6E3DB] hover:text-[#161614]"
+                            }`}
+                        >
+                            {opt.label}
+                        </button>
+                    ))}
+                </div>
+
+                <label className="flex items-center gap-2.5 text-xs font-mono text-[#57554E] shrink-0">
+                    <span>Vol {ambientVolume}%</span>
+                    <input
+                        type="range"
+                        min={5}
+                        max={100}
+                        value={ambientVolume}
+                        onChange={(e) => setAmbientVolume(Number(e.target.value))}
+                        aria-label="Ambient focus audio volume"
+                        className="w-24 accent-teal-700"
+                    />
+                </label>
             </div>
 
             {/* Stage Card */}

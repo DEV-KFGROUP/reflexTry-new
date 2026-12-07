@@ -95,6 +95,26 @@ const DIFFICULTIES: Record<DiffId, DiffConfig> = {
 
 const DIFF_ORDER: DiffId[] = ["beginner", "easy", "normal", "hard", "professional"];
 
+type TypingDuration = 15 | 30 | 60;
+type PromptMode = "prose" | "quote" | "code";
+
+const TYPING_DURATIONS: TypingDuration[] = [15, 30, 60];
+
+const DAILY_QUOTES: string[] = [
+  "Simplicity is about subtracting the obvious and adding the meaningful. Focus your attention on one keystroke at a time.",
+  "We are what we repeatedly do. Excellence, then, is not an act, but a habit practiced daily with calm precision.",
+  "Clarity of thought shows up first in clarity of pace. Slow down enough to stay accurate, and speed follows naturally.",
+  "The secret of getting ahead is getting started. Break complex tasks into small manageable blocks and finish each one cleanly.",
+  "Attention is the rarest and purest form of generosity. Guard your deep work window as carefully as your finest craft.",
+];
+
+const CODE_SNIPPETS: string[] = [
+  "export function clamp(val: number, min: number, max: number): number { return Math.max(min, Math.min(max, val)); }",
+  "const scores = results.filter((r) => r.accuracy >= 95).map((r) => Math.round(r.wpm)).sort((a, b) => b - a);",
+  "async function fetchMetrics(url: string) { const res = await fetch(url); if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); }",
+  "interface Benchmark { id: string; wpm: number; accuracy: number; timestamp: number; } const best: Benchmark = { id: 'daily', wpm: 92, accuracy: 99, timestamp: Date.now() };",
+];
+
 /* ─────────────────────────────────────────────
    DIFFICULTY CARD
 ───────────────────────────────────────────── */
@@ -152,6 +172,8 @@ export default function TypingGame() {
 
   const [gameState, setGameState] = useState<"idle" | "playing" | "finished">("idle");
   const [diffId, setDiffId] = useState<DiffId>("normal");
+  const [durationSec, setDurationSec] = useState<TypingDuration>(60);
+  const [promptMode, setPromptMode] = useState<PromptMode>("prose");
   const [text, setText] = useState("");
   const [input, setInput] = useState("");
   const [startTime, setStartTime] = useState(0);
@@ -195,21 +217,29 @@ export default function TypingGame() {
   const startGame = useCallback(() => {
     cancelTimers();
     const d = DIFFICULTIES[diffId];
-    const randText = d.texts[Math.floor(Math.random() * d.texts.length)];
-    
+    let randText: string;
+    if (promptMode === "quote") {
+      const daySeed = new Date().getDate();
+      randText = DAILY_QUOTES[daySeed % DAILY_QUOTES.length];
+    } else if (promptMode === "code") {
+      randText = CODE_SNIPPETS[Math.floor(Math.random() * CODE_SNIPPETS.length)];
+    } else {
+      randText = d.texts[Math.floor(Math.random() * d.texts.length)];
+    }
+
     setText(randText);
     setInput("");
     setWpm(0);
     setAccuracy(100);
     setErrorCount(0);
-    setTimeLeft(d.timeLimitSec);
+    setTimeLeft(durationSec);
     setGameState("playing");
     setStartTime(0);
     playSound("start");
 
     setTimeout(() => inputRef.current?.focus(), 100);
 
-  }, [diffId, playSound]);
+  }, [diffId, durationSec, promptMode, playSound]);
 
   const handleInput = useLatestCallback((e: React.ChangeEvent<HTMLTextAreaElement>) => {
     if (gameState !== "playing") return;
@@ -225,7 +255,7 @@ export default function TypingGame() {
     if (!startTime && val.length > 0) {
       const started = performance.now();
       setStartTime(started);
-      const deadline = started + diff.timeLimitSec * 1000;
+      const deadline = started + durationSec * 1000;
       timerRef.current = setInterval(() => {
         const remaining = Math.max(0, Math.ceil((deadline - performance.now()) / 1000));
         setTimeLeft(remaining);
@@ -373,13 +403,65 @@ export default function TypingGame() {
 
           {/* ═══ RIGHT PANEL: Game Console ═══ */}
           <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.15 }} className="game-arena flex flex-col gap-4">
+            {/* Duration (15s / 30s / 60s) & Text Mode (Prose / Daily Quote / Code) Bar */}
+            <div className="surface-elevated rounded-2xl p-3.5 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div className="flex items-center gap-1.5" role="group" aria-label="Test duration">
+                <span className="text-[11px] font-mono uppercase tracking-wider text-[#78756C] mr-1">Time:</span>
+                {TYPING_DURATIONS.map((sec) => (
+                  <button
+                    key={sec}
+                    type="button"
+                    disabled={gameState === "playing"}
+                    data-testid={`typing-duration-${sec}`}
+                    onClick={() => {
+                      setDurationSec(sec);
+                      if (gameState !== "playing") setTimeLeft(sec);
+                    }}
+                    className={`cursor-pointer min-h-[38px] px-3 rounded-lg font-mono text-xs font-semibold transition-colors touch-manipulation disabled:opacity-50 ${
+                      durationSec === sec
+                        ? "bg-[#161614] text-[#FAF9F6]"
+                        : "bg-[#FAF9F6] border border-[#E6E3DB] text-[#57554E] hover:text-[#161614]"
+                    }`}
+                  >
+                    {sec}s
+                  </button>
+                ))}
+              </div>
+
+              <div className="flex items-center gap-1.5" role="group" aria-label="Typing text mode">
+                <span className="text-[11px] font-mono uppercase tracking-wider text-[#78756C] mr-1">Text:</span>
+                {(
+                  [
+                    { id: "prose", label: "Prose" },
+                    { id: "quote", label: "Daily Quote" },
+                    { id: "code", label: "Code" },
+                  ] as { id: PromptMode; label: string }[]
+                ).map((m) => (
+                  <button
+                    key={m.id}
+                    type="button"
+                    disabled={gameState === "playing"}
+                    data-testid={`typing-mode-${m.id}`}
+                    onClick={() => setPromptMode(m.id)}
+                    className={`cursor-pointer min-h-[38px] px-3 rounded-lg text-xs font-semibold transition-colors touch-manipulation disabled:opacity-50 ${
+                      promptMode === m.id
+                        ? "bg-[#1E40AF] text-white"
+                        : "bg-[#FAF9F6] border border-[#E6E3DB] text-[#57554E] hover:text-[#161614]"
+                    }`}
+                  >
+                    {m.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+
             <div className="relative surface-elevated rounded-2xl overflow-hidden">
 
 
 
 
               <div className="absolute top-4 left-10 text-[10px] font-mono text-[#78756C] tracking-widest hidden sm:block">
-                {diff.label} Mode
+                {diff.label} · {promptMode === "quote" ? "Daily Quote" : promptMode === "code" ? "Code Mode" : "Prose"} · {durationSec}s
               </div>
               <div className="absolute top-4 right-10 text-[10px] font-mono text-[#78756C] tracking-widest hidden sm:block">
                 KEYBOARD PROTOCOL: SYNCHRONIZED

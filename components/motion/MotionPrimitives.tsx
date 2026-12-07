@@ -5,6 +5,8 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { computeDotProximity, computePointerSpotlight } from "@/lib/motion-geometry";
 import { ToolPreviewArt } from "@/components/graphics/ToolPreviewArt";
+import { SketchArtFrame } from "@/components/graphics/SketchBackdrop";
+import type { SketchId } from "@/lib/engagement/daily-passport";
 
 /* -------------------------------------------------------------------------- */
 /* 1. SpotlightSurface — Pointer-reactive sheen & subtle spring lift          */
@@ -219,6 +221,7 @@ export interface ShowcaseDeckItem {
   stat: string;
   href: string;
   artId: string;
+  sketchId?: SketchId;
   ctaLabel: string;
 }
 
@@ -243,20 +246,29 @@ export function ExpandableShowcaseDeck({ items }: { items: ShowcaseDeckItem[] })
                 : "lg:flex-[1] hover:border-[#C9C4B8]"
             }`}
           >
-            {/* Interactive Vector Stage */}
+            {/* Interactive Visual Sketch or Vector Stage */}
             <div className="relative flex-1 min-h-[168px] flex flex-col">
-              <ToolPreviewArt
-                artId={item.artId}
-                className="flex-1 min-h-[168px]"
-                badge={item.indexLabel}
-              />
+              {item.sketchId ? (
+                <SketchArtFrame
+                  sketch={item.sketchId}
+                  label={item.indexLabel}
+                  className="flex-1 min-h-[168px]"
+                  sizes="(max-width: 1024px) 100vw, 480px"
+                />
+              ) : (
+                <ToolPreviewArt
+                  artId={item.artId}
+                  className="flex-1 min-h-[168px]"
+                  badge={item.indexLabel}
+                />
+              )}
             </div>
 
             {/* Footer Controls & Expandable Prose */}
             <div className="p-4 sm:p-5 bg-white flex flex-col justify-between gap-3 min-w-0">
               <div className="space-y-1.5 min-w-0">
-                <div className="flex items-center justify-between gap-2 text-[11px] font-mono text-[#78756C]">
-                  <span className="uppercase tracking-[0.11em] truncate text-[#1E40AF] font-semibold">
+                <div className="flex items-center justify-between gap-2 text-xs font-mono text-[#78756C]">
+                  <span className="uppercase tracking-[0.08em] truncate text-[#1E40AF] font-semibold">
                     {item.kicker}
                   </span>
                   <span className="tabular-nums shrink-0">{item.stat}</span>
@@ -273,9 +285,9 @@ export function ExpandableShowcaseDeck({ items }: { items: ShowcaseDeckItem[] })
                 </p>
               </div>
 
-              <div className="flex items-center justify-between gap-2 pt-2.5 border-t border-[#F0EDE6]">
+              <div className="flex items-center justify-between gap-2 pt-2 border-t border-[#F0EDE6]">
                 {isActive ? (
-                  <span className="text-[11px] font-mono uppercase tracking-[0.1em] text-[#1E40AF] hidden lg:inline truncate">
+                  <span className="text-xs font-mono uppercase tracking-[0.08em] text-[#1E40AF] hidden lg:inline truncate">
                     Featured View
                   </span>
                 ) : (
@@ -290,7 +302,7 @@ export function ExpandableShowcaseDeck({ items }: { items: ShowcaseDeckItem[] })
                 )}
                 <Link
                   href={item.href}
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#161614] hover:text-[#1E40AF] transition-colors ml-auto whitespace-nowrap shrink-0"
+                  className="inline-flex items-center gap-1 min-h-[44px] sm:min-h-[32px] py-1 text-xs font-semibold text-[#161614] hover:text-[#1E40AF] transition-colors ml-auto whitespace-nowrap shrink-0 touch-manipulation"
                 >
                   <span>{item.ctaLabel}</span>
                   <ArrowUpRight
