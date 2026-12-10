@@ -64,7 +64,7 @@ export function NewToolPageShell({
 
                 <div className="w-full">{children}</div>
 
-                {aeo && (
+                {aeo && locale === "en" && (
                     <div className="w-full max-w-5xl">
                         <AEOAnswerBlock
                             question={aeo.question}
@@ -76,6 +76,7 @@ export function NewToolPageShell({
 
                 <div className="w-full max-w-5xl relative z-10">
                     <ToolContent
+                        locale={locale}
                         title={config.title}
                         description={content.description}
                         howToUse={content.howToUse}

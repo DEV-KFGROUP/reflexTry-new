@@ -3,9 +3,9 @@
 import React, { useState, useRef, useEffect } from "react";
 import { Globe, Check, ChevronDown, Search } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/context";
+import { getTranslatedLocalesForRoute } from "@/lib/seo/indexing-policy";
 import {
     LOCALES_METADATA,
-    SUPPORTED_LOCALES,
     type Locale,
 } from "@/lib/i18n/config";
 
@@ -15,7 +15,7 @@ interface LanguageSwitcherProps {
 }
 
 export function LanguageSwitcher({ className = "", variant = "dropdown" }: LanguageSwitcherProps) {
-    const { locale, setLocale, t } = useTranslation();
+    const { locale, setLocale, t, cleanPathname } = useTranslation();
     const [isOpen, setIsOpen] = useState(false);
     const [searchQuery, setSearchQuery] = useState("");
     const dropdownRef = useRef<HTMLDivElement>(null);
@@ -23,7 +23,8 @@ export function LanguageSwitcher({ className = "", variant = "dropdown" }: Langu
 
     const currentMetadata = LOCALES_METADATA[locale] || LOCALES_METADATA.en;
 
-    const filteredLocales = SUPPORTED_LOCALES.filter((loc) => {
+    const availableLocales = getTranslatedLocalesForRoute(cleanPathname);
+    const filteredLocales = availableLocales.filter((loc) => {
         const meta = LOCALES_METADATA[loc];
         const query = searchQuery.toLowerCase().trim();
         if (!query) return true;
@@ -67,6 +68,8 @@ export function LanguageSwitcher({ className = "", variant = "dropdown" }: Langu
         setIsOpen(false);
     };
 
+    if (availableLocales.length < 2) return null;
+
     if (variant === "footer") {
         return (
             <div className={`relative inline-block ${className}`} ref={dropdownRef}>
@@ -74,7 +77,7 @@ export function LanguageSwitcher({ className = "", variant = "dropdown" }: Langu
                     type="button"
                     onClick={() => setIsOpen(!isOpen)}
                     className="inline-flex items-center gap-2 min-h-[44px] px-3.5 py-2.5 text-xs font-medium text-[#3F3E39] hover:text-[#161614] bg-[#FAF9F6] hover:bg-[#F3F1EC] rounded-lg border border-[#E6E3DB] transition-colors whitespace-nowrap shrink-0 touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E40AF]"
-                    aria-label="Switch Language"
+                    aria-label={`${currentMetadata.nativeName}: ${t("common.switchLanguage", "Switch language")}`}
                     aria-expanded={isOpen}
                 >
                     <Globe className="w-3.5 h-3.5 text-[#57554E] shrink-0" aria-hidden="true" />
@@ -94,12 +97,12 @@ export function LanguageSwitcher({ className = "", variant = "dropdown" }: Langu
                                 {t("common.switchLanguage", "Select Language")}
                             </span>
                             <span className="text-xs font-mono text-[#78756C] tabular-nums">
-                                {SUPPORTED_LOCALES.length}
+                                {availableLocales.length}
                             </span>
                         </div>
 
                         <div className="max-h-64 overflow-y-auto space-y-0.5 pr-1">
-                            {SUPPORTED_LOCALES.map((loc) => {
+                            {availableLocales.map((loc) => {
                                 const meta = LOCALES_METADATA[loc];
                                 const isCurrent = loc === locale;
                                 return (
@@ -134,7 +137,7 @@ export function LanguageSwitcher({ className = "", variant = "dropdown" }: Langu
                 type="button"
                 onClick={() => setIsOpen(!isOpen)}
                 className="inline-flex items-center justify-center gap-1.5 min-h-[44px] min-w-[44px] px-2.5 sm:px-3 py-2 rounded-lg text-xs font-semibold text-[#3F3E39] hover:text-[#161614] bg-white hover:bg-[#F3F1EC] border border-[#E6E3DB] transition-colors whitespace-nowrap shrink-0 touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E40AF]"
-                aria-label="Switch Language"
+                aria-label={`${locale.toUpperCase()}: ${t("common.switchLanguage", "Switch language")}`}
                 aria-expanded={isOpen}
             >
                 <Globe className="w-4 h-4 text-[#57554E] shrink-0" aria-hidden="true" />
@@ -156,7 +159,7 @@ export function LanguageSwitcher({ className = "", variant = "dropdown" }: Langu
                                 {t("common.switchLanguage", "Select Language")}
                             </span>
                             <span className="text-xs font-mono text-[#78756C] tabular-nums">
-                                {SUPPORTED_LOCALES.length} languages
+                                {availableLocales.length} languages
                             </span>
                         </div>
 

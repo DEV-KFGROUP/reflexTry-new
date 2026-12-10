@@ -120,8 +120,8 @@ export const ScoreHistory = {
         return all;
     },
 
-    getStats(toolId: string, configuration?: string): ScoreStats | null {
-        const entries = ScoreHistory.get(toolId).filter((e) => e.eligible !== false);
+    getStats(toolId: string, configuration?: string, snapshot?: ScoreHistoryEntry[]): ScoreStats | null {
+        const entries = (snapshot ?? ScoreHistory.get(toolId)).filter((e) => e.eligible !== false);
         if (entries.length === 0) return null;
 
         const targetConfig =

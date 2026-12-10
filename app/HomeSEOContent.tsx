@@ -113,7 +113,7 @@ export function HomeSEOContent() {
                 {/* Right Column: Clean Editorial FAQ */}
                 <div className="lg:col-span-5 space-y-6 lg:border-l lg:border-[#E6E3DB] lg:pl-10">
                     <div>
-                        <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#78756C]">
+                        <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#66635B]">
                             Common Questions
                         </p>
                         <h2 className="font-serif text-2xl font-medium text-[#161614] tracking-tight mt-1">

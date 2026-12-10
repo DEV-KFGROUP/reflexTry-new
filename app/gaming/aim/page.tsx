@@ -47,6 +47,7 @@ export default async function Page() {
                 
                 <div className="w-full max-w-5xl relative z-10">
                     <ToolContent
+                        locale={locale}
                                 title="Dynamic Aim Trainer"
                                 description={content?.description || "Train your aim with moving targets. Improve your accuracy and reaction speed."}
                                 howToUse={content?.howToUse || []}

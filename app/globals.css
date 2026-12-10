@@ -512,3 +512,12 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Mobile gives the reaction test the full attention and skips decorative image bytes. */
+@media (min-width: 640px) {
+  .hero-sketch-plate {
+    background-image: var(--hero-sketch-image);
+    background-position: right bottom;
+    background-size: cover;
+  }
+}

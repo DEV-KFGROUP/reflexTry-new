@@ -329,7 +329,7 @@ export default function HomeClient() {
                 <section aria-labelledby="front-page-editions" className="space-y-6">
                     <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-4 border-b border-[#E6E3DB]">
                         <div>
-                            <p className="text-[11px] font-mono font-semibold uppercase tracking-[0.14em] text-[#78756C]">
+                            <p className="text-[11px] font-mono font-semibold uppercase tracking-[0.14em] text-[#66635B]">
                                 Interactive Showcase · Featured Editions
                             </p>
                             <h2
@@ -355,7 +355,7 @@ export default function HomeClient() {
                         {/* Primary Lead Feature (7 cols): Mensa Logic & Word Puzzles */}
                         <SpotlightSurface className="lg:col-span-7 surface-elevated rounded-2xl p-6 sm:p-8 flex flex-col justify-between gap-6">
                             <div className="space-y-3">
-                                <div className="flex items-center justify-between gap-4 text-xs text-[#78756C]">
+                                <div className="flex items-center justify-between gap-4 text-xs text-[#66635B]">
                                     <span className="font-mono font-semibold uppercase tracking-[0.12em] text-[#1E40AF]">
                                         Daily Logic Edition
                                     </span>
@@ -382,9 +382,9 @@ export default function HomeClient() {
                                                 <span className="text-sm font-semibold text-[#161614] group-hover:text-[#1E40AF] transition-colors truncate">
                                                     {puzzle.name}
                                                 </span>
-                                                <ArrowUpRight className="w-3.5 h-3.5 text-[#78756C] group-hover:text-[#1E40AF] shrink-0" aria-hidden="true" />
+                                                <ArrowUpRight className="w-3.5 h-3.5 text-[#66635B] group-hover:text-[#1E40AF] shrink-0" aria-hidden="true" />
                                             </div>
-                                            <span className="text-xs text-[#78756C] block truncate">{puzzle.note}</span>
+                                            <span className="text-xs text-[#66635B] block truncate">{puzzle.note}</span>
                                         </div>
                                     </Link>
                                 ))}
@@ -408,7 +408,7 @@ export default function HomeClient() {
                                 <ToolPreviewArt artId="tetris" className="h-28" badge="60FPS · FULL RULES" />
                                 <div className="p-6 flex flex-col justify-between gap-5 flex-1">
                                     <div className="space-y-2">
-                                        <div className="flex items-center justify-between text-xs text-[#78756C]">
+                                        <div className="flex items-center justify-between text-xs text-[#66635B]">
                                             <span className="font-mono font-semibold uppercase tracking-[0.12em]">
                                                 Flagship Classics
                                             </span>
@@ -445,7 +445,7 @@ export default function HomeClient() {
                                 <ToolPreviewArt artId="stem" className="h-28" badge="MATH · OPTICS · STUDY" />
                                 <div className="p-6 flex flex-col justify-between gap-5 flex-1">
                                     <div className="space-y-2">
-                                        <div className="flex items-center justify-between text-xs text-[#78756C]">
+                                        <div className="flex items-center justify-between text-xs text-[#66635B]">
                                             <span className="font-mono font-semibold uppercase tracking-[0.12em]">
                                                 Student &amp; Work Suite
                                             </span>
@@ -488,7 +488,7 @@ export default function HomeClient() {
                     <div className="space-y-4">
                         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-4 border-b border-[#E6E3DB]">
                             <div>
-                                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#78756C]">
+                                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#66635B]">
                                     Complete Directory · 11 Disciplines
                                 </p>
                                 <h2
@@ -541,7 +541,7 @@ export default function HomeClient() {
                                         <span>{arena.shortLabel}</span>
                                         <span
                                             className={`ml-1 font-mono text-xs tabular-nums ${
-                                                selected ? "text-[#FAF9F6]/70" : "text-[#78756C]"
+                                                selected ? "text-[#FAF9F6]/70" : "text-[#66635B]"
                                             }`}
                                         >
                                             {arena.tools.length}
@@ -570,13 +570,13 @@ export default function HomeClient() {
                                         />
                                         <div className="space-y-1">
                                             <div className="flex items-center gap-3">
-                                                <span className="text-xs font-mono font-medium text-[#78756C] tabular-nums">
+                                                <span className="text-xs font-mono font-medium text-[#66635B] tabular-nums">
                                                     {category.number}
                                                 </span>
                                                 <h3 className="font-serif text-xl sm:text-2xl font-medium text-[#161614] tracking-tight">
                                                     {t(`categories.${category.id}.title`, category.arenaName)}
                                                 </h3>
-                                                <span className="text-xs font-mono text-[#78756C] tabular-nums">
+                                                <span className="text-xs font-mono text-[#66635B] tabular-nums">
                                                     ({category.tools.length})
                                                 </span>
                                             </div>
@@ -613,9 +613,9 @@ export default function HomeClient() {
                                                             size="md"
                                                             title={clarity.title}
                                                         />
-                                                        <span className="text-[11px] font-mono text-[#78756C] text-right leading-tight">
+                                                        <span className="text-[11px] font-mono text-[#66635B] text-right leading-tight">
                                                             {clarity.duration}
-                                                            <span className="block text-[#A8A49A]">
+                                                            <span className="block text-[#66635B]">
                                                                 {clarity.controls}
                                                             </span>
                                                         </span>
@@ -631,7 +631,7 @@ export default function HomeClient() {
                                                     </div>
                                                 </div>
 
-                                                <div className="flex items-center justify-between text-xs font-medium text-[#78756C] group-hover:text-[#1E40AF] transition-colors pt-2 border-t border-[#F3F1EB]">
+                                                <div className="flex items-center justify-between text-xs font-medium text-[#66635B] group-hover:text-[#1E40AF] transition-colors pt-2 border-t border-[#F3F1EB]">
                                                     <span>Open tool</span>
                                                     <ArrowUpRight
                                                         className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
@@ -653,7 +653,7 @@ export default function HomeClient() {
                     className="border-t border-[#D8D4C9] pt-14 grid grid-cols-1 lg:grid-cols-12 gap-10"
                 >
                     <div className="lg:col-span-4 space-y-4">
-                        <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#78756C]">
+                        <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#66635B]">
                             {t("homeContent.journalBadge", "Cognitive Lab Journal")}
                         </p>
                         <h2

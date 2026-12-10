@@ -12,7 +12,7 @@ import {
 } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-    title: "120-Second Mental Math Sprint (Zetamac Style) — Free Speed Drill | Reflextry",
+    title: { absolute: "Mental Math Sprint — 120-Second Speed Test | Reflextry" },
     description:
         "Train lightning-fast mental arithmetic with zero-latency auto-advancing questions. Customize 60s, 120s, or 180s sprints, Standard or Quant ranges, and + − × ÷ operations.",
     alternates: {

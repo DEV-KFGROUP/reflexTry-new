@@ -4,11 +4,12 @@ import React, { createContext, useContext, useState, useEffect, useMemo, type Re
 import { usePathname, useRouter } from "next/navigation";
 import {
     extractLocaleFromPath,
-    getLocalizedPath,
     isSupportedLocale,
     DEFAULT_LOCALE,
     type Locale,
 } from "./config";
+import { isRouteTranslatedInLocale } from "@/lib/seo/indexing-policy";
+import { getLocalizedPath } from "./config";
 import {
     getEnglishDictionary,
     loadLocaleDictionary,
@@ -126,7 +127,7 @@ export function I18nProvider({
         // Navigate to the target localized URL preserving current subpath
         const currentPath = typeof window !== "undefined" ? window.location.pathname : pathname;
         const { cleanPath } = extractLocaleFromPath(currentPath);
-        const targetUrl = getLocalizedPath(cleanPath, newLocale);
+        const targetUrl = getLocalizedPath(cleanPath, isRouteTranslatedInLocale(cleanPath, newLocale) ? newLocale : DEFAULT_LOCALE);
         
         if (typeof window !== "undefined") {
             window.location.href = targetUrl;
@@ -137,8 +138,12 @@ export function I18nProvider({
 
     const getLocalizedHref = (path: string, targetLocale?: Locale): string => {
         const target = targetLocale || locale;
-        const clean = extractLocaleFromPath(path).cleanPath;
-        return getLocalizedPath(clean, target);
+        const hashIndex = path.indexOf("#");
+        const queryIndex = path.indexOf("?");
+        const cut = Math.min(...[hashIndex, queryIndex, path.length].filter(index => index >= 0));
+        const clean = extractLocaleFromPath(path.slice(0, cut)).cleanPath;
+        const publishedLocale = isRouteTranslatedInLocale(clean, target) ? target : DEFAULT_LOCALE;
+        return getLocalizedPath(clean, publishedLocale) + path.slice(cut);
     };
 
     const currentActivePath = typeof window !== "undefined" ? window.location.pathname : pathname;

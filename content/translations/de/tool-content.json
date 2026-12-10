@@ -2829,162 +2829,65 @@
   "aim-trainer": {
     "description": [
       {
-        "title": "Über Aim Trainer",
-        "content": "Aim Trainer ist ein fortschrittliches Trainingswerkzeug, das entwickelt wurde, um deine Präzision beim Zielen, deine Hand-Auge-Koordination und die Genauigkeit deiner Maussteuerung herauszufordern und zu verbessern. Dieses fesselnde Spiel testet deine Fähigkeit, auf dem Bildschirm auftauchende Ziele schnell und präzise anzuklicken, und trainiert dein Gehirn, visuelle Informationen rasant zu verarbeiten und exakte motorische Reaktionen mit außergewöhnlicher Genauigkeit auszuführen."
+        "title": "Aim Trainer im Browser",
+        "content": "In diesem kostenlosen Zieltraining klickst du auf blaue Ziele, die auf dem Spielfeld erscheinen. Eine Runde läuft bis zu 30 Sekunden. Du brauchst keinen Download und kein Konto. Maus oder Trackpad funktionieren direkt im Browser."
       },
       {
-        "title": "Aim-Training verstehen",
-        "content": "Aim-Training beinhaltet die Entwicklung einer präzisen Hand-Auge-Koordination, um Ziele genau zu positionieren und anzuklicken. Wenn du mit Aim Trainer übst, trainierst du mehrere Systeme gleichzeitig, darunter die visuelle Verarbeitung zur Zielerkennung, das räumliche Vorstellungsvermögen für die Positionierung und die Motorik für präzise Mausbewegungen. Dieses umfassende Training verbessert sowohl deine Zielgeschwindigkeit als auch deine Genauigkeit."
+        "title": "Fünf Schwierigkeitsstufen",
+        "content": "Beginner verwendet 64 Pixel große Ziele, Easy 52 Pixel und Normal 40 Pixel. Hard verkleinert die Ziele auf 32 Pixel und ergänzt rote Bomben. Professional verwendet 24 Pixel große Ziele, zusätzliche graue Ablenkungen und schnellere Zielwechsel. Normal erlaubt fünf Fehler; Hard und Professional erlauben drei."
       },
       {
-        "title": "Die Wissenschaft hinter dem Aim-Training",
-        "content": "Untersuchungen zeigen, dass regelmäßiges Üben von Präzisions-Zielaufgaben die neuronalen Bahnen stärkt, die visuelle Verarbeitung, räumliches Bewusstsein und Motorik miteinander verbinden. Konsistentes Training verbessert die Hand-Auge-Koordination, stärkt das Muskelgedächtnis für Mausbewegungen und entwickelt effiziente Zielstrategien. Die Fähigkeit des Gehirns, Ziele schnell zu lokalisieren und präzise Klicks auszuführen, verbessert sich durch das Training erheblich."
-      },
-      {
-        "title": "Warum Aim-Training wichtig ist",
-        "content": "Sowohl beim Gaming als auch in professionellen Computertumgebungen ist präzises Zielen entscheidend für Leistung und Effizienz. Von kompetitivem Gaming, das genaues Aiming erfordert, bis hin zu professionellen Aufgaben, die eine präzise Maussteuerung voraussetzen – Aim-Training-Fähigkeiten spielen eine entscheidende Rolle für den Erfolg. Gamer, Designer und alle, die regelmäßig Computer nutzen, profitieren von verbesserten Zielfertigkeiten."
-      },
-      {
-        "title": "Vorteile für Gamer",
-        "content": "Gamer können ihre Leistung durch die Verbesserung ihrer Aim-Fähigkeiten drastisch steigern. Egal ob Ego-Shooter, Strategierspiele oder andere Games, die präzises Zielen erfordern – ein verbessertes Aim ermöglicht eine bessere Performance und einen wettbewerbsbezogenen Vorteil. Die durch das Training mit Aim Trainer entwickelten Fähigkeiten lassen sich direkt auf den Gaming-Erfolg übertragen."
-      },
-      {
-        "title": "Vorteile für Berufstätige",
-        "content": "Berufstätige profitieren erheblich von einem verbesserten Zielvermögen. Grafiker arbeiten effizienter, Datenerfasser steigern ihre Genauigkeit und alle Computernutzer profitieren von einer schnelleren, präziseren Maussteuerung. Die Fähigkeiten übertragen sich direkt auf die Produktivität am Arbeitsplatz."
-      },
-      {
-        "title": "Wie Aim Trainer funktioniert",
-        "content": "Das Spiel präsentiert Ziele, die zufällig auf dem Bildschirm erscheinen. Deine Aufgabe ist es, jedes Ziel schnell zu erkennen und präzise anzuklicken, bevor es verschwindet. Ziele können in ihrer Größe variieren, mit unterschiedlichen Geschwindigkeiten auftauchen und exaktes Klicken erfordern. Deine Genauigkeit und Geschwindigkeit werden gemessen, und die Herausforderung steigt mit deinem Fortschritt."
-      },
-      {
-        "title": "Progressive Schwierigkeitsstufe",
-        "content": "Aim Trainer passt sich deinem Könnensstand an, indem er mit größeren, langsameren Zielen beginnt und schrittweise kleinere, schnellere Ziele einführt. Fortgeschrittene Spieler treffen möglicherweise auf schnell aufeinanderfolgende Ziele, die außergewöhnliche Präzision und Geschwindigkeit erfordern. Diese progressive Schwierigkeit sorgt für eine kontinuierliche Entwicklung deiner Fähigkeiten."
-      },
-      {
-        "title": "Praktische Anwendungen",
-        "content": "Die durch das Training mit Aim Trainer entwickelten Fähigkeiten gehen weit über das Spiel selbst hinaus. Ein verbessertes Zielvermögen steigert deine Fähigkeit, Computer effizient zu bedienen, Spiele effektiv zu spielen und Aufgaben zu bewältigen, die eine präzise Maussteuerung erfordern. Diese praktischen Anwendungen machen Aim-Training für jeden wertvoll."
+        "title": "Punkte und Grenzen des Tests",
+        "content": "Ein richtig getroffenes blaues Ziel bringt 100 Punkte. Eine rote Bombe kostet 300 Punkte; ein Fehlschuss auf den Hintergrund kostet 50 Punkte. Der Punktestand fällt nicht unter null. Vergleiche vor allem Versuche mit derselben Stufe, Maus und Empfindlichkeit: Browser, Bildschirm und Eingabegerät beeinflussen das Ergebnis. Ein höherer Spielwert ist kein Nachweis für bessere Leistung in jedem anderen Spiel."
       }
     ],
     "howToUse": [
       {
-        "title": "Erste Schritte",
+        "title": "Vorbereiten",
         "steps": [
-          "Wähle Aim Trainer aus den Gaming-Tools aus",
-          "Stelle sicher, dass du genügend Platz auf dem Schreibtisch für Mausbewegungen hast",
-          "Passe deinen Stuhl und deine Sitzhaltung für maximalen Komfort an",
-          "Überprüfe die Mausempfindlichkeits-Einstellungen"
+          "Wähle Beginner, Easy, Normal, Hard oder Professional.",
+          "Nutze eine bequeme Mausposition und behalte für vergleichbare Versuche dieselbe Empfindlichkeit."
         ]
       },
       {
-        "title": "Das Spiel spielen",
+        "title": "Runde starten",
         "steps": [
-          "Klicke auf „Spiel starten“, um die Ziele zu aktivieren",
-          "Bewege den Cursor schnell zu jedem Ziel",
-          "Klicke präzise, wenn sich der Cursor über dem Ziel befindet",
-          "Treffe weiterhin die Ziele, sobald sie erscheinen"
-        ]
-      },
-      {
-        "title": "Aiming-Strategie",
-        "steps": [
-          "Konzentriere dich auf flüssige, kontrollierte Bewegungen",
-          "Schieße nicht über deine Ziele hinaus (vermeide Overshoots)",
-          "Priorisiere das Treffen des Ziels (Genauigkeit) über reine Schnelligkeit",
-          "Setze deine Mausposition bei Bedarf zurück"
-        ]
-      },
-      {
-        "title": "Trainingsroutine",
-        "steps": [
-          "Trainiere täglich 15–20 Minuten",
-          "Wärme dich mit langsameren Zielen auf",
-          "Verfolge deine Genauigkeit in Prozent und deine Treffer pro Minute",
-          "Experimentiere mit verschiedenen Empfindlichkeitseinstellungen"
+          "Klicke auf „Initialize Optic Board“.",
+          "Triff die blauen Ziele. Vermeide rote Bomben und graue Ablenkungen in den höheren Stufen.",
+          "Die Runde endet nach 30 Sekunden oder früher, wenn das Fehlerlimit erreicht ist."
         ]
       }
     ],
     "howToImprove": [
       {
-        "title": "Input-Lag reduzieren",
-        "content": "Verwende nach Möglichkeit eine kabelgebundene Maus und einen Monitor mit hoher Bildwiederholfrequenz (High Refresh Rate). Hardware-Latenz fügt deiner Punktzahl Millisekunden hinzu."
+        "title": "Zuerst präzise klicken",
+        "content": "Beginne mit großen Zielen. Klicke erst, wenn der Zeiger auf dem Ziel steht, statt möglichst viele unkontrollierte Klicks zu machen."
       },
       {
-        "title": "Körperliche Bereitschaft",
-        "content": "Stelle sicher, dass deine Hand warm und deine Körperhaltung aufmerksam ist. Körperliche Anspannung kann deine erste Bewegung verlangsamen."
+        "title": "Vergleichbare Versuche",
+        "content": "Ändere jeweils nur eine Einstellung und vergleiche mehrere Runden derselben Stufe. Ein einzelner Bestwert kann durch Zufall oder Tagesform entstehen."
       },
       {
-        "title": "Mentaler Fokus",
-        "content": "Kopf frei bekommen und sich ausschließlich auf den visuellen Reiz konzentrieren. Vorfreude führt oft zu langsameren echten Reaktionen oder Fehlern."
-      },
-      {
-        "title": "Blinzel-Management",
-        "content": "Time deine Lidschläge zwischen den Versuchen. Das Blinzeln während einer Wartephase kann dazu führen, dass du den exakten Moment der Veränderung verpasst."
-      },
-      {
-        "title": "Konstant schlafen",
-        "content": "Die Reaktionszeit wird stark von Ermüdung beeinflusst. Stelle sicher, dass du für eine optimale Leistung ausgeschlafen bist."
-      },
-      {
-        "title": "Cross-Training",
-        "content": "Kombiniere das Training mit dem Aim Trainer mit anderen Präzisions-Ziel- und Hand-Auge-Koordinationsübungen. Cross-Training entwickelt vielfältige Fähigkeiten, die sich gegenseitig ergänzen und insgesamt ein robusteres Zielsystem schaffen."
-      },
-      {
-        "title": "Körperliche Gesundheitsfaktoren",
-        "content": "Sorge für ausreichend Schlaf, richtige Ernährung und regelmäßige Bewegung. Kognitive und motorische Leistung sind direkt mit der körperlichen Gesundheit verknüpft. Ausgeruhte Hände und Körper führen Bewegungen genauer aus."
-      },
-      {
-        "title": "Geduld und Ausdauer",
-        "content": "Die Verbesserung des Aims erfolgt schrittweise, ist aber messbar. Bleibe geduldige bei deinen Fortschritten und halte ein konsequentes Training bei. Über Wochen und Monate hinweg wirst du signifikante Verbesserungen sowohl bei der Genauigkeit als auch bei der Geschwindigkeit bemerken. Feiere kleine Erfolge und halte die Motivation aufrecht."
+        "title": "Kurze Pausen",
+        "content": "Lege eine Pause ein, wenn Hand oder Augen ermüden. Schmerzen sind kein Trainingsziel."
       }
     ],
     "faqs": [
       {
-        "question": "Was ist eine gute Genauigkeit in Prozent?",
-        "answer": "Gute Genauigkeitswerte liegen zwischen 85 und 90 %. Eine exzellente Genauigkeit liegt bei 90–95 %, und eine außergewöhnliche Genauigkeit übersteigt 95 %. Konzentriere dich darauf, deinen persönlichen Bestwert zu verbessern, anstatt dich mit anderen zu vergleichen. Verfolge deine Genauigkeit im Laufe der Zeit, um Verbesserungen zu messen."
+        "question": "Ist der Aim Trainer kostenlos?",
+        "answer": "Ja. Du kannst direkt im Browser spielen, ohne Konto oder Download."
       },
       {
-        "question": "Wie oft sollte ich den Aim Trainer nutzen?",
-        "answer": "Für optimale Ergebnisse solltest du täglich 15–20 Minuten trainieren. Konsistenz ist wertvoller als ausgedehnte Einzelsitzungen. Regelmäßiges tägliches Training baut ein stärkeres Muskelgedächtnis auf als sporadisches, intensives Üben."
+        "question": "Wie lange dauert eine Runde?",
+        "answer": "Bis zu 30 Sekunden. Auf Normal, Hard und Professional kann das Fehlerlimit die Runde früher beenden."
       },
       {
-        "question": "Kann Aim Trainer meine Gaming-Leistung verbessern?",
-        "answer": "Ja, ein verbessertes Aim steigert deine Gaming-Leistung direkt, indem es schnelleres und präziseres Zielen, eine bessere Kontrolle in Spielen, die genaues Aiming erfordern, sowie eine verbesserte Hand-Auge-Koordination ermöglicht. Die Fähigkeiten lassen sich direkt auf das kompetitive Gaming übertragen."
+        "question": "Was bedeuten die roten Ziele?",
+        "answer": "Rote Ziele sind Bomben in Hard und Professional. Ein Treffer kostet 300 Punkte und zählt als Fehler."
       },
       {
-        "question": "Welche Mausempfindlichkeit sollte ich verwenden?",
-        "answer": "Die Mausempfindlichkeit ist reine Geschmackssache. Einige Spieler bevorzugen eine höhere Sensitivität für schnellere Bewegungen, während andere eine niedrigere Empfindlichkeit für präzisere Kontrolle bevorzugen. Experimentiere, um herauszufinden, was für dich am besten funktioniert, und behalte es dann konstant bei."
-      },
-      {
-        "question": "Warum verfehle ich manchmal Ziele?",
-        "answer": "Das Verfehlen von Zielen kann durch Hektik, mangelhafte Mauskontrolle, Ablenkungen, Müdigkeit oder eine Zielgeschwindigkeit entstehen, die dein aktuelles Können übersteigt. Konzentriere dich zuerst auf die Genauigkeit und erhöhe dann schrittweise die Geschwindigkeit."
-      },
-      {
-        "question": "Kann Aim Trainer bei professioneller Computerarbeit helfen?",
-        "answer": "Ja, ein verbessertes Zielvermögen fördert die professionelle Computerarbeit durch eine schnellere und präzisere Maussteuerung, verbesserte UI-Navigation und eine allgemein bessere Computerkompetenz. Die Fähigkeiten übertragen sich direkt auf die Produktivität am Arbeitsplatz."
-      },
-      {
-        "question": "Sollte ich mich auf Geschwindigkeit oder Genauigkeit konzentrieren?",
-        "answer": "Priorisiere anfangs die Genauigkeit vor der Geschwindigkeit. Eine hohe Genauigkeit bei moderater Geschwindigkeit ist besser als hohe Geschwindigkeit mit vielen Fehlschlägen. Wenn sich die Genauigkeit verbessert (über 90 %), erhöhe allmählich die Geschwindigkeit, während du die Genauigkeitsstandards beibehältst."
-      },
-      {
-        "question": "Können Kinder vom Training mit dem Aim Trainer profitieren?",
-        "answer": "Ja, Aim Trainer kann Kindern dabei helfen, die Hand-Auge-Koordination und Maussteuerung zu entwickeln. Achte jedoch auf altersgerechte Schwierigkeitsstufen und beaufsichtige die Trainingseinheiten. Konzentriere dich auf den Spaß und die Verbesserung statt auf extreme Leistung."
-      },
-      {
-        "question": "Beeinflusst die Handgröße die Fähigkeit zu zielen?",
-        "answer": "Die Handgröße hat möglicherweise geringfügige Auswirkungen, aber Technik und Übung sind weitaus wichtiger als die Handgröße. Menschen jeder Handgröße können durch die richtige Technik und ein konsequentes Training ein exzellentes Aiming erreichen."
-      },
-      {
-        "question": "Ist es besser, jeden Tag zur gleichen Zeit zu trainieren?",
-        "answer": "Obwohl Beständigkeit wertvoll ist, ist es oft wichtiger zu trainieren, wenn du wach bist und deine Hände aufgewärmt sind. Manche Menschen erzielen nach leichten Handübungen bessere Leistungen. Experimentiere, um deine optimalen Trainingsbedingungen zu finden."
-      },
-      {
-        "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Menschen bemerken innerhalb von 1–2 Wochen nach konsequentem Training Verbesserungen. Signifikante Leistungssteigerungen treten typischerweise nach 4–8 Wochen auf. Langfristige Verbesserungen setzen sich bei regelmäßigem Training über Monate hinweg fort. Verfolge deine Genauigkeit, um den Fortschritt sichtbar zu machen."
-      },
-      {
-        "question": "Kann Aim Trainer zu einer Handbelastung führen?",
-        "answer": "Übermäßiges Training kann zu Handbelastungen führen. Trainiere in Maßen, lege Pausen ein und achte auf eine gute Ergonomie. Wenn du Schmerzen oder Beschwerden verspürst, höre sofort auf und ruhe dich aus. Priorisiere die Gesundheit vor extremem Training."
+        "question": "Kann ich die Punktzahl mit jedem anderen Spieler vergleichen?",
+        "answer": "Nur eingeschränkt. Schwierigkeit, Maus, Bildschirm und Browsereinstellungen beeinflussen das Ergebnis. Für deine eigene Entwicklung sind gleich konfigurierte Versuche am aussagekräftigsten."
       }
     ]
   },

@@ -92,7 +92,7 @@ export default function MathTugOfWarGame() {
     const [tier, setTier] = useState<Tier>("student");
     const [phase, setPhase] = useState<"idle" | "playing" | "finished">("idle");
     const [ropePos, setRopePos] = useState(0); // -5 (P1 wins) to +5 (P2 wins)
-    const [question, setQuestion] = useState<MathQuestion>(() => makeQuestion("student"));
+    const [question, setQuestion] = useState<MathQuestion>({ prompt: "12 + 11 = ?", answer: 23, options: [22, 23, 24] });
     const [p1Solved, setP1Solved] = useState(0);
     const [p2Solved, setP2Solved] = useState(0);
     const [p1Locked, setP1Locked] = useState(false);

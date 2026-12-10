@@ -10,10 +10,14 @@ const ToolContentClient = dynamic(
 );
 
 export function ToolContent(props: ToolContentProps) {
+    // Translated instructions already cover the rules; omit English-only duplicate extras.
+    const content = props.locale && props.locale !== "en"
+        ? { ...props, benefits: [], howToPlay: [] }
+        : props;
     return (
         <>
-            <ToolContentServer {...props} />
-            <ToolContentClient {...props} />
+            <ToolContentServer {...content} />
+            <ToolContentClient {...content} />
         </>
     );
 }

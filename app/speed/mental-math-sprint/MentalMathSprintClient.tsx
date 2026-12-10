@@ -30,7 +30,7 @@ export default function MentalMathSprintClient() {
     const [timeLeft, setTimeLeft] = useState<number>(120);
     const [solved, setSolved] = useState<number>(0);
     const [problem, setProblem] = useState<MathSprintProblem>(() =>
-        generateMathSprintProblem(["add", "sub", "mul", "div"], "standard")
+        generateMathSprintProblem(["add", "sub", "mul", "div"], "standard", () => 0.5)
     );
     const [inputVal, setInputVal] = useState<string>("");
     const [bestMap, setBestMap] = useState<Record<string, number>>({});

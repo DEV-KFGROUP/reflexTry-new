@@ -47,6 +47,7 @@ export default async function Page() {
                 
                 <div className="w-full max-w-5xl relative z-10">
                     <ToolContent
+                        locale={locale}
                                 title="RPG Reflex Test"
                                 description={content?.description || "Test your defensive reflexes in this RPG-style reaction game."}
                                 howToUse={content?.howToUse || []}

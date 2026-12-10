@@ -1,5 +1,5 @@
 import { safeStorage } from "./safeStorage";
-import { ScoreHistory } from "./scoreHistory";
+import { ScoreHistory, type ScoreHistoryEntry } from "./scoreHistory";
 
 export interface Score {
     value: number;
@@ -12,7 +12,7 @@ export interface Score {
 const SCORE_PREFIX = "reflexhub_score_";
 
 export const Storage = {
-    getScore(toolId: string): Score | null {
+    getScore(toolId: string, snapshot?: ScoreHistoryEntry[]): Score | null {
         const raw = safeStorage.getItem(`${SCORE_PREFIX}${toolId}`);
         if (raw) {
             try {
@@ -30,10 +30,11 @@ export const Storage = {
             }
         }
 
-        const stats = ScoreHistory.getStats(toolId);
+        const history = snapshot ?? ScoreHistory.get(toolId);
+        const stats = ScoreHistory.getStats(toolId, undefined, history);
         if (!stats) return null;
 
-        const entries = ScoreHistory.get(toolId).filter(
+        const entries = history.filter(
             (e) => e.eligible !== false && e.configuration === stats.configuration
         );
         const bestEntry = entries.find((e) => e.value === stats.best) ?? entries[entries.length - 1];
@@ -82,22 +83,22 @@ export const Storage = {
         return saved;
     },
 
-    getAllScores(): Record<string, Score> {
+    getAllScores(snapshot?: Record<string, ScoreHistoryEntry[]>): Record<string, Score> {
+        const history = snapshot ?? ScoreHistory.getAll();
         const scores: Record<string, Score> = {};
         const keys = safeStorage.keys();
 
         for (const key of keys) {
             if (key.startsWith(SCORE_PREFIX)) {
                 const toolId = key.slice(SCORE_PREFIX.length);
-                const score = Storage.getScore(toolId);
+                const score = Storage.getScore(toolId, history[toolId]);
                 if (score) scores[toolId] = score;
             }
         }
 
-        const history = ScoreHistory.getAll();
         for (const toolId of Object.keys(history)) {
             if (!scores[toolId]) {
-                const score = Storage.getScore(toolId);
+                const score = Storage.getScore(toolId, history[toolId]);
                 if (score) scores[toolId] = score;
             }
         }

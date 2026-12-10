@@ -1,4 +1,7 @@
 import type { Metadata, Viewport } from "next";
+import { PageLanguages } from "@/components/PageLanguages";
+import { headers } from "next/headers";
+import { loadLocaleDictionary } from "@/lib/i18n/load-dictionary";
 import { Fraunces, Plus_Jakarta_Sans, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import { NavbarDynamic } from "@/components/NavbarDynamic";
@@ -29,7 +32,7 @@ export const viewport: Viewport = {
 const fraunces = Fraunces({
   variable: "--font-fraunces",
   subsets: ["latin"],
-  display: "swap",
+  display: "optional",
   preload: false,
   fallback: ["Georgia", "Times New Roman", "serif"],
 });
@@ -37,8 +40,8 @@ const fraunces = Fraunces({
 const plusJakartaSans = Plus_Jakarta_Sans({
   variable: "--font-plus-jakarta",
   subsets: ["latin"],
-  display: "swap",
-  preload: false,
+  display: "optional",
+  preload: true,
   fallback: ["system-ui", "-apple-system", "sans-serif"],
 });
 
@@ -116,14 +119,18 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 import { I18nProvider } from "@/lib/i18n/context";
-import { DEFAULT_LOCALE, type Locale } from "@/lib/i18n/config";
+import { DEFAULT_LOCALE, isSupportedLocale, type Locale } from "@/lib/i18n/config";
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const locale: Locale = DEFAULT_LOCALE;
+  const requestHeaders = await headers();
+  const requestedLocale = requestHeaders.get("x-locale");
+  const pathname = requestHeaders.get("x-pathname") || "/";
+  const locale: Locale = requestedLocale && isSupportedLocale(requestedLocale) ? requestedLocale : DEFAULT_LOCALE;
+  const initialDict = locale === DEFAULT_LOCALE ? undefined : await loadLocaleDictionary(locale);
   const organizationSchema = generateOrganizationSchema();
 
   return (
@@ -229,12 +236,13 @@ export default function RootLayout({
         className="font-sans antialiased bg-[#FAF9F6] text-[#161614] flex flex-col min-h-screen"
       >
         <ThemeProvider>
-          <I18nProvider initialLocale={locale}>
+          <I18nProvider initialLocale={locale} initialDict={initialDict}>
             <ErrorBoundary>
               <NavbarDynamic />
               <main className="flex-1 pt-[68px]">
                 <MobileQuickNav />
                 <ToolKeyboardNavigation>{children}</ToolKeyboardNavigation>
+                <PageLanguages pathname={pathname} locale={locale} />
               </main>
               <Footer />
               <LazyLoadedComponents />

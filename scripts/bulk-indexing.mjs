@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 /**
- * Bulk Google Indexing & Search Console URL Inspection CLI
+ * Google Search Console sitemap submission and URL Inspection CLI
  * 
  * Supports:
- *  1. Language-by-language URL generation & bulk submission (all 16 languages)
+ *  1. Canonical sitemap URLs with language filtering
  *  2. Service Account (service_account.json) or OAuth 2.0 (oauth_credentials.json)
- *  3. Google Indexing API (URL_UPDATED / URL_DELETED)
+ *  3. Search Console sitemap submission
  *  4. Google Search Console URL Inspection API (Index verdicts & crawl dates)
  *  5. Quota monitoring & detailed reporting
  * 
@@ -23,8 +23,7 @@ const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 
 const DEFAULT_BASE_URL = 'https://www.reflextry.com';
-const INDEXING_API_ENDPOINT = 'https://indexing.googleapis.com/v3/urlNotifications:publish';
-const INDEXING_METADATA_ENDPOINT = 'https://indexing.googleapis.com/v3/urlNotifications/metadata';
+const DEFAULT_PROPERTY = process.env.GOOGLE_SEARCH_CONSOLE_SITE_URL || 'sc-domain:reflextry.com';
 const INSPECTION_API_ENDPOINT = 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect';
 const OAUTH_TOKEN_URL = 'https://oauth2.googleapis.com/token';
 const OAUTH_AUTH_URL = 'https://accounts.google.com/o/oauth2/v2/auth';
@@ -32,7 +31,6 @@ const OAUTH_AUTH_URL = 'https://accounts.google.com/o/oauth2/v2/auth';
 const TOKEN_CACHE_FILE = path.join(ROOT_DIR, '.google-token.json');
 
 const SCOPES = [
-  'https://www.googleapis.com/auth/indexing',
   'https://www.googleapis.com/auth/webmasters',
   'https://www.googleapis.com/auth/webmasters.readonly',
 ];
@@ -75,7 +73,7 @@ function log(msg, color = '') {
 function parseCliArgs() {
   const args = process.argv.slice(2);
   const options = {
-    action: 'submit',
+    action: 'inspect',
     type: 'URL_UPDATED',
     lang: null, // e.g. 'es' or 'en,es' or 'all'
     keyPath: null,
@@ -86,6 +84,8 @@ function parseCliArgs() {
     limit: 200,
     offset: 0,
     delay: 250,
+    concurrency: 20,
+    resume: null,
     dryRun: false,
     authMode: 'auto',
     help: false,
@@ -97,6 +97,12 @@ function parseCliArgs() {
       options.help = true;
     } else if (arg === 'languages' || arg === 'langs' || arg === '--list-languages') {
       options.action = 'languages';
+    } else if (arg === 'performance') {
+      options.action = 'performance';
+    } else if (arg === 'sites') {
+      options.action = 'sites';
+    } else if (arg === 'sitemap-submit') {
+      options.action = 'sitemap-submit';
     } else if (arg === 'submit' || arg === 'publish') {
       options.action = 'submit';
       options.type = 'URL_UPDATED';
@@ -151,6 +157,10 @@ function parseCliArgs() {
       options.delay = parseInt(arg.split('=')[1], 10);
     } else if (arg === '--delay') {
       options.delay = parseInt(args[++i], 10);
+    } else if (arg === '--concurrency') {
+      options.concurrency = Number(args[++i]);
+    } else if (arg === '--resume') {
+      options.resume = args[++i];
     } else if (arg === '--dry-run') {
       options.dryRun = true;
     }
@@ -160,206 +170,58 @@ function parseCliArgs() {
 }
 
 function printHelp() {
-  console.log(`
-${colors.bright}${colors.cyan}Google Search Console & Indexing API Bulk CLI${colors.reset}
+  console.log(`Google Search Console CLI
 
-${colors.yellow}USAGE:${colors.reset}
-  node scripts/bulk-indexing.mjs <action> [options]
+Usage: node scripts/bulk-indexing.mjs <action> [options]
 
-${colors.yellow}ACTIONS:${colors.reset}
-  ${colors.green}submit${colors.reset}     (default) Submit URLs to Google Indexing API (URL_UPDATED notification)
-  ${colors.green}inspect${colors.reset}    Check real-time index status via Google Search Console URL Inspection API
-  ${colors.green}status${colors.reset}     Check last Indexing API notification time for given URLs
-  ${colors.green}languages${colors.reset}  List all 16 supported languages and URL counts
-  ${colors.green}delete${colors.reset}     Notify Google that URLs have been removed (URL_DELETED notification)
+Actions:
+  inspect          Inspect Google's stored indexing status (default; does not request indexing)
+  sitemap-submit   Submit the public sitemap through the Search Console API
+  sites            List accessible Search Console properties
+  performance      Save page and query metrics for the last 28 complete days
+  languages        Count published canonical URLs by locale in the sitemap
 
-${colors.yellow}LANGUAGE-BY-LANGUAGE SUBMISSION:${colors.reset}
-  ${colors.cyan}--lang <code>${colors.reset}   Target a specific language (e.g. --lang=es)
-  ${colors.cyan}--lang <c1,c2>${colors.reset}  Target multiple languages (e.g. --lang=en,es - 174 URLs, fits daily quota)
-  ${colors.cyan}--lang all${colors.reset}      Generate URLs for all 16 languages (1,392 URLs total)
+Options:
+  --sitemap <URL or local XML file>  Source of canonical URLs (default: production sitemap)
+  --lang <code,codes or all>        Filter sitemap URLs by locale
+  --url <URL>                      Inspect a single URL
+  --file <path>                    Inspect URLs from a text file
+  --site-url <property>            Verified property, e.g. sc-domain:reflextry.com
+  --key <path>                     Service account credentials
+  --limit <count> --offset <count> --delay <milliseconds>
+  --concurrency <1-100>            Bounded inspection workers (default 20)
+  --resume <report.json>           Skip URLs successfully inspected in a saved report
+  --dry-run                       Preview without authentication or API writes
 
-  ${colors.dim}Supported Language Codes:${colors.reset}
-  en (English), es (Spanish), pt (Portuguese), de (German), fr (French), ja (Japanese),
-  ko (Korean), ru (Russian), it (Italian), pl (Polish), tr (Turkish), id (Indonesian),
-  vi (Vietnamese), zh-CN (Simplified Chinese), zh-TW (Traditional Chinese), nl (Dutch)
-
-${colors.yellow}EXAMPLES:${colors.reset}
-  # 1. View all languages and URL counts
+Examples:
+  node scripts/bulk-indexing.mjs sitemap-submit --dry-run
+  node scripts/bulk-indexing.mjs inspect --lang es --limit 20
   node scripts/bulk-indexing.mjs languages
 
-  # 2. Submit only Spanish URLs (87 URLs, safely within 200 daily quota)
-  node scripts/bulk-indexing.mjs submit --lang=es
-
-  # 3. Submit English + Spanish together (174 URLs, perfect for 1 day's quota)
-  node scripts/bulk-indexing.mjs submit --lang=en,es
-
-  # 4. Dry-run test on German URLs without consuming Google quota
-  node scripts/bulk-indexing.mjs submit --lang=de --dry-run
-
-  # 5. Inspect Search Console indexing status for French URLs
-  node scripts/bulk-indexing.mjs inspect --lang=fr
+Google's Indexing API is restricted to JobPosting and livestream BroadcastEvent pages.
+Reflextry games, tools and articles use sitemap submission instead.
 `);
 }
 
-function printLanguagesTable() {
-  const routes = getBaseRoutePaths();
-  const perLangCount = routes.length;
-  const totalCount = perLangCount * SUPPORTED_LANGUAGES.length;
+function filterSitemapUrls(urls, langFilter) {
+  if (!langFilter || langFilter === 'all') return urls;
+  const requested = langFilter.split(',').map(code => code.trim().toLowerCase());
+  const valid = new Set(SUPPORTED_LANGUAGES.map(lang => lang.code.toLowerCase()));
+  if (requested.some(code => !valid.has(code))) throw new Error(`Invalid language filter: ${langFilter}`);
+  return urls.filter(url => {
+    const prefix = new URL(url).pathname.split('/')[1].toLowerCase();
+    const locale = valid.has(prefix) ? prefix : 'en';
+    return requested.includes(locale);
+  });
+}
 
-  log(`\n======================================================`, colors.bright);
-  log(`🌐 SUPPORTED LANGUAGES FOR BULK INDEXING`, colors.cyan + colors.bright);
-  log(`======================================================`, colors.bright);
-  log(`Total Unique Pages per Language: ${perLangCount}`, colors.dim);
-  log(`Total Across All 16 Languages:    ${totalCount}\n`, colors.dim);
-
-  console.log(`${colors.bright}CODE      LANGUAGE               REGION                     URLS PER RUN${colors.reset}`);
-  console.log(`${colors.dim}------------------------------------------------------------------------${colors.reset}`);
+async function printLanguagesTable(source) {
+  const urls = await parseSitemap(source);
+  console.log('Published canonical URLs from ' + source);
   for (const lang of SUPPORTED_LANGUAGES) {
-    const isDef = lang.isDefault ? colors.green + ' (Default/Root)' : '';
-    console.log(
-      `${colors.cyan}${lang.code.padEnd(9)}${colors.reset} ` +
-      `${lang.name.padEnd(22)} ` +
-      `${lang.region.padEnd(26)} ` +
-      `${perLangCount} URLs${isDef}${colors.reset}`
-    );
+    console.log(`${lang.code.padEnd(6)} ${lang.name.padEnd(22)} ${filterSitemapUrls(urls, lang.code).length}`);
   }
-  console.log(`${colors.dim}------------------------------------------------------------------------${colors.reset}`);
-  log(`\n💡 DAILY QUOTA STRATEGY:`, colors.yellow + colors.bright);
-  log(`  Google's daily limit is 200 URLs.`);
-  log(`  Each language has ~${perLangCount} URLs, so you can submit 2 full languages every day!`);
-  log(`  Day 1: node scripts/bulk-indexing.mjs submit --lang=en,es`);
-  log(`  Day 2: node scripts/bulk-indexing.mjs submit --lang=de,fr`);
-  log(`  Day 3: node scripts/bulk-indexing.mjs submit --lang=pt,it`);
-  log(`  Day 4: node scripts/bulk-indexing.mjs submit --lang=ja,ko`);
-  log(`  Day 5: node scripts/bulk-indexing.mjs submit --lang=ru,pl`);
-  log(`  Day 6: node scripts/bulk-indexing.mjs submit --lang=tr,id`);
-  log(`  Day 7: node scripts/bulk-indexing.mjs submit --lang=vi,nl`);
-  log(`  Day 8: node scripts/bulk-indexing.mjs submit --lang=zh-CN,zh-TW\n`);
-}
-
-/**
- * Base internal routes
- */
-function getBaseRoutePaths() {
-  const staticRoutes = [
-    '',
-    '/about',
-    '/privacy',
-    '/terms',
-    '/cookies',
-    '/contact',
-    '/blog',
-    '/faq',
-    '/science',
-    '/methodology',
-    '/training-programs',
-    '/tools',
-    '/leaderboard',
-  ];
-
-  const gameRoutes = [
-    '/memory',
-    '/memory/number',
-    '/memory/sequence',
-    '/memory/visual',
-    '/memory/color',
-    '/memory/shape',
-    '/memory/symbol',
-    '/memory/word-recall',
-    '/memory/card-match',
-    '/memory/chimp-test',
-    '/memory/verbal-memory',
-    '/memory/object-tracking',
-    '/memory/n-back',
-    '/reflex',
-    '/reflex/reaction',
-    '/reflex/sound',
-    '/reflex/grid',
-    '/reflex/peripheral',
-    '/reflex/direction',
-    '/reflex/multi-stimulus',
-    '/reflex/sequence-reaction',
-    '/reflex/whack-a-mole',
-    '/reflex/color-switch',
-    '/reflex/time-perception',
-    '/reflex/go-no-go',
-    '/reflex/flanker',
-    '/reflex/choice-reaction',
-    '/speed',
-    '/speed/click',
-    '/speed/typing',
-    '/speed/math',
-    '/speed/words',
-    '/speed/grid',
-    '/speed/number-rush',
-    '/speed/quick-sort',
-    '/speed/schulte-table',
-    '/accuracy',
-    '/accuracy/pattern-matching',
-    '/accuracy/precision-click',
-    '/accuracy/data',
-    '/accuracy/image-recognition',
-    '/accuracy/angle-estimation',
-    '/accuracy/color-match',
-    '/accuracy/color-blindness',
-    '/accuracy/mental-rotation',
-    '/gaming',
-    '/gaming/aim',
-    '/gaming/reaction',
-    '/gaming/endless-dodge',
-    '/gaming/stroop-drop',
-    '/gaming/target-tracking',
-    '/gaming/flick-shot',
-    '/gaming/rhythm-tap',
-  ];
-
-  const blogRoutes = [];
-  const contentDir = path.join(ROOT_DIR, 'content', 'blog');
-  if (fs.existsSync(contentDir)) {
-    const files = fs.readdirSync(contentDir);
-    for (const file of files) {
-      if (file.endsWith('.md') || file.endsWith('.mdx')) {
-        const slug = file.replace(/\.(md|mdx)$/, '');
-        blogRoutes.push(`/blog/${slug}`);
-      }
-    }
-  }
-
-  return [...staticRoutes, ...gameRoutes, ...blogRoutes];
-}
-
-/**
- * Generate URLs for specific languages or all languages
- */
-function getLocalizedProjectUrls(langFilter, baseUrl = DEFAULT_BASE_URL) {
-  const cleanBase = baseUrl.replace(/\/+$/, '');
-  const routes = getBaseRoutePaths();
-
-  let targetLangs = [];
-  if (!langFilter || langFilter === 'en') {
-    targetLangs = [SUPPORTED_LANGUAGES.find(l => l.code === 'en')];
-  } else if (langFilter === 'all') {
-    targetLangs = SUPPORTED_LANGUAGES;
-  } else {
-    const requestedCodes = langFilter.split(',').map(s => s.trim().toLowerCase());
-    targetLangs = SUPPORTED_LANGUAGES.filter(l => requestedCodes.includes(l.code.toLowerCase()));
-    if (targetLangs.length === 0) {
-      throw new Error(`Invalid language code(s): "${langFilter}". Run "node scripts/bulk-indexing.mjs languages" to see available codes.`);
-    }
-  }
-
-  const urls = [];
-  for (const lang of targetLangs) {
-    for (const route of routes) {
-      if (lang.isDefault) {
-        urls.push(route === '' ? `${cleanBase}/` : `${cleanBase}${route}`);
-      } else {
-        urls.push(route === '' ? `${cleanBase}/${lang.code}` : `${cleanBase}/${lang.code}${route}`);
-      }
-    }
-  }
-
-  return { urls, languages: targetLangs };
+  console.log(`Total: ${urls.length}`);
 }
 
 /**
@@ -668,23 +530,6 @@ function loadUrlsFromFile(filePath) {
     .filter(line => line.length > 0 && !line.startsWith('#'));
 }
 
-async function submitUrlToIndexingApi(url, type, accessToken) {
-  const res = await fetch(INDEXING_API_ENDPOINT, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      'Authorization': `Bearer ${accessToken}`,
-    },
-    body: JSON.stringify({ url, type }),
-  });
-
-  const bodyText = await res.text();
-  let json = {};
-  try { json = JSON.parse(bodyText); } catch { /* ignore */ }
-
-  return { status: res.status, ok: res.ok, data: json, raw: bodyText };
-}
-
 async function inspectUrlInSearchConsole(inspectionUrl, siteUrl, accessToken) {
   const res = await fetch(INSPECTION_API_ENDPOINT, {
     method: 'POST',
@@ -693,20 +538,7 @@ async function inspectUrlInSearchConsole(inspectionUrl, siteUrl, accessToken) {
       'Authorization': `Bearer ${accessToken}`,
     },
     body: JSON.stringify({ inspectionUrl, siteUrl }),
-  });
-
-  const bodyText = await res.text();
-  let json = {};
-  try { json = JSON.parse(bodyText); } catch { /* ignore */ }
-
-  return { status: res.status, ok: res.ok, data: json, raw: bodyText };
-}
-
-async function checkIndexingMetadata(url, accessToken) {
-  const target = `${INDEXING_METADATA_ENDPOINT}?url=${encodeURIComponent(url)}`;
-  const res = await fetch(target, {
-    method: 'GET',
-    headers: { 'Authorization': `Bearer ${accessToken}` },
+    signal: AbortSignal.timeout(60000),
   });
 
   const bodyText = await res.text();
@@ -729,17 +561,77 @@ async function main() {
   }
 
   if (options.action === 'languages') {
-    printLanguagesTable();
+    await printLanguagesTable(options.sitemap || `${DEFAULT_BASE_URL}/sitemap.xml`);
+    return;
+  }
+
+  if (options.action === 'performance') {
+    const site = options.siteUrl || DEFAULT_PROPERTY;
+    const end = new Date();
+    end.setUTCDate(end.getUTCDate() - 3); // Allow for Search Console processing latency.
+    const start = new Date(end);
+    start.setUTCDate(start.getUTCDate() - 27);
+    const range = { startDate: start.toISOString().slice(0, 10), endDate: end.toISOString().slice(0, 10) };
+    if (options.dryRun) { console.log(JSON.stringify({ site, ...range })); return; }
+    const accessToken = await getAuthToken(options);
+    const endpoint = `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(site)}/searchAnalytics/query`;
+    const report = { site, ...range, searchType: 'web', dataState: 'final' };
+    for (const dimension of ['page', 'query']) {
+      const response = await fetch(endpoint, {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${accessToken}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...range, dimensions: [dimension], type: 'web', dataState: 'final', rowLimit: 25000 }),
+      });
+      if (!response.ok) throw new Error(`Search analytics failed (${response.status}): ${await response.text()}`);
+      report[dimension] = (await response.json()).rows || [];
+      console.log(`${dimension}: ${report[dimension].length} rows`);
+    }
+    const dir = path.join(ROOT_DIR, 'reports');
+    fs.mkdirSync(dir, { recursive: true });
+    const file = path.join(dir, `search-performance-${range.endDate}.json`);
+    fs.writeFileSync(file, JSON.stringify(report, null, 2));
+    console.log(`Performance report saved: ${file}`);
+    return;
+  }
+
+  if (options.action === 'sites') {
+    if (options.dryRun) { console.log('DRY-RUN: list accessible Search Console properties'); return; }
+    const accessToken = await getAuthToken(options);
+    const response = await fetch('https://www.googleapis.com/webmasters/v3/sites', { headers: { Authorization: `Bearer ${accessToken}` } });
+    if (!response.ok) throw new Error(`Could not list properties (${response.status}): ${await response.text()}`);
+    console.log(JSON.stringify(await response.json(), null, 2));
+    return;
+  }
+
+  if (['submit', 'delete', 'status'].includes(options.action)) {
+    throw new Error('The Indexing API does not support Reflextry games or articles. Use sitemap-submit for discovery or inspect for stored indexing status.');
+  }
+  if (!['inspect', 'sitemap-submit'].includes(options.action)) throw new Error('Unknown action: ' + options.action);
+  if (!Number.isInteger(options.limit) || options.limit < 1 || !Number.isInteger(options.offset) || options.offset < 0
+      || !Number.isFinite(options.delay) || options.delay < 0 || !Number.isInteger(options.concurrency) || options.concurrency < 1 || options.concurrency > 100) throw new Error('Invalid limit, offset or delay');
+
+  if (options.action === 'sitemap-submit') {
+    const feed = options.sitemap || `${DEFAULT_BASE_URL}/sitemap.xml`;
+    const site = options.siteUrl || DEFAULT_PROPERTY;
+    if (!/^https?:\/\//.test(feed)) throw new Error('Sitemap submission requires a public HTTP(S) URL');
+    if (options.dryRun) {
+      console.log(`DRY-RUN: submit ${feed} to ${site}; no authentication or requests performed.`);
+      return;
+    }
+    const accessToken = await getAuthToken(options);
+    const endpoint = `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(site)}/sitemaps/${encodeURIComponent(feed)}`;
+    const response = await fetch(endpoint, { method: 'PUT', headers: { Authorization: `Bearer ${accessToken}` } });
+    if (!response.ok) throw new Error(`Sitemap submission failed (${response.status}): ${await response.text()}`);
+    console.log(`Sitemap submitted: ${feed}. Google decides when to crawl and index each URL.`);
     return;
   }
 
   log(`\n======================================================`, colors.bright);
-  log(`🚀 GOOGLE SEARCH CONSOLE & INDEXING API CLI`, colors.cyan + colors.bright);
+  log(`🚀 GOOGLE SEARCH CONSOLE CLI`, colors.cyan + colors.bright);
   log(`======================================================\n`, colors.bright);
 
   // 1. Gather URLs
   let urls = [];
-  let languageInfo = null;
 
   if (options.url) {
     urls = [options.url];
@@ -751,16 +643,11 @@ async function main() {
     urls = await parseSitemap(options.sitemap);
     log(`• Source: Sitemap [${options.sitemap}] (${urls.length} URLs loaded)`, colors.blue);
   } else {
-    // Local routes with language selection!
-    const langSelection = options.lang || 'en';
-    const localized = getLocalizedProjectUrls(langSelection);
-    urls = localized.urls;
-    languageInfo = localized.languages;
-
-    const langNames = languageInfo.map(l => `${l.name} (${l.code})`).join(', ');
-    log(`• Language Selection: ${langNames}`, colors.green + colors.bright);
-    log(`• URLs Generated:     ${urls.length} pages`, colors.blue);
+    const source = `${DEFAULT_BASE_URL}/sitemap.xml`;
+    urls = await parseSitemap(source);
+    log(`• Source: Canonical sitemap (${urls.length} URLs)`, colors.blue);
   }
+  urls = filterSitemapUrls(urls, options.lang);
 
   if (urls.length === 0) {
     log(`❌ No URLs found to process.`, colors.red);
@@ -773,11 +660,7 @@ async function main() {
 
   log(`• Action:             ${options.action.toUpperCase()}`, colors.magenta);
   log(`• Processing:         ${urls.length} URLs (total pool: ${originalCount}, limit=${options.limit}, offset=${options.offset})`, colors.dim);
-  if (urls.length <= 200) {
-    log(`• Quota Check:        ✅ Within Google's daily 200 URL limit`, colors.green);
-  } else {
-    log(`• Quota Check:        ⚠️ Exceeds 200 limit (capped to ${options.limit})`, colors.yellow);
-  }
+  log('• URL Inspection reports Google’s stored index state; it does not request a crawl.', colors.dim);
 
   if (options.dryRun) {
     log(`• MODE:               DRY-RUN (Simulating only - no requests sent)\n`, colors.yellow + colors.bright);
@@ -785,59 +668,56 @@ async function main() {
     log(`• Request delay:      ${options.delay}ms\n`, colors.dim);
   }
 
-  // 2. Authenticate
-  let accessToken = '';
-  try {
-    accessToken = await getAuthToken(options);
-    log(`✔ Authentication token ready!\n`, colors.green);
-  } catch (err) {
-    log(`❌ Authentication failed: ${err.message}`, colors.red);
-    process.exit(1);
-  }
-
   if (options.dryRun) {
-    log(`--- Planned URLs to process ---`, colors.cyan);
-    urls.slice(0, 15).forEach((u, i) => console.log(`  [${i + 1}] ${u}`));
-    if (urls.length > 15) {
-      console.log(`  ... and ${urls.length - 15} more URLs.`);
-    }
-    log(`\n✔ Dry-run complete. Credentials are valid! To execute live, remove --dry-run.`, colors.green);
+    log('--- Planned URLs (no authentication or API requests) ---', colors.cyan);
+    urls.forEach(url => console.log(url));
     return;
   }
 
-  // 3. Execute
-  const results = [];
-  let successCount = 0;
-  let failCount = 0;
-  const siteUrl = options.siteUrl || `${DEFAULT_BASE_URL}/`;
+  const accessToken = await getAuthToken(options);
 
-  for (let i = 0; i < urls.length; i++) {
+  // 3. Execute; persisted successes can be resumed without spending inspection quota twice.
+  const requestedUrls = new Set(urls);
+  const results = options.resume
+    ? JSON.parse(fs.readFileSync(path.resolve(options.resume), 'utf8')).results.filter(item => item.success && requestedUrls.has(item.url))
+    : [];
+  const completedUrls = new Set(results.map(item => item.url));
+  urls = urls.filter(url => !completedUrls.has(url));
+  const plannedTotal = urls.length + results.length;
+  let successCount = results.length;
+  let failCount = 0;
+  const siteUrl = options.siteUrl || DEFAULT_PROPERTY;
+
+  const reportsDir = path.join(ROOT_DIR, 'reports');
+  fs.mkdirSync(reportsDir, { recursive: true });
+  const timestamp = new Date().toISOString().replace(/[:.]/g, '-');
+  const reportPath = path.join(reportsDir, `indexing-report-${timestamp}.json`);
+  function saveReport() {
+    fs.writeFileSync(reportPath, JSON.stringify({
+      timestamp: new Date().toISOString(), action: options.action,
+      languages: options.lang || 'all', total: plannedTotal,
+      completed: results.length, success: successCount, failed: failCount, results,
+    }, null, 2));
+  }
+  let cursor = 0;
+  let quotaExhausted = false;
+  let nextStart = Date.now();
+  async function worker() {
+    while (cursor < urls.length && !quotaExhausted) {
+      const i = cursor++;
+      // At most 8 starts/second across workers, below the 600 requests/minute quota.
+      const start = Math.max(Date.now(), nextStart);
+      nextStart = start + Math.max(125, options.delay);
+      await sleep(Math.max(0, start - Date.now()));
+      await inspectOne(i);
+    }
+  }
+  async function inspectOne(i) {
     const url = urls[i];
     const indexTag = `[${i + 1}/${urls.length}]`;
 
     try {
-      if (options.action === 'submit' || options.action === 'delete') {
-        const res = await submitUrlToIndexingApi(url, options.type, accessToken);
-        if (res.ok) {
-          successCount++;
-          const notifyTime = res.data?.urlNotificationMetadata?.latestUpdate?.notifyTime || 'OK';
-          log(`${indexTag} ✔ ${res.status} ${options.type}: ${url} (${notifyTime})`, colors.green);
-          results.push({ url, action: options.type, status: res.status, success: true, notifyTime });
-        } else {
-          failCount++;
-          const errMsg = res.data?.error?.message || res.raw;
-          log(`${indexTag} ✘ ${res.status} ${url} -> ${errMsg}`, colors.red);
-
-          if (res.status === 403) {
-            log(`    💡 TIP: Ensure service account is added as OWNER to Google Search Console property!`, colors.yellow);
-          } else if (res.status === 429) {
-            log(`    ⚠️ Quota reached (Google daily 200 URL limit). Stopping.`, colors.yellow);
-            results.push({ url, action: options.type, status: res.status, success: false, error: errMsg });
-            break;
-          }
-          results.push({ url, action: options.type, status: res.status, success: false, error: errMsg });
-        }
-      } else if (options.action === 'inspect') {
+      if (options.action === 'inspect') {
         const res = await inspectUrlInSearchConsole(url, siteUrl, accessToken);
         if (res.ok) {
           successCount++;
@@ -849,63 +729,35 @@ async function main() {
           const verdictColor = verdict === 'PASS' ? colors.green : colors.yellow;
           log(`${indexTag} ${verdictColor}[${verdict}]${colors.reset} ${url}`, colors.bright);
           log(`    Status: "${coverage}" | Last Crawl: ${lastCrawl}`, colors.dim);
-          results.push({ url, action: 'INSPECT', status: res.status, success: true, verdict, coverage, lastCrawl });
+          results.push({ url, action: 'INSPECT', status: res.status, success: true, verdict, coverage, lastCrawl, indexStatus: idx });
         } else {
           failCount++;
           const errMsg = res.data?.error?.message || res.raw;
+          if (res.status === 429) quotaExhausted = true;
           log(`${indexTag} ✘ Inspect failed for ${url} -> ${errMsg}`, colors.red);
           results.push({ url, action: 'INSPECT', status: res.status, success: false, error: errMsg });
         }
-      } else if (options.action === 'status') {
-        const res = await checkIndexingMetadata(url, accessToken);
-        if (res.ok) {
-          successCount++;
-          const latestUpdate = res.data?.latestUpdate?.notifyTime || 'Never';
-          log(`${indexTag} ✔ ${url} | Updated: ${latestUpdate}`, colors.cyan);
-          results.push({ url, action: 'STATUS', status: res.status, success: true, latestUpdate });
-        } else {
-          failCount++;
-          const errMsg = res.data?.error?.message || res.raw;
-          log(`${indexTag} ✘ Status failed for ${url} -> ${errMsg}`, colors.yellow);
-          results.push({ url, action: 'STATUS', status: res.status, success: false, error: errMsg });
-        }
       }
 
-      if (i < urls.length - 1 && options.delay > 0) {
-        await sleep(options.delay);
-      }
     } catch (err) {
       failCount++;
       log(`${indexTag} ✘ Error on ${url}: ${err.message}`, colors.red);
       results.push({ url, action: options.action, success: false, error: err.message });
     }
+    saveReport();
   }
 
-  // 4. Save Report
-  const reportsDir = path.join(ROOT_DIR, 'reports');
-  if (!fs.existsSync(reportsDir)) {
-    fs.mkdirSync(reportsDir, { recursive: true });
-  }
-
-  const timestamp = new Date().toISOString().replace(/[:.]/g, '-');
-  const langTag = options.lang ? `-${options.lang.replace(/,/g, '_')}` : '';
-  const reportPath = path.join(reportsDir, `indexing-report${langTag}-${timestamp}.json`);
-  fs.writeFileSync(reportPath, JSON.stringify({
-    timestamp: new Date().toISOString(),
-    action: options.action,
-    languages: languageInfo ? languageInfo.map(l => l.code) : 'custom',
-    total: urls.length,
-    success: successCount,
-    failed: failCount,
-    results,
-  }, null, 2));
+  await Promise.all(Array.from({ length: Math.min(options.concurrency, urls.length) }, worker));
+  saveReport();
+  if (quotaExhausted) log(`Quota reached. Resume the saved report after quota resets: ${reportPath}`, colors.yellow);
 
   log(`\n================== SUMMARY ==================`, colors.bright);
-  log(`Total URLs Processed: ${urls.length}`);
+  log(`Total URLs Processed: ${results.length}`);
   log(`Successful:           ${successCount}`, colors.green);
   log(`Failed:               ${failCount}`, failCount > 0 ? colors.red : colors.dim);
   log(`Detailed Report:      ${reportPath}`, colors.cyan);
   log(`=============================================\n`, colors.bright);
+  if (failCount) process.exitCode = 1;
 }
 
 main().catch(err => {

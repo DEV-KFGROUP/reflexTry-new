@@ -350,7 +350,7 @@ interface EvaluationContext {
 
 function buildContext(latestAttempt?: EvaluationContext["latestAttempt"]): EvaluationContext {
     const history = ScoreHistory.getAll();
-    const storedScores = Storage.getAllScores();
+    const storedScores = Storage.getAllScores(history);
 
     let totalSessions = 0;
     const toolSet = new Set<string>();

@@ -7,7 +7,8 @@ const nextConfig: import('next').NextConfig = {
   compress: true,
 
   experimental: {
-    inlineCss: true,
+    // Keep the large shared stylesheet cacheable instead of duplicating it in HTML/RSC.
+    inlineCss: false,
     cssChunking: 'strict',
     optimizePackageImports: ['lucide-react', 'framer-motion', 'recharts', 'three'],
   },
@@ -50,8 +51,8 @@ const nextConfig: import('next').NextConfig = {
   },
 
   // Optimize CSS loading - Next.js automatically inlines critical CSS
-  // The globals.css is automatically optimized and non-critical CSS is deferred
-  // Critical CSS is already inlined in layout.tsx <head> section
+  // Shared CSS is emitted as a hashed, cacheable asset.
+  // The small critical shell remains inlined in layout.tsx.
 
 
 
@@ -74,6 +75,9 @@ const nextConfig: import('next').NextConfig = {
       { source: '/games-2d/:path*', destination: '/puzzles', permanent: true },
       { source: '/games-3d', destination: '/lab-3d', permanent: true },
       { source: '/games-3d/:path*', destination: '/lab-3d', permanent: true },
+      // Recover precise historical typos that were linked by translated guides.
+      { source: '/blog/how-why-we-score-reflextry-tests', destination: '/blog/how-we-score-reflextry-tests', permanent: true },
+      { source: '/memory/memory/chimp-test', destination: '/memory/chimp-test', permanent: true },
       // Common legacy / shorthand paths that crawlers or bookmarks may hit
       { source: '/home', destination: '/', permanent: true },
       { source: '/tests', destination: '/tools', permanent: true },

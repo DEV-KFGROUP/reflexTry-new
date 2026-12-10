@@ -1,12 +1,39 @@
 "use client";
 
-import { useState } from "react";
-import Image from "next/image";
+import { useState, type CSSProperties } from "react";
+import { preload } from "react-dom";
 import {
     SKETCH_PLATES,
     resolveSketchForCategory,
     type SketchId,
 } from "@/lib/engagement/daily-passport";
+
+interface SketchImageProps {
+    src: string;
+    alt: string;
+    sizes: string;
+    className: string;
+    onError: () => void;
+    priority?: boolean;
+    fill?: boolean;
+    fetchPriority?: "high" | "low" | "auto";
+}
+
+function SketchImage({ src, alt, sizes, className, onError, priority = false }: SketchImageProps) {
+    const small = src.replace(/\.jpg$/, "-750.webp");
+    const large = src.replace(/\.jpg$/, "-1376.webp");
+    const srcSet = `${small} 750w, ${large} 1376w`;
+    if (priority) preload(large, { as: "image", imageSrcSet: srcSet, imageSizes: sizes, fetchPriority: "high" });
+
+    return (
+        // Prebuilt responsive artwork avoids runtime image encoding on a cold visit.
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={large} srcSet={srcSet} sizes={sizes} alt={alt} width={1376} height={768}
+            loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : "auto"}
+            decoding="async" onError={onError} className={className}
+            style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }} />
+    );
+}
 
 interface SketchBackdropProps {
     /** Either a direct SketchId or an arena/tool category slug */
@@ -44,21 +71,12 @@ export function SketchBackdrop({
     }
 
     if (variant === "hero") {
+        const image = plate.src.replace(/\.jpg$/, "-1376.webp");
         return (
-            <div
-                aria-hidden="true"
-                className={`pointer-events-none absolute inset-0 overflow-hidden select-none ${className}`}
-            >
-                <Image
-                    src={plate.src}
-                    alt=""
-                    fill
-                    priority={priority}
-                    sizes="100vw"
-                    onError={() => setFailed(true)}
-                    className="object-cover object-right-bottom opacity-[0.34] sm:opacity-[0.42] lg:opacity-[0.48] mix-blend-multiply"
-                />
-                {/* Soft directional paper wash protecting left-column typography while letting right & bottom sketches shine */}
+            <div aria-hidden="true" className={`pointer-events-none absolute inset-0 overflow-hidden select-none ${className}`}
+                style={{ "--hero-sketch-image": `url("${image}")` } as CSSProperties}>
+                {priority && <link rel="preload" as="image" href={image} media="(min-width: 640px)" fetchPriority="high" />}
+                <div className="hero-sketch-plate absolute inset-0 opacity-[0.42] lg:opacity-[0.48] mix-blend-multiply" />
                 <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(250,249,246,0.92)_0%,rgba(250,249,246,0.72)_38%,rgba(250,249,246,0.22)_74%,rgba(250,249,246,0.12)_100%)]" />
                 <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(250,249,246,0.55)_0%,rgba(250,249,246,0.08)_45%,rgba(250,249,246,0.45)_100%)]" />
             </div>
@@ -71,7 +89,7 @@ export function SketchBackdrop({
                 aria-hidden="true"
                 className={`pointer-events-none absolute inset-0 overflow-hidden select-none ${className}`}
             >
-                <Image
+                <SketchImage
                     src={plate.src}
                     alt=""
                     fill
@@ -90,11 +108,12 @@ export function SketchBackdrop({
             aria-hidden="true"
             className={`pointer-events-none absolute inset-0 overflow-hidden select-none ${className}`}
         >
-            <Image
+            <SketchImage
                 src={plate.src}
                 alt=""
                 fill
                 priority={priority}
+                fetchPriority={priority ? "high" : undefined}
                 sizes="100vw"
                 onError={() => setFailed(true)}
                 className="object-cover object-right opacity-[0.24] sm:opacity-[0.3] mix-blend-multiply"
@@ -133,7 +152,7 @@ export function SketchArtFrame({
             className={`relative w-full overflow-hidden bg-[#FAF9F6] border-b border-[#E6E3DB] ${className}`}
         >
             {!failed ? (
-                <Image
+                <SketchImage
                     src={plate.src}
                     alt={plate.alt}
                     fill

@@ -12,7 +12,7 @@ import {
 } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-    title: "Connections 4×4 Word Grouping Puzzle — Free Daily Game | Reflextry",
+    title: { absolute: "Connections — Free Word Grouping Puzzle | Reflextry" },
     description:
         "Group 16 words into four hidden categories of four in Reflextry Connections. Instant One Away hints, six handcrafted editions, and shareable colored emoji results.",
     alternates: {

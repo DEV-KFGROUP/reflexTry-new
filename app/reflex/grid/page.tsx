@@ -47,6 +47,7 @@ export default async function Page() {
                 
                 <div className="w-full max-w-5xl relative z-10">
                     <ToolContent
+                        locale={locale}
                                 title="Grid Shot Target Aim Test"
                                 description={content.description}
                                 howToUse={content.howToUse}

@@ -40,6 +40,7 @@ export interface StepSection {
 }
 
 export interface ToolContentProps {
+    locale?: string;
     title: string;
     description: string | ContentSection[];
     howToUse: string | StepSection[];

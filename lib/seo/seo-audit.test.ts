@@ -255,13 +255,8 @@ describe("Full-Site Technical & On-Page SEO Audit", () => {
         }
     });
 
-    it("eliminates render-blocking stylesheets and defers heavy Three.js / Framer Motion bundles from the initial critical path", () => {
+    it("keeps critical shell styles inline and defers heavy Three.js / Framer Motion bundles", () => {
         const nextConfigSrc = fs.readFileSync(path.join(ROOT, "next.config.ts"), "utf8");
-        assert.match(
-            nextConfigSrc,
-            /\binlineCss:\s*true\b/,
-            "next.config.ts must enable experimental.inlineCss: true to eliminate render-blocking external CSS links"
-        );
         assert.match(
             nextConfigSrc,
             /\bcssChunking:\s*['"]strict['"]/,
@@ -340,15 +335,15 @@ describe("Full-Site Technical & On-Page SEO Audit", () => {
             /id=["']google-analytics["']/,
             "app/layout.tsx must render the inline #google-analytics gtag config script in <head>"
         );
-        assert.doesNotMatch(
+        assert.match(
             layoutSrc,
-            /\bpreload:\s*true\b/,
-            "app/layout.tsx must not preload .woff2 fonts into the critical request chain"
+            /const plusJakartaSans[\s\S]*?preload:\s*true/,
+            "The critical body font should be discoverable before first paint"
         );
-        assert.doesNotMatch(
+        assert.match(
             layoutSrc,
-            /\bawait\s+headers\(\)/,
-            "app/layout.tsx must not call await headers() so static routes can be pre-rendered and edge-cached"
+            /requestHeaders = await headers\(\)/,
+            "Root HTML language must match the server-rendered translation"
         );
         assert.match(
             toolIconSrc,

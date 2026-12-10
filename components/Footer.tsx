@@ -41,7 +41,7 @@ export function Footer() {
             {/* Quick-Access Popular Tools Strip */}
             <div className="border-b border-[#E6E3DB] bg-lab-dots bg-[#FAF9F6]">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-wrap items-center gap-x-6 gap-y-2">
-                    <span className="inline-flex items-center gap-2 text-xs font-mono font-semibold uppercase tracking-[0.12em] text-[#78756C] shrink-0">
+                    <span className="inline-flex items-center gap-2 text-xs font-mono font-semibold uppercase tracking-[0.12em] text-[#66635B] shrink-0">
                         <span className="h-[1px] w-3.5 bg-[#1E40AF]" aria-hidden="true" />
                         <span>Popular Tools</span>
                     </span>
@@ -72,7 +72,7 @@ export function Footer() {
                             <div className="relative w-9 h-9 flex items-center justify-center overflow-hidden rounded-lg border border-[#161614] bg-[#161614] shadow-[0_2px_6px_rgba(22,22,20,0.12)] group-hover:scale-[1.03] transition-transform shrink-0">
                                 <Image
                                     src="/logo-80x80.png"
-                                    alt="Reflextry"
+                                    alt=""
                                     width={28}
                                     height={28}
                                     referrerPolicy="no-referrer"
@@ -83,7 +83,7 @@ export function Footer() {
                                 <span className="font-serif text-xl font-semibold text-[#161614] tracking-tight leading-none">
                                     Reflextry
                                 </span>
-                                <span className="text-xs text-[#78756C] mt-0.5">
+                                <span className="text-xs text-[#66635B] mt-0.5">
                                     Independent Cognitive &amp; Puzzle Lab
                                 </span>
                             </div>
@@ -123,7 +123,7 @@ export function Footer() {
 
                     {/* Col 2: Cognitive Benchmarks */}
                     <div className="lg:col-span-2">
-                        <p className="text-xs font-semibold text-[#78756C] uppercase tracking-[0.12em] mb-4">
+                        <p className="text-xs font-semibold text-[#66635B] uppercase tracking-[0.12em] mb-4">
                             Benchmarks
                         </p>
                         <ul className="space-y-1 sm:space-y-1.5">
@@ -136,7 +136,7 @@ export function Footer() {
                                     >
                                         <span>{link.label}</span>
                                         {link.count !== undefined && (
-                                            <span className="text-xs font-mono text-[#78756C] tabular-nums">
+                                            <span className="text-xs font-mono text-[#66635B] tabular-nums">
                                                 {link.count}
                                             </span>
                                         )}
@@ -148,7 +148,7 @@ export function Footer() {
 
                     {/* Col 3: Puzzles, Classics & Labs */}
                     <div className="lg:col-span-2">
-                        <p className="text-xs font-semibold text-[#78756C] uppercase tracking-[0.12em] mb-4">
+                        <p className="text-xs font-semibold text-[#66635B] uppercase tracking-[0.12em] mb-4">
                             Puzzles &amp; Labs
                         </p>
                         <ul className="space-y-1 sm:space-y-1.5">
@@ -160,7 +160,7 @@ export function Footer() {
                                         className="inline-flex items-center justify-between gap-2 w-full min-w-[44px] min-h-[44px] sm:min-h-[30px] py-1 sm:py-0.5 text-sm text-[#3F3E39] hover:text-[#1E40AF] transition-colors touch-manipulation"
                                     >
                                         <span>{link.label}</span>
-                                        <span className="text-xs font-mono text-[#78756C] tabular-nums">
+                                        <span className="text-xs font-mono text-[#66635B] tabular-nums">
                                             {link.count}
                                         </span>
                                     </Link>
@@ -171,7 +171,7 @@ export function Footer() {
 
                     {/* Col 4: Progress & Research */}
                     <div className="lg:col-span-2">
-                        <p className="text-xs font-semibold text-[#78756C] uppercase tracking-[0.12em] mb-4">
+                        <p className="text-xs font-semibold text-[#66635B] uppercase tracking-[0.12em] mb-4">
                             Progress &amp; Research
                         </p>
                         <ul className="space-y-1 sm:space-y-1.5">
@@ -191,7 +191,7 @@ export function Footer() {
 
                     {/* Col 5: About & Policies */}
                     <div className="lg:col-span-2">
-                        <p className="text-xs font-semibold text-[#78756C] uppercase tracking-[0.12em] mb-4">
+                        <p className="text-xs font-semibold text-[#66635B] uppercase tracking-[0.12em] mb-4">
                             About &amp; Policies
                         </p>
                         <ul className="space-y-1 sm:space-y-1.5">
@@ -210,6 +210,8 @@ export function Footer() {
                     </div>
                 </div>
 
+                <p className="pb-5 text-sm"><Link href="/site-map" prefetch={false} className="text-[#1E40AF] underline underline-offset-4 inline-flex min-h-11 items-center">All pages &amp; languages</Link></p>
+
                 {/* Preferences & Language Bar */}
                 <div className="py-5 border-t border-[#E6E3DB] flex flex-wrap items-center justify-between gap-4">
                     <div className="flex flex-wrap items-center gap-4">
@@ -222,7 +224,7 @@ export function Footer() {
                             {t("footer.cookiePreferences", "Cookie preferences")}
                         </button>
                     </div>
-                    <p className="text-xs text-[#78756C]">
+                    <p className="text-xs text-[#66635B]">
                         Local-first browser storage · No account required
                     </p>
                 </div>
@@ -233,7 +235,7 @@ export function Footer() {
                         <summary className="min-h-[44px] py-2 font-medium text-[#3F3E39] list-none flex items-center justify-between cursor-pointer hover:text-[#161614] transition-colors select-none touch-manipulation">
                             <span>{t("footer.platformMethodology", "Notes on Scoring & Measurement")}</span>
                             <ChevronDown
-                                className="w-4 h-4 text-[#78756C] transition-transform duration-200 group-open:rotate-180"
+                                className="w-4 h-4 text-[#66635B] transition-transform duration-200 group-open:rotate-180"
                                 aria-hidden="true"
                             />
                         </summary>
@@ -276,7 +278,7 @@ export function Footer() {
                 </div>
 
                 {/* Quiet Copyright Line */}
-                <div className="pt-5 border-t border-[#E6E3DB] flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-[#78756C]">
+                <div className="pt-5 border-t border-[#E6E3DB] flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-[#66635B]">
                     <p>
                         &copy; 2026 Reflextry. All rights reserved.
                     </p>

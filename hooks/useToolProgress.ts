@@ -1,5 +1,6 @@
 "use client";
 
+import { afterNextPaint } from "@/lib/after-paint";
 import { readConsent } from "@/lib/cookie-consent";
 import { Achievements } from "@/utils/achievements";
 import { DailyChallenge } from "@/utils/dailyChallenge";
@@ -47,19 +48,18 @@ export function useToolProgress<Level extends string>(options: Options<Level>) {
   const [feedback, setFeedback] = useState<ProgressFeedback | null>(null);
   const session = useRef<{ start: number; input: string; aborted: boolean; width: number; geometry: string } | null>(null);
   const latest = useLatestCallback(() => options);
+  const generation = useRef(0);
+  const mounted = useRef(false);
+  useEffect(() => { mounted.current = true; return () => { mounted.current = false; }; }, []);
 
   useEffect(() => {
     const pointer = (e: PointerEvent) => {
       if (session.current) {
-        const arena = document.querySelector(".game-arena")?.getBoundingClientRect();
-        if (arena) session.current.geometry = `${Math.round(arena.width)}x${Math.round(arena.height)}`;
         session.current.input = e.pointerType || "mouse";
       }
     };
     const key = () => {
       if (session.current) {
-        const arena = document.querySelector(".game-arena")?.getBoundingClientRect();
-        if (arena) session.current.geometry = `${Math.round(arena.width)}x${Math.round(arena.height)}`;
         session.current.input = "keyboard";
       }
     };
@@ -104,11 +104,13 @@ export function useToolProgress<Level extends string>(options: Options<Level>) {
     const o = latest();
     if (o.idle.includes(o.phase)) {
       session.current = null;
+      generation.current += 1;
       setFeedback(null);
       return;
     }
     if (!o.terminal.includes(o.phase)) {
       if (!session.current) {
+        generation.current += 1;
         const arena = document.querySelector(".game-arena")?.getBoundingClientRect();
         session.current = {
           start: performance.now(), input: "unknown", aborted: false, width: window.innerWidth,
@@ -116,7 +118,7 @@ export function useToolProgress<Level extends string>(options: Options<Level>) {
         };
         setFeedback(null);
         window.dispatchEvent(new Event("game_started"));
-        track("game_start", { tool_id: o.toolId, difficulty: o.difficulty });
+        afterNextPaint(() => track("game_start", { tool_id: o.toolId, difficulty: o.difficulty }));
       }
       return;
     }
@@ -152,23 +154,31 @@ export function useToolProgress<Level extends string>(options: Options<Level>) {
       accuracy: o.accuracy,
       eligible, outcome: o.eligible === false ? "failed" : "completed", version: 2,
     });
-    const unlocked = eligible
-      ? Achievements.check(o.toolId, value, o.unit, { accuracy: o.accuracy })
-      : [];
-    if (unlocked.length) window.dispatchEvent(new CustomEvent("achievement_unlocked", { detail: unlocked }));
-    const challenge = eligible && DailyChallenge.checkCompletion(o.toolId, value, o.unit);
-    if (eligible) {
-      XPSystem.awardGameComplete();
-      if (newBest) XPSystem.awardNewHighScore();
-      if (challenge) XPSystem.awardDailyChallenge();
-      if (unlocked.length) {
-        const badgeXP = unlocked.reduce((sum, badge) => sum + (badge.xpReward || 50), 0);
-        XPSystem.awardAchievement(badgeXP);
+    const completedGeneration = generation.current;
+    setFeedback({ saved, value, unit: o.unit, previous: previousEntry?.value ?? null, higherIsBetter, newBest, challenge: false });
+    // Persist the measured result immediately; global scans, XP, celebrations and analytics
+    // run only after the result has had a chance to paint. Keep them on navigation too.
+    afterNextPaint(() => {
+      const unlocked = eligible
+        ? Achievements.check(o.toolId, value, o.unit, { accuracy: o.accuracy })
+        : [];
+      if (unlocked.length) window.dispatchEvent(new CustomEvent("achievement_unlocked", { detail: unlocked }));
+      const challenge = eligible && DailyChallenge.checkCompletion(o.toolId, value, o.unit);
+      if (eligible) {
+        XPSystem.awardGameComplete();
+        if (newBest) XPSystem.awardNewHighScore();
+        if (challenge) XPSystem.awardDailyChallenge();
+        if (unlocked.length) {
+          const badgeXP = unlocked.reduce((sum, badge) => sum + (badge.xpReward || 50), 0);
+          XPSystem.awardAchievement(badgeXP);
+        }
       }
-    }
-    setFeedback({ saved, value, unit: o.unit, previous: previousEntry?.value ?? null, higherIsBetter, newBest, challenge });
-    window.dispatchEvent(new Event("score_updated"));
-    track("game_complete", { tool_id: o.toolId, difficulty: o.difficulty, value, unit: o.unit, input_method: attempt.input });
+      if (mounted.current && generation.current === completedGeneration && challenge) {
+        setFeedback(current => current ? { ...current, challenge: true } : current);
+      }
+      window.dispatchEvent(new Event("score_updated"));
+      track("game_complete", { tool_id: o.toolId, difficulty: o.difficulty, value, unit: o.unit, input_method: attempt.input });
+    });
   }, [options.phase, latest]);
 
   return feedback;

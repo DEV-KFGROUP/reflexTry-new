@@ -24,6 +24,7 @@ const STATIC_ROUTES = [
     '/methodology',
     '/training-programs',
     '/tools',
+    '/site-map',
     '/leaderboard',
     '/statistics',
     '/challenges',
@@ -140,9 +141,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const siteUrl = getBaseUrl();
     const allRoutes = [...STATIC_ROUTES, ...GAME_ROUTES];
 
-    // Core tools and category pages audited and updated in the recent release
-    const CORE_PAGES_LASTMOD = new Date('2026-12-05T00:00:00.000Z');
-
     const entries: MetadataRoute.Sitemap = [];
 
     for (const route of allRoutes) {
@@ -161,7 +159,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
             entries.push({
                 url: localizedUrl,
-                lastModified: CORE_PAGES_LASTMOD,
                 changeFrequency: isHome ? 'daily' : 'weekly',
                 priority: loc === DEFAULT_LOCALE ? priority : Math.max(0.5, Number((priority - 0.1).toFixed(1))),
                 ...(alternates ? { alternates } : {}),
@@ -173,14 +170,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     for (const file of blogSlugs) {
         const cleanSlug = file.replace(/\.mdx?$/, '');
         const routePath = `/blog/${cleanSlug}`;
-        let lastModified = CORE_PAGES_LASTMOD;
-        try {
-            const { meta } = await getContentBySlug<Article>('blog', cleanSlug);
-            lastModified = new Date(meta.updatedAt ?? meta.publishedAt);
-        } catch {
-            // fallback to default lastmod
-        }
-
         const translatedLocales = getTranslatedLocalesForRoute(routePath);
         const hasLocalizedAlternates = translatedLocales.length > 1;
         const alternates = hasLocalizedAlternates
@@ -191,9 +180,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
             const localizedPath = getLocalizedPath(routePath, loc);
             const localizedBlogUrl = `${siteUrl}${localizedPath}`;
 
+            // Each translation has its own editorial publication/update date.
+            const { meta } = await getContentBySlug<Article>('blog', cleanSlug, loc);
+            const modified = new Date(meta.updatedAt ?? meta.publishedAt);
+            const lastModified = Number.isFinite(modified.getTime()) && modified.getTime() <= Date.now()
+                ? modified : undefined;
+
             entries.push({
                 url: localizedBlogUrl,
-                lastModified,
+                ...(lastModified ? { lastModified } : {}),
                 changeFrequency: 'weekly',
                 priority: loc === DEFAULT_LOCALE ? 0.7 : 0.6,
                 ...(alternates ? { alternates } : {}),

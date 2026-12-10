@@ -8,7 +8,7 @@ import { QuickHowItWorksBar } from "@/components/QuickHowItWorksBar";
 import { generateBreadcrumbStructuredData, generateWebPageSchema } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-    title: "3-Minute Cognitive Profile Test — Reflex, Memory, Speed & Logic | Reflextry",
+    title: { absolute: "3-Minute Cognitive Profile Test | Reflextry" },
     description:
         "Take a fast 3-minute cognitive benchmark across visual reflex, working memory span, mental math speed, and pattern logic. Instant 4-axis radar chart and shareable score card.",
     alternates: {

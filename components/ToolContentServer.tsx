@@ -2,6 +2,7 @@ import { ContentSection, StepSection } from "./ToolContentBase";
 import { safeJsonLdStringify } from "@/lib/structured-data";
 
 interface ToolContentServerProps {
+    locale?: string;
     title: string;
     description: string | ContentSection[];
     howToUse: string | StepSection[];
@@ -14,6 +15,7 @@ interface ToolContentServerProps {
 /** JSON-LD only — visible article body lives in ToolContentBase (no hidden duplicate). */
 export function ToolContentServer({
     title,
+    locale = "en",
     howToUse = [],
     howToPlay = [],
     faqs = [],
@@ -23,6 +25,7 @@ export function ToolContentServer({
             ? {
                   "@context": "https://schema.org",
                   "@type": "FAQPage",
+                  inLanguage: locale,
                   mainEntity: faqs.map((faq) => ({
                       "@type": "Question",
                       name: faq.question,
@@ -49,6 +52,7 @@ export function ToolContentServer({
             ? {
                   "@context": "https://schema.org",
                   "@type": "HowTo",
+                  inLanguage: locale,
                   name: `How to Play and Master ${title}`,
                   description: `Step-by-step instructions to take the free online ${title} and benchmark your cognitive score.`,
                   step: stepsList.map((step, idx) => ({

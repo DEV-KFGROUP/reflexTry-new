@@ -31,9 +31,9 @@ export const SEO_CONFIGS = {
     ],
   },
   "number-memory": {
-    title: "Number Memory Test - Digit Span Memory Benchmark | Reflextry",
+    title: "Number Memory Test — Free Digit Span Test | Reflextry",
     description:
-      "Measure working memory and digit span capacity with our free Number Memory Test. Memorize expanding numeric sequences and benchmark your recall score.",
+      "How many digits can you remember? Take the free number memory test, choose your difficulty, and track your best digit span. No signup or download.",
     keywords: [
       "number memory test",
       "digit span test online",
@@ -328,7 +328,7 @@ export const SEO_CONFIGS = {
     ],
   },
   "grid-shot": {
-    title: "Grid Shot Aim Trainer - Mouse Precision Reflex | Reflextry",
+    title: "Gridshot Aim Trainer — Free Grid Shot Test | Reflextry",
     description:
       "Warm up your aim and mouse speed with Grid Shot. Click rapidly appearing grid targets to boost hand-eye coordination for FPS games like Valorant and CS2.",
     keywords: [
@@ -542,9 +542,9 @@ export const SEO_CONFIGS = {
 
   // --- SPEED TOOLS ---
   "cps-test": {
-    title: "CPS Test - Clicks Per Second Speed Benchmark | Reflextry",
+    title: "CPS Test: 1, 5, 10 & 60 Second Click Speed | Reflextry",
     description:
-      "Measure clicking speed with our free CPS Test. Try 1s, 5s, 10s, 30s, and 60s modes for normal, jitter, butterfly, and drag clicking speed benchmarks.",
+      "How fast can you click? Measure your clicks per second with a free CPS test. Choose 1, 5, 10, 30 or 60 seconds and track your best score. No signup.",
     keywords: [
       "cps test",
       "clicks per second test",

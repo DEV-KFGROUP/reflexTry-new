@@ -111,7 +111,7 @@ export const NEW_PACKS_SEO: Record<string, NewToolSEOEntry> = {
     "math-tug-of-war": {
         title: "2-Player Math Tug-of-War - Math Battle | Reflextry",
         description:
-            "Compete head-to-head solving rapid arithmetic and algebra prompts to pull the physics rope across the victory line. Great for classrooms.",
+            "Compete head-to-head solving rapid arithmetic questions to pull the physics rope across the victory line. Great for classrooms.",
         keywords: [
             "2 player math game",
             "math tug of war online",
@@ -310,7 +310,7 @@ export const NEW_PACKS_AEO: Record<string, NewToolAEOEntry> = {
             "Timed head-to-head arithmetic encourages rapid recall of number facts and estimation shortcuts while keeping students actively engaged. Using separate Kids, Student, and Pro tiers ensures fair difficulty scaling.",
         keyPoints: [
             "Simultaneous dual inputs let two students race on one laptop or tablet",
-            "Wrong answers cost momentum, rewarding accuracy alongside speed",
+            "Wrong answers lock that player’s controls for 650 milliseconds",
             "Builds rapid mental retrieval for addition, multiplication, and equations",
         ],
     },
@@ -458,15 +458,15 @@ export const NEW_PACKS_EXTRAS: Record<string, NewToolExtrasEntry> = {
     "math-tug-of-war": {
         benefits: [
             "Transforms mental arithmetic practice into an exciting 2-player classroom sport.",
-            "Supports Kids (Add/Sub), Student (Multiply/Divide), and Pro (Mixed Algebra) tiers.",
+            "Offers Kids (addition/subtraction), Student (addition/multiplication/division), and Pro (mixed arithmetic) tiers.",
             "Works smoothly with dual keyboard controls or split-screen touch buttons.",
-            "Rewards both calculation speed and accuracy—wrong answers slip the rope back.",
+            "Combines calculation speed with accuracy: an incorrect answer causes a brief input cooldown.",
         ],
         howToPlay: [
-            "Choose a difficulty level (Kids, Student, or Pro) and click Start Tug-of-War.",
+            "Choose a difficulty level (Kids, Student, or Pro) and click Start Match.",
             "Player 1 selects answers using keys 1/2/3 or tapping left buttons; Player 2 uses 8/9/0 or right buttons.",
             "Each correct answer pulls the knot toward your victory flag.",
-            "Pull the rope past your goal line—or hold the lead when time expires—to win.",
+            "Pull the marker five steps from the center toward your own flag to win. There is no countdown timer.",
         ],
     },
     "cannon-battle-2p": {
@@ -1205,12 +1205,12 @@ export const NEW_PACKS_CONTENT: Record<string, NewToolContentEntry> = {
             {
                 title: "Turn Mental Math Into a 2-Player Classroom Sport",
                 content:
-                    "2-Player Math Tug-of-War pits two learners head-to-head on a single screen. Each player gets synchronized arithmetic challenges and three quick answer choices. Every correct solve pulls the central tug-of-war knot toward your team's flag; a wrong guess slips momentum backward.",
+                    "2-Player Math Tug-of-War pits two learners head-to-head on a single screen. Each player gets synchronized arithmetic challenges and three quick answer choices. Every correct solve pulls the central tug-of-war knot toward your team's flag; a wrong answer locks that player’s controls for 650 milliseconds without moving the rope.",
             },
             {
                 title: "Three Curriculum-Ready Difficulty Tiers",
                 content:
-                    "Choose Kids (addition and subtraction up to 20), Student (multiplication, division, and two-step arithmetic), or Pro (larger products, squares, and solve-for-x mini equations) so classrooms of any age can compete fairly.",
+                    "Kids uses addition with operands from 2 to 15 and positive subtraction. Student mixes two-digit addition, multiplication and exact division. Pro uses larger multiplication, subtraction and multiplication followed by addition. Both players see the same question.",
             },
             {
                 title: "Dual Keyboard & Split-Screen Touch",
@@ -1223,7 +1223,7 @@ export const NEW_PACKS_CONTENT: Record<string, NewToolContentEntry> = {
                 title: "Select Tier",
                 steps: [
                     "Pick Kids, Student, or Pro difficulty.",
-                    "Click Start Tug-of-War to begin the 45-second match.",
+                    "Click Start Match. The match has no countdown timer: play until one side reaches the victory line.",
                 ],
             },
             {
@@ -1236,7 +1236,7 @@ export const NEW_PACKS_CONTENT: Record<string, NewToolContentEntry> = {
             {
                 title: "Win the Match",
                 steps: [
-                    "Pull the marker all the way to your victory line for an instant knockout, or lead when the clock hits zero.",
+                    "Pull the marker five steps from the center toward your flag to win. The other player can pull it back by answering correctly.",
                 ],
             },
         ],
@@ -1249,7 +1249,7 @@ export const NEW_PACKS_CONTENT: Record<string, NewToolContentEntry> = {
             {
                 title: "Avoid Panic Guessing",
                 content:
-                    "Wild guessing shifts the rope toward your opponent and briefly locks your next pull. A half-second mental check beats frantic tapping.",
+                    "A wrong answer leaves the rope where it is and locks your controls for 650 milliseconds. Check your calculation instead of guessing repeatedly.",
             },
             {
                 title: "Chunk Two-Digit Sums",
@@ -1276,17 +1276,17 @@ export const NEW_PACKS_CONTENT: Record<string, NewToolContentEntry> = {
             {
                 question: "What happens if a player taps the wrong answer?",
                 answer:
-                    "A wrong answer nudges the rope slightly toward the opponent and flashes clear feedback without freezing the match.",
+                    "The player who answered incorrectly cannot answer again for 650 milliseconds. The rope does not move and the other player can continue.",
             },
             {
                 question: "What math topics are covered in Pro mode?",
                 answer:
-                    "Pro mode includes rapid multi-digit addition/subtraction, multiplication, division, perfect squares, and simple solve-for-x linear equations.",
+                    "Pro includes multiplication, two-digit subtraction, and mixed expressions such as 7 × 5 + 12. It does not include solve-for-x equations.",
             },
             {
                 question: "How long does one Tug-of-War match last?",
                 answer:
-                    "Matches run up to 45 seconds—or end sooner if one player achieves a full rope-pull knockout.",
+                    "There is no fixed time limit. A match ends when a player pulls the marker five steps from the center toward their own flag.",
             },
             {
                 question: "Can one student play solo to practice?",

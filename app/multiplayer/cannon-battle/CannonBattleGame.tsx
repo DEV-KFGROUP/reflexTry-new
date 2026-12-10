@@ -17,12 +17,12 @@ const GRAVITIES = [
     { id: "moon", label: "Moon (1.6)", g: 1.62 },
 ];
 
-function generateTerrain(): number[] {
+function generateTerrain(random: () => number = Math.random): number[] {
     const heights: number[] = [];
-    const peak1 = 260 + Math.random() * 140;
-    const peak2 = 440 + Math.random() * 110;
-    const amp1 = 85 + Math.random() * 65;
-    const amp2 = 55 + Math.random() * 50;
+    const peak1 = 260 + random() * 140;
+    const peak2 = 440 + random() * 110;
+    const amp1 = 85 + random() * 65;
+    const amp2 = 55 + random() * 50;
     for (let x = 0; x <= WORLD_W; x++) {
         let h = 68;
         h += amp1 * Math.exp(-Math.pow((x - peak1) / 110, 2));
@@ -38,7 +38,7 @@ function generateTerrain(): number[] {
 export default function CannonBattleGame() {
     const { t, getLocalizedHref } = useTranslation();
 
-    const [terrain, setTerrain] = useState<number[]>(() => generateTerrain());
+    const [terrain, setTerrain] = useState<number[]>(() => generateTerrain(() => 0.5));
     const [gravityIdx, setGravityIdx] = useState(0);
     const [turn, setTurn] = useState<1 | 2>(1);
     const [p1Hp, setP1Hp] = useState(100);
@@ -47,7 +47,7 @@ export default function CannonBattleGame() {
     const [p1Power, setP1Power] = useState(64);
     const [p2Angle, setP2Angle] = useState(48);
     const [p2Power, setP2Power] = useState(64);
-    const [wind, setWind] = useState<number>(() => Math.round((Math.random() - 0.5) * 14));
+    const [wind, setWind] = useState<number>(0);
     const [isFiring, setIsFiring] = useState(false);
     const [winner, setWinner] = useState<1 | 2 | null>(null);
     const [status, setStatus] = useState("Player 1's Turn — Set angle & power and fire over the mountain!");

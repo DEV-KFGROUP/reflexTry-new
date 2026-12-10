@@ -54,6 +54,7 @@ export default async function Page() {
 
                 <div className="w-full max-w-5xl bg-white dark:bg-slate-800 border border-[#E6E3DB] dark:border-slate-700 shadow-sm rounded-3xl p-6 md:p-8 relative z-10 mt-2">
                     <ToolContent
+                        locale={locale}
                         title="Color Blindness Test"
                         description="An interactive visual screening tool inspired by classic pseudoisochromatic Ishihara plates. Test your ability to perceive hidden numbers across varying red-green color contrasts."
                         howToUse={content.howToUse}

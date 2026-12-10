@@ -1,61 +1,35 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import confetti from "canvas-confetti";
 import { Crown, Lock } from "lucide-react";
+import { afterNextPaint } from "@/lib/after-paint";
 import { SoundManager } from "@/utils/soundManager";
 
-export function LevelUpModal() {
-    const [levelData, setLevelData] = useState<{ level: number; oldLevel: number; reason?: string } | null>(null);
+export interface LevelUpData { level: number; oldLevel?: number; reason?: string }
 
+export function LevelUpModal({ data: levelData, onClose }: { data: LevelUpData; onClose: () => void }) {
     useEffect(() => {
-        const handleLevelUp = (e: CustomEvent) => {
-            const data = e.detail;
-            setLevelData(data);
+        const celebrate = confetti.create(undefined, { resize: true, useWorker: true, disableForReducedMotion: true });
+        const cancel = afterNextPaint(() => {
             SoundManager.play("levelup");
-
-            const duration = 2000;
-            const end = Date.now() + duration;
-
-            const frame = () => {
-                confetti({
-                    particleCount: 2,
-                    angle: 60,
-                    spread: 55,
-                    origin: { x: 0 },
-                    colors: ["#161614", "#1E40AF", "#D97706"],
-                });
-                confetti({
-                    particleCount: 2,
-                    angle: 120,
-                    spread: 55,
-                    origin: { x: 1 },
-                    colors: ["#161614", "#1E40AF", "#D97706"],
-                });
-
-                if (Date.now() < end) {
-                    requestAnimationFrame(frame);
-                }
-            };
-
-            frame();
-        };
-
-        window.addEventListener("level_up", handleLevelUp as EventListener);
-        return () => window.removeEventListener("level_up", handleLevelUp as EventListener);
-    }, []);
+            void celebrate({ particleCount: 40, spread: 60, startVelocity: 18, ticks: 90,
+                colors: ["#161614", "#1E40AF", "#D97706"] });
+        });
+        return () => { cancel(); celebrate.reset(); };
+    }, [levelData]);
 
     if (!levelData) return null;
 
     return (
-        <AnimatePresence onExitComplete={() => setLevelData(null)}>
+        <AnimatePresence onExitComplete={onClose}>
             <motion.div
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
                 className="fixed inset-0 z-[100] flex items-center justify-center bg-[#161614]/50 backdrop-blur-xs p-4"
-                onClick={() => setLevelData(null)}
+                onClick={onClose}
             >
                 <motion.div
                     initial={{ scale: 0.94, y: 16 }}
@@ -91,7 +65,7 @@ export function LevelUpModal() {
 
                     <button
                         type="button"
-                        onClick={() => setLevelData(null)}
+                        onClick={onClose}
                         className="w-full min-h-[48px] py-3 bg-[#161614] hover:bg-[#2C2B27] text-[#FAF9F6] text-sm font-semibold rounded-xl transition-colors cursor-pointer"
                     >
                         Continue Training

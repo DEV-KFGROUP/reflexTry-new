@@ -12,7 +12,7 @@ import {
 } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-    title: "Hearing Frequency Test & Pitch Ear Trainer — Pure Web Audio Lab | Reflextry",
+    title: { absolute: "Hearing Frequency Test & Pitch Ear Trainer | Reflextry" },
     description:
         "Test your high-frequency hearing range from 8 kHz to 19 kHz and train musical pitch discrimination down to 2 cents directly in your browser using pure Web Audio.",
     alternates: {

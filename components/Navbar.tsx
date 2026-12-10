@@ -133,7 +133,7 @@ export function Navbar() {
                         <div className="relative w-8 h-8 rounded-lg overflow-hidden bg-[#161614] border border-[#161614] shadow-xs flex items-center justify-center shrink-0 transition-transform duration-150 group-hover:scale-[1.03]">
                             <Image
                                 src="/logo-80x80.png"
-                                alt="Reflextry"
+                                alt=""
                                 width={24}
                                 height={24}
                                 referrerPolicy="no-referrer"

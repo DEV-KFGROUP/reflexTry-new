@@ -14,6 +14,8 @@ export function SoundInteractions() {
 
         const handleMouseEnter = (e: MouseEvent) => {
             const target = e.target as HTMLElement;
+            const control = target.closest("button, a, .interactive");
+            if (control && e.relatedTarget instanceof Node && control.contains(e.relatedTarget)) return;
             if (target.closest("button") || target.closest("a") || target.closest(".interactive")) {
                 SoundManager.play("hover");
             }
@@ -21,7 +23,8 @@ export function SoundInteractions() {
 
         window.addEventListener("click", handleClick);
         // Using mouseover for delegation since mouseenter doesn't bubble
-        window.addEventListener("mouseover", handleMouseEnter);
+        const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+        if (canHover) window.addEventListener("mouseover", handleMouseEnter);
 
         return () => {
             window.removeEventListener("click", handleClick);

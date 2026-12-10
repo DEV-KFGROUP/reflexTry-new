@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 import { isSupportedLocale, DEFAULT_LOCALE } from './lib/i18n/config';
+import { isRouteTranslatedInLocale } from './lib/seo/indexing-policy';
 
 /**
  * Handles:
@@ -42,6 +43,12 @@ export function middleware(request: NextRequest) {
     // Internally rewrite to the base App Router route while keeping the browser URL localized
     if (isLocale && firstSegment !== DEFAULT_LOCALE) {
         const remainingPath = '/' + segments.slice(1).join('/');
+        // English fallback copies have a single permanent canonical URL.
+        if (!isRouteTranslatedInLocale(remainingPath, firstSegment)) {
+            const canonicalUrl = request.nextUrl.clone();
+            canonicalUrl.pathname = remainingPath;
+            return NextResponse.redirect(canonicalUrl, 308);
+        }
         const rewriteUrl = new URL(remainingPath === '/' ? '/' : remainingPath, request.url);
         
         // Pass query params along
@@ -58,24 +65,21 @@ export function middleware(request: NextRequest) {
         });
 
         response.headers.set('Content-Language', firstSegment);
-        if (process.env.NODE_ENV === 'production') {
-            response.headers.set('Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=86400');
-        }
         return response;
     }
 
     // 4. Default route (English)
-    const response = NextResponse.next();
+    const requestHeaders = new Headers(request.headers);
+    requestHeaders.set('x-locale', DEFAULT_LOCALE);
+    requestHeaders.set('x-pathname', pathname);
+    const response = NextResponse.next({ request: { headers: requestHeaders } });
     response.headers.set('Content-Language', DEFAULT_LOCALE);
-    if (process.env.NODE_ENV === 'production') {
-        response.headers.set('Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=86400');
-    }
     return response;
 }
 
 export const config = {
     matcher: [
-        '/(en|es|pt|de|fr|ja|ko|ru|it|pl|tr|id|vi|zh-CN|zh-TW|nl)',
-        '/(en|es|pt|de|fr|ja|ko|ru|it|pl|tr|id|vi|zh-CN|zh-TW|nl)/:path*',
+        // Normalize locale headers on every document request, including English pages.
+        '/((?!api|_next|.*\\..*).*)',
     ],
 };

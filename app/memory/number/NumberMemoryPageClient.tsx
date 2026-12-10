@@ -298,8 +298,7 @@ export default function NumberMemoryPageClient() {
       setStreak(0);
       const newLives = livesLeft - 1;
       setLivesLeft(newLives);
-      // update high score on any failure
-      const currentDigits = DIFFICULTIES[diffId].startDigits + (level - 1) * DIFFICULTIES[diffId].digitsPerLevel;
+      if (newLives <= 0) setPhase("gameover");
     }
   });
 

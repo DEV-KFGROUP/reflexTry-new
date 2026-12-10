@@ -8,8 +8,8 @@ import { usePreferences } from "@/hooks/usePreferences";
 import { toast } from "@/utils/toast";
 import { KEYBOARD_NAV_EVENTS } from "@/lib/keyboard-navigation";
 
-export function SettingsPanel() {
-    const [isOpen, setIsOpen] = useState(false);
+export function SettingsPanel({ initialOpen = false, hideLauncher = false, onReady }: { initialOpen?: boolean; hideLauncher?: boolean; onReady?: () => void }) {
+    const [isOpen, setIsOpen] = useState(initialOpen);
     const { preferences, updatePreference } = usePreferences();
 
     useEffect(() => {
@@ -24,12 +24,13 @@ export function SettingsPanel() {
         window.addEventListener(KEYBOARD_NAV_EVENTS.SETTINGS_TOGGLE, onToggle);
         window.addEventListener(KEYBOARD_NAV_EVENTS.SETTINGS_CLOSE, onClose);
         window.addEventListener("keydown", onKeyDown);
+        onReady?.();
         return () => {
             window.removeEventListener(KEYBOARD_NAV_EVENTS.SETTINGS_TOGGLE, onToggle);
             window.removeEventListener(KEYBOARD_NAV_EVENTS.SETTINGS_CLOSE, onClose);
             window.removeEventListener("keydown", onKeyDown);
         };
-    }, []);
+    }, [onReady]);
 
     const handleExport = () => {
         if (typeof window === "undefined") return;
@@ -100,6 +101,7 @@ export function SettingsPanel() {
 
     return (
         <>
+            {!hideLauncher && (
             <Button
                 variant="ghost"
                 size="sm"
@@ -110,6 +112,7 @@ export function SettingsPanel() {
             >
                 <Settings className="w-5 h-5 text-[#161614]" aria-hidden="true" />
             </Button>
+            )}
 
             <AnimatePresence>
                 {isOpen && (

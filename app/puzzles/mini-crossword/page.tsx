@@ -12,7 +12,7 @@ import {
 } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-    title: "5×5 Daily Mini Crossword — Free Browser Word Puzzle | Reflextry",
+    title: { absolute: "Daily Mini Crossword — Free 5×5 Word Puzzle | Reflextry" },
     description:
         "Solve a crisp 5×5 Daily Mini Crossword directly in your browser. Keyboard and tap controls, Across and Down clues, hints, timer, and shareable solve card.",
     alternates: {

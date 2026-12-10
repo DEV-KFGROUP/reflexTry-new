@@ -1,12 +1,14 @@
 "use client";
 
 import { toast as sonnerToast, type ExternalToast } from "sonner";
+import { TOAST_REQUEST_EVENT } from "@/lib/ui-events";
 
 type ToastMessage = string;
 
 function safeInvoke(fn: () => string | number): string | number | undefined {
     if (typeof window === "undefined") return undefined;
     try {
+        window.dispatchEvent(new Event(TOAST_REQUEST_EVENT));
         return fn();
     } catch {
         return undefined;

@@ -277,8 +277,8 @@ export function ExpandableShowcaseDeck({ items }: { items: ShowcaseDeckItem[] })
                   {item.title}
                 </h3>
                 <p
-                  className={`text-xs sm:text-sm text-[#57554E] leading-relaxed transition-opacity duration-300 ${
-                    isActive ? "line-clamp-2 opacity-100" : "line-clamp-2 lg:line-clamp-1 opacity-80"
+                  className={`text-xs sm:text-sm text-[#57554E] leading-relaxed ${
+                    isActive ? "line-clamp-2" : "line-clamp-2 lg:line-clamp-1"
                   }`}
                 >
                   {item.summary}
