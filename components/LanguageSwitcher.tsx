@@ -3,9 +3,9 @@
 import React, { useState, useRef, useEffect } from "react";
 import { Globe, Check, ChevronDown, Search } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/context";
-import { getTranslatedLocalesForRoute } from "@/lib/seo/indexing-policy";
 import {
     LOCALES_METADATA,
+    SUPPORTED_LOCALES,
     type Locale,
 } from "@/lib/i18n/config";
 
@@ -15,7 +15,7 @@ interface LanguageSwitcherProps {
 }
 
 export function LanguageSwitcher({ className = "", variant = "dropdown" }: LanguageSwitcherProps) {
-    const { locale, setLocale, t, cleanPathname } = useTranslation();
+    const { locale, setLocale, t } = useTranslation();
     const [isOpen, setIsOpen] = useState(false);
     const [searchQuery, setSearchQuery] = useState("");
     const dropdownRef = useRef<HTMLDivElement>(null);
@@ -23,7 +23,7 @@ export function LanguageSwitcher({ className = "", variant = "dropdown" }: Langu
 
     const currentMetadata = LOCALES_METADATA[locale] || LOCALES_METADATA.en;
 
-    const availableLocales = getTranslatedLocalesForRoute(cleanPathname);
+    const availableLocales = SUPPORTED_LOCALES;
     const filteredLocales = availableLocales.filter((loc) => {
         const meta = LOCALES_METADATA[loc];
         const query = searchQuery.toLowerCase().trim();

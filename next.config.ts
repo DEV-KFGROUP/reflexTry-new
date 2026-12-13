@@ -144,10 +144,26 @@ const nextConfig: import('next').NextConfig = {
           },
         ],
       },
-      // Long-lived caching for hashed assets — production only. In dev, immutable
-      // Cache-Control on /_next/static breaks Turbopack HMR (stale chunks → "module factory is not available").
+      // Cache rendered HTML at Vercel Edge CDN in production while keeping browser revalidation fresh
       ...(isProd
         ? [
+          {
+            source: '/((?!api|_next).*)',
+            headers: [
+              {
+                key: 'Cache-Control',
+                value: 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400',
+              },
+              {
+                key: 'CDN-Cache-Control',
+                value: 'public, s-maxage=3600, stale-while-revalidate=86400',
+              },
+              {
+                key: 'Vercel-CDN-Cache-Control',
+                value: 'public, s-maxage=3600, stale-while-revalidate=86400',
+              },
+            ],
+          },
           {
             source: '/:path*.(ico|png|jpg|jpeg|svg|gif|webp|woff|woff2|ttf|eot|avif)',
             headers: [

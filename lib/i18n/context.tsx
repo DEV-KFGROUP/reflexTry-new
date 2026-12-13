@@ -127,7 +127,7 @@ export function I18nProvider({
         // Navigate to the target localized URL preserving current subpath
         const currentPath = typeof window !== "undefined" ? window.location.pathname : pathname;
         const { cleanPath } = extractLocaleFromPath(currentPath);
-        const targetUrl = getLocalizedPath(cleanPath, isRouteTranslatedInLocale(cleanPath, newLocale) ? newLocale : DEFAULT_LOCALE);
+        const targetUrl = getLocalizedPath(cleanPath, newLocale);
         
         if (typeof window !== "undefined") {
             window.location.href = targetUrl;

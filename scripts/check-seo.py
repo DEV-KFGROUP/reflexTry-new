@@ -178,17 +178,16 @@ for target in sorted(internal_unknown):
     status, _, _ = fetch(target)
     check(status < 400, f'broken internal link: {target} returns {status}')
 
-# Explicit locale URLs must preserve published translations and consolidate fallbacks.
+# Explicit locale URLs must consolidate /en to canonical root and serve HTTP 200 for non-English locales.
 for language in sorted(LOCALES):
     for path in ['', '/reflex/reaction', '/about']:
         probe = '/' + language + path
         status, headers, _ = fetch(probe + '?audit=1')
-        published = any(urllib.parse.urlsplit(url).path.rstrip('/') == probe for url in urls)
-        if language != 'en' and published:
-            check(status == 200, f'{probe}: published translation must return 200')
-        else:
+        if language == 'en':
             target = urllib.parse.urlsplit(headers.get('Location', ''))
             check(status == 308 and target.path == (path or '/') and target.query == 'audit=1', f'{probe}: wrong canonical redirect')
+        else:
+            check(status == 200, f'{probe}: localized route must return 200 (got {status})')
 for source, destination in [
     ('/blog/how-why-we-score-reflextry-tests', '/blog/how-we-score-reflextry-tests'),
     ('/memory/memory/chimp-test', '/memory/chimp-test'),

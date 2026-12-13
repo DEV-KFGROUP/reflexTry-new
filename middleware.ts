@@ -1,13 +1,12 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 import { isSupportedLocale, DEFAULT_LOCALE } from './lib/i18n/config';
-import { isRouteTranslatedInLocale } from './lib/seo/indexing-policy';
 
 /**
  * Handles:
  * 1. Apex (reflextry.com) -> Canonical (www.reflextry.com) redirect.
  * 2. Default locale (/en/...) -> Canonical clean path (/...) redirect.
- * 3. Supported locales (/[locale]/...) -> Internal rewrite to App Router routes, keeping localized URL intact for users and search engines.
+ * 3. Supported locales (/[locale]/...) -> Internal rewrite to App Router routes, keeping localized URL intact with HTTP 200.
  */
 export function middleware(request: NextRequest) {
     const host = request.headers.get('host') || request.nextUrl.hostname;
@@ -39,16 +38,10 @@ export function middleware(request: NextRequest) {
         return NextResponse.redirect(url, 308);
     }
 
-    // 3. Supported non-default locale (e.g. /es/reflex/reaction, /ja, /de/tools)
-    // Internally rewrite to the base App Router route while keeping the browser URL localized
+    // 3. Supported non-default locale (e.g. /es/reflex/reaction, /zh-TW, /ja/productivity/graphing-calculator)
+    // Internally rewrite to the base App Router route while keeping the browser URL localized (HTTP 200)
     if (isLocale && firstSegment !== DEFAULT_LOCALE) {
         const remainingPath = '/' + segments.slice(1).join('/');
-        // English fallback copies have a single permanent canonical URL.
-        if (!isRouteTranslatedInLocale(remainingPath, firstSegment)) {
-            const canonicalUrl = request.nextUrl.clone();
-            canonicalUrl.pathname = remainingPath;
-            return NextResponse.redirect(canonicalUrl, 308);
-        }
         const rewriteUrl = new URL(remainingPath === '/' ? '/' : remainingPath, request.url);
         
         // Pass query params along
@@ -65,6 +58,10 @@ export function middleware(request: NextRequest) {
         });
 
         response.headers.set('Content-Language', firstSegment);
+        if (process.env.NODE_ENV === 'production') {
+            response.headers.set('CDN-Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=86400');
+            response.headers.set('Vercel-CDN-Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=86400');
+        }
         return response;
     }
 
@@ -74,6 +71,10 @@ export function middleware(request: NextRequest) {
     requestHeaders.set('x-pathname', pathname);
     const response = NextResponse.next({ request: { headers: requestHeaders } });
     response.headers.set('Content-Language', DEFAULT_LOCALE);
+    if (process.env.NODE_ENV === 'production') {
+        response.headers.set('CDN-Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=86400');
+        response.headers.set('Vercel-CDN-Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=86400');
+    }
     return response;
 }
 
