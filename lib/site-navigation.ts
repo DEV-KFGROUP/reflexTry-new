@@ -256,6 +256,7 @@ export function buildAllPagesDirectory(): QuickDirectoryItem[] {
     const items: QuickDirectoryItem[] = [
         { label: "Home", href: "/", group: "Overview" },
         { label: "All Tools Directory", href: "/tools", group: "Overview" },
+        { label: "All Pages & Languages", href: "/site-map", group: "Overview" },
     ];
 
     for (const cat of SITE_CATEGORIES) {
@@ -295,6 +296,7 @@ export function getAllHeaderMenuHrefs(): string[] {
     return [
         "/",
         "/tools",
+        "/site-map",
         ...SITE_CATEGORIES.map((c) => c.href),
         ...FEATURED_FLAGSHIP_LINKS.map((l) => l.href),
         ...PROGRESS_LINKS.map((l) => l.href),
@@ -307,6 +309,7 @@ export function getAllFooterHrefs(): string[] {
     return [
         "/",
         "/tools",
+        "/site-map",
         ...SITE_CATEGORIES.map((c) => c.href),
         ...FEATURED_FLAGSHIP_LINKS.map((l) => l.href),
         ...PROGRESS_LINKS.map((l) => l.href),

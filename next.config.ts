@@ -9,7 +9,6 @@ const nextConfig: import('next').NextConfig = {
   experimental: {
     // Keep the large shared stylesheet cacheable instead of duplicating it in HTML/RSC.
     inlineCss: false,
-    cssChunking: 'strict',
     optimizePackageImports: ['lucide-react', 'framer-motion', 'recharts', 'three'],
   },
 
@@ -124,8 +123,16 @@ const nextConfig: import('next').NextConfig = {
                 key: 'X-Frame-Options',
                 value: 'DENY',
               },
+              {
+                key: 'Strict-Transport-Security',
+                value: 'max-age=63072000; includeSubDomains',
+              },
             ]
             : []),
+          {
+            key: 'X-DNS-Prefetch-Control',
+            value: 'on',
+          },
           {
             key: 'X-XSS-Protection',
             value: '1; mode=block',

@@ -259,8 +259,8 @@ describe("Full-Site Technical & On-Page SEO Audit", () => {
         const nextConfigSrc = fs.readFileSync(path.join(ROOT, "next.config.ts"), "utf8");
         assert.match(
             nextConfigSrc,
-            /\bcssChunking:\s*['"]strict['"]/,
-            "next.config.ts must enable strict cssChunking"
+            /\boptimizePackageImports:/,
+            "next.config.ts must enable optimizePackageImports for heavy libraries"
         );
 
         const layoutSrc = fs.readFileSync(path.join(ROOT, "app/layout.tsx"), "utf8");

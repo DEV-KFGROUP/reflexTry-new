@@ -61,41 +61,60 @@ class Database {
     // Local storage fallbacks
     private getLocalLeaderboard(toolId: string, limit: number): LeaderboardEntry[] {
         if (typeof window === "undefined") return [];
-        
-        const key = `reflexhub_leaderboard_${toolId}`;
-        const stored = localStorage.getItem(key);
-        if (!stored) return [];
 
-        const entries: LeaderboardEntry[] = JSON.parse(stored);
-        return entries
-            .sort((a, b) => {
-                const isTime = a.unit === "ms";
-                return isTime ? a.score - b.score : b.score - a.score;
-            })
-            .slice(0, limit);
+        try {
+            const key = `reflexhub_leaderboard_${toolId}`;
+            const stored = localStorage.getItem(key);
+            if (!stored) return [];
+
+            const parsed: unknown = JSON.parse(stored);
+            if (!Array.isArray(parsed)) return [];
+
+            const entries = parsed as LeaderboardEntry[];
+            return entries
+                .sort((a, b) => {
+                    const isTime = a.unit === "ms";
+                    return isTime ? a.score - b.score : b.score - a.score;
+                })
+                .slice(0, limit);
+        } catch {
+            return [];
+        }
     }
 
     private saveLocalScore(entry: Omit<LeaderboardEntry, "id" | "timestamp">): void {
         if (typeof window === "undefined") return;
 
-        const key = `reflexhub_leaderboard_${entry.toolId}`;
-        const existing = this.getLocalLeaderboard(entry.toolId, 1000);
-        
-        const newEntry: LeaderboardEntry = {
-            ...entry,
-            id: `local_${Date.now()}_${Math.random()}`,
-            timestamp: Date.now(),
-        };
+        try {
+            const key = `reflexhub_leaderboard_${entry.toolId}`;
+            const existing = this.getLocalLeaderboard(entry.toolId, 1000);
 
-        existing.push(newEntry);
-        localStorage.setItem(key, JSON.stringify(existing.slice(-1000))); // Keep last 1000
+            const newEntry: LeaderboardEntry = {
+                ...entry,
+                id: `local_${Date.now()}_${Math.random()}`,
+                timestamp: Date.now(),
+            };
+
+            existing.push(newEntry);
+            localStorage.setItem(key, JSON.stringify(existing.slice(-1000))); // Keep last 1000
+        } catch {
+            // Ignore storage quota or restricted-mode errors
+        }
     }
 
     private getLocalUser(userId: string): User | null {
         if (typeof window === "undefined") return null;
-        const key = `reflexhub_user_${userId}`;
-        const stored = localStorage.getItem(key);
-        return stored ? JSON.parse(stored) : null;
+        try {
+            const key = `reflexhub_user_${userId}`;
+            const stored = localStorage.getItem(key);
+            if (!stored) return null;
+            const parsed: unknown = JSON.parse(stored);
+            return parsed && typeof parsed === "object" && !Array.isArray(parsed)
+                ? (parsed as User)
+                : null;
+        } catch {
+            return null;
+        }
     }
 
     private createLocalUser(user: Omit<User, "id" | "createdAt">): User {
@@ -104,12 +123,16 @@ class Database {
             id: `local_${Date.now()}_${Math.random()}`,
             createdAt: Date.now(),
         };
-        
+
         if (typeof window !== "undefined") {
-            const key = `reflexhub_user_${newUser.id}`;
-            localStorage.setItem(key, JSON.stringify(newUser));
+            try {
+                const key = `reflexhub_user_${newUser.id}`;
+                localStorage.setItem(key, JSON.stringify(newUser));
+            } catch {
+                // Ignore storage quota or restricted-mode errors
+            }
         }
-        
+
         return newUser;
     }
 }

@@ -64,6 +64,14 @@ export async function POST(request: Request) {
     }
 
     const record = body as Record<string, unknown>;
+    const honeypot = typeof record.website === "string" ? record.website.trim() : "";
+    if (honeypot) {
+        return NextResponse.json({
+            success: true,
+            message: "Thank you for your message! We'll get back to you soon.",
+        });
+    }
+
     const name = typeof record.name === "string" ? record.name.trim() : "";
     const email = typeof record.email === "string" ? record.email.trim() : "";
     const subject = typeof record.subject === "string" ? record.subject.trim() : "";
@@ -83,6 +91,13 @@ export async function POST(request: Request) {
         );
     }
 
+    if (/[\r\n]/.test(name) || /[\r\n]/.test(email) || /[\r\n]/.test(subject)) {
+        return NextResponse.json(
+            { success: false, message: "Invalid characters in header fields." },
+            { status: 400 }
+        );
+    }
+
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(email)) {
         return NextResponse.json(
@@ -91,7 +106,63 @@ export async function POST(request: Request) {
         );
     }
 
-    // Ready for transactional email provider integration (SendGrid, Resend, etc.)
+    const contactEmail = process.env.CONTACT_TO_EMAIL || "support@reflextry.com";
+    const mailtoSubject = encodeURIComponent(subject || `Contact from ${name}`);
+    const mailtoBody = encodeURIComponent(`From: ${name} (${email})\n\n${message}`);
+    const fallbackMailto = `mailto:${contactEmail}?subject=${mailtoSubject}&body=${mailtoBody}`;
+
+    const resendKey = process.env.RESEND_API_KEY;
+    if (!resendKey) {
+        return NextResponse.json(
+            {
+                success: false,
+                code: "EMAIL_NOT_CONFIGURED",
+                fallbackMailto,
+                message: `Form email delivery is not configured yet. Please send your message directly to ${contactEmail}.`,
+            },
+            { status: 503 }
+        );
+    }
+
+    const fromAddress = process.env.CONTACT_FROM_EMAIL || "Reflextry Contact <onboarding@resend.dev>";
+    try {
+        const resendRes = await fetch("https://api.resend.com/emails", {
+            method: "POST",
+            headers: {
+                Authorization: `Bearer ${resendKey}`,
+                "Content-Type": "application/json",
+            },
+            body: JSON.stringify({
+                from: fromAddress,
+                to: [contactEmail],
+                reply_to: email,
+                subject: `[Reflextry Contact] ${subject || `Message from ${name}`}`,
+                text: `Name: ${name}\nEmail: ${email}\nSubject: ${subject || "(none)"}\n\n${message}`,
+            }),
+            signal: AbortSignal.timeout(10_000),
+        });
+
+        if (!resendRes.ok) {
+            return NextResponse.json(
+                {
+                    success: false,
+                    fallbackMailto,
+                    message: `Unable to send via mail relay right now. Please email ${contactEmail} directly.`,
+                },
+                { status: 502 }
+            );
+        }
+    } catch {
+        return NextResponse.json(
+            {
+                success: false,
+                fallbackMailto,
+                message: `Mail relay timed out. Please email ${contactEmail} directly.`,
+            },
+            { status: 504 }
+        );
+    }
+
     return NextResponse.json({
         success: true,
         message: "Thank you for your message! We'll get back to you soon.",

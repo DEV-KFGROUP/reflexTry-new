@@ -23,12 +23,15 @@ export default function ContactClient() {
     email: "",
     subject: "",
     message: "",
+    website: "",
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [fallbackMailto, setFallbackMailto] = useState<string | null>(null);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
+    setFallbackMailto(null);
 
     try {
       const response = await fetch("/api/contact", {
@@ -43,8 +46,11 @@ export default function ContactClient() {
 
       if (data.success) {
         toast.success(t("contact.successMsg", "Message sent successfully!"));
-        setFormData({ name: "", email: "", subject: "", message: "" });
+        setFormData({ name: "", email: "", subject: "", message: "", website: "" });
       } else {
+        if (typeof data.fallbackMailto === "string" && data.fallbackMailto.startsWith("mailto:")) {
+          setFallbackMailto(data.fallbackMailto);
+        }
         toast.error(
           data.message || t("contact.errorMsg", "Failed to send message")
         );
@@ -211,6 +217,20 @@ export default function ContactClient() {
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-5">
+              <div className="hidden" aria-hidden="true">
+                <label htmlFor="website">Website</label>
+                <input
+                  type="text"
+                  id="website"
+                  name="website"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  value={formData.website}
+                  onChange={(e) =>
+                    setFormData({ ...formData, website: e.target.value })
+                  }
+                />
+              </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="space-y-1.5">
                   <label
@@ -317,6 +337,22 @@ export default function ContactClient() {
                   </>
                 )}
               </button>
+
+              {fallbackMailto && (
+                <div className="rounded-xl border border-[#D8D4C9] bg-[#FAF9F6] p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                  <p className="text-xs text-[#4A4842] leading-relaxed">
+                    Open your email client with your message pre-filled to send directly to{" "}
+                    <span className="font-mono font-semibold text-[#161614]">support@reflextry.com</span>.
+                  </p>
+                  <a
+                    href={fallbackMailto}
+                    className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-white border border-[#D8D4C9] hover:border-[#161614] text-xs font-semibold text-[#161614] whitespace-nowrap shrink-0"
+                  >
+                    <Mail className="w-3.5 h-3.5 text-[#1E40AF]" aria-hidden="true" />
+                    <span>Open Email App</span>
+                  </a>
+                </div>
+              )}
             </form>
           </div>
         </div>
