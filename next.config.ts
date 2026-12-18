@@ -107,6 +107,22 @@ const nextConfig: import('next').NextConfig = {
   // CDN and Security Headers
   async headers() {
     const isProd = process.env.NODE_ENV === 'production';
+    const cspReportOnlyDirectives = [
+      "default-src 'self'",
+      "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://adservice.google.com https://fundingchoicesmessages.google.com https://challenges.cloudflare.com",
+      "style-src 'self' 'unsafe-inline'",
+      "img-src 'self' data: blob: https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://ep1.adtrafficquality.google",
+      "font-src 'self' data:",
+      "media-src 'self' blob: data:",
+      "worker-src 'self' blob:",
+      "connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.googletagmanager.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://challenges.cloudflare.com",
+      "frame-src 'self' https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://fundingchoicesmessages.google.com https://www.google.com https://challenges.cloudflare.com",
+      "object-src 'none'",
+      "base-uri 'self'",
+      "form-action 'self'",
+      "frame-ancestors 'none'",
+      ...(isProd ? ["upgrade-insecure-requests"] : []),
+    ].join('; ');
 
     return [
       {
@@ -126,6 +142,10 @@ const nextConfig: import('next').NextConfig = {
               {
                 key: 'Strict-Transport-Security',
                 value: 'max-age=63072000; includeSubDomains',
+              },
+              {
+                key: 'Content-Security-Policy-Report-Only',
+                value: cspReportOnlyDirectives,
               },
             ]
             : []),

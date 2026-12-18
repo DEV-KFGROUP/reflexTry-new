@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   Mail,
   Loader2,
@@ -16,6 +16,30 @@ import {
 import { toast } from "@/utils/toast";
 import { useTranslation } from "@/lib/i18n/context";
 
+interface TurnstileApi {
+  render: (
+    container: HTMLElement,
+    options: {
+      sitekey: string;
+      theme?: "light" | "dark" | "auto";
+      callback?: (token: string) => void;
+      "expired-callback"?: () => void;
+      "error-callback"?: () => void;
+    }
+  ) => string;
+  reset: (widgetId?: string) => void;
+  remove: (widgetId: string) => void;
+}
+
+declare global {
+  interface Window {
+    turnstile?: TurnstileApi;
+  }
+}
+
+const TURNSTILE_SITE_KEY =
+  process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY?.trim() || "";
+
 export default function ContactClient() {
   const { t } = useTranslation();
   const [formData, setFormData] = useState({
@@ -25,11 +49,72 @@ export default function ContactClient() {
     message: "",
     website: "",
   });
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const turnstileContainerRef = useRef<HTMLDivElement | null>(null);
+  const turnstileWidgetIdRef = useRef<string | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [fallbackMailto, setFallbackMailto] = useState<string | null>(null);
 
+  useEffect(() => {
+    if (!TURNSTILE_SITE_KEY || !turnstileContainerRef.current) return;
+
+    let cancelled = false;
+    const renderWidget = () => {
+      if (
+        cancelled ||
+        !window.turnstile ||
+        !turnstileContainerRef.current ||
+        turnstileWidgetIdRef.current
+      ) {
+        return;
+      }
+      turnstileWidgetIdRef.current = window.turnstile.render(
+        turnstileContainerRef.current,
+        {
+          sitekey: TURNSTILE_SITE_KEY,
+          theme: "light",
+          callback: (token) => setTurnstileToken(token),
+          "expired-callback": () => setTurnstileToken(""),
+          "error-callback": () => setTurnstileToken(""),
+        }
+      );
+    };
+
+    if (window.turnstile) {
+      renderWidget();
+    } else {
+      const existingScript = document.querySelector<HTMLScriptElement>(
+        'script[src^="https://challenges.cloudflare.com/turnstile/v0/api.js"]'
+      );
+      if (existingScript) {
+        existingScript.addEventListener("load", renderWidget, { once: true });
+      } else {
+        const script = document.createElement("script");
+        script.src =
+          "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+        script.async = true;
+        script.defer = true;
+        script.onload = renderWidget;
+        document.head.appendChild(script);
+      }
+    }
+
+    return () => {
+      cancelled = true;
+      if (turnstileWidgetIdRef.current && window.turnstile) {
+        window.turnstile.remove(turnstileWidgetIdRef.current);
+        turnstileWidgetIdRef.current = null;
+      }
+    };
+  }, []);
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (TURNSTILE_SITE_KEY && !turnstileToken) {
+      toast.error("Please complete the human verification challenge first.");
+      return;
+    }
+
     setIsSubmitting(true);
     setFallbackMailto(null);
 
@@ -39,7 +124,10 @@ export default function ContactClient() {
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({
+          ...formData,
+          ...(turnstileToken ? { turnstileToken } : {}),
+        }),
       });
 
       const data = await response.json();
@@ -47,9 +135,17 @@ export default function ContactClient() {
       if (data.success) {
         toast.success(t("contact.successMsg", "Message sent successfully!"));
         setFormData({ name: "", email: "", subject: "", message: "", website: "" });
+        setTurnstileToken("");
+        if (turnstileWidgetIdRef.current && window.turnstile) {
+          window.turnstile.reset(turnstileWidgetIdRef.current);
+        }
       } else {
         if (typeof data.fallbackMailto === "string" && data.fallbackMailto.startsWith("mailto:")) {
           setFallbackMailto(data.fallbackMailto);
+        }
+        if (data.code === "CAPTCHA_FAILED" && turnstileWidgetIdRef.current && window.turnstile) {
+          setTurnstileToken("");
+          window.turnstile.reset(turnstileWidgetIdRef.current);
         }
         toast.error(
           data.message || t("contact.errorMsg", "Failed to send message")
@@ -320,9 +416,15 @@ export default function ContactClient() {
                 />
               </div>
 
+              {TURNSTILE_SITE_KEY && (
+                <div className="pt-1">
+                  <div ref={turnstileContainerRef} />
+                </div>
+              )}
+
               <button
                 type="submit"
-                disabled={isSubmitting}
+                disabled={isSubmitting || Boolean(TURNSTILE_SITE_KEY && !turnstileToken)}
                 className="w-full py-3.5 px-5 rounded-xl bg-[#161614] hover:bg-[#2C2B27] disabled:bg-[#8A867C] text-[#FAF9F6] text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors cursor-pointer disabled:cursor-not-allowed"
               >
                 {isSubmitting ? (
