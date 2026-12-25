@@ -73,7 +73,7 @@ export default function CognitiveProfilePage() {
                         Each stage isolates a distinct everyday cognitive skill rather than collapsing everything into one narrow test. Visual Reflex records millisecond stimulus response across three randomized intervals; Working Memory expands a 3×3 spatial sequence to find your short-term span; Mental Speed runs a 30-second auto-advancing arithmetic sprint; and Pattern Logic tests four non-trivial sequence rules.
                     </p>
                     <p className="text-sm text-[#57554E] leading-relaxed">
-                        Because every score is stored privately in your browser&apos;s local storage, you can retest at different times of day—after sleep, caffeine, or a focus sprint—to track your own week-over-week baseline delta.
+                        Because every score is stored privately in your browser&apos;s local storage, you can retest at different times of day—after sleep, caffeine, or a focus sprint—to track your own week-over-week baseline delta. Results are normalized across the four in-browser tasks for personal baseline tracking rather than a clinical evaluation or IQ score.
                     </p>
                 </section>
             </main>

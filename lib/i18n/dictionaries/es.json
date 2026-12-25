@@ -98,7 +98,7 @@
     }
   },
   "footer": {
-    "tagline": "Plataforma de entrenamiento cognitivo en línea gratuita que ofrece referencias de tiempo de reacci��n visual, memoria de trabajo, velocidad de escritura en WPM y precisión de puntería.",
+    "tagline": "Plataforma de entrenamiento cognitivo en línea gratuita que ofrece referencias de tiempo de reacción visual, memoria de trabajo, velocidad de escritura en WPM y precisión de puntería.",
     "quickLinks": "Enlaces rápidos",
     "tools": "Categorías",
     "legal": "Legal y privacidad",
@@ -167,7 +167,18 @@
     "diffHard": "Difícil",
     "diffProfessional": "Profesional",
     "diffExpert": "Experto",
-    "telemetryStream": "FLUJO_DE_TELEMETRÍA"
+    "telemetryStream": "FLUJO_DE_TELEMETRÍA",
+    "play": "Jugar",
+    "playAgain": "Jugar de nuevo",
+    "selectLevel": "Elegir nivel",
+    "remainingLives": "Vidas restantes",
+    "accuracy": "Precisión",
+    "submit": "Enviar",
+    "roundComplete": "Ronda completada",
+    "roundOver": "Fin de la ronda",
+    "endRound": "Terminar ronda",
+    "pts": "pts",
+    "mode": "Modo"
   },
   "stats": {
     "score": "Puntuación",
@@ -231,12 +242,12 @@
       "desc": "Mejora tu retención visual y el reconocimiento de patrones espaciales. Pon a prueba tu memoria visual recordando patrones de cuadrículas parpadeantes en una matriz expansiva. Herramienta de human benchmark gratuita."
     },
     "color-memory": {
-      "title": "Test de Memoria de Color",
-      "desc": "Desafía tu memoria cromática y atención visual. Memoriza secuencias de colores cambiantes y entrena tu flexibilidad cognitiva con nuestro Test de Memoria de Color gratuito."
+      "title": "Juego de Coincidencia de Color y Stroop",
+      "desc": "Elige el color de la tinta o la palabra según la regla activa en nuestro juego Stroop cronometrado."
     },
     "color": {
-      "title": "Test de Memoria de Color",
-      "desc": "Desafía tu memoria cromática y atención visual. Memoriza secuencias de colores cambiantes y entrena tu flexibilidad cognitiva con nuestro Test de Memoria de Color gratuito."
+      "title": "Juego de Coincidencia de Color y Stroop",
+      "desc": "Elige el color de la tinta o la palabra según la regla activa en nuestro juego Stroop cronometrado."
     },
     "shape-memory": {
       "title": "Test de Memoria de Formas",
@@ -558,7 +569,7 @@
     "personalStatistics": "estadísticas personales",
     "comparableFooterPost": " muestran tu propio progreso registrado, no normas de población.",
     "betterScoreTitle": "Qué significa una mejor puntuación",
-    "betterScoreDesc1Pre": "Las mejoras por práctica son mayores en las tareas entrenadas; los beneficios amplios en la cognici��n diaria están menos establecidos. Consulta ",
+    "betterScoreDesc1Pre": "Las mejoras por práctica son mayores en las tareas entrenadas; los beneficios amplios en la cognición diaria están menos establecidos. Consulta ",
     "simonsReview": "la revisión de la investigación sobre entrenamiento cerebral de Simons y colaboradores",
     "betterScoreDesc1Post": ". Esta investigación no valida a Reflextry como una prueba médica o de inteligencia.",
     "betterScoreDesc2Pre": "No publicamos un conjunto de datos de referencia global verificado. Usa tus propios resultados repetidos como base de práctica. Para obtener antecedentes y referencias, visita ",
@@ -1237,5 +1248,108 @@
       "faq2Q": "¿Funciona en portátiles escolares o tablets?",
       "faq2A": "Sí. La interfaz se adapta automáticamente a computadoras, Chromebooks, tablets y pizarras digitales."
     }
+  },
+  "priorityGames": {
+    "speedMath": {
+      "title": "Test de cálculo mental: reto de 60 segundos",
+      "subtitle": "PRÁCTICA DE CÁLCULO CON TIEMPO",
+      "engineLabel": "TEMPORIZADOR LISTO",
+      "cardTitle": "Cálculo mental rápido",
+      "desc": "¿Cuántas operaciones puedes resolver en un minuto? Elige Normal, pulsa Jugar y escribe tus respuestas.",
+      "answerPlaceholder": "Escribe la respuesta...",
+      "submitBtn": "COMPROBAR RESPUESTA",
+      "diff_beginner": "Sumas y restas · 1–10 · 45s · 5 vidas",
+      "diff_easy": "Sumas, restas y multiplicación · 1–12 · 45s · 3 vidas",
+      "diff_normal": "Cuatro operaciones · 1–20 · 60s · 3 vidas",
+      "diff_hard": "Operaciones combinadas · 1–30 · 60s · 3 vidas",
+      "diff_professional": "Ecuaciones (despeja x) · 60s · 3 vidas"
+    },
+    "reaction": {
+      "title": "Test de tiempo de reacción",
+      "subtitle": "PRUEBA DE RESPUESTA VISUAL (MS)",
+      "cardTitle": "Prueba de reacción visual",
+      "desc": "Espera a que aparezca la señal verde y pulsa lo antes posible durante 5 intentos.",
+      "startBtn": "Jugar",
+      "armPrompt": "Pulsa o toca Espacio para preparar",
+      "waitPrompt": "Espera al verde...",
+      "waitHint": "No pulses hasta ver la señal verde",
+      "fauxTitle": "Espera — destello de distracción",
+      "fauxHint": "Espera al verde esmeralda",
+      "tapNow": "¡Pulsa ahora!",
+      "tapHint": "Haz clic o pulsa Espacio",
+      "tooEarly": "Demasiado pronto",
+      "earlyPenaltyMsg": "Pulsaste antes del verde (+1000ms). Toca para continuar.",
+      "earlyFreeMsg": "Pulsaste antes del verde. Toca para reintentar.",
+      "nextTrialHint": "Toca o pulsa Espacio para el siguiente intento",
+      "breakdownLabel": "Desglose por intento",
+      "targetFull": "Toda la pantalla",
+      "targetDot": "Objetivo móvil",
+      "penaltyNone": "Ninguna",
+      "diff_beginner": "Pulsa en cualquier zona · Espera larga · Sin penalización",
+      "diff_easy": "Pulsa en cualquier zona · Espera estándar · Solo aviso",
+      "diff_normal": "Pulsa en cualquier zona · Tiempo estándar · Fallos cuentan",
+      "diff_hard": "Señales falsas · Espera corta · Fallos cuentan",
+      "diff_professional": "Objetivo móvil · Señales falsas · Rápido"
+    },
+    "typing": {
+      "title": "Test de velocidad de escritura",
+      "subtitle": "PALABRAS POR MINUTO Y PRECISIÓN",
+      "engineLabel": "CONTADOR PPM LISTO",
+      "cardTitle": "Test de mecanografía",
+      "desc": "Escoge una duración, escribe el texto que aparece y consulta tus palabras por minuto y precisión.",
+      "timeLabel": "Tiempo",
+      "textLabel": "Texto",
+      "proseLabel": "Prosa",
+      "quoteLabel": "Cita diaria",
+      "codeLabel": "Código",
+      "clickToType": "[ HAZ CLIC PARA ESCRIBIR ]",
+      "wpmLabel": "PPM",
+      "strikesLabel": "Errores",
+      "diff_beginner": "Minúsculas · Frases cortas · 60s · Sin límite de fallos",
+      "diff_easy": "Frases básicas · Puntuación simple · 60s · Sin límite",
+      "diff_normal": "Párrafos completos · Mayúsculas · 60s · Máx. 10 fallos",
+      "diff_hard": "Fragmentos de código · Símbolos · 60s · Máx. 5 fallos",
+      "diff_professional": "Símbolos y números mixtos · 45s · Máx. 3 fallos"
+    },
+    "sequence": {
+      "title": "Juego de memoria de secuencias",
+      "subtitle": "RECUERDO DE PATRONES EN ORDEN",
+      "cardTitle": "Repite la secuencia",
+      "desc": "Observa qué casillas se iluminan y pulsa las mismas casillas exactamente en ese orden.",
+      "watchCarefully": "Observa con atención…",
+      "yourTurn": "¡Tu turno!",
+      "stageLabel": "Nivel",
+      "comboLabel": "Racha",
+      "mismatchNote": "La ronda terminó antes de completar el orden exacto.",
+      "diff_beginner": "4 casillas · Destello lento · 3 vidas",
+      "diff_easy": "4 casillas · Destello medio · 2 vidas",
+      "diff_normal": "4 casillas · Destello rápido · 1 vida",
+      "diff_hard": "9 casillas · Con temporizador · 1 vida",
+      "diff_professional": "16 casillas · Muy rápido · Con límite de tiempo"
+    }
+  },
+  "ui": {
+    "start": "Empezar",
+    "playAgain": "Volver a jugar",
+    "daily": "Diario",
+    "practice": "Práctica",
+    "untimed": "Sin tiempo límite",
+    "difficulty": "Dificultad",
+    "time": "Tiempo",
+    "correct": "Aciertos",
+    "accuracy": "Precisión",
+    "hints": "Pistas",
+    "undo": "Deshacer",
+    "reset": "Reiniciar",
+    "copyResult": "Copiar resultado",
+    "howToPlay": "Cómo jugar",
+    "complete": "Completado",
+    "tryAgain": "Inténtalo de nuevo",
+    "copied": "Copiado",
+    "share": "Compartir",
+    "personalBest": "Mejor marca personal",
+    "spoilerFreeNotice": "Resumen sin spoilers listo para compartir.",
+    "clipboardFallback": "El portapapeles está bloqueado. Copia el texto de vista previa manualmente.",
+    "storageUnavailable": "El almacenamiento del dispositivo no está disponible. Puedes seguir jugando sin guardar el historial."
   }
 }

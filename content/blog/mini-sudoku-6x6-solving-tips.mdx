@@ -1,0 +1,24 @@
+---
+title: 'Mini Sudoku 6×6: Three Beginner Deductions'
+description: 'Start a 6×6 Sudoku with three straightforward deductions using rows, columns and smaller regions.'
+publishedAt: '2026-12-25'
+updatedAt: '2026-12-25'
+author:
+  name: 'Reflextry Editorial'
+category: 'Puzzles'
+tags: ['mini-sudoku', 'sudoku', 'logic-puzzles']
+readingTime: '3 min read'
+---
+Mini Sudoku uses six digits, rather than the nine used on a standard board. Each row, column and region must contain the required digits without repetition.
+
+## 1. A missing digit
+If a row contains 1, 2, 3, 4 and 6 plus an empty space, the missing entry is 5. Check the column and region: if 5 is already there, something earlier is wrong.
+
+## 2. Only one candidate
+For a blank cell, cross out digits already in its row, column or region. If the only remaining choice is 2, place 2. This gives you a reliable starting point without trial and error.
+
+## 3. Only one location
+Sometimes a region has several blanks, but a particular number can fit in only one of them because other spots conflict with their columns. That location is fixed even when the cell appears to have several possible candidates.
+
+Use pencil marks if available. Recheck candidates after each placement, because the new value can unlock another constraint.  
+**Play:** [Mini Sudoku](/puzzles/mini-sudoku). **FAQ:** What is different from 9×9? Grid size, digit set and regions. Don't import 9×9 box assumptions.

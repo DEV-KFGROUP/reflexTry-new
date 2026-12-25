@@ -72,18 +72,16 @@ export default async function Page() {
                                 faqs={content.faqs}
                                 relatedTools={content.relatedTools}
                                 benefits={[
-                                  "Calculates precise words per minute (WPM) speed indexes.",
-                                  "Improves motor response accuracy by identifying mistyped key strikes.",
-                                  "Tests technical punctuation symbol mapping (Coding snippet mode).",
-                                  "Isolates pure mechanical key reflex speed (Cyber cipher chaos).",
-                                  "Retains highest high-score records across all challenge difficulties.",
+                                  "Reports words per minute (WPM) alongside accuracy so careful, low-error runs are easy to distinguish from rushed typing.",
+                                  "Supports five difficulty presets from short lowercase phrases up to code snippets and symbol-heavy text.",
+                                  "Highlights mistyped characters in real time and enforces strike caps on Normal, Hard, and Professional.",
+                                  "Saves per-difficulty best records locally so you can compare repeat runs on the same keyboard.",
                                 ]}
                                 howToPlay={[
-                                  "Select a difficulty level — Beginner (Simple words, lowercase) to Professional (Cipher chaos text).",
-                                  "Click 'Initialize Keyboard Link' to begin typing.",
-                                  "Keystrokes will be evaluated immediately. Correct inputs display dark, errors light up red.",
-                                  "Under Normal/Hard/Professional modes, watch your remaining Error Strikes threshold.",
-                                  "Complete the entire sequence before the timer expires to log your benchmark.",
+                                  "Select a difficulty — Beginner (lowercase words, no strike limit) up to Hard (code snippets) or Professional.",
+                                  "Select Play and start typing the shown passage into the input field.",
+                                  "Correct characters mark cleanly while typos highlight immediately and reduce remaining strikes on stricter modes.",
+                                  "Finish the passage or play until the timer ends, then review your WPM and accuracy together.",
                                 ]}
                               />
                 </div>

@@ -48,26 +48,24 @@ export default async function Page() {
                 <div className="w-full max-w-5xl relative z-10">
                     <ToolContent
                         locale={locale}
-                                title="Speed Math Test"
+                                title="Mental Math Speed Test"
                                 description={content.description}
                                 howToUse={content.howToUse}
                                 howToImprove={content.howToImprove}
                                 faqs={content.faqs}
                                 relatedTools={content.relatedTools}
                                 benefits={[
-                                  "Improves mental arithmetic calculations and response latency.",
-                                  "Sharpens short term logical memory tracking (Double operands).",
-                                  "Increases neural connections by solving algebraic equations.",
-                                  "Enforces extreme math precision through mistake life caps.",
-                                  "Saves historical scoring averages per difficulty configuration.",
+                                  "Combines timed addition, subtraction, multiplication, and division in a live lives-based format.",
+                                  "Includes 5 distinct modes from 45s Beginner arithmetic up to 60s Professional one-variable equations.",
+                                  "Tracks points, accuracy percentage, and remaining lives side by side so blind guessing costs chances.",
+                                  "Stores your highest score per difficulty locally so you can compare repeat runs under the same settings.",
                                 ]}
                                 howToPlay={[
-                                  "Choose a difficulty — Beginner (Add/Sub 1-10) to Professional (Algebra: Solve for X).",
-                                  "Click 'Initialize Math Deck' to start the timer countdown.",
-                                  "Read the arithmetic equation displayed inside the console screen.",
-                                  "Mental math calculate the solution and type it into the input box.",
-                                  "For Professional mode, calculate the value of x that makes the algebraic equation true.",
-                                  "Hit Enter or submit before the timer run outs. Watch your remaining lives limit.",
+                                  "Choose a difficulty — Beginner (45s, 5 lives, +/−) through Normal (60s, 3 lives, +/−/×/÷) to Professional (algebra).",
+                                  "Select Play to start the countdown timer.",
+                                  "Solve the expression shown on screen—for example, compute 19 × 21 as (20 − 1)(20 + 1) = 400 − 1 = 399.",
+                                  "Type your answer and press Enter (or select Submit Calculation) before time or lives run out.",
+                                  "Compare your score and accuracy across rounds using the same difficulty mode; want an auto-advancing drill without Enter? Try Mental Math Sprint.",
                                 ]}
                               />
                 </div>

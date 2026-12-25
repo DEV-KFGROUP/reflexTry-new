@@ -167,7 +167,18 @@
     "diffHard": "Schwer",
     "diffProfessional": "Profi",
     "diffExpert": "Experte",
-    "telemetryStream": "TELEMETRIE_STREAM"
+    "telemetryStream": "TELEMETRIE_STREAM",
+    "play": "Spielen",
+    "playAgain": "Nochmal",
+    "selectLevel": "Stufe wählen",
+    "remainingLives": "Verbleibende Leben",
+    "accuracy": "Genauigkeit",
+    "submit": "Prüfen",
+    "roundComplete": "Runde beendet",
+    "roundOver": "Runde vorbei",
+    "endRound": "Beenden",
+    "pts": "Pkt.",
+    "mode": "Modus"
   },
   "stats": {
     "score": "Punkte",
@@ -231,12 +242,12 @@
       "desc": "Verbessere die visuelle Merkfähigkeit und das räumliche Mustererkennen. Teste dein visuelles Gedächtnis, indem du aufblinkende Rastermuster auf einer wachsenden Matrix abrufst. Kostenloses Human-Benchmark-Tool."
     },
     "color-memory": {
-      "title": "Farb",
-      "desc": "Fordere dein chromatisches Gedächtnis und deine visuelle Aufmerksamkeit heraus. Merke dir schnell wechselnde Farbsequenzen und trainiere die kognitive Flexibilität mit unserem kostenlosen Farb-Gedächtnistest."
+      "title": "Farbzuordnung & Stroop-Spiel",
+      "desc": "Wähle je nach Regel die passende Schriftfarbe oder das geschriebene Wort im zeitgesteuerten Stroop-Test."
     },
     "color": {
-      "title": "Farb",
-      "desc": "Fordere dein chromatisches Gedächtnis und deine visuelle Aufmerksamkeit heraus. Merke dir schnell wechselnde Farbsequenzen und trainiere die kognitive Flexibilität mit unserem kostenlosen Farb-Gedächtnistest."
+      "title": "Farbzuordnung & Stroop-Spiel",
+      "desc": "Wähle je nach Regel die passende Schriftfarbe oder das geschriebene Wort im zeitgesteuerten Stroop-Test."
     },
     "shape-memory": {
       "title": "Formen",
@@ -1236,5 +1247,108 @@
       "faq2Q": "Läuft die Simulation auf Schul-Laptops und Tablets?",
       "faq2A": "Ja. Das Layout passt sich sauber an Laptops, Chromebooks, Tablets und Smartboards an."
     }
+  },
+  "priorityGames": {
+    "speedMath": {
+      "title": "Kopfrechnen: 60-Sekunden-Test",
+      "subtitle": "ZEITGESTEUERTE RECHENÜBUNG",
+      "engineLabel": "TIMER BEREIT",
+      "cardTitle": "Kopfrechnen-Test",
+      "desc": "Wie viele Aufgaben schaffst du in einer Minute? Wähle Normal, starte das Spiel und gib deine Antworten ein.",
+      "answerPlaceholder": "Antwort eingeben...",
+      "submitBtn": "ANTWORT PRÜFEN",
+      "diff_beginner": "Addition & Subtraktion · 1–10 · 45s · 5 Leben",
+      "diff_easy": "Plus, Minus & Mal · 1–12 · 45s · 3 Leben",
+      "diff_normal": "Alle vier Grundrechenarten · 1–20 · 60s · 3 Leben",
+      "diff_hard": "Mehrschritt-Aufgaben · 1–30 · 60s · 3 Leben",
+      "diff_professional": "Gleichungen nach x lösen · 60s · 3 Leben"
+    },
+    "reaction": {
+      "title": "Reaktionszeit-Test online",
+      "subtitle": "VISUELLER REAKTIONSTEST (MS)",
+      "cardTitle": "Reaktionstest",
+      "desc": "Warte auf das grüne Signal und klicke oder tippe in 5 Durchgängen so schnell wie möglich.",
+      "startBtn": "Spielen",
+      "armPrompt": "Tippen oder Leertaste drücken",
+      "waitPrompt": "Auf Grün warten...",
+      "waitHint": "Ruhig warten bis das Signal erscheint",
+      "fauxTitle": "Warten — Ablenkungssignal",
+      "fauxHint": "Nur bei Grün klicken",
+      "tapNow": "Jetzt klicken!",
+      "tapHint": "Klicken oder Leertaste drücken",
+      "tooEarly": "Zu früh",
+      "earlyPenaltyMsg": "Vor Grün geklickt (+1000 ms). Tippen zum Fortfahren.",
+      "earlyFreeMsg": "Vor Grün geklickt. Tippen zum Wiederholen.",
+      "nextTrialHint": "Für den nächsten Versuch tippen oder Leertaste drücken",
+      "breakdownLabel": "Einzelversuche",
+      "targetFull": "Ganzes Feld",
+      "targetDot": "Bewegliches Ziel",
+      "penaltyNone": "Keine",
+      "diff_beginner": "Überall tippen · Lange Pause · Keine Strafe",
+      "diff_easy": "Überall tippen · Normale Pause · Nur Hinweis",
+      "diff_normal": "Überall tippen · Standard · Fehlstarts zählen",
+      "diff_hard": "Störsignale · Kurze Pause · Fehlstarts zählen",
+      "diff_professional": "Bewegliches Ziel · Störsignale · Schnell"
+    },
+    "typing": {
+      "title": "Tippgeschwindigkeit testen",
+      "subtitle": "WPM & GENAUIGKEIT",
+      "engineLabel": "WPM-ZÄHLER BEREIT",
+      "cardTitle": "Tipptest",
+      "desc": "Wähle die Testdauer, tippe den angezeigten Text und prüfe Wörter pro Minute sowie Genauigkeit.",
+      "timeLabel": "Zeit",
+      "textLabel": "Text",
+      "proseLabel": "Fließtext",
+      "quoteLabel": "Tageszitat",
+      "codeLabel": "Code",
+      "clickToType": "[ ZUM TIPPEN KLICKEN ]",
+      "wpmLabel": "WPM",
+      "strikesLabel": "Fehler",
+      "diff_beginner": "Kleinbuchstaben · Kurze Sätze · 60s · Ohne Fehlerlimit",
+      "diff_easy": "Einfache Sätze · Standardzeichen · 60s · Ohne Limit",
+      "diff_normal": "Vollständige Absätze · 60s · Max. 10 Fehler",
+      "diff_hard": "Code-Snippets · Sonderzeichen · 60s · Max. 5 Fehler",
+      "diff_professional": "Gemischte Zeichen & Zahlen · 45s · Max. 3 Fehler"
+    },
+    "sequence": {
+      "title": "Sequenzgedächtnis trainieren",
+      "subtitle": "REIHENFOLGE MERKEN",
+      "cardTitle": "Reihenfolge wiederholen",
+      "desc": "Merke dir die Reihenfolge der aufleuchtenden Felder und wähle sie genau so wieder aus.",
+      "watchCarefully": "Genau beobachten…",
+      "yourTurn": "Du bist dran!",
+      "stageLabel": "Stufe",
+      "comboLabel": "Serie",
+      "mismatchNote": "Die Folge wurde falsch wiedergegeben oder die Zeit lief ab.",
+      "diff_beginner": "4 Felder · Langsam · 3 Leben",
+      "diff_easy": "4 Felder · Mittel · 2 Leben",
+      "diff_normal": "4 Felder · Schnell · 1 Leben",
+      "diff_hard": "9 Felder · Mit Zeitlimit · 1 Leben",
+      "diff_professional": "16 Felder · Sehr schnell · Zeitlimit"
+    }
+  },
+  "ui": {
+    "start": "Starten",
+    "playAgain": "Noch einmal spielen",
+    "daily": "Tagesrätsel",
+    "practice": "Üben",
+    "untimed": "Ohne Zeitlimit",
+    "difficulty": "Schwierigkeit",
+    "time": "Zeit",
+    "correct": "Richtige Antworten",
+    "accuracy": "Genauigkeit",
+    "hints": "Hinweise",
+    "undo": "Rückgängig",
+    "reset": "Zurücksetzen",
+    "copyResult": "Ergebnis kopieren",
+    "howToPlay": "Spielanleitung",
+    "complete": "Abgeschlossen",
+    "tryAgain": "Erneut versuchen",
+    "copied": "Kopiert",
+    "share": "Teilen",
+    "personalBest": "Persönliche Bestleistung",
+    "spoilerFreeNotice": "Spoilerfreie Zusammenfassung bereit zum Teilen.",
+    "clipboardFallback": "Zugriff auf die Zwischenablage blockiert. Kopiere die Vorschau oben manuell.",
+    "storageUnavailable": "Gerätespeicher nicht verfügbar. Du kannst ohne Verlaufsspeicherung spielen."
   }
 }

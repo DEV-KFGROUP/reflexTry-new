@@ -17,13 +17,13 @@ export const toolContent = {
         description: [
             { title: "About Card Match", content: "Card Match is a spatial working memory and visual pattern recall test. Face-down cards are arranged in a grid; you flip two cards at a time to find matching symbol pairs while minimizing total moves and elapsed time." },
             { title: "What Card Match Measures", content: "This module measures immediate visual-spatial buffer capacity, spatial coordinate retention, and memory decay under interference. As more cards are revealed, earlier card locations compete with newer visual inputs in working memory." },
-            { title: "How Scoring Works", content: "Scores are calculated based on: (1) Total moves taken to clear the board, (2) Total completion time in seconds, and (3) Move efficiency (ideal moves / actual moves × 100%). Lower moves and faster times yield higher percentile rankings." },
+            { title: "How Scoring Works", content: "Scores are calculated based on: (1) Total moves taken to clear the board, (2) Total completion time in seconds, and (3) Move efficiency (ideal moves / actual moves × 100%). Compare move counts and completion times on the same grid size and timer setting." },
             { title: "Difficulty Configurations", content: "Beginner uses a 4×2 grid (4 pairs), Normal uses a 4×4 grid (8 pairs), and Hard/Expert uses up to a 6×6 grid (18 pairs) with tighter card flip timeouts and visual distractors." },
             { title: "Optimal Memory Strategies", content: "Use a systematic spatial grid indexing strategy (e.g. scanning row-by-row) rather than random exploratory flips. Associate card symbols with spatial anchor landmarks (top-left, center, bottom-right) to reinforce recall." },
             { title: "Empirical Baseline Targets", content: "On an 8-pair (4×4) grid, an average adult typically finishes within 14–18 moves in 20–30 seconds. Elite performers with strong spatial chunking clear 8 pairs in 10–12 moves in under 15 seconds." }
         ],
         howToUse: [
-            { title: "Setup", steps: ["Select your grid difficulty.", "Click Initialize to deal the face-down cards.", "Click any card to reveal its symbol."] },
+            { title: "Setup", steps: ["Select your grid difficulty.", "Select Play to deal the face-down cards.", "Click any card to reveal its symbol."] },
             { title: "Matching", steps: ["Click a second card to test for a match.", "If symbols match, both cards remain face-up.", "If symbols differ, both flip back down after a brief viewing window."] },
             { title: "Completion", steps: ["Clear all pairs on the board.", "Review your final move count and elapsed time.", "Aim for an efficiency rating above 80%."] }
         ],
@@ -162,192 +162,73 @@ export const toolContent = {
         description: [
             {
                 title: "About Sequence Memory",
-                content: "Sequence Memory helps train your memory. Watch colored squares light up in a pattern. Then click them in the same order."
+                content: "Watch squares light up and repeat them in the exact same order. Choose an easier layout if you want to learn the timing before attempting faster rounds."
             },
             {
-                title: "What is Sequence Memory?",
-                content: "Sequence Memory trains your working memory. Working memory helps you remember things for short periods. It's important for daily tasks."
+                title: "How Difficulty Modes Work",
+                content: "Beginner and Easy include extra lives so you can learn from slips. Normal uses a 4-button layout with quick flashes and one life, while Hard and Professional expand the grid up to 16 buttons and add an input countdown timer."
             },
             {
-                title: "How It Helps Your Brain",
-                content: "Regular practice improves your memory. Your brain gets better at remembering patterns. Each time you practice, you get better at recalling sequences."
+                title: "A Practical Chunking Example",
+                content: "Think of a four-square board as top-left, top-right, bottom-left, and bottom-right. Rather than naming single colors blindly, rehearse paths in groups—for instance, 'top-left, bottom-left, bottom-right'. This illustrative example shows spatial grouping rather than a fixed level."
             },
             {
-                title: "Why It Matters",
-                content: "Remembering sequences helps in daily life. You use it for remembering phone numbers, following instructions, learning new skills, and completing multi-step tasks."
-            },
-            {
-                title: "Benefits for Students",
-                content: "Students can improve their grades. Better memory helps with memorizing facts, learning formulas, remembering vocabulary, and studying more effectively."
-            },
-            {
-                title: "Benefits for Professionals",
-                content: "Workers can improve their job performance. Better memory helps with remembering procedures, learning new systems, following instructions, and working more efficiently."
-            },
-            {
-                title: "How It Works",
-                content: "Colored squares light up in a pattern. Watch carefully. Then click them in the same order. Patterns get longer as you improve."
-            },
-            {
-                title: "Difficulty Levels",
-                content: "The game starts easy. You begin with short patterns. As you improve, patterns get longer. This helps you keep improving."
-            },
-            {
-                title: "Real-World Uses",
-                content: "Better sequence memory helps you learn languages faster, remember directions, follow recipes, and understand step-by-step instructions."
+                title: "What Your Score Reflects",
+                content: "Sequence Memory tracks ordered spatial pattern recall within this game. Other exercises, such as Visual Memory, emphasize grid positions rather than sequence order. A higher browser round reflects familiarity with this specific rule set rather than classroom or workplace memory."
             }
         ],
         howToUse: [
             {
-                title: "How to Play",
-                steps: [
-                    "Start by selecting Sequence Memory from the memory tools section"
-                ]
-            },
-            {
                 title: "Setup",
                 steps: [
-                    "Find a quiet place",
-                    "Make sure you can see your screen clearly",
-                    "Good lighting helps"
+                    "Choose Beginner, Easy, Normal, Hard, or Professional in the left panel.",
+                    "Select Play to start the sequence animation."
                 ]
             },
             {
-                title: "The Game Screen",
+                title: "Repeat the Pattern",
                 steps: [
-                    "You'll see four colored squares: red, blue, green, and yellow",
-                    "Look at the layout before starting"
+                    "Watch the flashing tiles carefully without clicking during playback.",
+                    "Click or tap the squares in the same order once input unlocks."
                 ]
             },
             {
-                title: "Playing the Game",
+                title: "Compare Repeat Sessions",
                 steps: [
-                    "Click 'Start Game' to begin",
-                    "Watch as squares light up in order",
-                    "Click them in the same order",
-                    "Pay attention to both colors and order"
-                ]
-            },
-            {
-                title: "Getting Better",
-                steps: [
-                    "Start slow",
-                    "Focus on accuracy first",
-                    "Speed will come later",
-                    "Don't worry about mistakes, they help you learn"
-                ]
-            },
-            {
-                title: "Practice Tips",
-                steps: [
-                    "Practice 10-15 minutes daily",
-                    "Regular practice works better than long sessions",
-                    "Consistency is key"
-                ]
-            },
-            {
-                title: "Track Progress",
-                steps: [
-                    "Watch your high scores improve",
-                    "Set goals for longer sequences",
-                    "Celebrate when you reach new levels"
+                    "Keep grid size and flash speed identical when tracking your personal best sequence length."
                 ]
             }
         ],
         howToImprove: [
             {
-                title: "How to Improve",
-                content: "Use these tips to get better at Sequence Memory:"
+                title: "Group Steps into Pairs or Triplets",
+                content: "Chunk sequences into short spatial shapes or paths instead of memorizing one independent square at a time."
             },
             {
-                title: "Break It Down",
-                content: "Group squares into pairs or triplets. Don't try to remember each square alone. This makes patterns easier to remember."
+                title: "Use Spatial Coordinates",
+                content: "Mentally label positions ('top-left', 'bottom-right') so you rely on layout as well as color."
             },
             {
-                title: "Use Mental Images",
-                content: "Create a story or picture in your mind. For example, think of the pattern as a path. This helps you remember better."
-            },
-            {
-                title: "Find a Rhythm",
-                content: "Count or tap along with the pattern. This adds another way to remember the sequence."
-            },
-            {
-                title: "Stay Focused",
-                content: "Remove distractions. Close other tabs. Turn off notifications. Full attention helps you remember better."
-            },
-            {
-                title: "Start Easy",
-                content: "Begin with short sequences. Get good at those first. Then move to longer ones. Don't rush ahead."
-            },
-            {
-                title: "Practice Daily",
-                content: "Practice 10-15 minutes every day. Regular practice works better than long sessions once in a while."
-            },
-            {
-                title: "Take Care of Yourself",
-                content: "Get enough sleep. Eat well. Exercise regularly. A healthy body helps your brain work better."
-            },
-            {
-                title: "Learn From Mistakes",
-                content: "When you make errors, think about why. Did you mix up colors? Miss a step? Understanding mistakes helps you improve."
-            },
-            {
-                title: "Try Other Games",
-                content: "Play other memory games too. This helps build different memory skills. They work together to improve your overall memory."
-            },
-            {
-                title: "Be Patient",
-                content: "Improvement takes time. Keep practicing. Over weeks and months, you'll see real progress."
+                title: "Match Settings When Comparing",
+                content: "Scores across a 4-button layout and a timed 16-button grid are not directly comparable."
             }
         ],
         faqs: [
             {
-                question: "What is the average sequence length people can remember?",
-                answer: "Most beginners can successfully recall sequences of 4-6 steps. With regular practice, many players advance to sequences of 8-12 steps. Exceptional performers can remember sequences of 15+ steps. Your individual capacity depends on practice frequency, natural aptitude, and technique refinement."
+                question: "How is Sequence Memory different from Visual Memory?",
+                answer: "Sequence Memory tests the exact order in which tiles appear, whereas Visual Memory asks you to recall highlighted grid positions without strict sequence order."
             },
             {
-                question: "How often should I practice Sequence Memory?",
-                answer: "For optimal results, practice 10-15 minutes daily. Consistency is more valuable than extended single sessions. Regular daily practice creates stronger neural pathways than sporadic intensive practice. If you miss a day, don't worry—just resume your routine the next day."
+                question: "Do I have extra lives in Sequence Memory?",
+                answer: "Beginner (3 lives) and Easy (2 lives) give you spare attempts per round. Normal, Hard, and Professional end immediately on a wrong tap or an expired input timer."
             },
             {
-                question: "Can Sequence Memory improve my real-world memory?",
-                answer: "Yes, research demonstrates that sequence memory training transfers to other memory tasks. The cognitive skills developed—pattern recognition, working memory capacity, and attention control—apply broadly to academic, professional, and daily life situations requiring memory."
+                question: "How does timing affect Hard and Professional modes?",
+                answer: "Faster display flashes leave less encoding time, and Hard/Professional add an active countdown bar during your response phase."
             },
             {
-                question: "Why do I sometimes remember sequences better than other times?",
-                answer: "Memory performance varies based on multiple factors: fatigue, stress levels, time of day, distractions, and physical health. Your best performance typically occurs when you're well-rested, focused, and in a quiet environment. Track your performance patterns to identify optimal practice times."
-            },
-            {
-                question: "Is there a maximum sequence length I can achieve?",
-                answer: "While individual capacity varies, most people can significantly improve their sequence memory with practice. Some players reach sequences of 20+ steps. However, the goal isn't necessarily maximum length—improving accuracy and speed at your current level is equally valuable."
-            },
-            {
-                question: "Should I focus on speed or accuracy?",
-                answer: "Initially, prioritize accuracy over speed. Master the fundamentals of accurate recall before attempting faster performance. Once accuracy is consistent, gradually increase speed. The best players combine both high accuracy and quick recognition."
-            },
-            {
-                question: "Can children benefit from Sequence Memory training?",
-                answer: "Absolutely. Sequence Memory is excellent for children's cognitive development. It enhances working memory, attention span, and pattern recognition—skills crucial for academic success. Supervise younger children and adjust difficulty levels appropriately."
-            },
-            {
-                question: "Does age affect Sequence Memory performance?",
-                answer: "Younger people may be faster, but everyone can improve with practice. Older adults benefit from memory training too."
-            },
-            {
-                question: "What should I do if I'm stuck at a certain sequence length?",
-                answer: "Try different strategies. Group sequences into chunks. Use visualization. Take short breaks. Rest helps your brain learn."
-            },
-            {
-                question: "Can Sequence Memory help with attention disorders?",
-                answer: "It can help improve focus. But it's not a replacement for professional treatment. Talk to a doctor for help with attention issues."
-            },
-            {
-                question: "Is it better to practice at the same time each day?",
-                answer: "Consistency helps, but practice when you're alert. Some people do better in the morning. Others prefer afternoon. Find what works for you."
-            },
-            {
-                question: "How long does it take to see improvement?",
-                answer: "Most people see improvement in 1-2 weeks. Big improvements happen in 4-8 weeks. Keep practicing for long-term gains."
+                question: "How should I track progress cleanly?",
+                answer: "Compare your longest completed sequence within the exact same difficulty preset and input device (mouse vs. touchscreen)."
             }
         ]
     },
@@ -365,24 +246,24 @@ export const toolContent = {
         ],
         howToUse: [
             {
-                title: "Start the Challenge",
-                description: "Click the 'Start Button' to begin level 1. A single digit will appear on screen.",
-                subSteps: ["Ensure you are in a quiet environment", "Focus your attention on the center of the screen"]
+                title: "Pick Difficulty & Start",
+                description: "Choose a difficulty preset (Beginner starts at 2 digits, Easy at 3, Normal at 4, Hard at 5, and Professional at 7) and click Play.",
+                subSteps: ["Use a quiet environment with minimal visual distraction", "Keep your cursor or keyboard numpad ready"]
             },
             {
-                title: "Memorize Instantly",
-                description: "The number will appear for a specific duration based on its length. Memorize it immediately.",
-                subSteps: ["Use silence to your advantage", "Don't look away from the screen"]
+                title: "Memorize the Sequence",
+                description: "Study the displayed digits before the countdown bar finishes. Display time scales automatically with digit length.",
+                subSteps: ["Group longer numbers into 2- or 3-digit chunks", "Keep your eyes steady until the digits hide"]
             },
             {
                 title: "Recall & Input",
-                description: "Once the number disappears, the input field activates. Type the number exactly as you saw it.",
-                subSteps: ["Type carefully", "Press Enter or click Submit"]
+                description: "Once the digits disappear, the input field activates. Type the exact digits you saw in order.",
+                subSteps: ["Check every digit from left to right", "Press Enter or click Submit Answer"]
             },
             {
                 title: "Level Up or Game Over",
-                description: "Correct answers advance you to the next level with an additional digit. Incorrect answers end the game.",
-                subSteps: ["Track your stats", "Aim for a new personal best"]
+                description: "Correct answers advance you to the next level with more digits. Wrong entries cost a life until remaining lives reach zero.",
+                subSteps: ["Compare repeat runs on the same difficulty preset", "Aim for consistent personal-best digit span"]
             }
         ],
         howToImprove: [
@@ -467,7 +348,7 @@ export const toolContent = {
             },
             {
                 title: "Benefits for Students",
-                content: "Students can dramatically improve their academic performance by enhancing visual memory. Whether memorizing diagrams, maps, charts, scientific structures, or geometric patterns, strong visual memory enables faster learning and better retention. The cognitive skills developed through Visual Memory training transfer directly to academic success in subjects requiring spatial understanding."
+                content: "Students often use visual memory drills as brief browser warmups alongside structured coursework. Whether memorizing diagrams, maps, charts, scientific structures, or geometric patterns, strong visual memory enables faster learning and better retention. Practicing Visual Memory builds familiarity with this specific browser task, which is best paired directly with academic success in subjects requiring spatial understanding."
             },
             {
                 title: "Benefits for Professionals",
@@ -488,32 +369,20 @@ export const toolContent = {
         ],
         howToUse: [
             {
-                title: "Getting Started",
-                content: "To begin your Visual Memory training journey, start by selecting the game from the memory tools section. The interface is designed to be intuitive and user-friendly, allowing you to focus entirely on the cognitive challenge of remembering spatial patterns."
+                title: "Select Difficulty & Play",
+                description: "Choose Beginner, Easy, Normal, Hard, or Professional and select Play. In Normal mode, the opening board starts at 4×4 tiles."
             },
             {
-                title: "Initial Setup",
-                content: "Before your first game, take a moment to ensure you're in a quiet environment free from distractions. Position yourself comfortably with your device at eye level, and make sure you have adequate lighting. These environmental factors significantly impact your performance, as visual distractions can interfere with pattern encoding."
+                title: "Watch the Flash Pattern",
+                description: "Observe which tiles highlight before they fade back to blank. Group adjacent squares into simple shapes (like an L or a 2×2 block) to encode them faster."
             },
             {
-                title: "Understanding the Interface",
-                content: "The game screen displays a grid of tiles. Some tiles will flash or highlight to show the pattern you need to remember. Familiarize yourself with the grid layout before beginning, as spatial awareness contributes to successful pattern recall. Pay attention to the grid size and how patterns are displayed."
+                title: "Reproduce from Memory",
+                description: "Select the exact highlighted tiles from memory. Wrong selections can cost a life depending on difficulty; easier presets may re-show missed tiles."
             },
             {
-                title: "Gameplay Mechanics",
-                content: "When you click 'Start Game,' watch carefully as tiles highlight in a specific pattern. The pattern will flash briefly, and then you must reproduce it by clicking the tiles that were highlighted. Pay close attention to both the positions and the overall pattern shape, as accuracy is paramount for advancing to more complex grids."
-            },
-            {
-                title: "Progression Strategy",
-                content: "Start slowly and focus on accuracy rather than speed. As you become more comfortable with the game mechanics, you'll naturally develop faster recognition and recall abilities. Don't be discouraged by early mistakes; each error provides valuable learning opportunities and helps identify areas for improvement."
-            },
-            {
-                title: "Practice Recommendations",
-                content: "For optimal results, practice Visual Memory for 10-15 minutes daily. Consistency is more important than extended single sessions. Regular practice creates lasting neural pathways and measurable improvements in visual memory capacity. Track your progress by noting the largest grid size you can successfully recall."
-            },
-            {
-                title: "Memory Techniques",
-                content: "Experiment with different memory strategies such as pattern recognition (identifying shapes within the pattern), spatial chunking (grouping tiles into regions), or visualization (creating mental maps). Find the technique that works best for you and practice it consistently to maximize your visual memory capacity."
+                title: "Review Level & Streak",
+                description: "Check your completed level and current streak after each round, and compare repeat runs using the same difficulty preset and screen."
             }
         ],
         howToImprove: [
@@ -531,7 +400,7 @@ export const toolContent = {
             },
             {
                 title: "Focus and Concentration",
-                content: "Eliminate distractions completely during gameplay. Close unnecessary browser tabs, turn off notifications. Full attention dramatically improves both accuracy and pattern complexity capacity. Visual distractions are particularly detrimental to spatial memory encoding."
+                content: "Eliminate distractions completely during gameplay. Close unnecessary browser tabs, turn off notifications. Reducing distractions supports steadier focus on both accuracy and pattern complexity capacity. Visual distractions are particularly detrimental to spatial memory encoding."
             },
             {
                 title: "Progressive Training",
@@ -597,7 +466,7 @@ export const toolContent = {
             },
             {
                 question: "Can Visual Memory help with design and art skills?",
-                answer: "Yes, improved visual memory enhances design and artistic abilities by enabling better visual composition recall, pattern recognition, and spatial arrangement understanding. The skills transfer directly to creative visual work."
+                answer: "Practicing visual memory in the browser improves familiarity with this drill alongside real practice in design and artistic abilities by enabling better visual composition recall, pattern recognition, and spatial arrangement understanding. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world creative visual work."
             },
             {
                 question: "Is it better to practice at the same time each day?",
@@ -605,7 +474,7 @@ export const toolContent = {
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most players notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your scores to visualize your progress over time."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             }
         ]
     },
@@ -613,193 +482,68 @@ export const toolContent = {
     "color-memory": {
         description: [
             {
-                title: "About Color Memory",
-                content: "Color Memory, based on the famous Stroop Effect, is an advanced cognitive training tool designed to challenge and enhance your ability to inhibit cognitive interference. This engaging test measures your brain's capacity to process color information while suppressing automatic reading responses, training selective attention and cognitive flexibility."
+                title: "About Color Matching & Stroop Game",
+                content: "Choose the matching color or written word according to the active rule on screen—including rounds where the word text and ink color conflict. Rather than memorizing a sequence of tiles, this task tests rapid selective attention and Stroop interference handling."
             },
             {
-                title: "Understanding the Stroop Effect",
-                content: "The Stroop Effect demonstrates interference in reaction time when processing conflicting information. When you see the word 'RED' written in blue ink, your brain experiences conflict between the automatic reading response and the conscious color identification task. Color Memory trains you to overcome this interference, enhancing your cognitive control and selective attention abilities."
+                title: "How Stroop Conflict Works",
+                content: "When the word RED appears in blue ink, your impulse to read the word competes with identifying the ink color. Standard modes ask you to match the ink color, while Professional mode introduces dual-rule switching between ink color and written word."
             },
             {
-                title: "The Science Behind Color Memory",
-                content: "Research in cognitive psychology demonstrates that regular practice with Color Memory strengthens the neural pathways responsible for inhibitory control, improving your ability to focus attention and suppress automatic responses."
+                title: "Related Color Games on Reflextry",
+                content: "This page is our timed button-choice Stroop game. If you want a single-hue shift reaction trigger, try Color Switch in the Reflex Arena; if you want falling color targets under arcade pressure, try Stroop Drop in Gaming."
             },
             {
-                title: "Why Color Memory Matters",
-                content: "In our information-rich world, the ability to filter out irrelevant information and focus on what matters is invaluable. Color Memory training develops your capacity for selective attention, cognitive flexibility, and impulse control—skills essential for decision-making, problem-solving, and maintaining focus in distracting environments. Professionals in fields requiring quick decision-making, such as healthcare, aviation, and emergency services, benefit significantly from strong cognitive control."
-            },
-            {
-                title: "Benefits for Students",
-                content: "Students can dramatically improve their academic performance by enhancing cognitive control through Color Memory training. Whether focusing on important information while ignoring distractions, switching between tasks efficiently, or maintaining attention during lectures, strong cognitive control enables better learning and academic success across all subjects."
-            },
-            {
-                title: "Benefits for Professionals",
-                content: "Professionals across various industries benefit from improved cognitive control. Healthcare workers make better decisions under pressure, pilots maintain focus during complex operations, and managers filter relevant information more efficiently. The cognitive advantages gained from Color Memory practice directly translate to workplace performance and professional competence."
-            },
-            {
-                title: "How Color Memory Works",
-                content: "The game presents color words (like 'RED', 'BLUE', 'GREEN') displayed in various ink colors. Your task is to identify the ink color while ignoring the word itself. This creates cognitive conflict that you must overcome through focused attention and inhibitory control. As you progress, the challenge increases with faster presentation and more complex color-word combinations."
-            },
-            {
-                title: "Difficulty Levels",
-                content: "Color Memory adapts to your skill level, starting with slower presentation speeds and gradually increasing complexity. Advanced players may encounter rapid-fire color-word combinations requiring quick inhibitory control and sustained attention. This progressive difficulty ensures continuous cognitive development and measurable improvement."
-            },
-            {
-                title: "Real-World Applications",
-                content: "The skills developed through Color Memory practice extend far beyond the game itself. Improved cognitive control enhances your ability to focus in noisy environments, make decisions under pressure, filter out distractions, and maintain attention during complex tasks. These practical applications make Color Memory training valuable for everyone, regardless of age or profession."
+                title: "Reading Your Score Fairly",
+                content: "Because each preset changes the color count, life limit, and timer duration, compare scores and accuracy percentages within the exact same difficulty. Display brightness and color calibration also affect contrast readability."
             }
         ],
         howToUse: [
             {
-                title: "Getting Started with Color Memory",
+                title: "Pick a Difficulty",
                 steps: [
-                    "Select the game from the memory tools section",
-                    "The interface is intuitive and user-friendly"
+                    "Choose Beginner (3 colors) through Professional (7 colors with ink-vs-word rule switching).",
+                    "Select Play to start the countdown."
                 ]
             },
             {
-                title: "Initial Setup",
+                title: "Follow the Active Prompt",
                 steps: [
-                    "Ensure you're in a quiet environment free from distractions",
-                    "Position yourself comfortably with your device at eye level",
-                    "Make sure you have adequate lighting and good screen visibility"
-                ]
-            },
-            {
-                title: "Understanding the Interface",
-                steps: [
-                    "The game screen displays color words with colored buttons below",
-                    "Each word appears in a specific ink color",
-                    "Familiarize yourself with the color buttons and their positions"
-                ]
-            },
-            {
-                title: "Gameplay Mechanics",
-                steps: [
-                    "Click 'Start Game' to begin",
-                    "Click the button matching the INK COLOR of the word, not the word itself",
-                    "Suppress the automatic reading response and focus on color identification"
-                ]
-            },
-            {
-                title: "Progression Strategy",
-                steps: [
-                    "Start slowly and focus on accuracy rather than speed",
-                    "Don't be discouraged by early mistakes",
-                    "As you practice, you'll develop better inhibitory control"
-                ]
-            },
-            {
-                title: "Practice Recommendations",
-                steps: [
-                    "Practice 10-15 minutes daily",
-                    "Consistency is more important than extended single sessions",
-                    "Track your accuracy percentage and reaction times"
-                ]
-            },
-            {
-                title: "Cognitive Techniques",
-                steps: [
-                    "Focus your attention on the visual appearance of the letters",
-                    "Blur your vision slightly or focus on the color itself",
-                    "Experiment with different attention strategies"
+                    "Read the current instruction banner—especially on Professional mode where the target switches between ink color and text.",
+                    "Tap the button matching the required target before the timer or your lives run out."
                 ]
             }
         ],
         howToImprove: [
             {
-                title: "Strategies to Enhance Your Color Memory Performance",
-                content: "Improving your Color Memory skills requires a combination of technique, practice, and understanding of cognitive principles."
+                title: "Check the Prompt First on Rule-Switch Rounds",
+                content: "On dual-mode rounds, confirm whether the active rule asks for Ink Color or Text before scanning the answer buttons."
             },
             {
-                title: "Attention Focus Strategies",
-                content: "Train yourself to focus on the visual properties of the text rather than reading it. Look at the color itself, the shape of the letters, or the overall appearance. Some players find it helpful to mentally 'blur' the word or focus on the ink color as a visual element separate from the text meaning."
+                title: "Prioritize Clean Accuracy Over Rushing",
+                content: "Wrong selections cost lives quickly. Maintaining high accuracy lets you finish the full timer window with a stronger score."
             },
             {
-                title: "Inhibitory Control Training",
-                content: "Practice suppressing the automatic reading response. When you see a color word, consciously pause before responding and redirect your attention to the color. This pause allows your brain to inhibit the automatic reading process and activate the color identification pathway."
-            },
-            {
-                title: "Visual Processing Techniques",
-                content: "Develop faster color recognition by practicing color identification separately. Spend time identifying colors quickly without word interference. This strengthens the color processing pathway, making it more competitive with the reading pathway during Stroop tasks."
-            },
-            {
-                title: "Focus and Concentration",
-                content: "Eliminate distractions completely during gameplay. Close unnecessary browser tabs, silence notifications, and create a dedicated practice space. Full attention dramatically improves both accuracy and reaction time. Distractions increase cognitive load and make inhibitory control more difficult."
-            },
-            {
-                title: "Progressive Training",
-                content: "Start with slower presentation speeds and gradually increase as your skills improve. Don't rush to advanced levels; mastering inhibitory control at slower speeds creates a solid foundation for faster performance. Consistent progression prevents frustration and ensures steady improvement."
-            },
-            {
-                title: "Regular Practice Schedule",
-                content: "Establish a daily practice routine. Research shows that 10-15 minutes of focused practice daily produces better results than longer, less frequent sessions. Consistency builds inhibitory control pathways more effectively than sporadic intensive practice."
-            },
-            {
-                title: "Physical Health Factors",
-                content: "Ensure adequate sleep, proper nutrition, and regular exercise. Cognitive performance is directly linked to physical health. Well-rested brains process information more efficiently and maintain better inhibitory control."
-            },
-            {
-                title: "Error Analysis",
-                content: "When you make mistakes, analyze what went wrong. Did you read the word instead of identifying the color? Were you distracted? Understanding your error patterns helps you develop targeted improvement strategies."
-            },
-            {
-                title: "Cross-Training",
-                content: "Combine Color Memory practice with other attention and cognitive control exercises. Cross-training develops diverse cognitive skills that complement each other, creating a more robust cognitive control system overall."
-            },
-            {
-                title: "Patience and Persistence",
-                content: "Improvement in Color Memory is gradual but measurable. Stay patient with your progress and maintain consistent practice. Over weeks and months, you'll notice significant improvements in both accuracy and reaction time."
+                title: "Compare Like-for-Like Presets",
+                content: "A 3-color Beginner round and a 7-color Professional rule-switching round measure different speeds—track each difficulty separately."
             }
         ],
         faqs: [
             {
-                question: "Why is the Stroop Test so difficult?",
-                answer: "The Stroop Test is difficult because reading words is an automatic, well-practiced process, while naming colors requires more conscious effort. Your brain must suppress the automatic reading response to identify the color, creating cognitive interference. This conflict makes the task challenging but trainable."
+                question: "Is this a color memory sequence test or a Stroop game?",
+                answer: "It is a timed Color Matching & Stroop conflict game rather than a multi-tile color sequence recall task. You react to one color-word prompt at a time under the active rule."
             },
             {
-                question: "What is a good accuracy score?",
-                answer: "Maintaining accuracy above 95% while answering quickly is the sign of strong cognitive control. Initially, accuracy may be lower as you learn to overcome the Stroop Effect. Focus on improving accuracy first, then gradually increase speed while maintaining high accuracy."
+                question: "Is this a medical test for color blindness?",
+                answer: "No. This is a recreational attention and matching exercise. Neither this game nor our dot-plate Color Blindness practice tool replaces a clinical exam from an optometrist."
             },
             {
-                question: "How often should I practice Color Memory?",
-                answer: "For optimal results, practice 10-15 minutes daily. Consistency is more valuable than extended single sessions. Regular daily practice creates stronger inhibitory control pathways than sporadic intensive practice. If you miss a day, don't worry—just resume your routine the next day."
+                question: "How is this different from Color Switch or Stroop Drop?",
+                answer: "Color Switch measures pure single-tap hue-shift latency in milliseconds, Stroop Drop is a falling-target arcade drill, and this game uses button matching with rule-switching modes."
             },
             {
-                question: "Can Color Memory improve my focus in daily life?",
-                answer: "Yes, research demonstrates that Stroop training transfers to real-world attention and focus tasks. The cognitive skills developed—selective attention, inhibitory control, and cognitive flexibility—apply broadly to situations requiring focused attention and distraction resistance."
-            },
-            {
-                question: "Why do I sometimes perform better than other times?",
-                answer: "Performance varies based on multiple factors: fatigue, stress levels, time of day, distractions, and physical health. Your best performance typically occurs when you're well-rested, focused, and in a quiet environment. Track your performance patterns to identify optimal practice times."
-            },
-            {
-                question: "Should I focus on speed or accuracy?",
-                answer: "Initially, prioritize accuracy over speed. Master the fundamentals of accurate color identification while suppressing reading responses before attempting faster performance. Once accuracy is consistent, gradually increase speed. The best performers combine both high accuracy and quick reaction times."
-            },
-            {
-                question: "Can children benefit from Color Memory training?",
-                answer: "Absolutely. Color Memory is excellent for children's cognitive development. It enhances selective attention, inhibitory control, and cognitive flexibility—skills crucial for academic success and self-regulation. Supervise younger children and adjust difficulty levels appropriately."
-            },
-            {
-                question: "Does age affect Color Memory performance?",
-                answer: "While younger individuals often have advantages in processing speed, people of all ages can improve their cognitive control through practice. Older adults benefit significantly from Stroop training, maintaining and even improving inhibitory control function."
-            },
-            {
-                question: "What should I do if I'm not improving?",
-                answer: "If progress stalls, try different strategies: attention focus techniques, slower practice speeds, or taking short breaks between sessions. Sometimes a brief rest period allows your brain to consolidate learning. Also ensure you're well-rested and practicing in a distraction-free environment."
-            },
-            {
-                question: "Can Color Memory help with attention disorders?",
-                answer: "Color Memory training can be beneficial for attention improvement, as it requires sustained focus and inhibitory control. However, it's not a replacement for professional treatment. Consult healthcare providers for comprehensive attention disorder management."
-            },
-            {
-                question: "Is it better to practice at the same time each day?",
-                answer: "While consistency is valuable, practicing at your optimal time of day may be more important. Some people perform better in the morning when fresh, while others peak in the afternoon. Experiment to find your personal best practice time."
-            },
-            {
-                question: "How long does it take to see improvement?",
-                answer: "Most players notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your accuracy and reaction times to visualize your progress over time."
+                question: "How fast should I expect progress?",
+                answer: "Results vary by person and display settings. Compare repeat sessions on the same monitor and difficulty preset rather than expecting a fixed timeline."
             }
         ]
     },
@@ -824,7 +568,7 @@ export const toolContent = {
             },
             {
                 title: "Benefits for Students",
-                content: "Students can dramatically improve their academic performance by enhancing visual processing through Shape Memory training. Whether scanning text for key information, identifying patterns in charts and graphs, or quickly locating information in visual materials, strong visual search skills enable faster learning and better information processing across all subjects."
+                content: "Students often use visual processing through Shape Memory training drills as brief browser warmups alongside structured coursework. Whether scanning text for key information, identifying patterns in charts and graphs, or quickly locating information in visual materials, strong visual search skills enable faster learning and better information processing across all subjects."
             },
             {
                 title: "Benefits for Professionals",
@@ -870,7 +614,7 @@ export const toolContent = {
             {
                 title: "Gameplay Mechanics",
                 steps: [
-                    "Click 'Start Game' to begin",
+                    "Select Play to begin",
                     "Study the target shape carefully",
                     "Quickly scan the grid and click all instances of the target shape",
                     "Avoid clicking wrong shapes (penalties apply)",
@@ -921,7 +665,7 @@ export const toolContent = {
             },
             {
                 title: "Focus and Concentration",
-                content: "Eliminate distractions completely during gameplay. Close unnecessary browser tabs, silence notifications. Full attention dramatically improves both accuracy and search speed."
+                content: "Eliminate distractions completely during gameplay. Close unnecessary browser tabs, silence notifications. Reducing distractions supports steadier focus on both accuracy and search speed."
             },
             {
                 title: "Progressive Training",
@@ -991,11 +735,11 @@ export const toolContent = {
             },
             {
                 question: "Can Shape Memory help with quality control or inspection work?",
-                answer: "Yes, improved visual search skills enhance quality control and inspection abilities by enabling faster defect identification, better pattern recognition, and more efficient visual scanning. The skills transfer directly to professional inspection tasks."
+                answer: "Yes, improved visual search skills enhance quality control and inspection abilities by enabling faster defect identification, better pattern recognition, and more efficient visual scanning. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world professional inspection tasks."
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most players notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your scores and accuracy rates to visualize your progress over time."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             }
         ]
     },
@@ -1020,7 +764,7 @@ export const toolContent = {
             },
             {
                 title: "Benefits for Students",
-                content: "Students can dramatically improve their academic performance by enhancing spatial memory through Symbol Memory training. Whether memorizing locations of information in textbooks, associating visual cues with concepts, or organizing study materials spatially, strong spatial memory enables faster learning and better information retrieval across all subjects."
+                content: "Students often use spatial memory through Symbol Memory training drills as brief browser warmups alongside structured coursework. Whether memorizing locations of information in textbooks, associating visual cues with concepts, or organizing study materials spatially, strong spatial memory enables faster learning and better information retrieval across all subjects."
             },
             {
                 title: "Benefits for Professionals",
@@ -1066,7 +810,7 @@ export const toolContent = {
             {
                 title: "Gameplay Mechanics",
                 steps: [
-                    "Click 'Start Game' to begin",
+                    "Select Play to begin",
                     "Click any card to flip it and reveal its symbol",
                     "Click a second card to try and find its match",
                     "If they match, both cards stay face up",
@@ -1118,7 +862,7 @@ export const toolContent = {
             },
             {
                 title: "Focus and Concentration",
-                content: "Eliminate distractions completely during gameplay. Close unnecessary browser tabs, silence notifications. Full attention dramatically improves both memory accuracy and move efficiency."
+                content: "Eliminate distractions completely during gameplay. Close unnecessary browser tabs, silence notifications. Reducing distractions supports steadier focus on both memory accuracy and move efficiency."
             },
             {
                 title: "Progressive Training",
@@ -1184,7 +928,7 @@ export const toolContent = {
             },
             {
                 question: "Can Symbol Memory help with organization skills?",
-                answer: "Yes, improved spatial memory enhances organization abilities by enabling better memory of item locations, more efficient spatial planning, and improved ability to remember where things are placed. The skills transfer directly to organizational tasks."
+                answer: "Practicing spatial memory in the browser improves familiarity with this drill alongside real practice in organization abilities by enabling better memory of item locations, more efficient spatial planning, and improved ability to remember where things are placed. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world organizational tasks."
             },
             {
                 question: "Is it better to explore systematically or randomly?",
@@ -1192,7 +936,7 @@ export const toolContent = {
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most players notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your move counts to visualize your progress over time."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             }
         ]
     },
@@ -1200,162 +944,74 @@ export const toolContent = {
     "reaction-time": {
         description: [
             {
-                title: "About Reaction Time Test",
-                content: "Reaction Time Test is a precision cognitive training tool designed to measure and improve your visual reaction speed, reflex control, and response accuracy. This engaging test challenges your ability to respond quickly to visual stimuli, training your brain to process information faster and react with greater precision and speed."
+                title: "About the Reaction Time Test",
+                content: "Wait until the pad shifts from red to green, then click, tap, or press Space as quickly as possible. Start with five trials in Normal mode so you get an average alongside your fastest valid click, rather than judging performance from a single round."
             },
             {
-                title: "Understanding Reaction Time",
-                content: "Reaction time is the interval between the presentation of a stimulus and your response to it. Visual reaction time specifically measures how quickly your brain processes visual information and initiates a motor response. When you take a Reaction Time Test, you're measuring the speed of your visual processing pathway, from eye to brain to hand, training multiple neural systems simultaneously."
+                title: "What Different Difficulty Modes Change",
+                content: "Beginner removes premature-click penalties so new visitors can learn the flow. Normal runs 5 rounds with standard misfire checks, while Hard and Professional introduce yellow or blue decoy flashes and moving target dots."
             },
             {
-                title: "The Science Behind Reaction Time",
-                content: "Research in cognitive psychology and neuroscience demonstrates that reaction time is influenced by multiple factors including age, physical fitness, attention level, and practice. The average human visual reaction time ranges from 200-250 milliseconds, but with consistent training, many individuals can achieve reaction times below 200ms. Regular practice strengthens neural pathways, improves signal transmission speed, and enhances motor response coordination."
+                title: "Why Hardware & Browsers Change Results",
+                content: "Every browser reaction score combines human perception with monitor refresh intervals, input device polling latency, and OS event scheduling. Switching between a touchscreen and a wired mouse or 60Hz vs. 144Hz panel shifts raw milliseconds noticeably."
             },
             {
-                title: "Why Reaction Time Matters",
-                content: "In our fast-paced world, quick reaction times are invaluable for safety, performance, and daily functioning. From driving and sports to gaming and professional tasks requiring rapid responses, reaction time plays a crucial role in success and safety. Professionals in fields such as emergency services, aviation, competitive gaming, and athletics rely heavily on fast reaction times."
-            },
-            {
-                title: "Benefits for Athletes",
-                content: "Athletes can dramatically improve their performance by enhancing reaction time through training. Whether reacting to opponents' movements, responding to game situations, or executing precise movements, fast reaction times enable better athletic performance and competitive advantage across all sports."
-            },
-            {
-                title: "Benefits for Gamers",
-                content: "Gamers benefit significantly from improved reaction times. Faster reactions enable better performance in competitive gaming, quicker responses to in-game events, and improved hand-eye coordination. The skills developed through Reaction Time Test practice directly translate to gaming performance and competitive success."
-            },
-            {
-                title: "How Reaction Time Test Works",
-                content: "The test presents a visual stimulus (typically a color change or shape appearance) that you must respond to as quickly as possible by clicking or tapping. Your reaction time is measured in milliseconds from stimulus presentation to your response. Multiple trials provide an average reaction time, and the test tracks your best performance over time."
-            },
-            {
-                title: "Factors Affecting Reaction Time",
-                content: "Reaction time is influenced by attention level, fatigue, practice, age, and physical condition. Well-rested, focused individuals typically achieve faster reaction times. Regular practice improves reaction speed through neural pathway strengthening and improved motor coordination."
-            },
-            {
-                title: "Real-World Applications",
-                content: "The skills developed through Reaction Time Test practice extend far beyond the test itself. Improved reaction time enhances your ability to drive safely, play sports effectively, respond to emergencies quickly, and perform tasks requiring rapid responses. These practical applications make reaction time training valuable for everyone, regardless of age or profession."
+                title: "Related Tools",
+                content: "If you want to choose among several targets instead of reacting to one go signal, try Choice Reaction; to read how display and input lag affect scores, read What Browser Reaction Tests Can and Cannot Measure."
             }
         ],
         howToUse: [
             {
-                title: "Getting Started",
-                content: "To begin your Reaction Time Test, start by selecting the test from the reflex tools section. The interface is designed to be simple and focused, allowing you to concentrate entirely on responding as quickly as possible to visual stimuli."
+                title: "Select Preset & Start",
+                steps: [
+                    "Choose Beginner, Easy, Normal, Hard, or Professional.",
+                    "Select Start Benchmark and keep your finger or cursor ready."
+                ]
             },
             {
-                title: "Initial Setup",
-                content: "Before your first test, take a moment to ensure you're in a quiet environment free from distractions. Position yourself comfortably with your device at eye level, and make sure you have adequate lighting. These environmental factors significantly impact your reaction time, as distractions and poor visibility can slow your responses."
+                title: "Wait for Green",
+                steps: [
+                    "Ignore red waiting screens and any decoy yellow or blue flashes in Hard/Professional.",
+                    "Click or tap as soon as the signal turns green."
+                ]
             },
             {
-                title: "Understanding the Interface",
-                content: "The test screen displays a waiting area that will change color or show a stimulus when it's time to respond. Familiarize yourself with the response area and ensure your hand is ready to click or tap quickly. Understanding the interface layout helps you respond more rapidly."
-            },
-            {
-                title: "Test Mechanics",
-                content: "When you click 'Start Test,' wait for the screen to change color or show a stimulus. As soon as you see the change, click or tap as quickly as possible. Your reaction time will be displayed in milliseconds. The test typically includes multiple trials to calculate an average reaction time."
-            },
-            {
-                title: "Testing Strategy",
-                content: "Stay focused and ready, but don't click prematurely. Wait for the actual stimulus before responding. Anticipating the stimulus can lead to false starts. Focus on reacting quickly once you see the change, not on predicting when it will occur."
-            },
-            {
-                title: "Practice Recommendations",
-                content: "For optimal results, practice Reaction Time Test for 5-10 minutes daily. Consistency is more important than extended single sessions. Regular practice improves neural pathway efficiency and motor response speed. Track your average and best reaction times to monitor improvement."
-            },
-            {
-                title: "Optimal Conditions",
-                content: "Test when you're well-rested, alert, and free from distractions. Reaction time varies throughout the day, so test at different times to find your optimal performance window. Avoid testing when tired or stressed, as these factors significantly impact reaction speed."
+                title: "Compare Repeat Sessions",
+                steps: [
+                    "Use the same display, browser, input device, and difficulty preset when comparing days."
+                ]
             }
         ],
         howToImprove: [
             {
-                title: "Regular Practice",
-                content: "Consistent daily practice is the most effective way to improve reaction time. Regular training strengthens neural pathways, improves signal transmission speed, and enhances motor coordination. Aim for 5-10 minutes of focused practice daily rather than longer, less frequent sessions."
+                title: "Compare Valid Averages Over Single Outliers",
+                content: "A lucky early anticipation does not reflect repeatable response speed. Look at your 5-round average on the same device."
             },
             {
-                title: "Physical Fitness",
-                content: "Maintain good physical fitness through regular exercise. Physical fitness improves neural efficiency, enhances motor coordination, and reduces reaction time. Cardiovascular exercise, in particular, improves blood flow to the brain, enhancing cognitive performance and reaction speed."
+                title: "Keep Hardware Variables Constant",
+                content: "Use the same mouse/trackpad, refresh rate, and posture whenever benchmarking yourself over time."
             },
             {
-                title: "Attention and Focus",
-                content: "Develop your ability to maintain focused attention. Reaction time improves significantly when you're fully focused on the task. Practice mindfulness and attention training exercises to enhance your ability to concentrate and respond quickly to stimuli."
-            },
-            {
-                title: "Hand-Eye Coordination",
-                content: "Improve hand-eye coordination through targeted exercises. Activities that require precise hand movements in response to visual stimuli strengthen the connection between visual processing and motor response, directly improving reaction time."
-            },
-            {
-                title: "Eliminate Distractions",
-                content: "Create a distraction-free testing environment. Close unnecessary applications, silence notifications, and ensure a quiet space. Distractions significantly slow reaction time by dividing attention and delaying response initiation."
-            },
-            {
-                title: "Optimal Testing Conditions",
-                content: "Test when you're well-rested, alert, and at your peak performance time. Reaction time varies throughout the day based on circadian rhythms and energy levels. Identify your optimal testing time and practice during those periods for best results."
-            },
-            {
-                title: "Mental Preparation",
-                content: "Prepare mentally before each test. Take a few deep breaths, clear your mind, and focus on the task. Mental preparation improves attention and readiness, leading to faster reaction times. Avoid testing when stressed or anxious."
-            },
-            {
-                title: "Progressive Training",
-                content: "Start with standard reaction time tests and gradually challenge yourself with variations. Some tests include distractions or require more complex responses. Progressive training ensures continuous improvement and prevents plateaus in your development."
-            },
-            {
-                title: "Rest and Recovery",
-                content: "Ensure adequate rest between practice sessions. Overtraining can lead to fatigue and slower reaction times. Allow your brain and nervous system to recover between sessions for optimal performance improvement."
-            },
-            {
-                title: "Track Your Progress",
-                content: "Monitor your reaction times over weeks and months to track improvement. Set personal goals and celebrate milestones as you achieve faster reaction times. Progress tracking maintains motivation and demonstrates tangible improvements in your performance."
+                title: "Minimize Misfires",
+                content: "Wait for the actual green cue rather than guessing the delay interval—misfires invalidate trials on stricter presets."
             }
         ],
         faqs: [
             {
-                question: "What is a good reaction time?",
-                answer: "The average human visual reaction time ranges from 200-250 milliseconds. Excellent reaction times are below 200ms, and exceptional performers achieve times below 180ms. Reaction times below 150ms are extremely rare and may indicate anticipation rather than true reaction."
+                question: "Why do results differ across my phone and desktop?",
+                answer: "Touchscreens, 60Hz displays, and high-refresh desktop mice introduce different hardware delays. A browser score measures your full stimulus-to-input pipeline, not pure biological nerve speed."
             },
             {
-                question: "How often should I practice Reaction Time Test?",
-                answer: "For optimal results, practice 5-10 minutes daily. Consistency is more valuable than extended single sessions. Regular daily practice creates stronger neural pathways than sporadic intensive practice. If you miss a day, don't worry—just resume your routine the next day."
+                question: "Is this a neurological or medical test?",
+                answer: "No. It is a recreational browser response benchmark and does not assess medical conditions or driving fitness."
             },
             {
-                question: "Can Reaction Time Test improve my gaming performance?",
-                answer: "Yes, improved reaction time directly enhances gaming performance by enabling faster responses to in-game events, quicker decision-making, and improved hand-eye coordination. The skills transfer directly to competitive gaming and improve overall gameplay."
+                question: "What happens if I click before green?",
+                answer: "On Normal and higher presets, premature clicks count as misfires so random early clicking cannot inflate your average."
             },
             {
-                question: "Why does my reaction time vary?",
-                answer: "Reaction time varies based on multiple factors: fatigue, stress levels, time of day, distractions, physical condition, and practice level. Your best performance typically occurs when you're well-rested, focused, and in optimal physical condition. Track your performance patterns to identify optimal testing times."
-            },
-            {
-                question: "Is there a minimum reaction time possible?",
-                answer: "The theoretical minimum for true visual reaction (without anticipation) is around 100-150ms, limited by neural transmission speed. Most people can improve their reaction time through practice, but individual limits vary based on age, genetics, and physical condition."
-            },
-            {
-                question: "Should I focus on speed or accuracy?",
-                answer: "For reaction time tests, focus on speed while maintaining accuracy. The goal is to respond as quickly as possible when you see the stimulus. However, avoid clicking prematurely before the stimulus appears, as this doesn't measure true reaction time."
-            },
-            {
-                question: "Can children benefit from Reaction Time Test training?",
-                answer: "Absolutely. Reaction Time Test is excellent for children's cognitive and motor development. It enhances hand-eye coordination, attention, and response speed—skills crucial for sports, academics, and daily activities. Supervise younger children and ensure appropriate difficulty levels."
-            },
-            {
-                question: "Does age affect reaction time?",
-                answer: "Yes, reaction time typically increases (slows) with age due to changes in neural processing speed. However, people of all ages can improve their reaction time through practice. Regular training helps maintain and even improve reaction speed as you age."
-            },
-            {
-                question: "What should I do if my reaction time isn't improving?",
-                answer: "If progress stalls, ensure you're practicing regularly, getting adequate rest, and testing under optimal conditions. Try varying your practice times, ensuring physical fitness, and eliminating distractions. Sometimes a brief break allows your nervous system to consolidate improvements."
-            },
-            {
-                question: "Can Reaction Time Test help with driving safety?",
-                answer: "Yes, improved reaction time enhances driving safety by enabling faster responses to road hazards, traffic changes, and emergency situations. However, safe driving requires many skills beyond reaction time, so use this as one component of safe driving practices."
-            },
-            {
-                question: "Is it better to practice at the same time each day?",
-                answer: "While consistency is valuable, practicing at your optimal time of day may be more important. Some people perform better in the morning when fresh, while others peak in the afternoon. Experiment to find your personal best practice time."
-            },
-            {
-                question: "How long does it take to see improvement?",
-                answer: "Most people notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your average and best reaction times to visualize your progress over time."
+                question: "Does practice make reaction time faster on another game?",
+                answer: "Repeating the browser test improves familiarity with its cues, while in-game performance depends on match awareness, mechanics, and hardware."
             }
         ]
     },
@@ -1375,10 +1031,10 @@ export const toolContent = {
             <p>In our audio-rich world, quick reactions to sounds are crucial for safety, performance, and daily functioning. From responding to alarms and alerts to reacting to verbal cues and audio signals, sound reaction time plays a crucial role in success and safety. Professionals in fields such as emergency services, music, competitive gaming, and athletics rely heavily on fast auditory reactions.</p>
             
             <h4>Benefits for Musicians</h4>
-            <p>Musicians can dramatically improve their performance by enhancing sound reaction time. Whether responding to tempo changes, reacting to ensemble cues, or maintaining rhythm, fast auditory reactions enable better musical performance and coordination.</p>
+            <p>Musicians can use sound reaction time drills as a casual timing exercise alongside instrument practice. Whether responding to tempo changes, reacting to ensemble cues, or maintaining rhythm, fast auditory reactions enable better musical performance and coordination.</p>
             
             <h4>Benefits for Gamers</h4>
-            <p>Gamers benefit significantly from improved sound reaction times. Faster reactions to audio cues enable better performance in competitive gaming, quicker responses to in-game audio events, and improved audio-visual coordination. The skills developed through Sound Reaction Test practice directly translate to gaming performance.</p>
+            <p>Gamers benefit significantly from improved sound reaction times. Faster reactions to audio cues enable better performance in competitive gaming, quicker responses to in-game audio events, and improved audio-visual coordination. Practicing Sound Reaction Test focuses specifically on these in-browser mechanics alongside gaming performance.</p>
             
             <h2>How Sound Reaction Test Works</h2>
             <p>The test presents an audio stimulus (typically a beep, tone, or sound effect) that you must respond to as quickly as possible by clicking or tapping. Your reaction time is measured in milliseconds from sound onset to your response. Multiple trials provide an average reaction time, and the test tracks your best performance over time.</p>
@@ -1391,32 +1047,20 @@ export const toolContent = {
         `,
         howToUse: [
             {
-                title: "Getting Started",
-                content: "To begin your Sound Reaction Test, start by selecting the test from the reflex tools section. Ensure you have audio enabled and can hear clearly. The interface is designed to be simple and focused, allowing you to concentrate entirely on responding as quickly as possible to audio stimuli."
+                title: "Set Safe Volume & Mode",
+                description: "Set your speakers or wired headphones to a comfortable listening volume, select a difficulty preset, and click Play."
             },
             {
-                title: "Initial Setup",
-                content: "Before your first test, take a moment to ensure you're in a quiet environment where you can hear clearly. Use headphones for best results, as they provide consistent audio levels and eliminate external noise interference. Position yourself comfortably and ensure your audio volume is at a comfortable level."
+                title: "Wait for the Intended Cue",
+                description: "Wait quietly until you hear the target audio signal before clicking or tapping. Higher presets may ask you to distinguish high vs. low tones or ignore decoy sounds—follow the on-screen rule."
             },
             {
-                title: "Understanding the Interface",
-                content: "The test screen displays a waiting area. When you hear a sound, click or tap as quickly as possible. Familiarize yourself with the response area and ensure your hand is ready to click or tap quickly. Understanding the interface layout helps you respond more rapidly."
+                title: "Review Average Latency",
+                description: "Complete all measured rounds and review your average and fastest reaction time in milliseconds."
             },
             {
-                title: "Test Mechanics",
-                content: "When you click 'Start Test,' wait for the audio stimulus. As soon as you hear the sound, click or tap as quickly as possible. Your reaction time will be displayed in milliseconds. The test typically includes multiple trials to calculate an average reaction time."
-            },
-            {
-                title: "Testing Strategy",
-                content: "Stay focused and ready, but don't click prematurely. Wait for the actual sound before responding. Anticipating the sound can lead to false starts. Focus on reacting quickly once you hear the sound, not on predicting when it will occur."
-            },
-            {
-                title: "Practice Recommendations",
-                content: "For optimal results, practice Sound Reaction Test for 5-10 minutes daily. Consistency is more important than extended single sessions. Regular practice improves neural pathway efficiency and motor response speed. Track your average and best reaction times to monitor improvement."
-            },
-            {
-                title: "Optimal Conditions",
-                content: "Test when you're well-rested, alert, and in a quiet environment. Use headphones for consistent audio quality. Avoid testing when tired or in noisy environments, as these factors significantly impact reaction speed."
+                title: "Keep Audio Hardware Consistent",
+                description: "Bluetooth headphones, speakers, and wired headsets add different audio buffering delays—always compare sessions using the same audio output."
             }
         ],
         howToImprove: [
@@ -1480,7 +1124,7 @@ export const toolContent = {
             },
             {
                 question: "Can Sound Reaction Test improve my music skills?",
-                answer: "Yes, improved sound reaction time enhances musical performance by enabling faster responses to tempo changes, better rhythm maintenance, and improved ensemble coordination. The skills transfer directly to musical activities."
+                answer: "Practicing sound reaction time in the browser improves familiarity with this drill alongside real practice in musical performance by enabling faster responses to tempo changes, better rhythm maintenance, and improved ensemble coordination. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world musical activities."
             },
             {
                 question: "Why does my reaction time vary?",
@@ -1504,11 +1148,11 @@ export const toolContent = {
             },
             {
                 question: "Can Sound Reaction Test help with emergency response?",
-                answer: "Yes, improved sound reaction time enhances emergency response by enabling faster reactions to alarms, alerts, and audio warnings. However, emergency response requires many skills beyond reaction time."
+                answer: "Practicing sound reaction time in the browser improves familiarity with this drill alongside real practice in emergency response by enabling faster reactions to alarms, alerts, and audio warnings. However, emergency response requires many skills beyond reaction time."
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most people notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your reaction times to visualize progress."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             }
         ]
     },
@@ -1591,7 +1235,7 @@ export const toolContent = {
             },
             {
                 title: "Playing the Game",
-                content: "Click 'Start Game' to begin. Targets appear in random spots. Click each target: as quickly as possible, before it disappears, and as accurately as you can. Your score depends on speed and accuracy. Missing targets or clicking wrong spots lowers your score."
+                content: "Select Play to begin. Targets appear in random spots. Click each target: as quickly as possible, before it disappears, and as accurately as you can. Your score depends on speed and accuracy. Missing targets or clicking wrong spots lowers your score."
             },
             {
                 title: "Tips for Success",
@@ -1659,7 +1303,7 @@ export const toolContent = {
             },
             {
                 question: "Can Grid Shot improve my gaming performance?",
-                answer: "Yes, improved precision targeting directly enhances gaming performance by enabling faster, more accurate aiming, quicker UI interactions, and improved hand-eye coordination. The skills transfer directly to competitive gaming."
+                answer: "Browser drills can warm up precision targeting cleanly before matches, while competitive play depends on in-game mechanics. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world competitive gaming."
             },
             {
                 question: "Should I use a mouse or trackpad?",
@@ -1671,7 +1315,7 @@ export const toolContent = {
             },
             {
                 question: "Can Grid Shot help with professional computer work?",
-                answer: "Yes, improved precision targeting enhances professional computer work by enabling faster, more accurate mouse control, improved UI navigation, and better overall computer proficiency. The skills transfer directly to workplace productivity."
+                answer: "Practicing precision targeting in the browser improves familiarity with this drill alongside real practice in professional computer work by enabling faster, more accurate mouse control, improved UI navigation, and better overall computer proficiency. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world workplace productivity."
             },
             {
                 question: "Why do I sometimes miss targets?",
@@ -1695,7 +1339,7 @@ export const toolContent = {
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most players notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your scores to visualize progress."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             }
         ]
     },
@@ -1715,10 +1359,10 @@ export const toolContent = {
             <p>In our dynamic world, peripheral awareness is crucial for safety, sports performance, and daily functioning. From detecting approaching vehicles while driving to noticing opponents' movements in sports, peripheral vision plays a vital role in situational awareness. Professionals in fields such as security, sports, and driving rely heavily on strong peripheral vision.</p>
             
             <h4>Benefits for Athletes</h4>
-            <p>Athletes can dramatically improve their performance by enhancing peripheral vision. Whether tracking multiple players, detecting movement, or maintaining awareness of the field, improved peripheral vision enables better athletic performance and competitive advantage.</p>
+            <p>Athletes sometimes use peripheral vision drills as light browser warmup exercises alongside sport-specific practice. Whether tracking multiple players, detecting movement, or maintaining awareness of the field, improved peripheral vision enables better athletic performance and competitive advantage.</p>
             
             <h4>Benefits for Drivers</h4>
-            <p>Drivers benefit significantly from improved peripheral vision. Enhanced awareness of vehicles, pedestrians, and hazards in the peripheral field improves driving safety and reduces accident risk. The skills developed through Peripheral Vision Test practice directly translate to safer driving.</p>
+            <p>Drivers benefit significantly from improved peripheral vision. Enhanced awareness of vehicles, pedestrians, and hazards in the peripheral field improves driving safety and reduces accident risk. Practicing Peripheral Vision Test focuses specifically on these in-browser mechanics alongside safer driving.</p>
             
             <h2>How Peripheral Vision Test Works</h2>
             <p>The test presents stimuli that appear in your peripheral visual field while you maintain central focus. Your task is to detect and respond to these peripheral stimuli without moving your eyes from the center. The test measures your detection accuracy and response time for stimuli at various angles from center.</p>
@@ -1812,7 +1456,7 @@ export const toolContent = {
             },
             {
                 question: "Can Peripheral Vision Test improve my driving safety?",
-                answer: "Yes, improved peripheral awareness enhances driving safety by enabling better detection of vehicles, pedestrians, and hazards in the peripheral field. The skills transfer directly to safer driving practices."
+                answer: "This browser game offers timed visual cue practice, though safe driving relies on real-road awareness and clinical vision checks. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world safer driving practices."
             },
             {
                 question: "Why is it important to maintain central focus?",
@@ -1828,7 +1472,7 @@ export const toolContent = {
             },
             {
                 question: "Can Peripheral Vision Test help with sports?",
-                answer: "Yes, improved peripheral vision enhances sports performance by enabling better detection of opponents, teammates, and game situations. The skills transfer directly to athletic activities requiring wide-angle awareness."
+                answer: "Practicing peripheral vision in the browser improves familiarity with this drill alongside real practice in sports performance by enabling better detection of opponents, teammates, and game situations. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world athletic activities requiring wide-angle awareness."
             },
             {
                 question: "Does screen size affect the test?",
@@ -1848,7 +1492,7 @@ export const toolContent = {
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most people notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your detection accuracy to visualize progress."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             }
         ]
     },
@@ -1868,10 +1512,10 @@ export const toolContent = {
             <p>In our navigation-rich world, quick directional processing is crucial for many activities. From following GPS directions to understanding maps, responding to traffic signs, and playing directional games, directional reflex plays a vital role in daily functioning. Professionals in fields such as navigation, logistics, and gaming rely heavily on strong directional processing skills.</p>
             
             <h4>Benefits for Navigation</h4>
-            <p>Improved directional reflex enhances navigation abilities by enabling faster processing of directional cues, quicker map reading, and more efficient route following. The skills transfer directly to real-world navigation tasks.</p>
+            <p>Improved directional reflex enhances navigation abilities by enabling faster processing of directional cues, quicker map reading, and more efficient route following. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world real-world navigation tasks.</p>
             
             <h4>Benefits for Gaming</h4>
-            <p>Gamers benefit significantly from improved directional reflex. Faster arrow recognition and response enable better performance in rhythm games, puzzle games, and any game requiring quick directional responses. The skills developed through Directional Reflex Test practice directly translate to gaming performance.</p>
+            <p>Gamers benefit significantly from improved directional reflex. Faster arrow recognition and response enable better performance in rhythm games, puzzle games, and any game requiring quick directional responses. Practicing Directional Reflex Test focuses specifically on these in-browser mechanics alongside gaming performance.</p>
             
             <h2>How Directional Reflex Test Works</h2>
             <p>The test presents directional arrows (up, down, left, right) that you must identify and respond to quickly. Your task is to press the corresponding directional key or click the matching direction as rapidly and accurately as possible. The test measures both your recognition speed and response accuracy.</p>
@@ -1961,7 +1605,7 @@ export const toolContent = {
             },
             {
                 question: "Can Directional Reflex Test improve my gaming performance?",
-                answer: "Yes, improved directional reflex directly enhances gaming performance by enabling faster responses to directional cues, better control in games requiring directional input, and improved spatial awareness. The skills transfer directly to gaming."
+                answer: "Browser drills can warm up directional reflex cleanly before matches, while competitive play depends on in-game mechanics. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world gaming."
             },
             {
                 question: "Should I use keyboard or mouse for responses?",
@@ -1973,7 +1617,7 @@ export const toolContent = {
             },
             {
                 question: "Can Directional Reflex Test help with navigation?",
-                answer: "Yes, improved directional processing enhances navigation abilities by enabling faster processing of directional cues, quicker map reading, and more efficient route following. The skills transfer directly to real-world navigation."
+                answer: "Practicing directional processing in the browser improves familiarity with this drill alongside real practice in navigation abilities by enabling faster processing of directional cues, quicker map reading, and more efficient route following. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world real-world navigation."
             },
             {
                 question: "What should I do if my reaction time isn't improving?",
@@ -1993,7 +1637,7 @@ export const toolContent = {
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most people notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your reaction times to visualize progress."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             }
         ]
     },
@@ -2013,7 +1657,7 @@ export const toolContent = {
             <p>In our digital world, clicking speed is valuable for gaming, productivity, and competitive activities. From competitive gaming requiring rapid clicking to data entry tasks and productivity workflows, CPS skills play a crucial role in digital proficiency. Gamers, data entry specialists, and anyone using computers regularly can benefit from improved clicking speed.</p>
             
             <h4>Benefits for Gamers</h4>
-            <p>Gamers can dramatically improve their performance by enhancing CPS. Whether playing click-intensive games, executing rapid actions, or competing in CPS challenges, improved clicking speed enables better gaming performance and competitive advantage.</p>
+            <p>Players sometimes use CPS drills as short browser warmups alongside regular match practice. Whether playing click-intensive games, executing rapid actions, or competing in CPS challenges, improved clicking speed enables better gaming performance and competitive advantage.</p>
             
             <h4>Benefits for Productivity</h4>
             <p>Improved clicking speed enhances productivity by enabling faster navigation, quicker file management, and more efficient computer use. While not always the limiting factor, faster clicking can improve overall workflow efficiency.</p>
@@ -2040,7 +1684,7 @@ export const toolContent = {
             {
                 title: "Taking the Test",
                 steps: [
-                    "Click 'Start Test' to begin the timer",
+                    "Select Play to begin the timer",
                     "Click as rapidly as possible within the clicking area",
                     "Continue clicking until the time expires",
                     "View your CPS score and performance metrics"
@@ -2130,7 +1774,7 @@ export const toolContent = {
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most people notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your best scores to visualize progress."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             },
             {
                 question: "Can CPS Test cause injury?",
@@ -2143,149 +1787,55 @@ export const toolContent = {
         description: [
             {
                 title: "About Typing Speed Test",
-                content: "Typing Speed Test is a comprehensive training tool designed to measure and improve your typing speed, accuracy, and keyboard proficiency. This engaging test challenges your ability to type text quickly and accurately, measuring your words per minute (WPM) and accuracy percentage. Regular practice improves typing speed, reduces errors, and enhances overall computer productivity."
+                content: "Choose a difficulty preset, select Play, and type the displayed text as cleanly as you can. When the round finishes, review your words per minute (WPM) and accuracy together—rushing with many typos leaves less reliable speed than typing with control."
             },
             {
-                title: "Understanding Typing Speed",
-                content: "Typing speed, measured in words per minute (WPM), is a crucial skill in our digital age. When you take a Typing Speed Test, you're measuring your ability to translate thoughts into text efficiently, training your fingers to move across the keyboard quickly and accurately. This skill combines muscle memory, finger dexterity, and cognitive processing speed."
+                title: "How WPM and Accuracy Work",
+                content: "Under the standard five-character word convention, 250 correctly counted characters in 60 seconds works out to 50 WPM. Higher presets tighten the mistake allowance with explicit error-strike limits and introduce punctuation or code syntax."
             },
             {
-                title: "The Science Behind Typing",
-                content: "Research demonstrates that typing involves complex neural pathways connecting visual processing, motor control, and cognitive functions. Regular typing practice strengthens these pathways, improves finger muscle memory, and enhances hand-eye coordination. The average typing speed ranges from 40-50 WPM, while professional typists achieve 60-80+ WPM."
-            },
-            {
-                title: "Why Typing Speed Matters",
-                content: "In our digital world, typing speed is essential for productivity, communication, and professional success. From writing emails and documents to coding and data entry, fast and accurate typing saves time and improves efficiency. Professionals in fields such as writing, programming, customer service, and administration rely heavily on strong typing skills."
-            },
-            {
-                title: "Benefits for Students",
-                content: "Students can dramatically improve their academic performance by enhancing typing speed. Faster typing enables quicker note-taking, faster essay writing, and more efficient research and study. The time saved through improved typing speed can be redirected to learning and comprehension."
-            },
-            {
-                title: "Benefits for Professionals",
-                content: "Professionals benefit significantly from improved typing speed. Faster typing increases productivity, reduces time spent on written communication, and enables more efficient document creation. The skills developed through Typing Speed Test practice directly translate to workplace productivity and professional competence."
-            },
-            {
-                title: "How Typing Speed Test Works",
-                content: "The test presents a passage of text that you must type as quickly and accurately as possible. Your typing speed is measured in WPM, calculated by dividing total words typed by time taken. Accuracy is measured by comparing your typed text to the original passage. The test tracks your best scores and average performance over time."
-            },
-            {
-                title: "Typing Techniques",
-                content: "Proper typing technique involves using all ten fingers, maintaining correct hand position, and minimizing finger movement. Touch typing (typing without looking at the keyboard) significantly improves speed and accuracy compared to hunt-and-peck methods."
-            },
-            {
-                title: "Real-World Applications",
-                content: "The skills developed through Typing Speed Test practice extend to all computer-based activities. Improved typing speed enhances productivity, communication efficiency, and overall computer proficiency. These practical applications make typing speed training valuable for everyone."
+                title: "Compare Repeat Runs Fairly",
+                content: "Prose sentences, lowercase drills, and code snippets have very different symbol density. Keep the same preset, keyboard, and timer duration when tracking your personal progression."
             }
         ],
         howToUse: [
             {
-                title: "Getting Started",
+                title: "Setup",
                 steps: [
-                    "Select the Typing Speed Test from the speed tools",
-                    "Ensure your keyboard is positioned comfortably",
-                    "Adopt good posture with feet flat and wrists neutral",
-                    "Prepare to type without looking at the keyboard"
+                    "Select a difficulty preset (Beginner up to Hard code snippets or Professional).",
+                    "Select Play to unlock the typing passage."
                 ]
             },
             {
-                title: "Taking the Test",
+                title: "Type Cleanly",
                 steps: [
-                    "Click 'Start Test' to display the text passage",
-                    "Type the text exactly as shown, including punctuation",
-                    "Correct mistakes if you notice them immediately",
-                    "Continue typing until the test completes"
-                ]
-            },
-            {
-                title: "Typing Strategy",
-                steps: [
-                    "Maintan a steady rhythm; don't rush",
-                    "Focus on accuracy first, then speed",
-                    "Use all ten fingers (touch typing)",
-                    "Keep your eyes on the screen, not the keys"
-                ]
-            },
-            {
-                title: "Practice Routine",
-                steps: [
-                    "Practice for 15-20 minutes daily",
-                    "Test when you are alert and focused",
-                    "Ensure good lighting and ergonomics",
-                    "Track your WPM and accuracy over time"
+                    "Type the highlighted characters accurately without rushing past errors.",
+                    "Keep track of remaining error strikes on Normal, Hard, and Professional presets."
                 ]
             }
         ],
         howToImprove: [
             {
-                title: "Master Touch Typing",
-                content: "Learn and practice touch typing to use all ten fingers without looking at the keyboard. This significantly improves speed and reduces errors by allowing you to focus entirely on the screen."
+                title: "Stabilize Accuracy Above 95% First",
+                content: "Slowing slightly to eliminate backspace corrections almost always raises net WPM more reliably than forcing raw key rate."
             },
             {
-                title: "Prioritize Accuracy",
-                content: "Focus on typing accurately before trying to type fast. High accuracy is the foundation of true typing speed. Correcting errors slows you down more than typing at a controlled, accurate pace."
-            },
-            {
-                title: "Proper Hand Position",
-                content: "Maintain correct hand position on the home row keys. Keep your wrists straight and floating slightly above the keyboard to reduce strain and improve finger mobility."
-            },
-            {
-                title: "Regular Practice",
-                content: "Dedicate 15-20 minutes daily to focused practice. Consistency builds muscle memory and neural pathways more effectively than sporadic marathon sessions."
-            },
-            {
-                title: "Analyze Errors",
-                content: "Review your mistakes to identify patterns. Are you consistently misspelling certain words or struggling with specific key reaches? targeted practice on problem areas accelerates improvement."
+                title: "Keep Eyes Ahead on the Line",
+                content: "Reading slightly ahead of the active character helps fingers anticipate capitalization and punctuation smoothly."
             }
         ],
         faqs: [
             {
-                question: "What is a good typing speed (WPM)?",
-                answer: "Average typing speed ranges from 40-50 WPM. Good speeds are 50-60 WPM, excellent speeds are 60-80 WPM, and professional typists achieve 80+ WPM. Focus on improving your personal best rather than comparing to others."
+                question: "What is the difference between raw speed and accuracy?",
+                answer: "WPM reflects character throughput over time under the five-character word rule, while accuracy shows the share of keystrokes entered without mistakes. Read both metrics together."
             },
             {
-                question: "How often should I practice Typing Speed Test?",
-                answer: "For optimal results, practice 15-20 minutes daily. Consistency is more valuable than extended single sessions. Regular daily practice creates stronger muscle memory than sporadic intensive practice."
+                question: "Why does Hard mode feel slower than Beginner?",
+                answer: "Hard introduces code syntax and punctuation rather than simple lowercase words, requiring symbol reaches that naturally slow character rate."
             },
             {
-                question: "Should I focus on speed or accuracy?",
-                answer: "Initially prioritize accuracy over speed. High accuracy with moderate speed is better than high speed with many errors. As accuracy improves (above 95%), gradually increase speed while maintaining accuracy standards."
-            },
-            {
-                question: "What is touch typing?",
-                answer: "Touch typing is typing without looking at the keyboard, using all ten fingers with proper hand position. Touch typing significantly improves speed and accuracy compared to hunt-and-peck methods."
-            },
-            {
-                question: "Can Typing Speed Test improve my productivity?",
-                answer: "Yes, improved typing speed directly enhances productivity by enabling faster written communication, quicker document creation, and more efficient computer use. The skills transfer directly to workplace and academic productivity."
-            },
-            {
-                question: "Why do I make so many errors?",
-                answer: "Errors can occur due to rushing, poor technique, lack of practice, or unfamiliar words. Slow down, focus on accuracy, practice regularly, and develop proper typing technique to reduce errors."
-            },
-            {
-                question: "Can children benefit from Typing Speed Test training?",
-                answer: "Absolutely. Typing Speed Test is excellent for children's computer literacy development. It enhances keyboard proficiency, improves academic performance, and develops important digital skills for modern education."
-            },
-            {
-                question: "Does keyboard type affect typing speed?",
-                answer: "Keyboard type (mechanical, membrane, etc.) can affect comfort and preference, but typing speed is primarily determined by skill and practice rather than keyboard type. Use whatever keyboard you're most comfortable with."
-            },
-            {
-                question: "What should I do if my typing speed isn't improving?",
-                answer: "If progress stalls, ensure you're practicing regularly, focusing on accuracy before speed, and using proper technique. Try varying practice content, ensuring good ergonomics, and taking breaks to prevent fatigue."
-            },
-            {
-                question: "Can Typing Speed Test help with coding?",
-                answer: "Yes, improved typing speed enhances coding productivity by enabling faster code writing, quicker debugging, and more efficient programming workflow. However, coding also requires logical thinking and problem-solving skills."
-            },
-            {
-                question: "Is it better to practice at the same time each day?",
-                answer: "While consistency is valuable, practicing when you're alert and focused may be more important. Some people perform better in the morning when fresh, while others peak in the afternoon. Experiment to find your optimal practice time."
-            },
-            {
-                question: "How long does it take to see improvement?",
-                answer: "Most people notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your WPM and accuracy to visualize progress."
+                question: "How long does it take to see progress?",
+                answer: "Progress depends on your keyboard familiarity and practice habits; compare matching presets rather than expecting a fixed weekly gain."
             }
         ]
     },
@@ -2293,150 +1843,60 @@ export const toolContent = {
     "speed-math": {
         description: [
             {
-                title: "About Speed Math",
-                content: "Speed Math is an advanced cognitive training tool designed to challenge and enhance your mental arithmetic abilities, calculation speed, and numerical processing. This engaging game tests your ability to solve mathematical problems quickly and accurately, training your brain to process numbers faster and perform calculations mentally without relying on calculators or written work."
+                title: "About Mental Math Speed Test",
+                content: "How many equations can you answer accurately before the timer or your lives run out? In Normal mode you get 60 seconds and three lives across four operations, so careful calculation beats random guessing."
             },
             {
-                title: "Understanding Mental Arithmetic",
-                content: "Mental arithmetic is the ability to perform mathematical calculations in your head without using external aids. When you practice Speed Math, you're training multiple cognitive systems including working memory for holding numbers, numerical processing for manipulating values, and executive functions for problem-solving strategies. This comprehensive training improves both calculation speed and accuracy."
+                title: "Difficulty Modes",
+                content: "Beginner covers addition and subtraction (45s, 5 lives); Easy adds multiplication (45s, 3 lives); Normal mixes all four operations (60s, 3 lives); Hard uses multi-step expressions; and Professional switches to one-variable algebra (solve for x)."
             },
             {
-                title: "The Science Behind Speed Math",
-                content: "Research demonstrates that regular practice with mental arithmetic strengthens neural pathways in the parietal lobe (responsible for numerical processing) and the prefrontal cortex (involved in working memory and problem-solving). Consistent practice improves number sense, enhances working memory capacity, and develops efficient calculation strategies. The brain's ability to process and manipulate numbers improves significantly with regular training."
+                title: "Worked Example",
+                content: "Suppose a prompt asks for 19 × 21. Think of the numbers as 20 − 1 and 20 + 1: (20 − 1) × (20 + 1) = 400 − 1 = 399. Breaking tricky products around round anchors saves mental effort without guessing."
             },
             {
-                title: "Why Speed Math Matters",
-                content: "In our data-driven world, quick mental arithmetic is invaluable for daily life, academic success, and professional performance. From calculating tips and discounts to solving problems quickly and making rapid decisions, speed math skills play a crucial role in efficiency and confidence. Students, professionals, and anyone dealing with numbers benefit from improved mental calculation abilities."
-            },
-            {
-                title: "Benefits for Students",
-                content: "Students can dramatically improve their academic performance by enhancing speed math skills. Whether solving algebra problems, calculating statistics, or working through physics equations, faster mental arithmetic enables quicker problem-solving and better test performance. The skills transfer directly to mathematics, science, and other quantitative subjects."
-            },
-            {
-                title: "Benefits for Professionals",
-                content: "Professionals across various industries benefit from improved speed math. Accountants calculate figures more quickly, engineers estimate values more efficiently, and business professionals make rapid financial calculations. The cognitive advantages gained from Speed Math practice directly translate to workplace productivity and professional competence."
-            },
-            {
-                title: "How Speed Math Works",
-                content: "The game presents mathematical problems that you must solve as quickly as possible. Problems may include addition, subtraction, multiplication, division, or combinations of operations. Your task is to calculate the answer mentally and input it within the time limit. The difficulty increases as you progress, ensuring continuous challenge and skill development."
-            },
-            {
-                title: "Problem Types",
-                content: "Speed Math includes various problem types from basic arithmetic to more complex calculations. Problems may involve single operations or multiple steps, requiring you to apply different calculation strategies. This variety ensures comprehensive training across different mathematical skills."
-            },
-            {
-                title: "Real-World Applications",
-                content: "The skills developed through Speed Math practice extend far beyond the game itself. Improved mental arithmetic enhances your ability to calculate tips, estimate costs, solve problems quickly, make rapid decisions, and work with numbers confidently. These practical applications make speed math training valuable for everyone, regardless of age or profession."
+                title: "Speed Math vs. Mental Math Sprint",
+                content: "This game uses explicit lives and requires pressing Enter or Submit Calculation per problem. If you prefer an auto-advancing timed sprint with selectable durations (60s, 120s, 180s), try Mental Math Sprint instead."
             }
         ],
         howToUse: [
             {
-                title: "Getting Started",
+                title: "Pick a Difficulty",
                 steps: [
-                    "Select Speed Math from the speed tools section",
-                    "Find a quiet environment free from distractions",
-                    "Familiarize yourself with the number pad/input method",
-                    "Clear your mind for mental calculation"
+                    "Select Beginner, Easy, Normal, Hard, or Professional in the left panel.",
+                    "Select Play to start the timer."
                 ]
             },
             {
-                title: "Playing the Game",
+                title: "Solve & Submit",
                 steps: [
-                    "Click 'Start Game' to begin",
-                    "Read the displayed problem carefully",
-                    "Calculate the answer mentally",
-                    "Input your answer quickly using the keyboard"
-                ]
-            },
-            {
-                title: "Calculation Strategy",
-                steps: [
-                    "Break complex problems into simpler steps",
-                    "Use number properties (rounding, grouping)",
-                    "Develop separate strategies for different operations",
-                    "Focus on accuracy first, speed second"
-                ]
-            },
-            {
-                title: "Practice Routine",
-                steps: [
-                    "Practice for 15-20 minutes daily",
-                    "Start with easier problems to build confidence",
-                    "Gradually tackle more complex operations",
-                    "Track your scores to monitor improvement"
+                    "Read the expression shown on screen and type your integer answer.",
+                    "Press Enter or select Submit Calculation; wrong entries deduct a life."
                 ]
             }
         ],
         howToImprove: [
             {
-                title: "Develop Number Sense",
-                content: "Strengthen your understanding of number relationships and properties. Recognizing patterns and shortcuts (like complements of 10 or 100) enables much faster mental calculation."
+                title: "Break Arithmetic Into Round Anchors",
+                content: "Use complements of 10 or 100 and difference-of-squares identities when two numbers sit symmetrically around a tidy multiple."
             },
             {
-                title: "Learn Mental Strategies",
-                content: "Master specific mental math techniques such as breaking numbers apart, compensating (rounding then adjusting), and working from left to right. Have a toolkit of strategies for different problem types."
-            },
-            {
-                title: "Target Problem Types",
-                content: "Identify operations that slow you down (e.g., division or percentage) and practice them specifically. Targeted practice on weak areas yields the fastest overall improvement."
-            },
-            {
-                title: "Balance Speed and Accuracy",
-                content: "Prioritize accuracy initially. Rushing leads to errors and reinforcement of bad habits. As your mental pathways become more efficient, speed will naturally increase without sacrificing accuracy."
-            },
-            {
-                title: "Consistent Practice",
-                content: "Practice daily for short sessions (15-20 mins). Frequency is more important than duration for building and maintaining the neural pathways required for rapid mental arithmetic."
+                title: "Avoid Blind Guessing",
+                content: "Because each wrong answer costs one of your 3 lives (5 in Beginner), double-checking sign and carry digits protects the full round."
             }
         ],
         faqs: [
             {
-                question: "What is a good speed math score?",
-                answer: "Good scores vary based on problem difficulty and time limits. Focus on maintaining high accuracy (above 90%) while improving speed. Excellent performers solve problems quickly with 95%+ accuracy. Track your personal improvement rather than comparing to others."
+                question: "How should I read my Speed Math score?",
+                answer: "Read your points, accuracy percentage, and remaining lives together within the same difficulty mode. This is a recreational mental arithmetic exercise rather than an academic or hiring predictor."
             },
             {
-                question: "How often should I practice Speed Math?",
-                answer: "For optimal results, practice 15-20 minutes daily. Consistency is more valuable than extended single sessions. Regular daily practice creates stronger calculation pathways than sporadic intensive practice."
+                question: "What is the difference between Speed Math and Mental Math Sprint?",
+                answer: "Speed Math is lives-based with step-by-step submission and algebra on Professional mode; Mental Math Sprint auto-advances immediately when you enter the right number."
             },
             {
-                question: "Should I use mental strategies or memorize answers?",
-                answer: "Focus on developing mental calculation strategies rather than memorizing specific answers. Strategies are transferable to new problems, while memorization only helps with specific problems. Understanding number relationships enables faster problem-solving."
-            },
-            {
-                question: "Can Speed Math improve my math test performance?",
-                answer: "Yes, improved mental arithmetic enhances test performance by enabling faster problem-solving, better time management, and increased confidence. The skills transfer directly to mathematics exams and quantitative assessments."
-            },
-            {
-                question: "Why do I make calculation errors?",
-                answer: "Errors can occur due to rushing, poor strategy, working memory overload, or lack of practice. Slow down, focus on accuracy, develop efficient strategies, and practice regularly to reduce errors."
-            },
-            {
-                question: "Can children benefit from Speed Math training?",
-                answer: "Absolutely. Speed Math is excellent for children's mathematical development. It enhances number sense, improves calculation fluency, and builds confidence in mathematics. Start with age-appropriate difficulty levels."
-            },
-            {
-                question: "Does Speed Math help with everyday calculations?",
-                answer: "Yes, improved mental arithmetic enhances everyday life by enabling faster tip calculations, quick cost estimates, rapid discount calculations, and confident number work. The skills transfer directly to everyday activities requiring mathematical thinking."
-            },
-            {
-                question: "What should I do if I'm stuck on a problem type?",
-                answer: "If a problem type challenges you, practice it specifically. Learn strategies for that problem type, start with easier versions, and gradually increase difficulty. Don't avoid challenging problems; practice them more."
-            },
-            {
-                question: "Can Speed Math help with professional work?",
-                answer: "Yes, improved mental arithmetic enhances professional performance in fields requiring numerical work. Accountants, engineers, analysts, and business professionals benefit from faster calculations and better number sense."
-            },
-            {
-                question: "Is it better to practice at the same time each day?",
-                answer: "While consistency is valuable, practicing when you're alert and focused may be more important. Some people perform better in the morning when fresh, while others peak in the afternoon. Experiment to find your optimal practice time."
-            },
-            {
-                question: "How long does it take to see improvement?",
-                answer: "Most people notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your scores to visualize progress."
-            },
-            {
-                question: "Should I focus on speed or accuracy?",
-                answer: "Initially prioritize accuracy over speed. High accuracy with moderate speed is better than high speed with many errors. As accuracy improves (above 90%), gradually increase speed while maintaining accuracy standards."
+                question: "How can I compare repeat sessions fairly?",
+                answer: "Run the same preset—Beginner, Easy, Normal, Hard, or Professional—with the same keyboard/numpad setup."
             }
         ]
     },
@@ -2456,7 +1916,7 @@ export const toolContent = {
             <p>In our communication-rich world, accurate spelling is essential for effective written communication, academic success, and professional credibility. From writing emails and documents to academic papers and professional communications, spelling accuracy plays a crucial role in clarity and professionalism. Students, professionals, and anyone who writes benefit from improved spelling skills.</p>
             
             <h4>Benefits for Students</h4>
-            <p>Students can dramatically improve their academic performance by enhancing word accuracy. Whether writing essays, taking spelling tests, or completing assignments, accurate spelling enables clearer communication and better grades. The skills transfer directly to language arts, English, and all written assignments.</p>
+            <p>Students often use word accuracy drills as brief browser warmups alongside structured coursework. Whether writing essays, taking spelling tests, or completing assignments, accurate spelling enables clearer communication and better grades. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world language arts, English, and all written assignments.</p>
             
             <h4>Benefits for Professionals</h4>
             <p>Professionals benefit significantly from improved word accuracy. Accurate spelling in emails, reports, and documents enhances credibility and professionalism. Writers, editors, and anyone producing written content rely heavily on strong spelling skills for effective communication.</p>
@@ -2483,7 +1943,7 @@ export const toolContent = {
             {
                 title: "Taking the Test",
                 steps: [
-                    "Click 'Start Test' to begin",
+                    "Select Play to begin",
                     "Read each word or group of words displayed",
                     "Identify whether the spelling is correct or incorrect",
                     "Select your answer before the next word appears"
@@ -2541,7 +2001,7 @@ export const toolContent = {
             },
             {
                 question: "Can Word Accuracy Test improve my writing?",
-                answer: "Yes, improved spelling accuracy enhances writing by enabling clearer communication, better readability, and increased professionalism. Accurate spelling is essential for effective written communication."
+                answer: "Practicing spelling accuracy in the browser improves familiarity with this drill alongside real practice in writing by enabling clearer communication, better readability, and increased professionalism. Accurate spelling is essential for effective written communication."
             },
             {
                 question: "Why do I miss some spelling errors?",
@@ -2561,7 +2021,7 @@ export const toolContent = {
             },
             {
                 question: "Can Word Accuracy Test help with professional writing?",
-                answer: "Yes, improved spelling accuracy enhances professional writing by enabling clearer communication, better credibility, and increased professionalism. Accurate spelling is essential for professional documents and communications."
+                answer: "Practicing spelling accuracy in the browser improves familiarity with this drill alongside real practice in professional writing by enabling clearer communication, better credibility, and increased professionalism. Accurate spelling is essential for professional documents and communications."
             },
             {
                 question: "Is it better to practice at the same time each day?",
@@ -2569,7 +2029,7 @@ export const toolContent = {
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most people notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your accuracy percentage to visualize progress."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             },
             {
                 question: "Should I focus on speed or accuracy?",
@@ -2577,7 +2037,7 @@ export const toolContent = {
             },
             {
                 question: "Can Word Accuracy Test help with standardized tests?",
-                answer: "Yes, improved spelling accuracy enhances performance on standardized tests that include spelling or language sections. The skills transfer directly to language arts assessments and writing evaluations."
+                answer: "Practicing spelling accuracy in the browser improves familiarity with this drill alongside real practice in performance on standardized tests that include spelling or language sections. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world language arts assessments and writing evaluations."
             }
         ]
     },
@@ -2597,10 +2057,10 @@ export const toolContent = {
             <p>In our visually complex world, rapid pattern recognition and spatial decision-making are valuable skills. From navigating interfaces and selecting items to identifying targets in data visualization and making quick spatial choices, grid selection skills play a crucial role in efficiency and performance. Professionals in fields such as data analysis, design, and gaming benefit from improved visual search abilities.</p>
             
             <h4>Benefits for Data Analysis</h4>
-            <p>Data analysts can improve their efficiency by enhancing grid selection skills. Faster pattern recognition enables quicker data identification, more efficient spreadsheet navigation, and improved visual data analysis. The skills transfer directly to professional data work.</p>
+            <p>Data analysts can improve their efficiency by enhancing grid selection skills. Faster pattern recognition enables quicker data identification, more efficient spreadsheet navigation, and improved visual data analysis. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world professional data work.</p>
             
             <h4>Benefits for Gaming</h4>
-            <p>Gamers benefit significantly from improved grid selection. Faster target identification and selection enable better performance in strategy games, puzzle games, and any game requiring rapid visual decisions. The skills developed through Grid Selection practice directly translate to gaming performance.</p>
+            <p>Gamers benefit significantly from improved grid selection. Faster target identification and selection enable better performance in strategy games, puzzle games, and any game requiring rapid visual decisions. Practicing Grid Selection focuses specifically on these in-browser mechanics alongside gaming performance.</p>
             
             <h2>How Grid Selection Works</h2>
             <p>The game presents a grid containing various elements, with specific targets you must identify and select. Your task is to quickly locate and click the correct targets within the grid. Targets may be defined by color, shape, pattern, or other visual characteristics. The challenge increases with larger grids, more distractors, and faster time limits.</p>
@@ -2624,7 +2084,7 @@ export const toolContent = {
             {
                 title: "Taking the Test",
                 steps: [
-                    "Click 'Start Game' to reveal the grid",
+                    "Select Play to reveal the grid",
                     "Scan the grid for the specified targets",
                     "Click correct targets as quickly as possible",
                     "Avoid clicking incorrect items (distractors)"
@@ -2682,7 +2142,7 @@ export const toolContent = {
             },
             {
                 question: "Can Grid Selection improve my data analysis skills?",
-                answer: "Yes, improved visual search and pattern recognition enhance data analysis by enabling faster data identification, more efficient spreadsheet navigation, and improved visual data analysis. The skills transfer directly to professional data work."
+                answer: "Yes, improved visual search and pattern recognition enhance data analysis by enabling faster data identification, more efficient spreadsheet navigation, and improved visual data analysis. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world professional data work."
             },
             {
                 question: "Why do I miss some targets?",
@@ -2706,7 +2166,7 @@ export const toolContent = {
             },
             {
                 question: "Can Grid Selection help with professional work?",
-                answer: "Yes, improved visual search and pattern recognition enhance professional performance in fields requiring visual data analysis, interface navigation, and rapid spatial decisions. The skills transfer directly to workplace productivity."
+                answer: "Yes, improved visual search and pattern recognition enhance professional performance in fields requiring visual data analysis, interface navigation, and rapid spatial decisions. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world workplace productivity."
             },
             {
                 question: "Is it better to practice at the same time each day?",
@@ -2714,7 +2174,7 @@ export const toolContent = {
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most people notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your scores to visualize progress."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             },
             {
                 question: "Should I focus on speed or accuracy?",
@@ -2743,11 +2203,11 @@ export const toolContent = {
             },
             {
                 title: "Benefits for Gamers",
-                content: "Gamers can dramatically improve their performance by enhancing aim skills. Whether playing first-person shooters, strategy games, or any game requiring precise targeting, improved aim enables better performance and competitive advantage. The skills developed through Aim Trainer practice directly translate to gaming success."
+                content: "Players sometimes use aim skills drills as short browser warmups alongside regular match practice. Whether playing first-person shooters, strategy games, or any game requiring precise targeting, improved aim enables better performance and competitive advantage. Practicing Aim Trainer focuses specifically on these in-browser mechanics alongside gaming success."
             },
             {
                 title: "Benefits for Professionals",
-                content: "Professionals benefit significantly from improved targeting. Graphic designers work more efficiently, data entry specialists improve accuracy, and anyone using computers benefits from faster, more precise mouse control. The skills transfer directly to workplace productivity."
+                content: "Professionals benefit significantly from improved targeting. Graphic designers work more efficiently, data entry specialists improve accuracy, and anyone using computers benefits from faster, more precise mouse control. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world workplace productivity."
             },
             {
                 title: "How Aim Trainer Works",
@@ -2775,7 +2235,7 @@ export const toolContent = {
             {
                 title: "Playing the Game",
                 steps: [
-                    "Click 'Start Game' to activate targets",
+                    "Select Play to activate targets",
                     "Move your cursor quickly to each target",
                     "Click precisely when the cursor is over the target",
                     "Continue hitting targets as they appear"
@@ -2845,7 +2305,7 @@ export const toolContent = {
             },
             {
                 question: "Can Aim Trainer improve my gaming performance?",
-                answer: "Yes, improved aim directly enhances gaming performance by enabling faster, more accurate targeting, better control in games requiring precise aiming, and improved hand-eye coordination. The skills transfer directly to competitive gaming."
+                answer: "Browser drills can warm up aim cleanly before matches, while competitive play depends on in-game mechanics. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world competitive gaming."
             },
             {
                 question: "What mouse sensitivity should I use?",
@@ -2857,7 +2317,7 @@ export const toolContent = {
             },
             {
                 question: "Can Aim Trainer help with professional computer work?",
-                answer: "Yes, improved targeting enhances professional computer work by enabling faster, more accurate mouse control, improved UI navigation, and better overall computer proficiency. The skills transfer directly to workplace productivity."
+                answer: "Practicing targeting in the browser improves familiarity with this drill alongside real practice in professional computer work by enabling faster, more accurate mouse control, improved UI navigation, and better overall computer proficiency. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world workplace productivity."
             },
             {
                 question: "Should I focus on speed or accuracy?",
@@ -2877,7 +2337,7 @@ export const toolContent = {
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most people notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your accuracy to visualize progress."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             },
             {
                 question: "Can Aim Trainer cause hand strain?",
@@ -2906,7 +2366,7 @@ export const toolContent = {
             },
             {
                 title: "Benefits for Gamers",
-                content: "Gamers can dramatically improve their performance by enhancing reaction skills. Whether playing action games, RPGs, or any game requiring quick responses, improved reaction time enables better performance and competitive advantage. The skills developed through RPG Reaction Test practice directly translate to gaming success."
+                content: "Players sometimes use reaction skills drills as short browser warmups alongside regular match practice. Whether playing action games, RPGs, or any game requiring quick responses, improved reaction time enables better performance and competitive advantage. Practicing RPG Reaction Test focuses specifically on these in-browser mechanics alongside gaming success."
             },
             {
                 title: "Benefits for Daily Life",
@@ -2973,7 +2433,7 @@ export const toolContent = {
             },
             {
                 question: "Can RPG Reaction Test improve my gaming performance?",
-                answer: "Yes, improved reaction time directly enhances gaming performance by enabling faster responses to in-game events, quicker decision-making, and improved overall gameplay. The skills transfer directly to competitive gaming."
+                answer: "Browser drills can warm up reaction time cleanly before matches, while competitive play depends on in-game mechanics. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world competitive gaming."
             },
             {
                 question: "Why does my reaction time vary?",
@@ -2997,7 +2457,7 @@ export const toolContent = {
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most people notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your reaction times to visualize progress."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             }
         ]
     },
@@ -3022,11 +2482,11 @@ export const toolContent = {
             },
             {
                 title: "Benefits for Students",
-                content: "Students can dramatically improve their academic performance by enhancing math skills through flash card practice. Whether solving algebra problems, calculating statistics, or working through physics equations, faster mental arithmetic enables quicker problem-solving and better test performance. The skills transfer directly to mathematics, science, and other quantitative subjects."
+                content: "Students often use math skills through flash card practice drills as brief browser warmups alongside structured coursework. Whether solving algebra problems, calculating statistics, or working through physics equations, faster mental arithmetic enables quicker problem-solving and better test performance. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world mathematics, science, and other quantitative subjects."
             },
             {
                 title: "Benefits for Daily Life",
-                content: "Improved math skills enhance daily life by enabling faster tip calculations, quick cost estimates, rapid discount calculations, and confident number work. The skills transfer directly to everyday activities requiring mathematical thinking."
+                content: "Improved math skills enhance daily life by enabling faster tip calculations, quick cost estimates, rapid discount calculations, and confident number work. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world everyday activities requiring mathematical thinking."
             },
             {
                 title: "How Math Flash Cards Works",
@@ -3054,7 +2514,7 @@ export const toolContent = {
             {
                 title: "Playing the Game",
                 steps: [
-                    "Click 'Start Game' to begin",
+                    "Select Play to begin",
                     "Read the problem displayed on the card",
                     "Calculate the answer mentally",
                     "Type the answer and press Enter",
@@ -3129,7 +2589,7 @@ export const toolContent = {
             },
             {
                 question: "Can Math Flash Cards improve my test performance?",
-                answer: "Yes, improved mental arithmetic enhances test performance by enabling faster problem-solving, better time management, and increased confidence. The skills transfer directly to mathematics exams and quantitative assessments."
+                answer: "Practicing mental arithmetic in the browser improves familiarity with this drill alongside real practice in test performance by enabling faster problem-solving, better time management, and increased confidence. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world mathematics exams and quantitative assessments."
             },
             {
                 question: "Should I memorize answers or learn strategies?",
@@ -3145,7 +2605,7 @@ export const toolContent = {
             },
             {
                 question: "Does Math Flash Cards help with everyday calculations?",
-                answer: "Yes, improved mental arithmetic enhances everyday life by enabling faster tip calculations, quick cost estimates, rapid discount calculations, and confident number work. The skills transfer directly to daily activities."
+                answer: "Practicing mental arithmetic in the browser improves familiarity with this drill alongside real practice in everyday life by enabling faster tip calculations, quick cost estimates, rapid discount calculations, and confident number work. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world daily activities."
             },
             {
                 question: "What should I do if I'm stuck on a problem type?",
@@ -3157,7 +2617,7 @@ export const toolContent = {
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most people notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your scores to visualize progress."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             },
             {
                 question: "Should I focus on speed or accuracy?",
@@ -3165,7 +2625,7 @@ export const toolContent = {
             },
             {
                 question: "Can Math Flash Cards help with professional work?",
-                answer: "Yes, improved mental arithmetic enhances professional performance in fields requiring numerical work. Accountants, engineers, analysts, and business professionals benefit from faster calculations and better number sense."
+                answer: "Practicing mental arithmetic in the browser improves familiarity with this drill alongside real practice in professional performance in fields requiring numerical work. Accountants, engineers, analysts, and business professionals benefit from faster calculations and better number sense."
             }
         ]
     },
@@ -3190,7 +2650,7 @@ export const toolContent = {
             },
             {
                 title: "Benefits for Students",
-                content: "Students can dramatically improve their academic performance by enhancing geography knowledge. Whether studying social studies, history, or world cultures, strong geography skills enable better understanding and higher test scores. The skills transfer directly to geography, history, and social studies subjects."
+                content: "Students often use geography knowledge drills as brief browser warmups alongside structured coursework. Whether studying social studies, history, or world cultures, strong geography skills enable better understanding and higher test scores. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world geography, history, and social studies subjects."
             },
             {
                 title: "Benefits for Travelers",
@@ -3296,7 +2756,7 @@ export const toolContent = {
             },
             {
                 question: "Can Geography Quiz improve my test performance?",
-                answer: "Yes, improved geography knowledge enhances test performance by enabling better understanding of questions, faster recall of facts, and increased confidence. The skills transfer directly to geography and social studies exams."
+                answer: "Practicing geography knowledge in the browser improves familiarity with this drill alongside real practice in test performance by enabling better understanding of questions, faster recall of facts, and increased confidence. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world geography and social studies exams."
             },
             {
                 question: "Why do I forget geographic facts?",
@@ -3316,7 +2776,7 @@ export const toolContent = {
             },
             {
                 question: "Can Geography Quiz help with travel planning?",
-                answer: "Yes, improved geography knowledge enhances travel planning by enabling better understanding of locations, cultures, and geographic features. The knowledge gained directly improves travel understanding and planning."
+                answer: "Practicing geography knowledge in the browser improves familiarity with this drill alongside real practice in travel planning by enabling better understanding of locations, cultures, and geographic features. The knowledge gained directly improves travel understanding and planning."
             },
             {
                 question: "Is it better to practice at the same time each day?",
@@ -3324,7 +2784,7 @@ export const toolContent = {
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most people notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your accuracy to visualize progress."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             },
             {
                 question: "Should I focus on speed or accuracy?",
@@ -3332,7 +2792,7 @@ export const toolContent = {
             },
             {
                 question: "Can Geography Quiz help with understanding world events?",
-                answer: "Yes, improved geography knowledge enhances understanding of world events by providing context for locations, cultures, and geographic relationships. The knowledge gained helps you better understand news and global events."
+                answer: "Practicing geography knowledge in the browser improves familiarity with this drill alongside real practice in understanding of world events by providing context for locations, cultures, and geographic relationships. The knowledge gained helps you better understand news and global events."
             }
         ]
     },
@@ -3357,7 +2817,7 @@ export const toolContent = {
             },
             {
                 title: "Benefits for Professionals",
-                content: "Professionals can improve their efficiency by enhancing image recognition skills. Designers identify visual patterns more quickly, security personnel spot anomalies more accurately, and data analysts recognize patterns in visualizations with greater precision. The skills transfer directly to workplace performance."
+                content: "Professionals can improve their efficiency by enhancing image recognition skills. Designers identify visual patterns more quickly, security personnel spot anomalies more accurately, and data analysts recognize patterns in visualizations with greater precision. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world workplace performance."
             },
             {
                 title: "Benefits for Daily Life",
@@ -3407,7 +2867,7 @@ export const toolContent = {
             {
                 title: "Test Mechanics",
                 steps: [
-                    "Click 'Start Test' to begin",
+                    "Select Play to begin",
                     "View images as they appear",
                     "Respond according to test rules",
                     "Review feedback on accuracy"
@@ -3438,7 +2898,7 @@ export const toolContent = {
             },
             {
                 title: "Focus and Concentration",
-                content: "Eliminate distractions completely during practice. Close unnecessary applications, silence notifications, and create a dedicated practice space. Full attention dramatically improves both accuracy and recognition speed."
+                content: "Eliminate distractions completely during practice. Close unnecessary applications, silence notifications, and create a dedicated practice space. Reducing distractions supports steadier focus on both accuracy and recognition speed."
             },
             {
                 title: "Regular Practice Schedule",
@@ -3472,7 +2932,7 @@ export const toolContent = {
             },
             {
                 question: "Can Image Recognition Test improve my professional work?",
-                answer: "Yes, improved image recognition enhances professional performance in fields requiring visual analysis. Designers, security personnel, and data analysts benefit from faster pattern recognition and better visual processing."
+                answer: "Practicing image recognition in the browser improves familiarity with this drill alongside real practice in professional performance in fields requiring visual analysis. Designers, security personnel, and data analysts benefit from faster pattern recognition and better visual processing."
             },
             {
                 question: "Why do I sometimes misidentify images?",
@@ -3496,7 +2956,7 @@ export const toolContent = {
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most people notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your accuracy to visualize progress."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             },
             {
                 question: "Should I focus on speed or accuracy?",
@@ -3573,7 +3033,7 @@ export const toolContent = {
             {
                 title: "Taking the Test",
                 steps: [
-                    "Click 'Start Test' to begin",
+                    "Select Play to begin",
                     "Data will appear on screen",
                     "Read each item carefully",
                     "Type it accurately into the input field"
@@ -3671,7 +3131,7 @@ export const toolContent = {
             },
             {
                 question: "Can Data Entry Test improve my professional productivity?",
-                answer: "Yes, improved data entry skills directly enhance professional productivity by enabling faster, more accurate data input, reduced errors, and improved workflow efficiency. The skills transfer directly to workplace performance."
+                answer: "Yes, improved data entry skills directly enhance professional productivity by enabling faster, more accurate data input, reduced errors, and improved workflow efficiency. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world workplace performance."
             },
             {
                 question: "Why do I make typing errors?",
@@ -3699,11 +3159,11 @@ export const toolContent = {
             },
             {
                 question: "How long does it take to see improvement?",
-                answer: "Most people notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks. Long-term improvement continues for months with regular practice. Track your accuracy and speed to visualize progress."
+                answer: "Progress varies from person to person depending on familiarity and setup. Compare repeat sessions under the same difficulty preset and input device rather than expecting a fixed timeline."
             },
             {
                 question: "Can Data Entry Test help with other typing tasks?",
-                answer: "Yes, improved data entry skills enhance all typing tasks by improving accuracy, speed, and keyboard proficiency. The skills transfer directly to writing, email, and other computer-based activities."
+                answer: "Yes, improved data entry skills enhance all typing tasks by improving accuracy, speed, and keyboard proficiency. Browser drills remain focused on task-specific familiarity rather than a substitute for real-world writing, email, and other computer-based activities."
             },
             {
                 question: "What is the most important factor in data entry?",
@@ -4159,6 +3619,225 @@ export const toolContent = {
             { question: "What is Target?", answer: "The next number you must click." },
         ]
     },
+    "word-recall": {
+        description: [
+            { title: "About Word Recall", content: "Memorize words flashed one at a time, then type or select the items you recall. Easier presets accept any order; Professional mode demands the exact display sequence under a strict timer." },
+            { title: "How Difficulty Changes the Rule", content: "Beginner flashes 2+ words with hints and any-order recall, Normal presents 4+ words at 1s each with 1 life, Hard adds distorted text and a 30s input timer, and Professional switches to 6+ words in exact sequence order." },
+        ],
+        howToUse: [
+            { title: "Select Difficulty & Play", description: "Choose Beginner through Professional and click Play to begin the word presentation phase." },
+            { title: "Watch Each Word", description: "Observe words appearing one at a time. Group three unrelated words (e.g., apple, window, cloud) into a quick mental scene." },
+            { title: "Enter Recalled Words", description: "Type the words you remember before any timer expires. On Professional mode, match the original presentation order." },
+            { title: "Check Level & Lives", description: "Review your highest completed word count and remaining lives, and compare repeat runs on the same preset." },
+        ],
+        howToImprove: [
+            { title: "Link Unrelated Words Into Scenes", content: "Turn dry nouns into a concrete visual interaction instead of silently repeating a flat list." },
+            { title: "Keep Order Cues on Hard/Pro", content: "When Professional enforces sequence order, anchor the first and last word separately from the middle." },
+        ],
+        faqs: [
+            { question: "Does word order always matter?", answer: "Only on Professional mode. Beginner, Easy, Normal, and Hard accept recalled words in any order." },
+            { question: "Can I train for a specific exam score with this?", answer: "No. It is a casual browser recall drill rather than a clinical or academic memory exam." },
+        ],
+    },
+    "whack-a-mole": {
+        description: [
+            { title: "About Whack-a-Mole", content: "Tap active targets as quickly as they pop up while avoiding empty holes and bomb decoys on higher presets. Tracks clean hit accuracy alongside survival score." },
+            { title: "Grid Sizes & Decoys", content: "Beginner uses a 2×2 grid, Easy/Normal run a 3×3 board at rising spawn speed, Hard expands to 4×4 with bomb decoys (-300 pts), and Professional adds a 5×5 grid with Green Slo-Mo Moles." },
+        ],
+        howToUse: [
+            { title: "Pick Grid Difficulty & Play", description: "Select Beginner through Professional and click Play to start the round." },
+            { title: "Strike Active Targets Only", description: "Click or tap active targets while leaving empty holes untouched. On Hard and Professional, avoid bomb decoys." },
+            { title: "Read Score & Accuracy Together", description: "Monitor points, remaining lives, and hit accuracy at the end. Clean hits outscore blind rapid clicking across every hole." },
+        ],
+        howToImprove: [
+            { title: "Center Your Resting Pointer", content: "Hover near the middle of the board between spawns rather than parking on an edge hole." },
+            { title: "Respect Bomb Decoys on Hard+", content: "One accidental bomb hit costs points and rhythm—verify color before clicking." },
+        ],
+        faqs: [
+            { question: "Do misses or empty-hole taps cost lives?", answer: "Yes, inaccurate taps or missed moles reduce your remaining lives until the run ends." },
+            { question: "What do Green Slo-Mo Moles do on Professional?", answer: "Hitting a Green Slo-Mo target temporarily eases spawn pressure on the 5×5 grid." },
+        ],
+    },
+    "color-switch": {
+        description: [
+            { title: "About Color Switch Reflex", content: "Respond accurately when the displayed prompt challenges your color-versus-word reading reflex. Higher presets introduce Stroop ink conflicts, rotated text, and dynamic rule switching between ink color and word meaning." },
+            { title: "Difficulty Scaling", content: "Beginner uses 3 direct color buttons, Easy/Normal scale to 4–6 buttons with mismatched ink and word names, Hard adds rotated text and a 1.5s round timer, and Professional switches dynamically between Word and Ink rules every trial with a 1.0s limit." },
+        ],
+        howToUse: [
+            { title: "Select Difficulty & Play", description: "Choose Beginner through Professional and select Play." },
+            { title: "Confirm the Active Rule", description: "Check whether the prompt asks for ink color or written word before answering—for example, BLUE written in red ink means picking red when asked for ink color." },
+            { title: "Review Accuracy & Latency", description: "Compare correct hits, errors, and average response milliseconds within the same mode." },
+        ],
+        howToImprove: [
+            { title: "Read the Rule Header First", content: "On Professional mode, glance at the Word vs Ink prompt before committing your finger to a button." },
+            { title: "Avoid Reflexive Word Reading", content: "Focus slightly on the overall hue of the letters rather than silently reading the word." },
+        ],
+        faqs: [
+            { question: "How does Color Switch differ from Color Memory?", answer: "Color Switch measures timed round-by-round latency across 10–20 trials with per-round deadlines on Hard/Pro, whereas Color Memory runs against a continuous session clock." },
+        ],
+    },
+    "number-rush": {
+        description: [
+            { title: "About Number Rush", content: "Scan an ascending grid of scattered numbers starting at 1 and tap them in sequence as quickly as possible. Higher presets enlarge the grid, shuffle positions mid-run, and add red bomb mines." },
+            { title: "Difficulty Scaling", content: "Beginner clears 10 numbers and Easy clears 15 with static coordinates; Normal runs 20 numbers with 5 lives; Hard expands to 30 numbers and shuffles coordinates after correct hits; Professional reaches 40 numbers with shuffles and red bomb mines." },
+        ],
+        howToUse: [
+            { title: "Select Difficulty & Play", description: "Pick your preset and click Play to generate the numbered board." },
+            { title: "Tap 1, 2, 3 in Sequence", description: "Locate 1, then click 2, 3, and every following number in ascending order. On Hard and Professional, re-scan after each tap because locations reshuffle." },
+            { title: "Protect Accuracy & Time", description: "Check your completion time and accuracy at the end; wrong numbers cost lives on Normal and above." },
+        ],
+        howToImprove: [
+            { title: "Look Ahead for the Next Digit", content: "While clicking number 7, use soft central vision to spot 8 before your cursor stops." },
+            { title: "Skip Red Mines on Professional", content: "Treat shuffled red bomb cells as obstacles and confirm the digit shape before clicking." },
+        ],
+        faqs: [
+            { question: "Why do numbers move on Hard and Professional?", answer: "Hard and Professional shuffle remaining coordinates after correct hits so you cannot rely on static memorization." },
+        ],
+    },
+    "quick-sort": {
+        description: [
+            { title: "About Quick Sort", content: "Classify falling or queued emoji tokens into matching categories before time runs out or mistakes exhaust your lives. Advanced modes add extra categories, discard bins, and dynamic bin shuffling." },
+            { title: "Modes & Category Sets", content: "Beginner uses 2 categories (Fruit/Animal, 30s), Easy expands to 3 (adds Vehicle), Normal runs 4 (adds Sport, 45s, 5 lives), Hard shuffles bin positions on hits across 5 categories, and Professional includes 6 categories plus distractor discard bins." },
+        ],
+        howToUse: [
+            { title: "Pick Mode & Play", description: "Choose Beginner through Professional and select Play." },
+            { title: "Sort Each Item Into Its Bin", description: "Look at the active emoji (for example, an apple belongs in Fruit and a bicycle in Vehicle) and select its category button—watch for shuffled bin positions on Hard and Professional." },
+            { title: "Compare Equal Presets", description: "Review total sorted items and accuracy on the same timer duration and category preset." },
+        ],
+        howToImprove: [
+            { title: "Re-Anchor After Bin Shuffles", content: "On Hard and Professional, glance at category labels after every hit instead of clicking a fixed screen corner." },
+            { title: "Build Clean Accuracy First", content: "Avoiding premature wrong taps preserves lives on 45-second runs." },
+        ],
+        faqs: [
+            { question: "Can I compare my Beginner score to Normal?", answer: "No. Normal runs 45s across 4 categories with 5 lives while Beginner runs 30s across 2 categories." },
+        ],
+    },
+    "angle-estimation": {
+        description: [
+            { title: "About Angle Estimation", content: "Observe a drawn baseline and target ray, then estimate the angle in degrees with the on-screen slider. Tests angular visual judgment across snapped and free-degree modes." },
+            { title: "Precision Tiers", content: "Beginner snaps in 90° steps with full guides, Easy uses 45° ticks, Normal scores any 15° angle with strikes below 60 pts, and Hard/Professional tilt the baseline, hide ticks, and require 75–80+ point accuracy." },
+        ],
+        howToUse: [
+            { title: "Select Difficulty & Play", description: "Choose Beginner through Professional and click Play." },
+            { title: "Inspect Baseline & Target Ray", description: "Note where the baseline points (Hard/Pro rotate it away from horizontal), then drag the degree slider to your estimate—a right-angle quarter-turn is 90°." },
+            { title: "Submit & Review Average Score", description: "Submit each angle estimate and check your average accuracy points across rounds." },
+        ],
+        howToImprove: [
+            { title: "Anchor to 45° and 90° Quarters", content: "Mentally bisect the baseline's orthogonal quadrant first, then refine clockwise or counterclockwise." },
+            { title: "Watch Tilted Baselines on Hard", content: "Never assume 0° points straight right once rotated baselines begin." },
+        ],
+        faqs: [
+            { question: "How are points calculated?", answer: "Closer degree estimates earn higher points per round (up to 100), while large degree errors trigger strikes on Normal and higher presets." },
+        ],
+    },
+    "color-match": {
+        description: [
+            { title: "About Color Match", content: "Inspect a target color swatch and tune the Red, Green, and Blue (RGB) sliders until your sample matches closely. Higher presets hide numeric labels, tighten timers, and turn the target into a brief memory flash." },
+            { title: "Modes & Flash Rules", content: "Beginner and Easy show numeric RGB readouts with snapped steps and no timer; Normal uses continuous sliders without labels under a 30s clock; Hard (1.5s) and Professional (0.8s) hide the target swatch after a brief flash." },
+        ],
+        howToUse: [
+            { title: "Choose Mode & Play", description: "Select Beginner through Professional and click Play." },
+            { title: "Tune Red, Green & Blue", description: "Study the target swatch closely (especially on Hard/Pro before it hides), then adjust the R, G, and B sliders to mix your closest match." },
+            { title: "Compare Scores Safely", description: "Submit your mixture to see point accuracy. Keep screen brightness and Night Shift consistent—this is not a clinical color-vision exam." },
+        ],
+        howToImprove: [
+            { title: "Lock Brightness & Hue Family First", content: "Identify whether the swatch leans warm or cool and dark or pastel before fine-tuning one RGB channel at a time." },
+            { title: "Turn Off Color-Shifting Filters", content: "Disable warm night modes while playing so red and blue channels appear true." },
+        ],
+        faqs: [
+            { question: "Is Color Match a diagnostic vision test?", answer: "No. Display panels, glare, and ambient lighting change rendered colors significantly." },
+        ],
+    },
+    "endless-dodge": {
+        description: [
+            { title: "About Endless Dodge", content: "Steer your cursor or finger inside the arena to weave through accelerating hazards. Progresses from a fixed 45s warmup to 1-life sudden death with homing missiles and expanding pulse bombs." },
+            { title: "Difficulty Scaling", content: "Beginner runs a 45s fixed trial with a hit counter, Easy allows 5 lives, Normal enforces 1-life sudden death, Hard spawns yellow homing missiles, and Professional adds purple expanding pulse bombs." },
+        ],
+        howToUse: [
+            { title: "Select Difficulty & Play", description: "Choose Beginner through Professional and select Play." },
+            { title: "Guide Your Dot Inside the Arena", description: "Move your mouse pointer or drag your finger to steer clear of incoming hazards. Normal mode ends immediately if you lose your single life." },
+            { title: "Review Survival Duration", description: "Compare survival times across identical difficulty settings and input devices (mouse vs. touch)." },
+        ],
+        howToImprove: [
+            { title: "Use Small Circular Paths Near Center", content: "Avoid backing yourself into an arena corner where escape routes vanish." },
+            { title: "Bait Homing Missiles Early", content: "On Hard and Professional, curve sharply once a yellow missile closes in so its turn radius overshoots." },
+        ],
+        faqs: [
+            { question: "Why does Beginner end at 45 seconds instead of costing lives?", answer: "Beginner acts as a fixed 45-second warmup counting hits instead of forcing an early game over." },
+        ],
+    },
+    "stroop-drop": {
+        description: [
+            { title: "About Stroop Drop", content: "Identify the ink color of falling color words—not the word itself—before they reach the bottom. Higher presets cut congruency, add rotated or blurred words, and drop to 1-life sudden death." },
+            { title: "Color Sets & Keys", content: "Beginner starts with Red/Blue (80% congruent, 15 words); Easy adds Green; Normal runs 4 colors with 3 lives; Hard adds Purple [P] with rotations and 1 life; Professional adds Orange [O] with blur and 10% congruency." },
+        ],
+        howToUse: [
+            { title: "Select Difficulty & Play", description: "Choose your preset and click Play." },
+            { title: "Match Ink Color of Lowest Word", description: "Focus on the lowest falling word and select the color button or keyboard key matching its ink color—if BLUE is drawn in green ink, pick Green." },
+            { title: "Check Cleared Count & Mistakes", description: "Review total cleared words and accuracy after the run." },
+        ],
+        howToImprove: [
+            { title: "Unfocus Word Shapes Slightly", content: "Register the pure ink hue on the lowest item instead of reading syllables aloud." },
+            { title: "Watch Key Assignments Before Hard+", content: "Note the keyboard shortcut badge shown for Purple [P] and Orange [O] before starting." },
+        ],
+        faqs: [
+            { question: "Do I click the word meaning or ink color?", answer: "Always match the ink color—the word text acts as deliberate Stroop interference on lower-congruency trials." },
+        ],
+    },
+    "target-tracking": {
+        description: [
+            { title: "About Target Tracking", content: "Keep your cursor or finger continuously inside a moving target to maintain health as speed ramps up. Hard and Professional add smaller targets, fade-outs, and arena recoil jitter." },
+            { title: "Target Size & Modifiers", content: "Beginner uses a steady 72px circle, Easy uses 60px, Normal shrinks to 48px with acceleration, Hard drops to 36px with periodic fade-outs, and Professional challenges stability with a 24px target and screen recoil jitter." },
+        ],
+        howToUse: [
+            { title: "Pick Size Preset & Play", description: "Select Beginner through Professional and click Play." },
+            { title: "Track Smoothly Inside the Ring", description: "Hold your cursor or finger steadily over the moving target; the ring indicates whether active contact is maintained." },
+            { title: "Track Time on Target", description: "Compare survival time across sessions using the same pointer sensitivity and difficulty." },
+        ],
+        howToImprove: [
+            { title: "Match Mouse Speed Instead of Flicking", content: "Use calm wrist/arm glides along the target vector rather than jerky over-corrections." },
+            { title: "Predict Trajectory During Hard Fades", content: "Maintain smooth momentum through brief fade-outs when the 36px target dims." },
+        ],
+        faqs: [
+            { question: "Can I use a touchscreen for Target Tracking?", answer: "Yes, drag smoothly over the target ring, keeping in mind mouse and touch control are not directly comparable scores." },
+        ],
+    },
+    "flick-shot": {
+        description: [
+            { title: "About Flick Shot", content: "Snap your pointer quickly onto spawning targets before they shrink or vanish. Higher presets tighten target diameter (down to 24px), shrink spawn lifetimes, and add black-center decoy bombs." },
+            { title: "Target & Life Rules", content: "Beginner (68px) and Easy (56px) allow unlimited misses; Normal (48px) tracks 5 lives; Hard shrinks to 38px with 3 lives; Professional runs 24px micro-targets with black-center bomb decoys." },
+        ],
+        howToUse: [
+            { title: "Choose Preset & Play", description: "Pick Beginner through Professional and click Play." },
+            { title: "Click Valid Targets Cleanly", description: "Flick cleanly onto active targets before they expire, avoiding background clicks and black-center decoy bombs on Professional." },
+            { title: "Compare Hits With Accuracy", description: "Evaluate hits alongside accuracy percentage using the same mouse DPI and preset." },
+        ],
+        howToImprove: [
+            { title: "Stop Briefly on Target Before Clicking", content: "Pause a split second to confirm cursor placement so you do not drag clicks off 24px targets." },
+            { title: "Use Consistent DPI Across Warmups", content: "Keep browser sensitivity consistent with your gaming setup." },
+        ],
+        faqs: [
+            { question: "Do missed clicks cost lives?", answer: "Yes, on Normal, Hard, and Professional presets, background clicks and decoy bomb hits reduce remaining lives." },
+        ],
+    },
+    "rhythm-tap": {
+        description: [
+            { title: "About Rhythm Tap", content: "Hit falling lane notes cleanly as they cross the timing line using keyboard keys or direct lane taps. Progresses from 2 lanes at 90 BPM up to 5 lanes with Spacebar at 170 BPM." },
+            { title: "Lane Layouts by Difficulty", content: "Beginner uses 2 lanes (F/J at 90 BPM), Easy uses 3 lanes (D/F/J at 105 BPM), Normal uses 4 lanes (D/F/J/K at 120 BPM, 60 beats), Hard hits 145 BPM with dynamic speed shifts, and Professional adds a 5th Spacebar lane at 170 BPM." },
+        ],
+        howToUse: [
+            { title: "Choose Mode & Play", description: "Pick a lane difficulty and select Play after verifying audio volume." },
+            { title: "Tap Keys When Notes Cross the Line", description: "Press the displayed lane keys (D, F, J, K in Normal) or tap the lane pads just as each note aligns with the timing bar." },
+            { title: "Inspect Score, Combo & Progress", description: "Compare max combo, score, and strike count using the same audio output—Bluetooth latency affects timing feel." },
+        ],
+        howToImprove: [
+            { title: "Keep All Four Fingers Resting on D, F, J, K", content: "Avoid glancing down at the keyboard so your eyes stay locked slightly above the hit line." },
+            { title: "Prefer Wired Audio for Strict Modes", content: "Bluetooth DSP buffering shifts perceived beat timing on 145+ BPM presets." },
+        ],
+        faqs: [
+            { question: "Which keys are active on Normal mode?", answer: "Normal mode displays four lanes mapped to D, F, J, and K (and also supports clicking/tapping the lanes directly)." },
+        ],
+    },
     ...NEW_PACKS_CONTENT,
 };
 
@@ -4305,6 +3984,66 @@ const relatedToolsMap: Record<string, Array<{ id: string; title: string; href: s
         { id: "grid-shot", title: "Grid Shot", href: "/reflex/grid" },
         { id: "visual-memory", title: "Visual Memory", href: "/memory/visual" },
     ],
+    "word-recall": [
+        { id: "verbal-memory", title: "Verbal Memory", href: "/memory/verbal-memory" },
+        { id: "number-memory", title: "Number Memory", href: "/memory/number" },
+        { id: "sequence-memory", title: "Sequence Memory", href: "/memory/sequence" },
+    ],
+    "whack-a-mole": [
+        { id: "grid-shot", title: "Grid Shot", href: "/reflex/grid" },
+        { id: "reaction-time", title: "Reaction Time", href: "/reflex/reaction" },
+        { id: "flick-shot", title: "Flick Shot", href: "/gaming/flick-shot" },
+    ],
+    "color-switch": [
+        { id: "color-memory", title: "Color Memory", href: "/memory/color" },
+        { id: "stroop-drop", title: "Stroop Drop", href: "/gaming/stroop-drop" },
+        { id: "go-no-go", title: "Go / No-Go", href: "/reflex/go-no-go" },
+    ],
+    "number-rush": [
+        { id: "schulte-table", title: "Schulte Table", href: "/speed/schulte-table" },
+        { id: "grid-selection", title: "Grid Selection", href: "/speed/grid" },
+        { id: "visual-memory", title: "Visual Memory", href: "/memory/visual" },
+    ],
+    "quick-sort": [
+        { id: "choice-reaction", title: "Choice Reaction", href: "/reflex/choice-reaction" },
+        { id: "pattern-matching", title: "Pattern Matching", href: "/accuracy/pattern-matching" },
+        { id: "speed-math", title: "Speed Math", href: "/speed/math" },
+    ],
+    "angle-estimation": [
+        { id: "precision-click", title: "Precision Click", href: "/accuracy/precision-click" },
+        { id: "mental-rotation", title: "Mental Rotation", href: "/accuracy/mental-rotation" },
+        { id: "color-match", title: "Color Match", href: "/accuracy/color-match" },
+    ],
+    "color-match": [
+        { id: "color-blindness", title: "Color Blindness", href: "/accuracy/color-blindness" },
+        { id: "color-memory", title: "Color Memory", href: "/memory/color" },
+        { id: "angle-estimation", title: "Angle Estimation", href: "/accuracy/angle-estimation" },
+    ],
+    "endless-dodge": [
+        { id: "target-tracking", title: "Target Tracking", href: "/gaming/target-tracking" },
+        { id: "peripheral-vision", title: "Peripheral Vision", href: "/reflex/peripheral" },
+        { id: "aim-trainer", title: "Aim Trainer", href: "/gaming/aim" },
+    ],
+    "stroop-drop": [
+        { id: "color-switch", title: "Color Switch", href: "/reflex/color-switch" },
+        { id: "color-memory", title: "Color Memory", href: "/memory/color" },
+        { id: "go-no-go", title: "Go / No-Go", href: "/reflex/go-no-go" },
+    ],
+    "target-tracking": [
+        { id: "aim-trainer", title: "Aim Trainer", href: "/gaming/aim" },
+        { id: "endless-dodge", title: "Endless Dodge", href: "/gaming/endless-dodge" },
+        { id: "flick-shot", title: "Flick Shot", href: "/gaming/flick-shot" },
+    ],
+    "flick-shot": [
+        { id: "aim-trainer", title: "Aim Trainer", href: "/gaming/aim" },
+        { id: "grid-shot", title: "Grid Shot", href: "/reflex/grid" },
+        { id: "precision-click", title: "Precision Click", href: "/accuracy/precision-click" },
+    ],
+    "rhythm-tap": [
+        { id: "sound-reaction", title: "Sound Reaction", href: "/reflex/sound" },
+        { id: "time-perception", title: "Time Perception", href: "/reflex/time-perception" },
+        { id: "sequence-reaction", title: "Sequence Reaction", href: "/reflex/sequence-reaction" },
+    ],
     ...NEW_PACKS_RELATED,
 };
 
@@ -4431,13 +4170,13 @@ export function getToolContent(toolId: string, toolName: string, locale?: string
             },
             {
                 title: "Reviewing Metrics",
-                content: "Upon completion, your raw score, percentile estimation, and completion time are displayed. Save your result to update your personal progress history."
+                content: "Upon completion, your raw score, accuracy, and completion time are displayed. Save your result locally to compare repeat runs on the same setup."
             }
         ],
         howToImprove: [
             {
                 title: `Strategies for ${toolName}`,
-                content: `Improving on ${toolName} requires structured practice, error analysis, and environmental consistency. Follow these practical recommendations:`
+                content: `Improving on ${toolName} comes from focused repetition, error review, and keeping your device and difficulty settings consistent.`
             },
             {
                 title: "Consistency Over Volume",
@@ -4478,16 +4217,16 @@ export function getToolContent(toolId: string, toolName: string, locale?: string
                 `What should I do if I'm not improving?`
             ];
             const answers = [
-                `For optimal results, practice ${toolName} for 10-15 minutes daily in a distraction-free environment. Focus on accuracy first, then gradually increase speed.`,
-                `Consistency is key. Practice daily for best results, even if sessions are shorter. Regular practice creates stronger neural pathways than sporadic intensive sessions.`,
-                `Yes, the skills developed through ${toolName} practice transfer to related real-world tasks. The cognitive improvements are practical and applicable across multiple domains.`,
-                `Good scores vary based on individual skill level and experience. Focus on personal improvement rather than comparing to others. Track your own progress over time.`,
-                `Most users notice improvement within 1-2 weeks of consistent practice. Significant gains typically occur over 4-8 weeks with regular training.`,
-                `Initially prioritize accuracy over speed. Master accurate performance before attempting faster execution. The best performers combine both high accuracy and speed.`,
-                `Absolutely. ${toolName} is designed for users of all skill levels. Beginners benefit from starting with easier difficulty levels and gradually progressing.`,
-                `${toolName} focuses specifically on ${info.focus}, providing targeted exercises that challenge and develop your ${info.skills} in unique ways.`,
-                `Monitor your scores, accuracy rates, and completion times. Set personal goals and track progress over weeks and months to visualize improvement.`,
-                `If progress stalls, try different strategies, take short breaks, or adjust difficulty levels. Sometimes a brief rest period allows your brain to consolidate learning.`
+                `For steady practice, try ${toolName} in short distraction-free blocks. Focus on clean accuracy first before pushing speed.`,
+                `Short sessions on a consistent device and difficulty preset make it easy to spot real score changes over time.`,
+                `Repeated practice builds familiarity with the specific rules and controls of ${toolName}; results are a personal practice record rather than an academic or workplace assessment.`,
+                `Treat your first session as a personal baseline under your current hardware and settings, then compare repeat runs against it.`,
+                `Progress varies from person to person depending on familiarity and setup. Compare matching sessions over time rather than expecting a fixed weekly jump.`,
+                `Prioritize clean accuracy first. Speed is far more meaningful once your error rate stays consistently low.`,
+                `Yes. Start with Beginner or Easy presets to learn the controls before adding faster timers or extra distractors.`,
+                `${toolName} is designed around ${info.focus}, letting you focus specifically on ${info.skills}.`,
+                `Record your raw score, accuracy, and elapsed time on the same difficulty and input device after each run.`,
+                `Check what caused your errors, lower the difficulty for a warmup round, or take a short break before trying again.`
             ];
             return {
                 question: questions[i] || `Question ${i + 1} about ${toolName}?`,

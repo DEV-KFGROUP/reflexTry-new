@@ -6,6 +6,7 @@ import { ArrowRight, ArrowUpRight, ChevronDown, ChevronUp, HelpCircle } from "lu
 import { useTranslation } from "@/lib/i18n/context";
 import { CategoryGuideSection } from "@/components/CategoryGuideSection";
 import { ToolIcon } from "@/components/ToolIcon";
+import { ToolThumbnail } from "@/components/ToolThumbnail";
 import { ToolPreviewArt } from "@/components/graphics/ToolPreviewArt";
 import { SpotlightSurface } from "@/components/motion/MotionPrimitives";
 import { SketchBackdrop } from "@/components/graphics/SketchBackdrop";
@@ -159,7 +160,7 @@ export function ArenaHubLayout({ config }: { config: ArenaHubConfig }) {
                         </span>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-[#E6E3DB] bg-white rounded-2xl overflow-hidden shadow-[0_1px_2px_rgba(22,22,20,0.03)]">
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
                         {config.tools.map((tool) => {
                             const clarity = getToolClarity(tool.href);
                             const isExpanded = expandedHref === tool.href;
@@ -167,49 +168,45 @@ export function ArenaHubLayout({ config }: { config: ArenaHubConfig }) {
                             return (
                                 <article
                                     key={tool.href}
-                                    className="min-h-[60px] p-6 border-r border-b border-[#E6E3DB] hover:bg-[#FAF9F6]/70 transition-colors flex flex-col justify-between gap-4"
+                                    className="group min-h-[60px] rounded-2xl border border-[#E6E3DB] bg-white overflow-hidden shadow-xs hover:border-[#1E40AF] hover:shadow-md transition-all flex flex-col justify-between"
                                 >
-                                    <div className="space-y-3.5">
-                                        <div className="flex items-start gap-3.5">
-                                            <ToolIcon
-                                                toolId={tool.href}
-                                                variant="3d"
-                                                size="md"
+                                    <div>
+                                        <Link href={getLocalizedHref(tool.href)} className="block">
+                                            <ToolThumbnail
+                                                href={tool.href}
                                                 title={clarity.title}
-                                                className="shrink-0 mt-0.5"
+                                                badge={`${clarity.duration} · ${clarity.controls}`}
                                             />
-                                            <div className="min-w-0 flex-1 space-y-0.5">
-                                                <Link
-                                                    href={getLocalizedHref(tool.href)}
-                                                    className="block text-base font-semibold text-[#161614] hover:text-[#1E40AF] transition-colors leading-snug"
-                                                >
-                                                    {clarity.title}
-                                                </Link>
-                                                <p className="text-xs font-mono text-[#78756C]">
-                                                    {clarity.duration} · {clarity.controls}
-                                                </p>
-                                            </div>
+                                        </Link>
+
+                                        <div className="p-5 space-y-2.5">
+                                            <Link
+                                                href={getLocalizedHref(tool.href)}
+                                                className="block text-base font-semibold text-[#161614] hover:text-[#1E40AF] transition-colors leading-snug"
+                                            >
+                                                {clarity.title}
+                                            </Link>
+
+                                            <p className="text-sm text-[#3F3E39] leading-relaxed">
+                                                {clarity.plainSummary}
+                                            </p>
+
+                                            {isExpanded && (
+                                                <ol className="pt-3 border-t border-[#EFECE4] space-y-2 text-xs text-[#57554E]">
+                                                    {clarity.steps.map((step, idx) => (
+                                                        <li key={step} className="flex items-baseline gap-2.5 leading-snug">
+                                                            <span className="font-mono font-semibold text-[#1E40AF] tabular-nums shrink-0">
+                                                                0{idx + 1}
+                                                            </span>
+                                                            <span className="text-[#161614]">{step}</span>
+                                                        </li>
+                                                    ))}
+                                                </ol>
+                                            )}
                                         </div>
-
-                                        <p className="text-sm text-[#3F3E39] leading-relaxed">
-                                            {clarity.plainSummary}
-                                        </p>
-
-                                        {isExpanded && (
-                                            <ol className="pt-3 border-t border-[#EFECE4] space-y-2 text-xs text-[#57554E]">
-                                                {clarity.steps.map((step, idx) => (
-                                                    <li key={step} className="flex items-baseline gap-2.5 leading-snug">
-                                                        <span className="font-mono font-semibold text-[#1E40AF] tabular-nums shrink-0">
-                                                            0{idx + 1}
-                                                        </span>
-                                                        <span className="text-[#161614]">{step}</span>
-                                                    </li>
-                                                ))}
-                                            </ol>
-                                        )}
                                     </div>
 
-                                    <div className="flex items-center justify-between pt-3 border-t border-[#F0EDE6] gap-2">
+                                    <div className="flex items-center justify-between px-5 py-3 border-t border-[#F0EDE6] bg-[#FAF9F6] gap-2">
                                         <button
                                             type="button"
                                             onClick={() => setExpandedHref(isExpanded ? null : tool.href)}

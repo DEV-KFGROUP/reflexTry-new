@@ -1,0 +1,24 @@
+---
+title: 'Nonogram for Beginners: Find a Forced Cell'
+description: 'Learn how row and column clues describe runs of filled cells and find one certain square without guessing.'
+publishedAt: '2026-12-25'
+updatedAt: '2026-12-25'
+author:
+  name: 'Reflextry Editorial'
+category: 'Puzzles'
+tags: ['nonogram', 'picross', 'logic-puzzles']
+readingTime: '3 min read'
+---
+A nonogram contains a grid with number clues beside each row and above each column. A clue of 3 means there is a run of three consecutive filled cells. Multiple numbers mean multiple runs, separated by at least one empty cell.
+
+## Look for overlap
+In a row of five cells with a single 3 clue, the run could occupy cells 1–3, 2–4 or 3–5. Each possibility includes cell 3, so that cell must be filled. You haven't found the entire row yet, but you have a certain first move.
+
+A clue of 2, 2 in five cells has a stronger restriction: the two runs occupy four cells, and they must have one empty cell between them. The only arrangement is filled, filled, empty, filled, filled.
+
+## Use the crossings
+After marking a forced cell, check its column. That clue may allow you to rule out other cells or determine another run. Keep repeating this process row by row and column by column.
+
+**FAQ:** Does every nonogram have a unique solution? Not automatically; unique puzzles need independent verification.
+
+**Play:** Open [Daily Nonogram](/puzzles/nonogram) to solve verified 5×5 and 10×10 unique boards.

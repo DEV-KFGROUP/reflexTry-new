@@ -68,8 +68,8 @@ export function getToolMetadata(toolId: string, url: string, locale?: string): M
 
 export function getHomeMetadata(locale?: string): Metadata {
     const isEn = !locale || locale === "en";
-    let title = "Brain Training Games & Reaction Time Test | Reflextry";
-    let description = "Play 76 free cognitive benchmarks & 9 Mensa logic puzzles (10,800+ levels). Test reaction time (ms), memory, typing WPM, Queens, Tango, Zip, Wordle & Chess.";
+    let title = "Free Brain Games, Puzzles & Reaction Tests | Reflextry";
+    let description = `Play ${TOOL_COUNT} free cognitive benchmarks & 16 daily logic puzzles. Test reaction time (ms), memory, typing WPM, Nonogram, 9×9 Sudoku, Queens & Word Search.`;
 
     if (!isEn && locale && isSupportedLocale(locale)) {
         if (!homeDictCache[locale]) {
@@ -131,8 +131,8 @@ export function getHomeMetadata(locale?: string): Metadata {
 export function getCategoryMetadata(category: string, locale?: string): Metadata {
     const categoryConfigs: Record<string, { title: string; description: string; keywords: string[] }> = {
         memory: {
-            title: "Working Memory Tests & Cognitive Games | Reflextry",
-            description: "Boost working memory capacity with free online memory games. Test visual patterns, number span, spatial sequences, verbal recall, and the primate Chimp Test.",
+            title: "Memory Games & Working Memory Tests | Reflextry",
+            description: "Practice digit spans, ordered sequences, spatial grids, matching pairs, and N-Back recall online under clear scoring rules.",
             keywords: [
                 "memory test online free",
                 "working memory test",
@@ -151,8 +151,8 @@ export function getCategoryMetadata(category: string, locale?: string): Metadata
             ],
         },
         reflex: {
-            title: "Reflex Tests & Reaction Time Games | Reflextry",
-            description: "Test and train your visual and auditory reflexes with millisecond precision. Benchmark reaction times for driving, esports, and sports agility.",
+            title: "Reaction Time Tests & Reflex Games | Reflextry",
+            description: "Compare visual and audio reaction time, choice latency, peripheral detection, and Go/No-Go control across repeatable browser trials.",
             keywords: [
                 "reflex test online",
                 "reaction time test ms",
@@ -288,9 +288,9 @@ export function getCategoryMetadata(category: string, locale?: string): Metadata
         },
         puzzles: {
             title: "Logic & Word Puzzles — 9 Games, 10,800+ Levels | Reflextry",
-            description: "Play Queens, Tango, Zip, Mini Sudoku, Patches, Sumbreak, Wend, Pinpoint & Crossclimb. 1,200+ Mensa-grade levels each plus daily challenges — free online.",
+            description: "Play Queens, Tango, Zip, Mini Sudoku, Patches, Sumbreak, Wend, Pinpoint & Crossclimb. 1,200+ logic levels per game plus daily challenges — free online.",
             keywords: [
-                "mensa logic puzzles online",
+                "daily logic puzzles online",
                 "queens puzzle unlimited",
                 "tango sun moon logic game",
                 "zip path puzzle online",
@@ -318,8 +318,8 @@ export function getCategoryMetadata(category: string, locale?: string): Metadata
             ],
         },
         science: {
-            title: "The Science of Cognitive Training | Reflextry",
-            description: "Discover the neuroscience behind brain training, synaptic plasticity, reaction speed physiology, and working memory capacity enhancement.",
+            title: "Science of Cognitive Practice & Tests | Reflextry",
+            description: "Learn the difference between measuring browser task performance, repeating a drill, and establishing broader transfer to daily skills.",
             keywords: [
                 "science of brain training",
                 "neuroplasticity exercises and tests",
@@ -331,8 +331,8 @@ export function getCategoryMetadata(category: string, locale?: string): Metadata
             ],
         },
         "training-programs": {
-            title: "Daily Brain Training Programs & Routines | Reflextry",
-            description: "Follow structured 10-15 minute daily cognitive routines designed to sharpen focus, memory retention, processing speed, and reflexes.",
+            title: "Practical Brain Game Practice Routines | Reflextry",
+            description: "Build a manageable practice schedule around reaction, memory, typing and logic games. Record your baseline and compare repeat sessions on the same setup.",
             keywords: [
                 "daily brain training routine",
                 "cognitive training schedule",
@@ -343,21 +343,21 @@ export function getCategoryMetadata(category: string, locale?: string): Metadata
             ],
         },
         leaderboard: {
-            title: "Global Cognitive Leaderboard & Rankings | Reflextry",
-            description: "Compare your reaction time, CPS, typing speed, and memory scores against global percentiles and top players worldwide.",
+            title: "Personal Records & Benchmark Leaderboards | Reflextry",
+            description: "Review your recorded personal bests in reaction time, CPS, typing speed, and memory games under consistent device and mode settings.",
             keywords: [
-                "human benchmark leaderboard",
-                "reaction time world record",
-                "average reaction time ranking",
-                "cps world record leaderboard",
-                "typing speed percentile rank",
-                "memory test world records",
+                "personal benchmark leaderboard",
+                "reaction time personal best",
+                "average reaction time tracker",
+                "cps personal record",
+                "typing speed tracker",
+                "memory test personal best",
                 "cognitive test score comparison"
             ],
         },
         faq: {
-            title: "Brain & Reflex Training FAQ | Reflextry",
-            description: "Get scientific answers to common questions about human reaction times, working memory improvement, CPS click techniques, and typing speed.",
+            title: "Reflextry Games & Tests FAQ | Reflextry",
+            description: "Get clear answers about playing Reflextry games, reading reaction times and memory scores, hardware latency limits, and managing local progress.",
             keywords: [
                 "what is a good reaction time in ms",
                 "how fast is average human reaction time",
@@ -368,8 +368,8 @@ export function getCategoryMetadata(category: string, locale?: string): Metadata
             ],
         },
         blog: {
-            title: "Cognitive Science & Reflex Training Blog | Reflextry",
-            description: "Read expert guides and scientific articles on improving memory, lowering reaction times, touch typing mastery, and esports performance.",
+            title: "Cognitive Games & Brain Training Guides | Reflextry",
+            description: "Explore practical guides on reaction time, memory practice, attention, typing, and how browser-based tests calculate and limit your score.",
             keywords: [
                 "cognitive science blog",
                 "brain training articles",

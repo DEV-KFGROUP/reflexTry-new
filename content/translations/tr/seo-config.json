@@ -1,7 +1,7 @@
 {
   "sequence-memory": {
-    "title": "Dizi Hafızası Testi - Desen Hatırlama Kıyaslaması | Reflextry",
-    "description": "Ücretsiz Dizi Hafızası Testimizle genişleyen uzamsal ışık desenlerini hatırlama pratiği yapın. Skor kurallarını okuyun ve kendi oturumlarınızı karşılaştırın.",
+    "title": "Sıra hafızası oyunu | Reflextry",
+    "description": "Yanan karelerin sırasını hatırla ve aynı sırayla seç.",
     "keywords": [
       "dizi hafızası testi",
       "dizi hafızası oyunu",
@@ -74,8 +74,8 @@
     ]
   },
   "color-memory": {
-    "title": "Renk Hafızası Testi - Görsel Dizi Hatırlama Oyunu | Reflextry",
-    "description": "Kromatik hafızanızı ve görsel dikkatinizi zorlayın. Ücretsiz Renk Hafızası Testimizle hızla değişen renk dizilerini ezberleyin ve bilişsel esnekliğinizi çalıştırın.",
+    "title": "Renk Eşleştirme ve Stroop Oyunu | Reflextry",
+    "description": "Etkin kurala göre yazı rengini veya kelimeyi seçerek seçici dikkat odaklı eşleştirme pratiği yapın.",
     "keywords": [
       "renk hafızası testi",
       "renk hatırlama testi",
@@ -262,8 +262,8 @@
     ]
   },
   "reaction-time": {
-    "title": "Reaksiyon Süresi Testi - Milisaniye Benchmark (ms) | Reflextry",
-    "description": "Görsel reaksiyon sürenizi milisaniye cinsinden test edin ve geliştirin. Ücretsiz milisaniye reaksiyon testimizi çözün, profesyonel oyuncularla karşılaştırın ve refleks ilerlemenizi takip edin.",
+    "title": "Tepki süresi testi | Reflextry",
+    "description": "Yeşil sinyali bekle ve görünür görünmez 5 denemede olabildiğince hızlı tıkla.",
     "keywords": [
       "reaksiyon süresi testi",
       "reaksiyon testi ms",
@@ -460,7 +460,7 @@
   },
   "go-no-go": {
     "title": "Git / Gitme (Go / No-Go) Testi - Dürtü ve Reaksiyon Kontrolü | Reflextry",
-    "description": "Go/No-Go göreviyle yanıt inhibisyonunu öl��ün. Yeşil Git denemelerinde tıklayın, kırmızı Gitme denemelerinde basmayın ve doğruluğu ile reaksiyon süresini takip edin.",
+    "description": "Go/No-Go göreviyle yanıt inhibisyonunu ölçün. Yeşil Git denemelerinde tıklayın, kırmızı Gitme denemelerinde basmayın ve doğruluğu ile reaksiyon süresini takip edin.",
     "keywords": [
       "go no go testi",
       "çevrimiçi go nogo görevi",
@@ -531,8 +531,8 @@
     ]
   },
   "speed-math": {
-    "title": "Zihinden Matematik Hız Testi - Hızlı Hesaplama Sınavı | Reflextry",
-    "description": "Zihinsel aritmetik ve hesaplama hızınızı keskinleştirin. Matematik akıcılığınızı artırmak için süre tutarak hızlı toplama, çıkarma, çarpma ve bölme işlemleri çözün.",
+    "title": "Zihinden işlem testi | Reflextry",
+    "description": "Bir dakikada kaç işlem çözebilirsin? Normal seviyeyi seç, Oyna'ya dokun ve cevaplarını gir.",
     "keywords": [
       "hızlı matematik testi",
       "zihinden matematik hız testi",
@@ -551,8 +551,8 @@
     ]
   },
   "math-speed": {
-    "title": "Zihinden Matematik Hız Testi - Hızlı Hesaplama Sınavı | Reflextry",
-    "description": "Zihinsel aritmetik ve hesaplama hızınızı keskinleştirin. Matematik akıcılığınızı artırmak için süre tutarak hızlı toplama, çıkarma, çarpma ve bölme işlemleri çözün.",
+    "title": "Zihinden işlem testi | Reflextry",
+    "description": "Bir dakikada kaç işlem çözebilirsin? Normal seviyeyi seç, Oyna'ya dokun ve cevaplarını gir.",
     "keywords": [
       "hızlı matematik testi",
       "zihinden matematik hız testi",
@@ -571,8 +571,8 @@
     ]
   },
   "typing-speed": {
-    "title": "Yazma Hızı Testi - Ücretsiz Çevrimiçi WPM Kriteri | Reflextry",
-    "description": "Ücretsiz 1 dakikalık Yazma Hızı Testimizle dakikadaki kelime sayısını (WPM) ve doğruluğu test edin. Klavye kullanım hızınızı ölçün, hata oranlarını takip edin ve on parmak yazmayı geliştirin.",
+    "title": "Klavye yazma hızı testi | Reflextry",
+    "description": "Süreyi seç, ekrandaki metni yaz ve hızınla doğruluğunu kontrol et.",
     "keywords": [
       "yazma hızı testi",
       "ücretsiz çevrimiçi wpm testi",
@@ -891,7 +891,7 @@
   },
   "stroop-drop": {
     "title": "Stroop Etkisi Testi - Dürtü ve Dikkat Oyunu | Reflextry",
-    "description": "İnteraktif Stroop Drop oyunu ile ket vurma kontrolünüze meydan okuyun. Düşen renk kelimeleri ve m��rekkep tonları arasındaki bilişsel çatışmayı çözün.",
+    "description": "İnteraktif Stroop Drop oyunu ile ket vurma kontrolünüze meydan okuyun. Düşen renk kelimeleri ve mürekkep tonları arasındaki bilişsel çatışmayı çözün.",
     "keywords": [
       "ücretsiz çevrimiçi stroop etkisi testi",
       "stroop renk kelime testi oyunu",

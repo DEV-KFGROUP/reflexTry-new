@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { Clock, Calendar, ArrowLeft, ArrowRight } from "lucide-react";
+import { useTranslation } from "@/lib/i18n/context";
 
 interface Article {
   slug: string;
@@ -21,6 +22,7 @@ export default function ArticleClient({
   article,
   children,
 }: ArticleClientProps) {
+  const { getLocalizedHref } = useTranslation();
   const formattedDate = new Date(article.date).toLocaleDateString("en-US", {
     year: "numeric",
     month: "long",
@@ -33,11 +35,11 @@ export default function ArticleClient({
         {/* Back link */}
         <div>
           <Link
-            href="/blog"
-            className="inline-flex items-center gap-2 text-xs font-mono font-semibold text-[#6A675F] hover:text-[#161614] transition-colors uppercase tracking-wider"
+            href={getLocalizedHref("/blog")}
+            className="inline-flex items-center gap-2 min-h-[44px] text-xs font-mono font-semibold text-[#6A675F] hover:text-[#161614] transition-colors uppercase tracking-wider"
           >
             <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
-            <span>Back to Cognitive Journal</span>
+            <span>Back to Blog</span>
           </Link>
         </div>
 
@@ -99,15 +101,15 @@ export default function ArticleClient({
           </div>
           <div className="flex flex-wrap gap-3 shrink-0">
             <Link
-              href="/tools"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#161614] hover:bg-[#2C2B27] text-[#FAF9F6] text-sm font-semibold transition-colors"
+              href={getLocalizedHref("/tools")}
+              className="inline-flex items-center gap-2 min-h-[44px] px-5 py-2.5 rounded-xl bg-[#161614] hover:bg-[#2C2B27] text-[#FAF9F6] text-sm font-semibold transition-colors"
             >
               <span>Explore All Tools</span>
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
             <Link
-              href="/blog"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white border border-[#D8D4C9] hover:bg-[#F3F1EB] text-[#161614] text-sm font-semibold transition-colors"
+              href={getLocalizedHref("/blog")}
+              className="inline-flex items-center gap-2 min-h-[44px] px-5 py-2.5 rounded-xl bg-white border border-[#D8D4C9] hover:bg-[#F3F1EB] text-[#161614] text-sm font-semibold transition-colors"
             >
               <span>More Articles</span>
             </Link>

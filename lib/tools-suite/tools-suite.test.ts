@@ -46,6 +46,7 @@ describe("Cognitive Profile Engine", () => {
         });
         assert.ok(elite.composite >= 92, `Expected >=92, got ${elite.composite}`);
         assert.equal(elite.tierLabel, "Grandmaster Focus");
+        assert.doesNotMatch(elite.percentileLabel, /^Top\s/i);
 
         const steady = scoreCognitiveProfile({
             reflexAvgMs: 320,

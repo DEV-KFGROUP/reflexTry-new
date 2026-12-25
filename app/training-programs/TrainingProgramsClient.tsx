@@ -19,15 +19,15 @@ interface Program {
 
 const programs: Program[] = [
     {
-        title: "Memory Master Program",
-        description: "Comprehensive 4-week program to dramatically improve your memory capacity, recall speed, and retention abilities.",
+        title: "Memory Practice Routine",
+        description: "A 4-week optional schedule mixing digit span, sequence recall, visual grids, and symbol pairs at steady difficulty settings.",
         duration: "4 weeks",
         level: "Beginner to Intermediate",
         goals: [
-            "Increase working memory capacity by 30-50%",
-            "Improve long-term memory retention",
-            "Master memory techniques (chunking, visualization, association)",
-            "Enhance focus and concentration"
+            "Record your starting score and compare matching sessions at the end of the routine",
+            "Practice chunking, spatial grouping, and association strategies consistently",
+            "Compare progress within the same game mode, grid size, and speed setting",
+            "Build a calm, distraction-free session habit"
         ],
         schedule: [
             {
@@ -76,15 +76,15 @@ const programs: Program[] = [
         ]
     },
     {
-        title: "Speed & Reaction Pro",
-        description: "Intensive 3-week program designed for gamers and athletes to maximize reaction time, processing speed, and rapid decision-making.",
+        title: "Speed & Reaction Routine",
+        description: "A 3-week optional practice plan combining visual and audio reaction tests with clicking, typing, and aim accuracy drills.",
         duration: "3 weeks",
         level: "All Levels",
         goals: [
-            "Reduce reaction time by 10-20%",
-            "Improve click speed and accuracy",
-            "Enhance rapid decision-making",
-            "Optimize gaming and athletic performance"
+            "Establish a consistent personal baseline on the same display and input device",
+            "Balance speed with low false-start and error rates",
+            "Rotate simple, auditory, and choice-reaction drills cleanly",
+            "Compare week-one and week-three records under matching settings"
         ],
         schedule: [
             {
@@ -124,15 +124,15 @@ const programs: Program[] = [
         ]
     },
     {
-        title: "Cognitive Fitness Complete",
-        description: "Comprehensive 6-week program for overall cognitive enhancement, building memory, speed, accuracy, and executive function.",
+        title: "Balanced Daily Mix",
+        description: "A 6-week optional schedule rotating memory, reaction, speed, accuracy, and daily logic puzzles in short blocks.",
         duration: "6 weeks",
         level: "All Levels",
         goals: [
-            "Build comprehensive cognitive abilities",
-            "Improve memory, speed, and accuracy",
-            "Enhance focus and mental endurance",
-            "Establish sustainable brain training habits"
+            "Rotate through memory, reflex, speed, and deduction tasks evenly",
+            "Compare personal bests and averages across matching task difficulties",
+            "Pace speed alongside careful accuracy checks",
+            "Keep sessions brief and comfortable without fatigue"
         ],
         schedule: [
             {
@@ -176,15 +176,15 @@ const programs: Program[] = [
         ]
     },
     {
-        title: "Senior Brain Health",
-        description: "Gentle yet effective 8-week program designed for older adults to maintain cognitive function, prevent decline, and build cognitive reserve.",
+        title: "Unhurried Everyday Practice",
+        description: "A gentle, optional 8-week schedule for adults who prefer unhurried daily memory, reaction, and word puzzles at their own pace.",
         duration: "8 weeks",
         level: "Beginner",
         goals: [
-            "Maintain and improve cognitive function",
-            "Build cognitive reserve against decline",
-            "Enhance memory and processing speed",
-            "Improve quality of life and independence"
+            "Start with comfortable difficulty settings and clear rules",
+            "Mix light recall, reaction, and pattern tasks across the week",
+            "Compare repeat sessions casually without strict timers",
+            "Treat browser games as recreational variety alongside sleep, movement, and social life"
         ],
         schedule: [
             {
@@ -240,16 +240,16 @@ export default function TrainingProgramsClient() {
                 {/* Editorial Header */}
                 <header className="space-y-4 border-b border-[#D8D4C9] pb-10 max-w-3xl">
                     <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#78756C]">
-                        Structured Curricula · 4 Multi-Week Programs
+                        Optional Practice Schedules · 4 Sample Routines
                     </p>
                     <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-[-0.02em] text-[#161614] leading-[1.08] [text-wrap:balance]">
-                        Training Programs
+                        Practical Brain Game Practice Routines
                     </h1>
                     <p className="text-base sm:text-lg text-[#3F3E39] leading-relaxed">
-                        Structured, goal-oriented programs to systematically improve your cognitive performance.
+                        Choose a short practice routine around tasks you enjoy, record a comparable starting score, and track your own sessions over time.
                     </p>
                     <p className="text-sm sm:text-[15px] text-[#57554E] leading-relaxed">
-                        Randomly playing games provides limited benefits. To truly enhance neuroplasticity, you need structured progressive overload. Choose a program below and stick to the routine for measurable results.
+                        Browser game scores often improve with familiarity and practice on a specific task. These schedules are illustrative recreational routines—not clinical prescriptions, proven optimal doses, or guarantees of broader cognitive change.
                     </p>
                 </header>
 

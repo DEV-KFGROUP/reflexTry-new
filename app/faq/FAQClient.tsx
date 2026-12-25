@@ -77,12 +77,12 @@ export default function FAQClient() {
         {
             category: t("faqPage.catBrainTraining", "Brain Training"),
             question: t("faqPage.q4", "Does brain training actually do anything?"),
-            answer: t("faqPage.a4", "Yes, it's called 'near transfer' in neuroscience. If you practice remembering number sequences daily, your brain physically adapts (neuroplasticity) and you get better at holding information in your short-term memory. It's like going to the gym, but for your central nervous system."),
+            answer: t("faqPage.a4", "Practice often improves scores on the specific game or task you rehearse ('near transfer'). Broader real-world gains are not established for Reflextry, and browser scores are personal practice records rather than medical or IQ assessments."),
         },
         {
             category: t("faqPage.catBrainTraining", "Brain Training"),
             question: t("faqPage.q5", "How long until I see results?"),
-            answer: t("faqPage.a5", "If you grind for 10-20 minutes a day, you'll start seeing your scores go up within 2 to 3 weeks. Consistency matters way more than doing a massive 2-hour session once a week."),
+            answer: t("faqPage.a5", "Compare repeat sessions using the same difficulty, duration, and device; progress varies from person to person, and there is no guaranteed improvement window."),
         },
         {
             category: t("faqPage.catMemoryTraining", "Memory Training"),
@@ -97,7 +97,7 @@ export default function FAQClient() {
         {
             category: t("faqPage.catReactionTime", "Reaction Time"),
             question: t("faqPage.q8", "What is a 'good' reaction time?"),
-            answer: t("faqPage.a8", "The human average is around 200-250ms. If you're consistently hitting under 200ms, you're solid. Under 170ms is elite. Note: this heavily depends on your hardware (monitor refresh rate, mouse polling rate, etc.)."),
+            answer: t("faqPage.a8", "Typical simple visual responses in browser sessions often fall around 200–250ms, though touchscreen lag, monitor refresh rate, mouse polling rate, and browser scheduling shift numbers significantly. Track your own median across multiple valid rounds on one setup."),
         },
         {
             category: t("faqPage.catReactionTime", "Reaction Time"),

@@ -111,6 +111,7 @@ export const TRANSLATED_BLOG_SLUGS = new Set<string>([
     "go-no-go-and-flanker-explained",
     "how-to-improve-memory-techniques",
     "how-we-score-reflextry-tests",
+    "mental-math-addition-subtraction",
     "n-back-working-memory-guide",
     "reaction-time-training-guide",
     "reflex-science",

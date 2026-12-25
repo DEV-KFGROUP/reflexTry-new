@@ -21,8 +21,8 @@ export default async function About() {
     ], locale);
     
     const webPageSchema = generateWebPageSchema(
-        "About Us - Our Mission & Team | Reflextry",
-        "Learn about Reflextry's mission to improve cognitive performance. Discover our evidence-based approach to memory, reaction time, and speed training.",
+        "About Reflextry: Free Browser Tests and Games",
+        "Reflextry brings browser-based games and practice benchmarks into one place, explaining how each tool scores performance and device limits.",
         "/about",
         locale
     );

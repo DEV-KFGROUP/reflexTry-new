@@ -18,7 +18,7 @@ import {
     type PuzzleGroup,
 } from "@/lib/puzzles/meta";
 import { ToolIcon } from "@/components/ToolIcon";
-import { ToolPreviewArt } from "@/components/graphics/ToolPreviewArt";
+import { ToolThumbnail } from "@/components/ToolThumbnail";
 import { SpotlightSurface } from "@/components/motion/MotionPrimitives";
 import { SketchBackdrop } from "@/components/graphics/SketchBackdrop";
 import { getToolClarity } from "@/lib/tool-clarity";
@@ -59,11 +59,15 @@ export function PuzzlesHubClient() {
             ? PUZZLE_LIST
             : PUZZLE_LIST.filter((p) => p.group === activeGroup);
 
+    const logicCount = PUZZLE_LIST.filter((p) => p.group === "logic").length;
+    const spatialCount = PUZZLE_LIST.filter((p) => p.group === "spatial").length;
+    const wordCount = PUZZLE_LIST.filter((p) => p.group === "word").length;
+
     const filterTabs: { id: "all" | PuzzleGroup; label: string }[] = [
-        { id: "all", label: "All 9 Puzzles" },
-        { id: "logic", label: "Logic Grids (3)" },
-        { id: "spatial", label: "Spatial & Number (3)" },
-        { id: "word", label: "Word & Trivia (3)" },
+        { id: "all", label: `All ${PUZZLE_LIST.length} Puzzles` },
+        { id: "logic", label: `Logic Grids (${logicCount})` },
+        { id: "spatial", label: `Spatial & Number (${spatialCount})` },
+        { id: "word", label: `Word & Trivia (${wordCount})` },
     ];
 
     return (
@@ -84,15 +88,14 @@ export function PuzzlesHubClient() {
                         <div className="space-y-3">
                             <div className="inline-flex items-center gap-2 text-[11px] font-mono font-semibold uppercase tracking-[0.14em] text-[#57554E]">
                                 <span className="h-[1px] w-5 bg-[#1E40AF]" aria-hidden="true" />
-                                <span>Mensa-Grade Logic Suite · 10,800+ Deterministic Levels</span>
+                                <span>{PUZZLE_LIST.length} games · {(PUZZLE_LIST.length * TOTAL_LEVELS).toLocaleString()}+ levels</span>
                             </div>
                             <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-[-0.02em] text-[#161614] leading-[1.08] [text-wrap:balance]">
                                 Daily Logic &amp; Word Puzzles
                             </h1>
                             <p className="text-base text-[#57554E] leading-relaxed">
-                                Nine high-performance brain games engineered with 1,200 tiered levels each
-                                (Warmup through Mensa), daily challenges, verified unique solutions, and zero
-                                latency.
+                                Logic, number, and native word games engineered with verified generators,
+                                daily challenges, printable packs, and zero paywalls.
                             </p>
                         </div>
                     </div>
@@ -119,7 +122,7 @@ export function PuzzlesHubClient() {
                             </div>
                             <div className="text-xl font-bold text-[#161614] font-mono tabular-nums mt-1">
                                 {dailySolvedCount}{" "}
-                                <span className="text-xs font-medium text-[#78756C]">/ 9 today</span>
+                                <span className="text-xs font-medium text-[#78756C]">/ {PUZZLE_LIST.length} today</span>
                             </div>
                         </div>
                     </div>
@@ -127,8 +130,8 @@ export function PuzzlesHubClient() {
             </div>
 
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-            {/* Daily Word & Board Editions: 5x5 Mini Crossword + Connections 4x4 */}
-            <section aria-label="Daily word editions" className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {/* Daily Word & Printable Editions */}
+            <section aria-label="Daily word and printable editions" className="grid grid-cols-1 md:grid-cols-3 gap-5">
                 {[
                     {
                         href: "/puzzles/mini-crossword",
@@ -143,6 +146,13 @@ export function PuzzlesHubClient() {
                         title: "Connections 4×4",
                         desc: "Group 16 words into four hidden categories across 4 tiers with One Away detection and colored emoji result cards.",
                         cta: "Play Connections",
+                    },
+                    {
+                        href: "/puzzles/print",
+                        kicker: "Paper Pack · A4 & US Letter",
+                        title: "Printable Puzzle Packs",
+                        desc: "Print grayscale Sudoku, Nonogram, Kakuro, and Word Search sheets with verified checksums and separate answer keys.",
+                        cta: "Build Printable Pack",
                     },
                 ].map((edition) => (
                     <SpotlightSurface
@@ -199,7 +209,7 @@ export function PuzzlesHubClient() {
                 </div>
 
                 <p className="text-xs font-mono text-[#78756C] tabular-nums">
-                    5 Tiers per game · Warmup · Club · Scholar · Master · Mensa
+                    5 Tiers per game · Warmup · Club · Scholar · Master · Grandmaster
                 </p>
             </div>
 
@@ -224,10 +234,10 @@ export function PuzzlesHubClient() {
                                 className="group flex flex-col justify-between h-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#1E40AF]"
                             >
                                 <div>
-                                    {/* Interactive Bespoke Vector Stage */}
-                                    <ToolPreviewArt
-                                        artId={puzzle.id}
-                                        className="h-44"
+                                    {/* H5 3D WebP Game Thumbnail */}
+                                    <ToolThumbnail
+                                        href={puzzle.path}
+                                        title={puzzle.shortTitle}
                                         badge={`${puzzle.groupLabel} · 1,200 LVL`}
                                     />
 

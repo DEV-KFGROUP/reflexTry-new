@@ -75,12 +75,15 @@ export default function MiniCrosswordPage() {
                 <QuickHowItWorksBar href="/puzzles/mini-crossword" />
                 <MiniCrosswordClient />
 
-                <section className="rounded-2xl border border-[#E6E3DB] bg-white p-6 sm:p-8 space-y-3">
+                <section className="rounded-2xl border border-[#E6E3DB] bg-white p-6 sm:p-8 space-y-4">
                     <h2 className="font-serif text-2xl font-medium text-[#161614]">
-                        Tips for Faster 5×5 Mini Solves
+                        Example Clue &amp; Tips for 5×5 Mini Solves
                     </h2>
                     <p className="text-sm text-[#57554E] leading-relaxed">
-                        Start with the shortest 3-letter Across clues at the top and bottom corners, then sweep through the intersecting Down entries to unlock longer 5-letter middle words instantly. Every Reflextry Mini edition uses everyday English vocabulary with zero obscure trivia.
+                        Select any Across or Down clue or square and type your answer, pressing Space or clicking the direction toggle to switch between Across and Down. Start with short clues you know—for instance (unrelated to today&apos;s board), &ldquo;Young dog&rdquo; fills in as <span className="font-mono font-semibold text-[#161614]">PUP</span>—and let crossing letters confirm unfamiliar entries.
+                    </p>
+                    <p className="text-sm text-[#57554E] leading-relaxed">
+                        Use <span className="font-semibold text-[#161614]">Check</span> or <span className="font-semibold text-[#161614]">Hint</span> whenever stuck; the timer records your session pace without pressuring casual play. Every Reflextry Mini edition uses everyday English vocabulary.
                     </p>
                 </section>
             </main>

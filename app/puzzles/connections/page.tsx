@@ -75,12 +75,15 @@ export default function ConnectionsPage() {
                 <QuickHowItWorksBar href="/puzzles/connections" />
                 <ConnectionsClient />
 
-                <section className="max-w-3xl mx-auto rounded-2xl border border-[#E6E3DB] bg-white p-6 sm:p-8 space-y-3">
+                <section className="max-w-3xl mx-auto rounded-2xl border border-[#E6E3DB] bg-white p-6 sm:p-8 space-y-4">
                     <h2 className="font-serif text-2xl font-medium text-[#161614]">
-                        How Difficulty Tiers Work
+                        Worked Example &amp; Difficulty Tiers
                     </h2>
                     <p className="text-sm text-[#57554E] leading-relaxed">
-                        Every Connections board contains four hidden categories ranked from Straightforward (ochre) to Moderate (sage), Tricky (sky cobalt), and Expert (plum). Use the Shuffle button whenever your eyes lock onto a misleading cluster, and pay close attention to &ldquo;One away!&rdquo; clues.
+                        Select four related words—for example, <span className="font-semibold text-[#161614]">oak, birch, maple, and elm</span> form a tree species group—then press <span className="font-semibold text-[#161614]">Submit</span>. Use <span className="font-semibold text-[#161614]">Shuffle</span> whenever misleading pairings overlap, <span className="font-semibold text-[#161614]">Deselect All</span> to clear picks, and <span className="font-semibold text-[#161614]">Reset Board</span> to start over cleanly.
+                    </p>
+                    <p className="text-sm text-[#57554E] leading-relaxed">
+                        Every Connections board contains four hidden categories ranked from Straightforward (ochre) to Moderate (sage), Tricky (sky cobalt), and Expert (plum). Pay close attention to &ldquo;One away!&rdquo; hints before spending your four allowed mistakes. Note: puzzles currently use English word sets.
                     </p>
                 </section>
             </main>

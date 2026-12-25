@@ -157,7 +157,7 @@
       },
       {
         "question": "¿Cuánto tiempo toma ver mejoras?",
-        "answer": "La mayoría de las personas notan mejoras en 1 o 2 semanas de práctica constante. Los avances significativos suelen producirse entre las 4 y 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Realiza un seguimiento de tus tiempos promedio y mejores marcas para visualizar tu progreso a lo largo del tiempo."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       }
     ]
   },
@@ -173,7 +173,7 @@
       },
       {
         "title": "Cómo funciona la puntuación",
-        "content": "Las puntuaciones se calculan en función de: (1) Los movimientos totales necesarios para despejar el tablero, (2) El tiempo total de finalización en segundos y (3) La eficiencia de movimientos (movimientos ideales / movimientos reales × 100 %). Menos movimientos y tiempos más rápidos otorgan mejores clasificaciones en percentiles."
+        "content": "Las puntuaciones se calculan en función de: (1) Los movimientos totales necesarios para despejar el tablero, (2) El tiempo total de finalización en segundos y (3) La eficiencia de movimientos (movimientos ideales / movimientos reales × 100 %). "
       },
       {
         "title": "Configuraciones de dificultad",
@@ -839,7 +839,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en ver mejoras?",
-        "answer": "La mayoría de las personas notan mejoras en 1 o 2 semanas. Las mejoras significativas ocurren entre las 4 y las 8 semanas. Sigue practicando para obtener beneficios a largo plazo."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       }
     ]
   },
@@ -1107,200 +1107,35 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en ver mejoras?",
-        "answer": "La mayoría de los jugadores notan mejoras entre 1 y 2 semanas de práctica constante. Los logros significativos suelen ocurrir entre las 4 y 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Realiza un seguimiento de tus puntuaciones para visualizar tu progreso a lo largo del tiempo."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       }
     ]
   },
   "color-memory": {
     "description": [
       {
-        "title": "Acerca de Color Memory",
-        "content": "Color Memory, basado en el famoso efecto Stroop, es una herramienta avanzada de entrenamiento cognitivo diseñada para desafiar y mejorar tu capacidad de inhibir la interferencia cognitiva. Esta atractiva prueba mide la capacidad de tu cerebro para procesar información de color mientras suprime las respuestas automáticas de lectura, entrenando la atención selectiva y la flexibilidad cognitiva."
-      },
-      {
-        "title": "Comprendiendo el efecto Stroop",
-        "content": "El efecto Stroop demuestra la interferencia en el tiempo de reacción al procesar información contradictoria. Cuando ves la palabra 'ROJO' escrita con tinta azul, tu cerebro experimenta un conflicto entre la respuesta automática de lectura y la tarea consciente de identificación del color. Color Memory te entrena para superar esta interferencia, mejorando tus habilidades de control cognitivo y atención selectiva."
-      },
-      {
-        "title": "La ciencia detrás de Color Memory",
-        "content": "La investigación en psicología cognitiva demuestra que la práctica regular con Color Memory fortalece las vías neuronales responsables del control inhibitorio, mejorando tu capacidad para enfocar la atención y suprimir respuestas automáticas."
-      },
-      {
-        "title": "Por qué es importante Color Memory",
-        "content": "En nuestro mundo rico en información, la capacidad de filtrar información irrelevante y centrarse en lo que importa es invaluable. El entrenamiento de Color Memory desarrolla tu capacidad de atención selectiva, flexibilidad cognitiva y control de impulsos; habilidades esenciales para la toma de decisiones, la resolución de problemas y el mantenimiento de la concentración en entornos con distracciones. Los profesionales en campos que requieren una toma de decisiones rápida, como la salud, la aviación y los servicios de emergencia, se benefician significativamente de un fuerte control cognitivo."
-      },
-      {
-        "title": "Beneficios para estudiantes",
-        "content": "Los estudiantes pueden mejorar drásticamente su rendimiento académico al potenciar el control cognitivo mediante el entrenamiento con Color Memory. Ya sea centrándose en información importante mientras ignoran las distracciones, cambiando de tarea de manera eficiente o manteniendo la atención durante las clases, un fuerte control cognitivo permite un mejor aprendizaje y éxito académico en todas las materias."
-      },
-      {
-        "title": "Beneficios para profesionales",
-        "content": "Los profesionales de diversas industrias se benefician de un mejor control cognitivo. Los trabajadores de la salud toman mejores decisiones bajo presión, los pilotos mantienen la concentración durante operaciones complejas y los administradores filtran la información relevante de manera más eficiente. Las ventajas cognitivas obtenidas de la práctica de Color Memory se traducen directamente en el rendimiento laboral y la competencia profesional."
-      },
-      {
-        "title": "Cómo funciona Color Memory",
-        "content": "El juego presenta palabras de colores (como 'ROJO', 'AZUL', 'VERDE') mostradas en varios colores de tinta. Tu tarea es identificar el color de la tinta mientras ignoras la palabra en sí. Esto crea un conflicto cognitivo que debes superar mediante la atención enfocada y el control inhibitorio. A medida que avanzas, el desafío aumenta con una presentación más rápida y combinaciones de color y palabra más complejas."
-      },
-      {
-        "title": "Niveles de dificultad",
-        "content": "Color Memory se adapta a tu nivel de habilidad, comenzando con velocidades de presentación más lentas y aumentando gradualmente la complejidad. Los jugadores avanzados pueden encontrarse con combinaciones rápidas de color y palabra que requieren un control inhibitorio rápido y atención sostenida. Esta dificultad progresiva garantiza un desarrollo cognitivo continuo y una mejora medible."
-      },
-      {
-        "title": "Aplicaciones en el mundo real",
-        "content": "Las habilidades desarrolladas a través de la práctica de Color Memory van mucho más allá del juego en sí. Un mejor control cognitivo mejora tu capacidad para concentrarte en entornos ruidosos, tomar decisiones bajo presión, filtrar distracciones y mantener la atención durante tareas complejas. Estas aplicaciones prácticas hacen que el entrenamiento de Color Memory sea valioso para todos, independientemente de la edad o la profesión."
+        "title": "Juego de Coincidencia de Color y Stroop",
+        "content": "Elige el color de la tinta o la palabra según la regla activa en nuestro juego Stroop cronometrado."
       }
     ],
     "howToUse": [
       {
-        "title": "Primeros pasos con Color Memory",
+        "title": "Cálculo mental rápido",
         "steps": [
-          "Selecciona el juego en la sección de herramientas de memoria",
-          "La interfaz es intuitiva y fácil de usar"
-        ]
-      },
-      {
-        "title": "Configuración inicial",
-        "steps": [
-          "Asegúrate de estar en un entorno tranquilo y libre de distracciones",
-          "Colócate cómodamente con tu dispositivo a la altura de los ojos",
-          "Asegúrate de tener una iluminación adecuada y buena visibilidad en la pantalla"
-        ]
-      },
-      {
-        "title": "Comprender la interfaz",
-        "steps": [
-          "La pantalla del juego muestra palabras de colores con botones de colores debajo",
-          "Cada palabra aparece en un color de tinta específico",
-          "Familiarízate con los botones de colores y sus posiciones"
-        ]
-      },
-      {
-        "title": "Mecánicas de juego",
-        "steps": [
-          "Haz clic en 'Start Game' para comenzar",
-          "Haz clic en el botón que coincida con el COLOR DE TINTA de la palabra, no con la palabra en sí",
-          "Suprime la respuesta automática de lectura y concéntrate en la identificación del color"
-        ]
-      },
-      {
-        "title": "Estrategia de progresión",
-        "steps": [
-          "Empieza despacio y céntrate en la precisión en lugar de la velocidad",
-          "No te desanimes por los errores iniciales",
-          "A medida que practiques, desarrollarás un mejor control inhibitorio"
-        ]
-      },
-      {
-        "title": "Recomendaciones de práctica",
-        "steps": [
-          "Practica de 10 a 15 minutos diarios",
-          "La constancia es más importante que las sesiones individuales prolongadas",
-          "Lleva un registro de tu porcentaje de precisión y tiempos de reacción"
-        ]
-      },
-      {
-        "title": "Técnicas cognitivas",
-        "steps": [
-          "Enfoca tu atención en la apariencia visual de las letras",
-          "Desenfoque ligeramente la visión o concéntrate en el color en sí",
-          "Experimenta con diferentes estrategias de atención"
+          "Elige el color de la tinta o la palabra según la regla activa en nuestro juego Stroop cronometrado."
         ]
       }
     ],
     "howToImprove": [
       {
-        "title": "Estrategias para mejorar tu rendimiento en Color Memory",
-        "content": "Mejorar tus habilidades en Color Memory requiere una combinación de técnica, práctica y comprensión de los principios cognitivos."
-      },
-      {
-        "title": "Estrategias de enfoque de atención",
-        "content": "Entrena tu mente para concentrarte en las propiedades visuales del texto en lugar de leerlo. Observa el color en sí, la forma de las letras o la apariencia general. A algunos jugadores les resulta útil «desenfocar» mentalmente la palabra o centrarse en el color de la tinta como un elemento visual separado del significado del texto."
-      },
-      {
-        "title": "Entrenamiento de control inhibitorio",
-        "content": "Practica la supresión de la respuesta automática de lectura. Cuando veas una palabra de color, haz una pausa consciente antes de responder y redirige tu atención al color. Esta pausa permite que tu cerebro inhiba el proceso de lectura automática y active la vía de identificación del color."
-      },
-      {
-        "title": "Técnicas de procesamiento visual",
-        "content": "Desarrolla un reconocimiento de colores más rápido practicando la identificación de colores por separado. Dedica tiempo a identificar colores rápidamente sin la interferencia de las palabras. Esto fortalece la vía de procesamiento del color, haciéndola más competitiva con la vía de lectura durante las tareas de Stroop."
-      },
-      {
-        "title": "Enfoque y concentración",
-        "content": "Elimina las distracciones por completo durante el juego. Cierra las pestañas del navegador innecesarias, silencia las notificaciones y crea un espacio de práctica dedicado. La atención plena mejora drásticamente tanto la precisión como el tiempo de reacción. Las distracciones aumentan la carga cognitiva y dificultan el control inhibitorio."
-      },
-      {
-        "title": "Entrenamiento progresivo",
-        "content": "Comienza con velocidades de presentación más lentas y aumenta gradualmente a medida que mejoren tus habilidades. No te apresures a llegar a los niveles avanzados; dominar el control inhibitorio a velocidades más lentas crea una base sólida para un rendimiento más rápido. La progresión constante previene la frustración y garantiza una mejora constante."
-      },
-      {
-        "title": "Rutina de práctica regular",
-        "content": "Establece una rutina de práctica diaria. Las investigaciones muestran que de 10 a 15 minutos de práctica concentrada al día producen mejores resultados que sesiones más largas y menos frecuentes. La constancia construye vías de control inhibitorio de manera más efectiva que la práctica intensiva esporádica."
-      },
-      {
-        "title": "Factores de salud física",
-        "content": "Asegúrate de dormir lo suficiente, tener una nutrición adecuada y hacer ejercicio regularmente. El rendimiento cognitivo está directamente relacionado con la salud física. Los cerebros bien descansados procesan la información de manera más eficiente y mantienen un mejor control inhibitorio."
-      },
-      {
-        "title": "Análisis de errores",
-        "content": "Cuando cometas errores, analiza qué salió mal. ¿Leíste la palabra en lugar de identificar el color? ¿Estabas distraído? Comprender tus patrones de errores te ayuda a desarrollar estrategias de mejora específicas."
-      },
-      {
-        "title": "Entrenamiento cruzado",
-        "content": "Combina la práctica de Color Memory con otros ejercicios de atención y control cognitivo. El entrenamiento cruzado desarrolla diversas habilidades cognitivas que se complementan entre sí, creando un sistema de control cognitivo general más sólido."
-      },
-      {
-        "title": "Paciencia y persistencia",
-        "content": "La mejora en Color Memory es gradual pero medible. Ten paciencia con tu progreso y mantén una práctica constante. A lo largo de las semanas y los meses, notarás mejoras significativas tanto en la precisión como en el tiempo de reacción."
+        "title": "Juego de Coincidencia de Color y Stroop",
+        "content": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       }
     ],
     "faqs": [
       {
-        "question": "¿Por qué es tan difícil la prueba de Stroop?",
-        "answer": "La prueba de Stroop es difícil porque la lectura de palabras es un proceso automático y muy practicado, mientras que nombrar colores requiere un esfuerzo más consciente. Tu cerebro debe suprimir la respuesta automática de lectura para identificar el color, creando interferencia cognitiva. Este conflicto hace que la tarea sea desafiante pero entrenable."
-      },
-      {
-        "question": "¿Cuál es una buena puntuación de precisión?",
-        "answer": "Mantener una precisión superior al 95% mientras respondes rápidamente es el signo de un fuerte control cognitivo. Inicialmente, la precisión puede ser menor a medida que aprendes a superar el efecto Stroop. Céntrate primero en mejorar la precisión y luego aumenta gradualmente la velocidad manteniendo una alta precisión."
-      },
-      {
-        "question": "¿Con qué frecuencia debo practicar Color Memory?",
-        "answer": "Para obtener resultados óptimos, practica de 10 a 15 minutos al día. La constancia es más valiosa que las sesiones individuales prolongadas. La práctica diaria regular crea vías de control inhibitorio más fuertes que la práctica intensiva esporádica. Si te saltas un día, no te preocupes; simplemente retoma tu rutina al día siguiente."
-      },
-      {
-        "question": "¿Puede Color Memory mejorar mi concentración en la vida diaria?",
-        "answer": "Sí, la investigación demuestra que el entrenamiento de Stroop se transfiere a tareas de atención y concentración del mundo real. Las habilidades cognitivas desarrolladas (atención selectiva, control inhibitorio y flexibilidad cognitiva) se aplican ampliamente a situaciones que requieren atención enfocada y resistencia a las distracciones."
-      },
-      {
-        "question": "¿Por qué a veces rindo mejor que otras?",
-        "answer": "El rendimiento varía según múltiples factores: fatiga, niveles de estrés, hora del día, distracciones y salud física. Tu mejor rendimiento suele ocurrir cuando estás bien descansado, concentrado y en un entorno tranquilo. Realiza un seguimiento de tus patrones de rendimiento para identificar los momentos óptimos de práctica."
-      },
-      {
-        "question": "¿Debo centrarme en la velocidad o en la precisión?",
-        "answer": "Inicialmente, prioriza la precisión sobre la velocidad. Domina los fundamentos de la identificación precisa de colores mientras suprimes las respuestas de lectura antes de intentar un rendimiento más rápido. Una vez que la precisión sea constante, aumenta gradualmente la velocidad. Los mejores jugadores combinan una gran precisión con tiempos de reacción rápidos."
-      },
-      {
-        "question": "¿Pueden los niños beneficiarse del entrenamiento con Color Memory?",
-        "answer": "Por supuesto. Color Memory es excelente para el desarrollo cognitivo de los niños. Mejora la atención selectiva, el control inhibitorio y la flexibilidad cognitiva; habilidades cruciales para el éxito académico y la autorregulación. Supervisa a los niños más pequeños y ajusta los niveles de dificultad de manera adecuada."
-      },
-      {
-        "question": "¿Afecta la edad al rendimiento en Color Memory?",
-        "answer": "Aunque las personas más jóvenes suelen tener ventajas en la velocidad de procesamiento, personas de todas las edades pueden mejorar su control cognitivo mediante la práctica. Los adultos mayores se benefician significativamente del entrenamiento de Stroop, manteniendo e incluso mejorando la función de control inhibitorio."
-      },
-      {
-        "question": "¿Qué debo hacer si no estoy mejorando?",
-        "answer": "Si el progreso se estanca, prueba diferentes estrategias: técnicas de enfoque de atención, velocidades de práctica más lentas o tomar breves descansos entre sesiones. A veces, un breve período de descanso permite que tu cerebro consolide el aprendizaje. Asegúrate también de estar bien descansado y de practicar en un entorno libre de distracciones."
-      },
-      {
-        "question": "¿Puede Color Memory ayudar con los trastornos de atención?",
-        "answer": "El entrenamiento con Color Memory puede ser beneficioso para mejorar la atención, ya que requiere concentración sostenida y control inhibitorio. Sin embargo, no sustituye al tratamiento profesional. Consulta a profesionales de la salud para un manejo integral de los trastornos de atención."
-      },
-      {
-        "question": "¿Es mejor practicar a la misma hora todos los días?",
-        "answer": "Si bien la constancia es valiosa, practicar en tu momento óptimo del día puede ser más importante. Algunas personas rinden mejor por la mañana cuando están frescas, mientras que otras alcanzan su punto máximo por la tarde. Experimenta para encontrar tu mejor hora personal de práctica."
-      },
-      {
-        "question": "¿Cuánto tiempo se tarda en ver mejoras?",
-        "answer": "La mayoría de los jugadores notan mejoras dentro de 1 o 2 semanas de práctica constante. Las ganancias significativas ocurren típicamente en un período de 4 a 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Realiza un seguimiento de tu precisión y tiempos de reacción para visualizar tu progreso a lo largo del tiempo."
+        "question": "Juego de Coincidencia de Color y Stroop",
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       }
     ]
   },
@@ -1495,7 +1330,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en ver mejoras?",
-        "answer": "La mayoría de los jugadores notan mejoras en 1 o 2 semanas de práctica constante. Las ganancias significativas ocurren típicamente entre las 4 y 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Sigue tus puntuaciones y tasas de precisión para visualizar tu progreso a lo largo del tiempo."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       }
     ]
   },
@@ -1691,7 +1526,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en ver mejoras?",
-        "answer": "La mayoría de los jugadores notan mejoras en el plazo de 1 a 2 semanas de práctica constante. Los avances significativos suelen producirse en un periodo de 4 a 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Realiza un seguimiento de tu recuento de movimientos para visualizar tu progreso a lo largo del tiempo."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       }
     ]
   },
@@ -1816,7 +1651,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en ver mejoras?",
-        "answer": "La mayoría de las personas notan mejoras al cabo de 1 o 2 semanas de práctica constante. Los avances significativos suelen producirse entre las 4 y 8 semanas. La mejora a largo plazo continúa durante meses con la práctica regular. Registra tus tiempos de reacción para visualizar tu progreso."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       }
     ]
   },
@@ -1941,7 +1776,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en notar mejoras?",
-        "answer": "La mayoría de los jugadores notan mejoras en un plazo de 1 a 2 semanas de práctica constante. Los avances significativos suelen producirse entre las 4 y 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Haz un seguimiento de tus puntuaciones para visualizar tu progreso."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       }
     ]
   },
@@ -1953,7 +1788,7 @@
         "content": "Para comenzar tu prueba de visión periférica, selecciona la prueba en la sección de herramientas de reflejos. Asegúrate de estar ubicado a una distancia adecuada de tu pantalla y de poder ver toda la zona de visualización. La interfaz está diseñada para poner a prueba tu conciencia periférica mientras mantienes el enfoque central."
       },
       {
-        "title": "Configuraci��n inicial",
+        "title": "Configuración inicial",
         "content": "Antes de tu primera prueba, colócate a una distancia cómoda de tu pantalla (típicamente a la distancia de un brazo). Asegúrate de tener una iluminación adecuada y minimiza las distracciones. Siéntate cómodamente y mantén una postura relajada pero alerta. Estos factores afectan significativamente tu capacidad de detección periférica."
       },
       {
@@ -2066,7 +1901,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en ver mejoras?",
-        "answer": "La mayoría de las personas notan mejoras dentro de 1 a 2 semanas de práctica constante. Los avances significativos suelen ocurrir entre las 4 y 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Realiza un seguimiento de tu precisión de detección para visualizar tu progreso."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       }
     ]
   },
@@ -2183,7 +2018,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en notar mejoras?",
-        "answer": "La mayoría de las personas notan mejoras al cabo de 1 o 2 semanas de práctica constante. Los avances significativos suelen producirse entre las 4 y 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Haz un seguimiento de tus tiempos de reacción para visualizar tu progreso."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       }
     ]
   },
@@ -2292,7 +2127,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en ver mejoras?",
-        "answer": "La mayoría de las personas notan mejoras en un plazo de 1 a 2 semanas de práctica constante. Los avances significativos suelen producirse entre las 4 y 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Realiza un seguimiento de tus mejores puntuaciones para visualizar tu progreso."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       },
       {
         "question": "¿Puede el Test de CPS causar lesiones?",
@@ -2446,7 +2281,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en notar mejoras?",
-        "answer": "La mayoría de las personas notan mejoras al cabo de 1 o 2 semanas de práctica constante. Los avances significativos suelen producirse entre las 4 y 8 semanas. La mejora a largo plazo continúa durante meses si se practica con regularidad. Realiza un seguimiento de tus WPM y tu precisión para visualizar el progreso."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       }
     ]
   },
@@ -2592,7 +2427,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tardar en notar mejoras?",
-        "answer": "La mayoría de las personas notan mejoras entre 1 y 2 semanas de práctica constante. Las ganancias significativas suelen ocurrir entre 4 y 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Registra tus puntuaciones para visualizar el progreso."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       },
       {
         "question": "¿Debo centrarme en la velocidad o en la precisión?",
@@ -2697,11 +2532,11 @@
       },
       {
         "question": "¿Es mejor practicar a la misma hora todos los días?",
-        "answer": "Si bien la constancia es valiosa, puede ser más importante practicar cuando estés alerta y concentrado. Algunas personas rinden mejor por la mañana cuando est��n despejadas, mientras que otras alcanzan su punto máximo por la tarde. Experimenta para encontrar tu momento de práctica óptimo."
+        "answer": "Si bien la constancia es valiosa, puede ser más importante practicar cuando estés alerta y concentrado. Algunas personas rinden mejor por la mañana cuando están despejadas, mientras que otras alcanzan su punto máximo por la tarde. Experimenta para encontrar tu momento de práctica óptimo."
       },
       {
         "question": "¿Cuánto tiempo se tarda en ver mejoras?",
-        "answer": "La mayoría de las personas notan mejoras en 1 o 2 semanas de práctica constante. Los avances significativos suelen producirse entre las 4 y las 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Controla tu porcentaje de precisión para visualizar el progreso."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       },
       {
         "question": "¿Debo centrarme en la velocidad o en la precisión?",
@@ -2818,7 +2653,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en notar mejoras?",
-        "answer": "La mayoría de las personas notan mejoras en un plazo de 1 a 2 semanas de práctica constante. Las ganancias significativas suelen producirse entre las 4 y las 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Lleva un registro de tus puntuaciones para visualizar el progreso."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       },
       {
         "question": "¿Debo centrarme en la velocidad o en la precisión?",
@@ -2980,7 +2815,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en ver mejoras?",
-        "answer": "La mayoría de las personas notan mejoras en 1 o 2 semanas de práctica constante. Los avances significativos suelen producirse entre las 4 y las 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Controla tu precisión para visualizar tu progreso."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       },
       {
         "question": "¿Puede Aim Trainer causar fatiga en las manos?",
@@ -3099,7 +2934,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en notar mejoras?",
-        "answer": "La mayoría de las personas notan mejoras al cabo de 1 o 2 semanas de práctica constante. Las ganancias significativas suelen producirse entre las 4 y las 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Haz un seguimiento de tus tiempos de reacción para visualizar tu progreso."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       }
     ]
   },
@@ -3258,7 +3093,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en notar mejoras?",
-        "answer": "La mayoría de las personas notan mejoras en 1 o 2 semanas de práctica constante. Los avances significativos suelen producirse entre las 4 y 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Registra tus puntuaciones para visualizar tu progreso."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       },
       {
         "question": "¿Debo centrarme en la velocidad o en la precisión?",
@@ -3419,12 +3254,12 @@
         "answer": "Sí, un mejor conocimiento geográfico mejora la planificación de viajes al permitir una mejor comprensión de las ubicaciones, las culturas y los accidentes geográficos. Los conocimientos adquiridos mejoran directamente la comprensión y la planificación de los viajes."
       },
       {
-        "question": "¿Es mejor practicar a la misma hora todos los d��as?",
+        "question": "¿Es mejor practicar a la misma hora todos los días?",
         "answer": "Si bien la constancia es valiosa, puede ser más importante practicar cuando estés alerta y concentrado. Algunas personas rinden mejor por la mañana cuando están despejadas, mientras que otras alcanzan su punto máximo por la tarde. Experimenta para encontrar tu momento de práctica óptimo."
       },
       {
         "question": "¿Cuánto tiempo se tarda en ver mejoras?",
-        "answer": "La mayoría de las personas notan mejoras dentro de 1 a 2 semanas de práctica constante. Las ganancias significativas ocurren típicamente entre 4 y 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Realiza un seguimiento de tu precisión para visualizar el progreso."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       },
       {
         "question": "¿Debo concentrarme en la velocidad o en la precisión?",
@@ -3563,7 +3398,7 @@
     "faqs": [
       {
         "question": "¿Qué se considera un buen porcentaje de precisión?",
-        "answer": "Los buenos porcentajes de precisión oscilan entre el 80% y el 85%. Una precisión excelente se sitúa entre el 85% y el 90%, y una precisión excepcional supera el 90%. Concéntrate en superar tu propia marca personal en lugar de compararte con los demás. Monitorea tu precisi��n a lo largo del tiempo para medir tu mejora."
+        "answer": "Los buenos porcentajes de precisión oscilan entre el 80% y el 85%. Una precisión excelente se sitúa entre el 85% y el 90%, y una precisión excepcional supera el 90%. Concéntrate en superar tu propia marca personal en lugar de compararte con los demás. Monitorea tu precisión a lo largo del tiempo para medir tu mejora."
       },
       {
         "question": "¿Con qué frecuencia debo practicar la prueba de reconocimiento de imágenes?",
@@ -3595,7 +3430,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en ver mejoras?",
-        "answer": "La mayoría de las personas notan mejoras dentro de 1 o 2 semanas de práctica constante. Las ganancias significativas ocurren típicamente entre las 4 y 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Monitorea tu precisión para visualizar tu progreso."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       },
       {
         "question": "¿Debería concentrarme en la velocidad o en la precisión?",
@@ -3797,7 +3632,7 @@
       },
       {
         "question": "¿Cuánto tiempo se tarda en ver mejoras?",
-        "answer": "La mayoría de las personas notan mejoras en un plazo de 1 a 2 semanas de práctica constante. Los avances significativos suelen producirse entre las 4 y las 8 semanas. La mejora a largo plazo continúa durante meses con una práctica regular. Controla tu precisión y velocidad para visualizar tu progreso."
+        "answer": "El ritmo de cambio varía según cada persona y su configuración. Compara tus rondas con el mismo nivel y dispositivo."
       },
       {
         "question": "¿Puede la prueba de entrada de datos ayudar con otras tareas de escritura?",

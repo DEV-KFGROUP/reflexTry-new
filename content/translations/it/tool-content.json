@@ -11,7 +11,7 @@
       },
       {
         "title": "Come Funziona il Punteggio",
-        "content": "I punteggi vengono calcolati in base a: (1) Mosse totali effettuate per completare il tabellone, (2) Tempo totale di completamento in secondi e (3) Efficienza delle mosse (mosse ideali / mosse effettive × 100%). Mosse inferiori e tempi più rapidi generano percentili di classifica più alti."
+        "content": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       },
       {
         "title": "Configurazioni di Difficoltà",
@@ -677,7 +677,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte delle persone nota miglioramenti in 1-2 settimane. I miglioramenti significativi si vedono in 4-8 settimane. Continua a esercitarti per ottenere risultati a lungo termine."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       }
     ]
   },
@@ -945,200 +945,35 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere un miglioramento?",
-        "answer": "La maggior parte dei giocatori nota miglioramenti entro 1-2 settimane di pratica costante. I guadagni significativi si verificano tipicamente in un arco di 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Tieni traccia dei tuoi punteggi per visualizzare i tuoi progressi nel tempo."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       }
     ]
   },
   "color-memory": {
     "description": [
       {
-        "title": "Informazioni su Color Memory",
-        "content": "Color Memory, basato sul famoso Effetto Stroop, è uno strumento di allenamento cognitivo avanzato progettato per sfidare e migliorare la tua capacità di inibire l'interferenza cognitiva. Questo coinvolgente test misura la capacità del tuo cervello di elaborare le informazioni sui colori mentre sopprime le risposte di lettura automatica, allenando l'attenzione selettiva e la flessibilità cognitiva."
-      },
-      {
-        "title": "Comprendere l'Effetto Stroop",
-        "content": "L'Effetto Stroop dimostra l'interferenza nel tempo di reazione durante l'elaborazione di informazioni in conflitto. Quando vedi la parola 'ROSSO' scritta con inchiostro blu, il tuo cervello sperimenta un conflitto tra la risposta di lettura automatica e il compito consapevole di identificazione del colore. Color Memory ti allena a superare questa interferenza, migliorando il tuo controllo cognitivo e le tue capacità di attenzione selettiva."
-      },
-      {
-        "title": "La scienza dietro Color Memory",
-        "content": "La ricerca in psicologia cognitiva dimostra che la pratica regolare con Color Memory rafforza i percorsi neurali responsabili del controllo inibitorio, migliorando la tua capacità di focalizzare l'attenzione e sopprimere le risposte automatiche."
-      },
-      {
-        "title": "Perché Color Memory è importante",
-        "content": "Nel nostro mondo ricco di informazioni, la capacità di filtrare le informazioni non pertinenti e concentrarsi su ciò che conta è inestimabile. L'allenamento con Color Memory sviluppa la tua capacità di attenzione selettiva, flessibilità cognitiva e controllo degli impulsi: competenze essenziali per il processo decisionale, il problem solving e il mantenimento della concentrazione in ambienti pieni di distrazioni. I professionisti in settori che richiedono decisioni rapide, come la sanità, l'aviazione e i servizi di emergenza, traggono notevoli benefici da un forte controllo cognitivo."
-      },
-      {
-        "title": "Vantaggi per gli studenti",
-        "content": "Gli studenti possono migliorare drasticamente le loro prestazioni accademiche potenziando il controllo cognitivo attraverso l'allenamento con Color Memory. Che si tratti di concentrarsi su informazioni importanti ignorando le distrazioni, passare da un'attività all'altra in modo efficiente o mantenere l'attenzione durante le lezioni, un forte controllo cognitivo consente un migliore apprendimento e successo scolastico in tutte le materie."
-      },
-      {
-        "title": "Vantaggi per i professionisti",
-        "content": "I professionisti di vari settori traggono vantaggio da un migliore controllo cognitivo. Gli operatori sanitari prendono decisioni migliori sotto pressione, i piloti mantengono la concentrazione durante operazioni complesse e i manager filtrano le informazioni pertinenti in modo più efficiente. I vantaggi cognitivi ottenuti dalla pratica di Color Memory si traducono direttamente nelle prestazioni lavorative e nella competenza professionale."
-      },
-      {
-        "title": "Come funziona Color Memory",
-        "content": "Il gioco presenta parole di colore (come 'ROSSO', 'BLU', 'VERDE') visualizzate con diversi colori di inchiostro. Il tuo compito è identificare il colore dell'inchiostro ignorando la parola stessa. Questo crea un conflitto cognitivo che devi superare attraverso l'attenzione focalizzata e il controllo inibitorio. Man mano che avanzi, la sfida aumenta con una presentazione più rapida e combinazioni colore-parola più complesse."
-      },
-      {
-        "title": "Livelli di difficoltà",
-        "content": "Color Memory si adatta al tuo livello di abilità, iniziando con velocità di presentazione più lente e aumentando gradualmente la complessità. I giocatori esperti potrebbero incontrare combinazioni di parole-colore fulminee che richiedono un rapido controllo inibitorio e un'attenzione sostenuta. Questa difficoltà progressiva garantisce uno sviluppo cognitivo continuo e un miglioramento misurabile."
-      },
-      {
-        "title": "Applicazioni nel mondo reale",
-        "content": "Le abilità sviluppate attraverso la pratica di Color Memory vanno ben oltre il gioco stesso. Un migliore controllo cognitivo migliora la tua capacità di concentrarti in ambienti rumorosi, prendere decisioni sotto pressione, filtrare le distrazioni e mantenere l'attenzione durante attività complesse. Queste applicazioni pratiche rendono l'allenamento con Color Memory prezioso per tutti, indipendentemente dall'età o dalla professione."
+        "title": "Gioco di Abbinamento Colori e Stroop",
+        "content": "Seleziona il colore dell'inchiostro o la parola secondo la regola attiva nel nostro test Stroop a tempo."
       }
     ],
     "howToUse": [
       {
-        "title": "Iniziare con Color Memory",
+        "title": "Calcolo Mentale Rapido",
         "steps": [
-          "Seleziona il gioco dalla sezione degli strumenti di memoria",
-          "L'interfaccia è intuitiva e facile da usare"
-        ]
-      },
-      {
-        "title": "Configurazione iniziale",
-        "steps": [
-          "Assicurati di trovarti in un ambiente silenzioso e privo di distrazioni",
-          "Mettiti comodo con il tuo dispositivo all'altezza degli occhi",
-          "Assicurati di avere un'illuminazione adeguata e una buona visibilità dello schermo"
-        ]
-      },
-      {
-        "title": "Comprendere l'interfaccia",
-        "steps": [
-          "La schermata di gioco mostra parole di colore con pulsanti colorati sottostanti",
-          "Ogni parola appare in uno specifico colore di inchiostro",
-          "Familiarizza con i pulsanti colorati e le loro posizioni"
-        ]
-      },
-      {
-        "title": "Meccaniche di gioco",
-        "steps": [
-          "Clicca su 'Inizia Gioco' per cominciare",
-          "Clicca sul pulsante corrispondente al COLORE DELL'INCHIOSTRO della parola, non alla parola stessa",
-          "Sopprimi la risposta di lettura automatica e concentrati sull'identificazione del colore"
-        ]
-      },
-      {
-        "title": "Strategia di progressione",
-        "steps": [
-          "Inizia lentamente e concentrati sulla precisione piuttosto che sulla velocità",
-          "Non scoraggiarti per i primi errori",
-          "Man mano che ti alleni, svilupperai un migliore controllo inibitorio"
-        ]
-      },
-      {
-        "title": "Consigli per la pratica",
-        "steps": [
-          "Allenati per 10-15 minuti al giorno",
-          "La costanza è più importante di sessioni singole prolungate",
-          "Tieni traccia della percentuale di precisione e dei tempi di reazione"
-        ]
-      },
-      {
-        "title": "Tecniche cognitive",
-        "steps": [
-          "Focalizza la tua attenzione sull'aspetto visivo delle lettere",
-          "Sfuma leggermente la vista o concentrati sul colore stesso",
-          "Sperimenta diverse strategie di attenzione"
+          "Seleziona il colore dell'inchiostro o la parola secondo la regola attiva nel nostro test Stroop a tempo."
         ]
       }
     ],
     "howToImprove": [
       {
-        "title": "Strategie per migliorare le tue prestazioni in Color Memory",
-        "content": "Migliorare le tue abilità in Color Memory richiede una combinazione di tecnica, pratica e comprensione dei principi cognitivi."
-      },
-      {
-        "title": "Strategie di focalizzazione dell'attenzione",
-        "content": "Allenati a concentrarti sulle proprietà visive del testo piuttosto che a leggerlo. Guarda il colore stesso, la forma delle lettere o l'aspetto generale. Ad alcuni giocatori risulta utile 'sfocare' mentalmente la parola o concentrarsi sul colore dell'inchiostro come elemento visivo separato dal significato del testo."
-      },
-      {
-        "title": "Allenamento al controllo inibitorio",
-        "content": "Esercitati a sopprimere la risposta di lettura automatica. Quando vedi una parola di colore, fai una pausa consapevole prima di rispondere e reindirizza la tua attenzione sul colore. Questa pausa consente al tuo cervello di inibire il processo di lettura automatica e attivare il percorso di identificazione del colore."
-      },
-      {
-        "title": "Tecniche di elaborazione visiva",
-        "content": "Sviluppa un riconoscimento dei colori più rapido praticando l'identificazione dei colori separatamente. Dedica del tempo a identificare rapidamente i colori senza l'interferenza delle parole. Questo rafforza il percorso di elaborazione del colore, rendendolo più competitivo rispetto al percorso di lettura durante i compiti di Stroop."
-      },
-      {
-        "title": "Focus e concentrazione",
-        "content": "Elimina completamente le distrazioni durante il gioco. Chiudi le schede del browser non necessarie, silenzia le notifiche e crea uno spazio di pratica dedicato. La piena attenzione migliora drasticamente sia la precisione che il tempo di reazione. Le distrazioni aumentano il carico cognitivo e rendono il controllo inibitorio più difficile."
-      },
-      {
-        "title": "Allenamento progressivo",
-        "content": "Inizia con velocità di presentazione più lente e aumenta gradualmente man mano che le tue abilità migliorano. Non avere fretta di passare ai livelli avanzati; padroneggiare il controllo inibitorio a velocità inferiori crea una solida base per prestazioni più veloci. Una progressione costante previene la frustrazione e garantisce un miglioramento costante."
-      },
-      {
-        "title": "Programma di pratica regolare",
-        "content": "Stabilisci una routine di pratica quotidiana. La ricerca mostra che 10-15 minuti di pratica mirata al giorno producono risultati migliori rispetto a sessioni più lunghe e meno frequenti. La costanza costruisce i percorsi di controllo inibitorio in modo più efficace rispetto a una pratica intensiva e sporadica."
-      },
-      {
-        "title": "Fattori di salute fisica",
-        "content": "Assicurati di dormire a sufficienza, di seguire una corretta alimentazione e di fare esercizio fisico regolare. Le prestazioni cognitive sono direttamente collegate alla salute fisica. Cervelli ben riposati elaborano le informazioni in modo più efficiente e mantengono un migliore controllo inibitorio."
-      },
-      {
-        "title": "Analisi degli errori",
-        "content": "Quando commetti errori, analizza cosa è andato storto. Hai letto la parola invece di identificare il colore? Eri distratto? Comprendere i tuoi modelli di errore ti aiuta a sviluppare strategie di miglioramento mirate."
-      },
-      {
-        "title": "Cross-training",
-        "content": "Combina la pratica di Color Memory con altri esercizi di attenzione e controllo cognitivo. Il cross-training sviluppa diverse abilità cognitive che si complementano a vicenda, creando un sistema di controllo cognitivo complessivamente più robusto."
-      },
-      {
-        "title": "Pazienza e perseveranza",
-        "content": "Il miglioramento in Color Memory è graduale ma misurabile. Sii paziente con i tuoi progressi e mantieni una pratica costante. Nel giro di settimane e mesi, noterai miglioramenti significativi sia nella precisione che nel tempo di reazione."
+        "title": "Gioco di Abbinamento Colori e Stroop",
+        "content": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       }
     ],
     "faqs": [
       {
-        "question": "Perché il Test di Stroop è così difficile?",
-        "answer": "Il Test di Stroop è difficile perché leggere le parole è un processo automatico e molto praticato, mentre nominare i colori richiede uno sforzo più cosciente. Il tuo cervello deve sopprimere la risposta di lettura automatica per identificare il colore, creando un'interferenza cognitiva. Questo conflitto rende il compito impegnativo ma allenabile."
-      },
-      {
-        "question": "Qual è un buon punteggio di precisione?",
-        "answer": "Mantenere una precisione superiore al 95% rispondendo rapidamente è il segno di un forte controllo cognitivo. Inizialmente, la precisione potrebbe essere inferiore mentre impari a superare l'Effetto Stroop. Concentrati prima sul miglioramento della precisione, quindi aumenta gradualmente la velocità mantenendo un'elevata accuratezza."
-      },
-      {
-        "question": "Quanto spesso dovrei praticare Color Memory?",
-        "answer": "Per risultati ottimali, allenati per 10-15 minuti al giorno. La costanza è più preziosa di sessioni singole prolungate. La pratica giornaliera regolare crea percorsi di controllo inibitorio più forti rispetto alla pratica intensiva sporadica. Se ti perdi un giorno, non preoccuparti: riprendi semplicemente la tua routine il giorno successivo."
-      },
-      {
-        "question": "Color Memory può migliorare la mia concentrazione nella vita di tutti i giorni?",
-        "answer": "Sì, la ricerca dimostra che l'allenamento di Stroop si trasferisce alle attività di attenzione e concentrazione del mondo reale. Le abilità cognitive sviluppate (attenzione selettiva, controllo inibitorio e flessibilità cognitiva) si applicano ampiamente alle situazioni che richiedono attenzione focalizzata e resistenza alle distrazioni."
-      },
-      {
-        "question": "Perché a volte rendo meglio che in altre occasioni?",
-        "answer": "Le prestazioni variano in base a molteplici fattori: stanchezza, livelli di stress, ora del giorno, distrazioni e salute fisica. Le tue prestazioni migliori si verificano in genere quando sei ben riposato, concentrato e in un ambiente silenzioso. Tieni traccia dei tuoi modelli di prestazione per identificare i momenti ottimali per la pratica."
-      },
-      {
-        "question": "Dovrei concentrarmi sulla velocità o sulla precisione?",
-        "answer": "Inizialmente, dai la priorità alla precisione rispetto alla velocità. Padroneggia i fondamenti dell'identificazione accurata dei colori sopprimendo le risposte di lettura prima di tentare prestazioni più veloci. Una volta che la precisione è costante, aumenta gradualmente la velocità. I migliori giocatori combinano un'elevata precisione e tempi di reazione rapidi."
-      },
-      {
-        "question": "I bambini possono trarre vantaggio dall'allenamento con Color Memory?",
-        "answer": "Assolutamente sì. Color Memory è eccellente per lo sviluppo cognitivo dei bambini. Migliora l'attenzione selettiva, il controllo inibitorio e la flessibilità cognitiva, competenze cruciali per il successo accademico e l'autoriflessione. Supervisiona i bambini più piccoli e regola i livelli di difficoltà in modo appropriato."
-      },
-      {
-        "question": "L'età influisce sulle prestazioni in Color Memory?",
-        "answer": "Sebbene i soggetti più giovani spesso abbiano vantaggi nella velocità di elaborazione, le persone di tutte le età possono migliorare il proprio controllo cognitivo attraverso la pratica. Gli adulti più anziani traggono notevoli benefici dall'allenamento di Stroop, mantenendo e persino migliorando la funzione di controllo inibitorio."
-      },
-      {
-        "question": "Cosa devo fare se non sto migliorando?",
-        "answer": "Se i progressi si bloccano, prova diverse strategie: tecniche di focalizzazione dell'attenzione, velocità di pratica più lente o brevi pause tra le sessioni. A volte un breve periodo di riposo consente al tuo cervello di consolidare l'apprendimento. Assicurati anche di essere ben riposato e di praticare in un ambiente privo di distrazioni."
-      },
-      {
-        "question": "Color Memory può aiutare con i disturbi dell'attenzione?",
-        "answer": "L'allenamento con Color Memory può essere utile per il miglioramento dell'attenzione, in quanto richiede una concentrazione prolungata e un controllo inibitorio. Tuttavia, non sostituisce il trattamento professionale. Consulta gli operatori sanitari per una gestione completa dei disturbi dell'attenzione."
-      },
-      {
-        "question": "È meglio esercitarsi alla stessa ora ogni giorno?",
-        "answer": "Sebbene la costanza sia preziosa, esercitarsi nel tuo momento ottimale della giornata potrebbe essere più importante. Alcune persone rendono meglio al mattino quando sono fresche, mentre altre danno il meglio nel pomeriggio. Sperimenta per trovare il tuo momento migliore per la pratica."
-      },
-      {
-        "question": "Quanto tempo ci vuole per vedere un miglioramento?",
-        "answer": "La maggior parte dei giocatori nota miglioramenti entro 1-2 settimane di pratica costante. I guadagni significativi si verificano tipicamente in 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Tieni traccia della tua precisione e dei tempi di reazione per visualizzare i tuoi progressi nel tempo."
+        "question": "Gioco di Abbinamento Colori e Stroop",
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       }
     ]
   },
@@ -1333,7 +1168,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte dei giocatori nota miglioramenti entro 1-2 settimane di pratica costante. I guadagni significativi si verificano tipicamente nel giro di 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Tieni traccia dei tuoi punteggi e dei tassi di precisione per visualizzare i tuoi progressi nel tempo."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       }
     ]
   },
@@ -1529,7 +1364,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte dei giocatori nota miglioramenti entro 1-2 settimane di pratica costante. Guadagni significativi si verificano tipicamente nell'arco di 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Tieni traccia del conteggio delle mosse per visualizzare i tuoi progressi nel tempo."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       }
     ]
   },
@@ -1691,7 +1526,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte delle persone nota miglioramenti entro 1-2 settimane di pratica costante. I progressi significativi si verificano solitamente nel giro di 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Tieni traccia dei tuoi tempi medi e migliori per visualizzare i tuoi progressi nel tempo."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       }
     ]
   },
@@ -1816,7 +1651,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte delle persone nota un miglioramento entro 1-2 settimane di pratica costante. I progressi significativi si verificano solitamente nel giro di 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Tieni traccia dei tuoi tempi di reazione per visualizzare i progressi."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       }
     ]
   },
@@ -1941,7 +1776,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere miglioramenti?",
-        "answer": "La maggior parte dei giocatori nota miglioramenti entro 1-2 settimane di pratica costante. I guadagni significativi si verificano in genere nell'arco di 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Traccia i tuoi punteggi per visualizzare i progressi."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       }
     ]
   },
@@ -2066,7 +1901,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte delle persone nota miglioramenti entro 1-2 settimane di pratica costante. I guadagni significativi si verificano tipicamente in 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Traccia la tua precisione di rilevamento per visualizzare i progressi."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       }
     ]
   },
@@ -2183,7 +2018,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte delle persone nota miglioramenti entro 1-2 settimane di pratica costante. I progressi significativi si verificano solitamente nel giro di 4-8 settimane. I miglioramenti a lungo termine continuano per mesi con una pratica regolare. Tieni traccia dei tuoi tempi di reazione per visualizzare i tuoi progressi."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       }
     ]
   },
@@ -2292,7 +2127,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte delle persone nota miglioramenti entro 1-2 settimane di pratica costante. I progressi significativi si verificano tipicamente in 4-8 settimane. Il miglioramento a lungo termine continua per mesi con la pratica regolare. Tieni traccia dei tuoi punteggi migliori per visualizzare i progressi."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       },
       {
         "question": "Il Test CPS può causare infortuni?",
@@ -2316,7 +2151,7 @@
       },
       {
         "title": "Perché la velocità di digitazione è importante",
-        "content": "Nel nostro mondo digitale, la velocità di digitazione �� essenziale per la produttività, la comunicazione e il successo professionale. Dalla scrittura di email e documenti alla programmazione e all'inserimento dati, una digitazione rapida e accurata fa risparmiare tempo e migliora l'efficienza. I professionisti in settori come la scrittura, la programmazione, il servizio clienti e l'amministrazione fanno grande affidamento su solide competenze di digitazione."
+        "content": "Nel nostro mondo digitale, la velocità di digitazione è essenziale per la produttività, la comunicazione e il successo professionale. Dalla scrittura di email e documenti alla programmazione e all'inserimento dati, una digitazione rapida e accurata fa risparmiare tempo e migliora l'efficienza. I professionisti in settori come la scrittura, la programmazione, il servizio clienti e l'amministrazione fanno grande affidamento su solide competenze di digitazione."
       },
       {
         "title": "Vantaggi per gli studenti",
@@ -2446,7 +2281,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte delle persone nota miglioramenti entro 1-2 settimane di pratica costante. Guadagni significativi si verificano in genere nell'arco di 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Monitora le tue WPM e la precisione per visualizzare i progressi."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       }
     ]
   },
@@ -2592,7 +2427,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte delle persone nota miglioramenti entro 1-2 settimane di pratica costante. Guadagni significativi si verificano tipicamente in 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Tieni traccia dei tuoi punteggi per visualizzare i progressi."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       },
       {
         "question": "Dovrei concentrarmi sulla velocità o sulla precisione?",
@@ -2701,7 +2536,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte delle persone nota miglioramenti entro 1-2 settimane di pratica costante. Guadagni significativi si verificano tipicamente nel giro di 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Tieni traccia della tua percentuale di accuratezza per visualizzare i progressi."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       },
       {
         "question": "Dovrei concentrarmi sulla velocità o sull'accuratezza?",
@@ -2818,7 +2653,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere miglioramenti?",
-        "answer": "La maggior parte delle persone nota miglioramenti entro 1-2 settimane di pratica costante. I guadagni significativi si verificano tipicamente in un arco di 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Tieni traccia dei tuoi punteggi per visualizzare i progressi."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       },
       {
         "question": "Dovrei concentrarmi sulla velocità o sulla precisione?",
@@ -2980,7 +2815,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte delle persone nota miglioramenti entro 1-2 settimane di pratica costante. I progressi significativi si verificano tipicamente in 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Monitora la tua precisione per visualizzare i progressi."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       },
       {
         "question": "Aim Trainer può causare affaticamento alla mano?",
@@ -3099,7 +2934,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte delle persone nota miglioramenti entro 1-2 settimane di pratica costante. I guadagni significativi si verificano tipicamente in un arco di 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Traccia i tuoi tempi di reazione per visualizzare i progressi."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       }
     ]
   },
@@ -3258,7 +3093,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte delle persone nota miglioramenti entro 1-2 settimane di pratica costante. I progressi significativi si verificano solitamente nell'arco di 4-8 settimane. I miglioramenti a lungo termine continuano per mesi con una pratica regolare. Tieni traccia dei tuoi punteggi per visualizzare i progressi."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       },
       {
         "question": "Dovrei concentrarmi sulla velocità o sulla precisione?",
@@ -3424,7 +3259,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte delle persone nota miglioramenti entro 1-2 settimane di pratica costante. I progressi significativi si verificano in genere nell'arco di 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Tieni traccia della tua precisione per visualizzare i progressi."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       },
       {
         "question": "Dovrei concentrarmi sulla velocità o sulla precisione?",
@@ -3595,7 +3430,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte delle persone nota miglioramenti entro 1-2 settimane di pratica costante. I progressi significativi si verificano tipicamente in 4-8 settimane. Il miglioramento a lungo termine continua per mesi con una pratica regolare. Monitora la tua accuratezza per visualizzare i progressi."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       },
       {
         "question": "Dovrei concentrarmi sulla velocità o sull'accuratezza?",
@@ -3797,7 +3632,7 @@
       },
       {
         "question": "Quanto tempo ci vuole per vedere dei miglioramenti?",
-        "answer": "La maggior parte delle persone nota miglioramenti entro 1-2 settimane di pratica costante. I guadagni significativi si verificano tipicamente nell'arco di 4-8 settimane. Il miglioramento a lungo termine continua per mesi con la pratica regolare. Traccia la tua precisione e velocità per visualizzare i progressi."
+        "answer": "I tempi variano da persona a persona in base al dispositivo. Confronta sessioni ripetute con le stesse impostazioni."
       },
       {
         "question": "Il test di immissione dati può aiutare con altre attività di digitazione?",

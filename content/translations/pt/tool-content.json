@@ -346,7 +346,7 @@
         "answer": "A leitura ampla aumenta o vocabulário e as habilidades de familiaridade verbal."
       },
       {
-        "question": "Isso é o mesmo que mem��ria de sequência?",
+        "question": "Isso é o mesmo que memória de sequência?",
         "answer": "Não — isto é reconhecimento linguístico, não recordação de sequência espacial."
       },
       {
@@ -677,7 +677,7 @@
       },
       {
         "question": "Quanto tempo leva para ver melhorias?",
-        "answer": "A maioria das pessoas vê melhorias em 1 a 2 semanas. Grandes melhorias acontecem em 4 a 8 semanas. Continue praticando para obter ganhos de longo prazo."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       }
     ]
   },
@@ -945,200 +945,35 @@
       },
       {
         "question": "Quanto tempo leva para ver melhorias?",
-        "answer": "A maioria dos jogadores nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos normalmente ocorrem ao longo de 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Acompanhe suas pontuações para visualizar seu progresso ao longo do tempo."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       }
     ]
   },
   "color-memory": {
     "description": [
       {
-        "title": "Sobre a Memória de Cores",
-        "content": "A Memória de Cores, baseada no famoso Efeito Stroop, é uma ferramenta avançada de treino cognitivo projetada para desafiar e aprimorar sua capacidade de inibir a interferência cognitiva. Este teste envolvente mede a capacidade do seu cérebro de processar informações de cores enquanto suprime respostas automáticas de leitura, treinando a atenção seletiva e a flexibilidade cognitiva."
-      },
-      {
-        "title": "Entendendo o Efeito Stroop",
-        "content": "O Efeito Stroop demonstra a interferência no tempo de reação ao processar informações conflitantes. Quando você vê a palavra 'VERMELHO' escrita em tinta azul, seu cérebro experimenta um conflito entre a resposta automática de leitura e a tarefa consciente de identificação da cor. A Memória de Cores treina você a superar essa interferência, aprimorando seu controle cognitivo e suas habilidades de atenção seletiva."
-      },
-      {
-        "title": "A Ciência por Trás da Memória de Cores",
-        "content": "Pesquisas em psicologia cognitiva demonstram que a prática regular com a Memória de Cores fortalece as vias neurais responsáveis pelo controle inibitório, melhorando sua capacidade de focar a atenção e suprimir respostas automáticas."
-      },
-      {
-        "title": "Por que a Memória de Cores é Importante",
-        "content": "Em nosso mundo rico em informações, a capacidade de filtrar informações irrelevantes e focar no que importa é inestimável. O treino de Memória de Cores desenvolve sua capacidade de atenção seletiva, flexibilidade cognitiva e controle de impulsos — habilidades essenciais para a tomada de decisões, resolução de problemas e manuten��ão do foco em ambientes com distrações. Profissionais em áreas que exigem tomada de decisão rápida, como saúde, aviação e serviços de emergência, se beneficiam significativamente de um forte controle cognitivo."
-      },
-      {
-        "title": "Benefícios para Estudantes",
-        "content": "Estudantes podem melhorar drasticamente seu desempenho acadêmico ao aprimorar o controle cognitivo por meio do treino de Memória de Cores. Seja focando em informações importantes enquanto ignoram distrações, alternando entre tarefas eficientemente ou mantendo a atenção durante as aulas, um forte controle cognitivo permite um melhor aprendizado e sucesso acadêmico em todas as matérias."
-      },
-      {
-        "title": "Benefícios para Profissionais",
-        "content": "Profissionais de vários setores se beneficiam de um melhor controle cognitivo. Profissionais de saúde tomam melhores decisões sob pressão, pilotos mantêm o foco durante operações complexas e gerentes filtram informações relevantes de forma mais eficiente. As vantagens cognitivas obtidas com a prática da Memória de Cores traduzem-se diretamente no desempenho no local de trabalho e na competência profissional."
-      },
-      {
-        "title": "Como Funciona a Memória de Cores",
-        "content": "O jogo apresenta palavras de cores (como 'VERMELHO', 'AZUL', 'VERDE') exibidas em várias cores de tinta. Sua tarefa é identificar a cor da tinta enquanto ignora a palavra em si. Isso cria um conflito cognitivo que você deve superar por meio de atenção focada e controle inibitório. Conforme você progride, o desafio aumenta com uma apresentação mais rápida e combinações mais complexas de cor e palavra."
-      },
-      {
-        "title": "Níveis de Dificuldade",
-        "content": "A Memória de Cores se adapta ao seu nível de habilidade, começando com velocidades de apresentação mais lentas e aumentando gradualmente a complexidade. Jogadores avançados podem encontrar combinações rápidas de cor e palavra que exigem controle inibitório rápido e atenção sustentada. Essa dificuldade progressiva garante o desenvolvimento cognitivo contínuo e melhorias mensuráveis."
-      },
-      {
-        "title": "Aplicações no Mundo Real",
-        "content": "As habilidades desenvolvidas através da prática da Memória de Cores vão muito além do próprio jogo. O controle cognitivo aprimorado aumenta sua capacidade de focar em ambientes barulhentos, tomar decisões sob pressão, filtrar distrações e manter a atenção durante tarefas complexas. Essas aplicações práticas tornam o treino de Memória de Cores valioso para todos, independentemente da idade ou profissão."
+        "title": "Jogo de Cores e Efeito Stroop",
+        "content": "Escolha a cor da tinta ou a palavra conforme a regra ativa neste desafio cronometrado de atenção."
       }
     ],
     "howToUse": [
       {
-        "title": "Começando com a Memória de Cores",
+        "title": "Cálculo Mental Rápido",
         "steps": [
-          "Selecione o jogo na seção de ferramentas de memória",
-          "A interface é intuitiva e amigável"
-        ]
-      },
-      {
-        "title": "Configuração Inicial",
-        "steps": [
-          "Certifique-se de estar em um ambiente silencioso e livre de distrações",
-          "Posicione-se confortavelmente com seu dispositivo na altura dos olhos",
-          "Certifique-se de ter iluminação adequada e boa visibilidade da tela"
-        ]
-      },
-      {
-        "title": "Entendendo a Interface",
-        "steps": [
-          "A tela do jogo exibe palavras de cores com botões coloridos abaixo",
-          "Cada palavra aparece em uma cor de tinta específica",
-          "Familiarize-se com os botões de cores e suas posições"
-        ]
-      },
-      {
-        "title": "Mecânica de Jogo",
-        "steps": [
-          "Clique em 'Iniciar Jogo' para começar",
-          "Clique no botão correspondente à COR DA TINTA da palavra, e não à palavra em si",
-          "Suprima a resposta automática de leitura e foque na identificação da cor"
-        ]
-      },
-      {
-        "title": "Estratégia de Progressão",
-        "steps": [
-          "Comece devagar e foque na precisão em vez da velocidade",
-          "Não desanime com os erros iniciais",
-          "Conforme você pratica, desenvolverá um melhor controle inibitório"
-        ]
-      },
-      {
-        "title": "Recomendações de Prática",
-        "steps": [
-          "Pratique de 10 a 15 minutos diariamente",
-          "A consistência é mais importante do que sessões únicas longas",
-          "Monitore sua porcentagem de precisão e tempos de reação"
-        ]
-      },
-      {
-        "title": "Técnicas Cognitivas",
-        "steps": [
-          "Foque sua atenção na aparência visual das letras",
-          "Desfoque levemente a visão ou concentre-se na cor em si",
-          "Experimente diferentes estratégias de atenção"
+          "Escolha a cor da tinta ou a palavra conforme a regra ativa neste desafio cronometrado de atenção."
         ]
       }
     ],
     "howToImprove": [
       {
-        "title": "Estratégias para Aprimorar seu Desempenho na Memória de Cores",
-        "content": "Melhorar suas habilidades de Memória de Cores exige uma combinação de técnica, prática e compreensão dos princípios cognitivos."
-      },
-      {
-        "title": "Estratégias de Foco de Atenção",
-        "content": "Treine-se para focar nas propriedades visuais do texto em vez de lê-lo. Olhe para a cor em si, para o formato das letras ou para a aparência geral. Alguns jogadores acham útil 'desfocar' mentalmente a palavra ou focar na cor da tinta como um elemento visual separado do significado do texto."
-      },
-      {
-        "title": "Treino de Controle Inibitório",
-        "content": "Pratique suprimir a resposta automática de leitura. Quando vir uma palavra de cor, pause conscientemente antes de responder e redirecione sua atenção para a cor. Essa pausa permite que seu cérebro iniba o processo automático de leitura e ative o caminho de identificação da cor."
-      },
-      {
-        "title": "Técnicas de Processamento Visual",
-        "content": "Desenvolva um reconhecimento de cores mais rápido praticando a identificação de cores separadamente. Dedique tempo para identificar cores rapidamente sem a interferência de palavras. Isso fortalece o caminho de processamento de cores, tornando-o mais competitivo com o caminho de leitura durante as tarefas de Stroop."
-      },
-      {
-        "title": "Foco e Concentração",
-        "content": "Elimine totalmente as distrações durante o jogo. Feche abas desnecessárias do navegador, silencie notificações e crie um espaço de prática dedicado. A atenção plena melhora dramaticamente tanto a precisão quanto o tempo de reação. Distrações aumentam a carga cognitiva e tornam o controle inibitório mais difícil."
-      },
-      {
-        "title": "Treino Progressivo",
-        "content": "Comece com velocidades de apresentação mais lentas e aumente gradualmente conforme suas habilidades melhoram. Não tenha pressa para chegar aos níveis avançados; dominar o controle inibitório em velocidades mais baixas cria uma base sólida para um desempenho mais rápido. A progressão consistente evita a frustração e garante melhorias constantes."
-      },
-      {
-        "title": "Rotina de Prática Regular",
-        "content": "Estabeleça uma rotina diária de prática. Pesquisas mostram que 10 a 15 minutos de prática focada diariamente produzem melhores resultados do que sessões mais longas e menos frequentes. A consistência constrói caminhos de controle inibitório de forma mais eficaz do que a prática intensiva esporádica."
-      },
-      {
-        "title": "Fatores de Saúde Física",
-        "content": "Garanta sono adequado, nutrição correta e exercícios regulares. O desempenho cognitivo está diretamente ligado à saúde física. Cérebros bem descansados processam informações de forma mais eficiente e mantêm um melhor controle inibitório."
-      },
-      {
-        "title": "Análise de Erros",
-        "content": "Quando cometer erros, analise o que deu errado. Você leu a palavra em vez de identificar a cor? Estava distraído? Entender seus padrões de erro ajuda a desenvolver estratégias direcionadas de melhoria."
-      },
-      {
-        "title": "Treino Cruzado",
-        "content": "Combine a prática da Mem��ria de Cores com outros exercícios de atenção e controle cognitivo. O treino cruzado desenvolve diversas habilidades cognitivas que se complementam, criando um sistema de controle cognitivo geral mais robusto."
-      },
-      {
-        "title": "Paciência e Persistência",
-        "content": "A melhoria na Memória de Cores é gradual, mas mensurável. Tenha paciência com seu progresso e mantenha uma prática consistente. Ao longo de semanas e meses, você notará melhorias significativas tanto na precisão quanto no tempo de reação."
+        "title": "Jogo de Cores e Efeito Stroop",
+        "content": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       }
     ],
     "faqs": [
       {
-        "question": "Por que o Teste Stroop é tão difícil?",
-        "answer": "O Teste Stroop é difícil porque ler palavras é um processo automático e muito praticado, enquanto nomear cores exige mais esforço consciente. Seu cérebro precisa suprimir a resposta automática de leitura para identificar a cor, criando interferência cognitiva. Esse conflito torna a tarefa desafiadora, mas treinável."
-      },
-      {
-        "question": "O que é uma boa pontuação de precisão?",
-        "answer": "Manter a precisão acima de 95% enquanto responde rapidamente é sinal de um forte controle cognitivo. Inicialmente, a precisão pode ser menor à medida que você aprende a superar o Efeito Stroop. Foque em melhorar a precisão primeiro e, em seguida, aumente gradualmente a velocidade mantendo alta precisão."
-      },
-      {
-        "question": "Com que frequência devo praticar a Memória de Cores?",
-        "answer": "Para resultados ótimos, pratique de 10 a 15 minutos diariamente. A consistência é mais valiosa do que sessões únicas longas. A prática diária regular cria caminhos de controle inibitório mais fortes do que a prática intensiva esporádica. Se você perder um dia, não se preocupe — basta retomar sua rotina no dia seguinte."
-      },
-      {
-        "question": "A Memória de Cores pode melhorar meu foco na vida diária?",
-        "answer": "Sim, pesquisas demonstram que o treino de Stroop é transferido para tarefas de atenção e foco no mundo real. As habilidades cognitivas desenvolvidas — atenção seletiva, controle inibitório e flexibilidade cognitiva — aplicam-se amplamente a situações que exigem atenção focada e resistência a distrações."
-      },
-      {
-        "question": "Por que ��s vezes tenho um desempenho melhor do que outras?",
-        "answer": "O desempenho varia com base em vários fatores: fadiga, níveis de estresse, hora do dia, distrações e saúde física. Seu melhor desempenho normalmente ocorre quando você está bem descansado, focado e em um ambiente silencioso. Monitore seus padrões de desempenho para identificar os horários ótimos de prática."
-      },
-      {
-        "question": "Devo focar na velocidade ou na precisão?",
-        "answer": "Inicialmente, priorize a precisão em vez da velocidade. Domine os fundamentos da identificação precisa de cores enquanto suprime as respostas de leitura antes de tentar um desempenho mais rápido. Assim que a precisão for consistente, aumente gradualmente a velocidade. Os melhores jogadores combinam alta precisão e tempos de reação rápidos."
-      },
-      {
-        "question": "Crianças podem se beneficiar do treino de Memória de Cores?",
-        "answer": "Com certeza. A Memória de Cores é excelente para o desenvolvimento cognitivo infantil. Ela aprimora a atenção seletiva, o controle inibitório e a flexibilidade cognitiva — habilidades cruciais para o sucesso acadêmico e a autorregulação. Supervisione crianças mais novas e ajuste os níveis de dificuldade de acordo."
-      },
-      {
-        "question": "A idade afeta o desempenho na Memória de Cores?",
-        "answer": "Embora os mais jovens frequentemente tenham vantagens na velocidade de processamento, pessoas de todas as idades podem melhorar seu controle cognitivo através da prática. Adultos mais velhos se beneficiam significativamente do treino de Stroop, mantendo e até melhorando a função de controle inibitório."
-      },
-      {
-        "question": "O que devo fazer se não estiver melhorando?",
-        "answer": "Se o progresso estagnar, tente diferentes estratégias: técnicas de foco de atenção, velocidades de prática mais lentas ou pequenas pausas entre as sessões. Às vezes, um breve período de descanso permite que seu cérebro consolide o aprendizado. Certifique-se também de estar bem descansado e praticando em um ambiente livre de distrações."
-      },
-      {
-        "question": "A Memória de Cores pode ajudar com distúrbios de atenção?",
-        "answer": "O treino de Memória de Cores pode ser benéfico para a melhoria da atenção, pois exige foco sustentado e controle inibitório. No entanto, não substitui o tratamento profissional. Consulte profissionais de saúde para um gerenciamento abrangente de distúrbios de atenção."
-      },
-      {
-        "question": "É melhor praticar no mesmo horário todos os dias?",
-        "answer": "Embora a consistência seja valiosa, praticar no seu horário ideal do dia pode ser mais importante. Algumas pessoas têm um desempenho melhor de manhã quando estão descansadas, enquanto outras atingem o pico à tarde. Experimente para encontrar seu melhor horário pessoal de prática."
-      },
-      {
-        "question": "Quanto tempo leva para ver melhorias?",
-        "answer": "A maioria dos jogadores nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos normalmente ocorrem ao longo de 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Monitore sua precisão e tempos de reação para visualizar seu progresso ao longo do tempo."
+        "question": "Jogo de Cores e Efeito Stroop",
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       }
     ]
   },
@@ -1263,7 +1098,7 @@
       },
       {
         "title": "Treinamento Progressivo",
-        "content": "Comece com formas facilmente distingu��veis e evolua gradualmente para distrações mais semelhantes. Não tenha pressa para ir direto aos níveis avançados; dominar a discriminação visual em níveis mais fáceis cria uma base sólida."
+        "content": "Comece com formas facilmente distinguíveis e evolua gradualmente para distrações mais semelhantes. Não tenha pressa para ir direto aos níveis avançados; dominar a discriminação visual em níveis mais fáceis cria uma base sólida."
       },
       {
         "title": "Cronograma de Prática Regular",
@@ -1333,7 +1168,7 @@
       },
       {
         "question": "Quanto tempo leva para ver melhorias?",
-        "answer": "A maioria dos jogadores nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos normalmente ocorrem ao longo de 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Acompanhe suas pontuações e taxas de precisão para visualizar seu progresso ao longo do tempo."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       }
     ]
   },
@@ -1529,7 +1364,7 @@
       },
       {
         "question": "Quanto tempo leva para notar melhorias?",
-        "answer": "A maioria dos jogadores nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos ocorrem tipicamente ao longo de 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Acompanhe a quantidade de seus movimentos para visualizar seu progresso ao longo do tempo."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       }
     ]
   },
@@ -1541,7 +1376,7 @@
       },
       {
         "title": "Compreendendo o Tempo de Reação",
-        "content": "O tempo de reação �� o intervalo entre a apresentação de um estímulo e a sua resposta a ele. O tempo de reação visual mede especificamente quão rapidamente seu cérebro processa informações visuais e inicia uma resposta motora. Ao realizar um Teste de Tempo de Reação, você está medindo a velocidade da sua via de processamento visual, do olho para o cérebro e para a mão, treinando múltiplos sistemas neurais simultaneamente."
+        "content": "O tempo de reação é o intervalo entre a apresentação de um estímulo e a sua resposta a ele. O tempo de reação visual mede especificamente quão rapidamente seu cérebro processa informações visuais e inicia uma resposta motora. Ao realizar um Teste de Tempo de Reação, você está medindo a velocidade da sua via de processamento visual, do olho para o cérebro e para a mão, treinando múltiplos sistemas neurais simultaneamente."
       },
       {
         "title": "A Ciência por Trás do Tempo de Reação",
@@ -1691,7 +1526,7 @@
       },
       {
         "question": "Quanto tempo leva para notar melhorias?",
-        "answer": "A maioria das pessoas nota melhorias em 1 a 2 semanas de prática consistente. Ganhos significativos ocorrem tipicamente ao longo de 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Acompanhe seus tempos de reação médios e melhores para visualizar seu progresso ao longo do tempo."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       }
     ]
   },
@@ -1816,7 +1651,7 @@
       },
       {
         "question": "Quanto tempo leva para ver melhorias?",
-        "answer": "A maioria das pessoas nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos ocorrem tipicamente ao longo de 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Acompanhe seus tempos de reação para visualizar o progresso."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       }
     ]
   },
@@ -1941,7 +1776,7 @@
       },
       {
         "question": "Quanto tempo leva para notar melhorias?",
-        "answer": "A maioria dos jogadores nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos geralmente ocorrem ao longo de 4 a 8 semanas. A melhoria de longo prazo continua por meses com a prática regular. Acompanhe suas pontuações para visualizar seu progresso."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       }
     ]
   },
@@ -2066,7 +1901,7 @@
       },
       {
         "question": "Quanto tempo leva para ver melhorias?",
-        "answer": "A maioria das pessoas nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos ocorrem tipicamente ao longo de 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Acompanhe sua precisão de detecção para visualizar o progresso."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       }
     ]
   },
@@ -2183,7 +2018,7 @@
       },
       {
         "question": "Quanto tempo leva para ver melhorias?",
-        "answer": "A maioria das pessoas nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos geralmente ocorrem ao longo de 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Acompanhe seus tempos de reação para visualizar o progresso."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       }
     ]
   },
@@ -2292,7 +2127,7 @@
       },
       {
         "question": "Quanto tempo leva para ver melhorias?",
-        "answer": "A maioria das pessoas nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos geralmente ocorrem ao longo de 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Acompanhe suas melhores pontuações para visualizar o progresso."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       },
       {
         "question": "O Teste de CPS pode causar lesões?",
@@ -2446,7 +2281,7 @@
       },
       {
         "question": "Quanto tempo leva para notar melhorias?",
-        "answer": "A maioria das pessoas nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos geralmente ocorrem em um período de 4 a 8 semanas. A melhoria de longo prazo continua por meses com a prática regular. Acompanhe seu WPM e sua precisão para visualizar o progresso."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       }
     ]
   },
@@ -2458,7 +2293,7 @@
       },
       {
         "title": "Entendendo a Aritmética Mental",
-        "content": "A aritm��tica mental é a habilidade de realizar cálculos matemáticos de cabeça, sem o uso de auxílios externos. Ao praticar o Speed Math, você treina múltiplos sistemas cognitivos, incluindo a memória de trabalho para reter números, o processamento numérico para manipular valores e funções executivas para estratégias de resolução de problemas. Esse treino abrangente melhora tanto a velocidade quanto a precisão dos cálculos."
+        "content": "A aritmética mental é a habilidade de realizar cálculos matemáticos de cabeça, sem o uso de auxílios externos. Ao praticar o Speed Math, você treina múltiplos sistemas cognitivos, incluindo a memória de trabalho para reter números, o processamento numérico para manipular valores e funções executivas para estratégias de resolução de problemas. Esse treino abrangente melhora tanto a velocidade quanto a precisão dos cálculos."
       },
       {
         "title": "A Ciência por Trás do Speed Math",
@@ -2592,7 +2427,7 @@
       },
       {
         "question": "Quanto tempo leva para notar melhorias?",
-        "answer": "A maioria das pessoas nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos geralmente ocorrem em 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Acompanhe suas pontuações para visualizar o progresso."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       },
       {
         "question": "Devo focar em velocidade ou precisão?",
@@ -2701,7 +2536,7 @@
       },
       {
         "question": "Quanto tempo leva para ver melhorias?",
-        "answer": "A maioria das pessoas nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos geralmente ocorrem ao longo de 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Acompanhe sua porcentagem de precisão para visualizar o progresso."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       },
       {
         "question": "Devo focar em velocidade ou precisão?",
@@ -2818,7 +2653,7 @@
       },
       {
         "question": "Quanto tempo leva para ver melhorias?",
-        "answer": "A maioria das pessoas nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos ocorrem tipicamente ao longo de 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Acompanhe suas pontuações para visualizar o progresso."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       },
       {
         "question": "Devo focar na velocidade ou na precisão?",
@@ -2980,7 +2815,7 @@
       },
       {
         "question": "Quanto tempo leva para notar melhorias?",
-        "answer": "A maioria das pessoas nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos normalmente ocorrem ao longo de 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Acompanhe sua precisão para visualizar o progresso."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       },
       {
         "question": "O Aim Trainer pode causar fadiga ou tensão nas mãos?",
@@ -3099,7 +2934,7 @@
       },
       {
         "question": "Quanto tempo leva para ver melhorias?",
-        "answer": "A maioria das pessoas nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos geralmente ocorrem ao longo de 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Acompanhe seus tempos de reação para visualizar o progresso."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       }
     ]
   },
@@ -3258,7 +3093,7 @@
       },
       {
         "question": "Quanto tempo leva para ver melhorias?",
-        "answer": "A maioria das pessoas nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos normalmente ocorrem ao longo de 4 a 8 semanas. A melhoria de longo prazo continua por meses com a prática regular. Acompanhe suas pontuações para visualizar o progresso."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       },
       {
         "question": "Devo me concentrar na velocidade ou na precisão?",
@@ -3266,7 +3101,7 @@
       },
       {
         "question": "O Math Flash Cards pode ajudar no trabalho profissional?",
-        "answer": "Sim, a aritmética mental aprimorada melhora o desempenho profissional em áreas que exigem trabalho num��rico. Contadores, engenheiros, analistas e profissionais de negócios se beneficiam de cálculos mais rápidos e melhor senso numérico."
+        "answer": "Sim, a aritmética mental aprimorada melhora o desempenho profissional em áreas que exigem trabalho numérico. Contadores, engenheiros, analistas e profissionais de negócios se beneficiam de cálculos mais rápidos e melhor senso numérico."
       }
     ]
   },
@@ -3424,7 +3259,7 @@
       },
       {
         "question": "Quanto tempo leva para ver melhorias?",
-        "answer": "A maioria das pessoas nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos geralmente ocorrem ao longo de 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Monitore sua precisão para visualizar o progresso."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       },
       {
         "question": "Devo focar em velocidade ou precisão?",
@@ -3595,7 +3430,7 @@
       },
       {
         "question": "Quanto tempo leva para notar melhorias?",
-        "answer": "A maioria das pessoas nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos normalmente ocorrem em 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Acompanhe sua precisão para visualizar o progresso."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       },
       {
         "question": "Devo focar na velocidade ou na precisão?",
@@ -3797,7 +3632,7 @@
       },
       {
         "question": "Quanto tempo leva para notar melhorias?",
-        "answer": "A maioria das pessoas nota melhorias dentro de 1 a 2 semanas de prática consistente. Ganhos significativos geralmente ocorrem ao longo de 4 a 8 semanas. A melhoria a longo prazo continua por meses com a prática regular. Monitore sua precisão e velocidade para visualizar o progresso."
+        "answer": "O ritmo de progresso varia de pessoa para pessoa conforme o dispositivo e a prática. Compare sessões na mesma dificuldade."
       },
       {
         "question": "O Teste de Entrada de Dados pode ajudar em outras tarefas de digitação?",
@@ -4218,7 +4053,7 @@
       },
       {
         "title": "Tríade de Métricas",
-        "content": "Observe os acertos, a precisão e o CPS juntos. Aumentar o CPS com queda na precis��o não é progresso."
+        "content": "Observe os acertos, a precisão e o CPS juntos. Aumentar o CPS com queda na precisão não é progresso."
       }
     ],
     "howToUse": [
@@ -4338,7 +4173,7 @@
       },
       {
         "title": "Agrupamento e Capacidade",
-        "content": "A capacidade de aten��ão para o MOT é limitada. Adicionar alvos não aumenta a dificuldade de forma linear — muitas vezes ela desaba abruptamente. Respeite esse limite; treine logo abaixo dele."
+        "content": "A capacidade de atenção para o MOT é limitada. Adicionar alvos não aumenta a dificuldade de forma linear — muitas vezes ela desaba abruptamente. Respeite esse limite; treine logo abaixo dele."
       },
       {
         "title": "Paralelo com Esportes",
@@ -4832,7 +4667,7 @@
       },
       {
         "title": "Respostas Prepotentes",
-        "content": "Quando a maioria das tentativas pede Go, seu sistema motor se prepara para pressionar por padrão. As tentativas No-Go medem se você consegue cancelar essa preparaç��o a tempo — a essência do controle inibitório."
+        "content": "Quando a maioria das tentativas pede Go, seu sistema motor se prepara para pressionar por padrão. As tentativas No-Go medem se você consegue cancelar essa preparação a tempo — a essência do controle inibitório."
       },
       {
         "title": "Compromisso entre Velocidade e Precisão",

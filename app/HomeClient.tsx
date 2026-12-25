@@ -34,6 +34,7 @@ import {
 } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/context";
 import { ToolIcon } from "@/components/ToolIcon";
+import { ToolThumbnail } from "@/components/ToolThumbnail";
 import {
     ExpandableShowcaseDeck,
     SpotlightSurface,
@@ -43,6 +44,8 @@ import { ToolPreviewArt } from "@/components/graphics/ToolPreviewArt";
 import { ReturnEngagementSection } from "@/components/ReturnEngagementSection";
 import { ToolFinderSection } from "@/components/ToolFinderSection";
 import { getToolClarity } from "@/lib/tool-clarity";
+import { PUZZLE_LIST } from "@/lib/puzzles/meta";
+import { TOOL_COUNT } from "@/config/tool-mapping";
 
 interface ToolItem {
     id: string;
@@ -67,20 +70,28 @@ const ARENA_DIRECTORY: ArenaDirectorySection[] = [
         id: "puzzles",
         number: "01",
         shortLabel: "Logic Puzzles",
-        arenaName: "Mensa Logic & Word Puzzles",
-        summary: "Nine daily logic and word games with 1,200+ uniquely verified levels each, from Warmup to Mensa.",
+        arenaName: "Daily Logic & Word Puzzles",
+        summary: "Daily logic, number, and native word games with verified unique solutions plus printable A4 and US Letter packs.",
         tools: [
+            { id: "nonogram", titleFallback: "Nonogram", href: "/puzzles/nonogram", icon: LayoutGrid, difficulty: "Medium", desc: "Use row and column run clues to reveal verified 5×5 and 10×10 picture grids." },
+            { id: "sudoku", titleFallback: "Classic 9×9 Sudoku", href: "/puzzles/sudoku", icon: Grid3X3, difficulty: "Medium", desc: "Fill every row, column, and 3×3 box with digits 1–9 cleanly." },
+            { id: "word-search", titleFallback: "Word Search", href: "/puzzles/word-search", icon: Compass, difficulty: "Easy", desc: "Locate curated native-language words across 16 languages." },
             { id: "queens", titleFallback: "Queens", href: "/puzzles/queens", icon: Crown, difficulty: "Hard", desc: "Place one queen per row, column, and colored region with zero touching diagonals." },
             { id: "tango", titleFallback: "Tango", href: "/puzzles/tango", icon: Sun, difficulty: "Medium", desc: "Fill every row and column with equal Suns and Moons while obeying = and × clues." },
             { id: "zip", titleFallback: "Zip", href: "/puzzles/zip", icon: Route, difficulty: "Medium", desc: "Draw one unbroken path connecting numbered checkpoints in order and filling every cell." },
             { id: "mini-sudoku", titleFallback: "Mini Sudoku", href: "/puzzles/mini-sudoku", icon: Grid3X3, difficulty: "Medium", desc: "Solve uniquely verified 6×6 Sudoku boards with 2×3 shaded regions and pencil notes." },
             { id: "patches", titleFallback: "Patches", href: "/puzzles/patches", icon: LayoutGrid, difficulty: "Hard", desc: "Partition the grid into exact non-overlapping shapes matching every area clue." },
+            { id: "kakuro", titleFallback: "Kakuro", href: "/puzzles/kakuro", icon: Layers, difficulty: "Hard", desc: "Fill crossing horizontal and vertical runs with unique digits matching each sum." },
+            { id: "hashi", titleFallback: "Hashi Bridges", href: "/puzzles/hashi", icon: Route, difficulty: "Medium", desc: "Connect numbered islands into one single network without crossing bridges." },
+            { id: "minesweeper", titleFallback: "Minesweeper", href: "/puzzles/minesweeper", icon: Target, difficulty: "Medium", desc: "Clear all safe cells using adjacent mine numbers in Classic or No-Guess mode." },
+            { id: "anagram", titleFallback: "Word Scramble", href: "/puzzles/anagram", icon: BookOpen, difficulty: "Easy", desc: "Reorder scrambled native letter tiles across 16 languages." },
             { id: "sumbreak", titleFallback: "Sumbreak", href: "/puzzles/sumbreak", icon: Layers, difficulty: "Medium", desc: "Slide and merge identical numbers around stone blockers to hit each level target." },
             { id: "wend", titleFallback: "Wend", href: "/puzzles/wend", icon: Compass, difficulty: "Medium", desc: "Weave through connected letters so every tile in the grid is used exactly once." },
             { id: "pinpoint", titleFallback: "Pinpoint", href: "/puzzles/pinpoint", icon: Target, difficulty: "Hard", desc: "Deduce the shared category behind up to five progressive clue words." },
             { id: "crossclimb", titleFallback: "Crossclimb", href: "/puzzles/crossclimb", icon: ArrowUpDown, difficulty: "Hard", desc: "Solve and order one-letter-different ladder words to unlock top and bottom clues." },
             { id: "mini-crossword", titleFallback: "5×5 Mini Crossword", href: "/puzzles/mini-crossword", icon: Grid3X3, difficulty: "Easy", desc: "Solve a crisp daily 5×5 crossword with Across & Down clues and shareable solve times." },
             { id: "connections", titleFallback: "Connections 4×4", href: "/puzzles/connections", icon: LayoutGrid, difficulty: "Medium", desc: "Sort 16 words into four hidden categories with One Away hints and emoji grids." },
+            { id: "print", titleFallback: "Printable Puzzle Packs", href: "/puzzles/print", icon: BookOpen, difficulty: "Easy", desc: "Print grayscale A4 or US Letter Sudoku, Nonogram, Kakuro, and Word Search sheets." },
         ],
     },
     {
@@ -245,15 +256,15 @@ const ARENA_DIRECTORY: ArenaDirectorySection[] = [
 ];
 
 const FLAGSHIP_PUZZLE_LINKS = [
+    { name: "Nonogram", href: "/puzzles/nonogram", note: "Picture logic" },
+    { name: "9×9 Sudoku", href: "/puzzles/sudoku", note: "Classic grid" },
+    { name: "Word Search", href: "/puzzles/word-search", note: "16 languages" },
     { name: "Queens", href: "/puzzles/queens", note: "Region logic" },
     { name: "Tango", href: "/puzzles/tango", note: "Sun & Moon balance" },
-    { name: "Zip", href: "/puzzles/zip", note: "Hamiltonian path" },
-    { name: "Mini Sudoku", href: "/puzzles/mini-sudoku", note: "6×6 deduction" },
-    { name: "Patches", href: "/puzzles/patches", note: "Area partitioning" },
-    { name: "Sumbreak", href: "/puzzles/sumbreak", note: "Number merge" },
-    { name: "Wend", href: "/puzzles/wend", note: "Letter weave" },
-    { name: "Pinpoint", href: "/puzzles/pinpoint", note: "5-clue category" },
-    { name: "Crossclimb", href: "/puzzles/crossclimb", note: "Word ladder" },
+    { name: "Kakuro", href: "/puzzles/kakuro", note: "Cross sums" },
+    { name: "Hashi Bridges", href: "/puzzles/hashi", note: "Connected islands" },
+    { name: "Minesweeper", href: "/puzzles/minesweeper", note: "No-Guess mode" },
+    { name: "Printable Packs", href: "/puzzles/print", note: "A4 & Letter PDF" },
 ];
 
 const SHOWCASE_DECK_ITEMS: ShowcaseDeckItem[] = [
@@ -261,9 +272,9 @@ const SHOWCASE_DECK_ITEMS: ShowcaseDeckItem[] = [
         id: "puzzles-deck",
         indexLabel: "01 · PUZZLES",
         title: "Logic Puzzles",
-        kicker: "Mensa",
-        summary: "Nine deterministic logic and word games with 1,200+ uniquely verified levels each, conflict hints, and zero sign-up friction.",
-        stat: "10,800+ lvl",
+        kicker: "Daily",
+        summary: "Nonogram, 9×9 Sudoku, Queens, Tango, Zip, Word Search, Kakuro, Hashi, Minesweeper, and printable sheets.",
+        stat: `${PUZZLE_LIST.length} puzzles`,
         href: "/puzzles",
         artId: "queens",
         sketchId: "puzzles",
@@ -309,7 +320,7 @@ const SHOWCASE_DECK_ITEMS: ShowcaseDeckItem[] = [
 
 export default function HomeClient() {
     const { t, getLocalizedHref } = useTranslation();
-    const [activeArena, setActiveArena] = useState<string>("puzzles");
+    const [activeArena, setActiveArena] = useState<string>("all");
 
     const visibleArenas =
         activeArena === "all"
@@ -343,7 +354,7 @@ export default function HomeClient() {
                             href={getLocalizedHref("/tools")}
                             className="inline-flex items-center gap-1.5 text-sm font-medium text-[#1E40AF] hover:underline underline-offset-4 w-fit"
                         >
-                            <span>View full 80-tool catalog</span>
+                            <span>View full {TOOL_COUNT}-tool catalog</span>
                             <ArrowRight className="w-4 h-4" aria-hidden="true" />
                         </Link>
                     </div>
@@ -352,20 +363,20 @@ export default function HomeClient() {
                     <ExpandableShowcaseDeck items={SHOWCASE_DECK_ITEMS} />
 
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-2">
-                        {/* Primary Lead Feature (7 cols): Mensa Logic & Word Puzzles */}
+                        {/* Primary Lead Feature (7 cols): Daily Logic & Word Puzzles */}
                         <SpotlightSurface className="lg:col-span-7 surface-elevated rounded-2xl p-6 sm:p-8 flex flex-col justify-between gap-6">
                             <div className="space-y-3">
                                 <div className="flex items-center justify-between gap-4 text-xs text-[#66635B]">
                                     <span className="font-mono font-semibold uppercase tracking-[0.12em] text-[#1E40AF]">
                                         Daily Logic Edition
                                     </span>
-                                    <span className="font-mono tabular-nums">9 Games · 10,800+ Levels</span>
+                                    <span className="font-mono tabular-nums">{PUZZLE_LIST.length} Games + Print Packs</span>
                                 </div>
                                 <h3 className="font-serif text-2xl sm:text-[1.75rem] font-medium text-[#161614] leading-snug">
-                                    Nine handcrafted logic &amp; word puzzles built for daily focus
+                                    Daily logic, number &amp; native word puzzles built for focus
                                 </h3>
                                 <p className="text-sm sm:text-base text-[#57554E] leading-relaxed max-w-2xl">
-                                    From Queens and Tango to Zip, Mini Sudoku, and Crossclimb—each puzzle runs 1,200+ deterministic levels with clean boards, conflict checks, and zero sign-up friction.
+                                    From Nonogram, 9×9 Sudoku, Queens, and Tango to Word Search, Kakuro, Hashi, and Minesweeper—verified puzzles with unique solutions, daily boards, and printable A4/Letter sheets.
                                 </p>
                             </div>
 
@@ -594,8 +605,8 @@ export default function HomeClient() {
                                     </Link>
                                 </div>
 
-                                {/* Hairline-Divided Catalog Grid with Plain-English Time & Control Cues */}
-                                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 border-t border-l border-[#E6E3DB] bg-white rounded-2xl overflow-hidden shadow-[0_1px_2px_rgba(22,22,20,0.03)]">
+                                {/* H5 Game Portal Thumbnail Card Grid */}
+                                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
                                     {category.tools.map((tool) => {
                                         const clarity = getToolClarity(tool.href);
                                         return (
@@ -603,40 +614,30 @@ export default function HomeClient() {
                                                 key={tool.href}
                                                 href={getLocalizedHref(tool.href)}
                                                 prefetch={false}
-                                                className="group border-r border-b border-[#E6E3DB] p-5 hover:bg-[#FAF9F6] transition-colors flex flex-col justify-between gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#1E40AF]"
+                                                className="group rounded-2xl border border-[#E6E3DB] bg-white overflow-hidden shadow-xs hover:border-[#1E40AF] hover:shadow-md transition-all flex flex-col justify-between focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#1E40AF]"
                                             >
-                                                <div className="space-y-3">
-                                                    <div className="flex items-start justify-between gap-2">
-                                                        <ToolIcon
-                                                            toolId={tool.href}
-                                                            variant="3d"
-                                                            size="md"
-                                                            title={clarity.title}
-                                                        />
-                                                        <span className="text-[11px] font-mono text-[#66635B] text-right leading-tight">
-                                                            {clarity.duration}
-                                                            <span className="block text-[#66635B]">
-                                                                {clarity.controls}
-                                                            </span>
-                                                        </span>
-                                                    </div>
-
-                                                    <div>
-                                                        <h4 className="text-[15px] font-semibold text-[#161614] group-hover:text-[#1E40AF] transition-colors mb-1">
+                                                <div>
+                                                    <ToolThumbnail
+                                                        href={tool.href}
+                                                        title={clarity.title}
+                                                        badge={clarity.duration}
+                                                    />
+                                                    <div className="p-4 space-y-1.5">
+                                                        <h4 className="text-[15px] font-semibold text-[#161614] group-hover:text-[#1E40AF] transition-colors">
                                                             {clarity.title}
                                                         </h4>
-                                                        <p className="text-xs sm:text-[13px] text-[#57554E] leading-relaxed">
+                                                        <p className="text-xs text-[#57554E] leading-relaxed line-clamp-2">
                                                             {clarity.plainSummary}
                                                         </p>
                                                     </div>
                                                 </div>
 
-                                                <div className="flex items-center justify-between text-xs font-medium text-[#66635B] group-hover:text-[#1E40AF] transition-colors pt-2 border-t border-[#F3F1EB]">
-                                                    <span>Open tool</span>
-                                                    <ArrowUpRight
-                                                        className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                                                        aria-hidden="true"
-                                                    />
+                                                <div className="px-4 py-2.5 flex items-center justify-between text-[11px] font-mono text-[#66635B] border-t border-[#F3F1EB] bg-[#FAF9F6]">
+                                                    <span>{clarity.controls}</span>
+                                                    <span className="inline-flex items-center gap-1 font-sans font-semibold text-[#1E40AF]">
+                                                        <span>Open</span>
+                                                        <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                                                    </span>
                                                 </div>
                                             </Link>
                                         );
@@ -668,6 +669,16 @@ export default function HomeClient() {
                                 "Scores are reported plainly—milliseconds, spans, words per minute, and accuracy—never clinical diagnoses or fabricated percentiles. Start with a baseline, practice in focused 10–15 minute blocks, and inspect the methodology whenever you want the context behind a number."
                             )}
                         </p>
+                        <div className="pt-2">
+                            <Link
+                                href={getLocalizedHref("/blog")}
+                                prefetch={false}
+                                className="inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-lg bg-[#161614] hover:bg-[#2C2B27] text-[#FAF9F6] text-xs sm:text-sm font-semibold transition-colors touch-manipulation"
+                            >
+                                <span>{t("homeContent.visitBlog", "Read the Blog")}</span>
+                                <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                            </Link>
+                        </div>
                     </div>
 
                     <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 border-t border-[#E6E3DB]">

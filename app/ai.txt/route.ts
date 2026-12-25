@@ -11,7 +11,7 @@ export function GET() {
         `Site-URL: ${base}`, `Sitemap: ${base}/sitemap.xml`,
         `LLM-Summary: ${base}/llms.txt`, `LLM-Full: ${base}/llms-full.txt`,
         `Languages: ${AVAILABLE_LANGUAGES.join(', ')}`,
-        `Description: ${TOOL_COUNT} free browser-based cognitive benchmarks, millisecond reaction & memory tests, 9 Mensa logic & word puzzles (10,800+ levels), STEM physics labs, 3D WebGL simulations, classics (Wordle, Tetris, Chess), and study tools.`,
+        `Description: ${TOOL_COUNT} free browser-based cognitive benchmarks, millisecond reaction & memory tests, 9 daily logic & word puzzles (10,800+ levels), STEM physics labs, 3D WebGL simulations, classics (Wordle, Tetris, Chess), and study tools.`,
         `Puzzles-Hub: ${base}/puzzles`,
         `Methodology: ${base}/methodology`,
         'Data: No verified global benchmark dataset is published. Personal scores are not population norms or clinical assessments.',

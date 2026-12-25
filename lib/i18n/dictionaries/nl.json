@@ -136,7 +136,7 @@
     "initializeTest": "Start Test",
     "calibrationComplete": "Kalibratie Voltooid",
     "finalScore": "Eindscore:",
-    "newRecord": "Nieuw Record!",
+    "newRecord": "Nieuw record!",
     "recalibrate": "Opnieuw Proberen",
     "menu": "Menu",
     "seen": "Gezien",
@@ -147,7 +147,18 @@
     "diffHard": "Moeilijk",
     "diffProfessional": "Professioneel",
     "diffExpert": "Expert",
-    "telemetryStream": "TELEMETRIE_STREAM"
+    "telemetryStream": "TELEMETRIE_STREAM",
+    "play": "Spelen",
+    "playAgain": "Opnieuw",
+    "selectLevel": "Niveau kiezen",
+    "remainingLives": "Resterende levens",
+    "accuracy": "Nauwkeurigheid",
+    "submit": "Controleren",
+    "roundComplete": "Ronde voltooid",
+    "roundOver": "Ronde voorbij",
+    "endRound": "Stoppen",
+    "pts": "pt",
+    "mode": "Modus"
   },
   "stats": {
     "score": "Score",
@@ -211,12 +222,12 @@
       "desc": "Vergroot je visuele retentie en ruimtelijke patroonherkenning. Test je visuele geheugen door oplichtende rasterpatronen op een groeiende matrix te onthouden. Gratis human benchmark-tool."
     },
     "color-memory": {
-      "title": "Kleurgeheugentest",
-      "desc": "Daag je chromatische geheugen en visuele aandacht uit. Onthoud snel wisselende kleurenreeksen en train je cognitieve flexibiliteit met onze gratis Kleurgeheugentest."
+      "title": "Kleurmatching & Stroop-spel",
+      "desc": "Kies de bijpassende inktkleur of het geschreven woord volgens de actieve regel in dit Stroop-spel."
     },
     "color": {
-      "title": "Kleurgeheugentest",
-      "desc": "Daag je chromatische geheugen en visuele aandacht uit. Onthoud snel wisselende kleurenreeksen en train je cognitieve flexibiliteit met onze gratis Kleurgeheugentest."
+      "title": "Kleurmatching & Stroop-spel",
+      "desc": "Kies de bijpassende inktkleur of het geschreven woord volgens de actieve regel in dit Stroop-spel."
     },
     "shape-memory": {
       "title": "Vormgeheugentest",
@@ -940,5 +951,108 @@
       "faq2Q": "Wat is de beste manier om op te warmen voor een ranked match?",
       "faq2A": "Een gedegen pre-game warm-up moet 5-10 minuten duren en bestaan uit progressief snellere bewegingen. We raden deze volgorde aan: 2 minuten Aim Trainer om de basisnauwkeurigheid vast te stellen, 3 minuten Target Tracking voor soepele bewegingen en 2 minuten Flick Shot om je snelheidslimieten op te zoeken."
     }
+  },
+  "priorityGames": {
+    "speedMath": {
+      "title": "Hoofdrekenen: uitdaging van 60 seconden",
+      "subtitle": "REKENEN MET TIJDLIMIET",
+      "engineLabel": "TIMER KLAAR",
+      "cardTitle": "Snel Hoofdrekenen",
+      "desc": "Hoeveel sommen los je in één minuut op? Kies Normaal, klik op Spelen en voer je antwoorden in.",
+      "answerPlaceholder": "Typ antwoord...",
+      "submitBtn": "ANTWOORD INDIENEN",
+      "diff_beginner": "Optellen & aftrekken · 1–10 · 45s · 5 levens",
+      "diff_easy": "Plus, min & keer · 1–12 · 45s · 3 levens",
+      "diff_normal": "Alle vier bewerkingen · 1–20 · 60s · 3 levens",
+      "diff_hard": "Meerstapssommen · 1–30 · 60s · 3 levens",
+      "diff_professional": "Vergelijkingen oplossen (x) · 60s · 3 levens"
+    },
+    "reaction": {
+      "title": "Online reactietijdtest",
+      "subtitle": "VISUELE REACTIETEST (MS)",
+      "cardTitle": "Visuele Reactietest",
+      "desc": "Wacht tot het groene signaal verschijnt en klik of tik zo snel mogelijk over 5 rondes.",
+      "startBtn": "Spelen",
+      "armPrompt": "Tik of druk op Spatie",
+      "waitPrompt": "Wacht op groen...",
+      "waitHint": "Klik niet vóór het signaal",
+      "fauxTitle": "Wacht — afleidingssignaal",
+      "fauxHint": "Alleen bij groen klikken",
+      "tapNow": "Klik nu!",
+      "tapHint": "Klik of druk op Spatie",
+      "tooEarly": "Te vroeg",
+      "earlyPenaltyMsg": "Voor groen geklikt (+1000 ms). Tik om door te gaan.",
+      "earlyFreeMsg": "Voor groen geklikt. Tik om opnieuw te proberen.",
+      "nextTrialHint": "Tik of druk op Spatie voor de volgende poging",
+      "breakdownLabel": "Overzicht pogingen",
+      "targetFull": "Hele vlak",
+      "targetDot": "Bewegend doel",
+      "penaltyNone": "Geen",
+      "diff_beginner": "Overal tikken · Lange pauze · Geen straf",
+      "diff_easy": "Overal tikken · Standaard · Alleen melding",
+      "diff_normal": "Overal tikken · Standaard · Fouten tellen",
+      "diff_hard": "Afleidingen · Korte pauze · Fouten tellen",
+      "diff_professional": "Bewegend doel · Afleidingen · Snel"
+    },
+    "typing": {
+      "title": "Typesnelheidstest",
+      "subtitle": "WPM & NAUWKEURIGHEID",
+      "engineLabel": "TELLER GEREED",
+      "cardTitle": "Typetest",
+      "desc": "Kies een testduur, typ de tekst op het scherm en bekijk je snelheid en nauwkeurigheid.",
+      "timeLabel": "Tijd",
+      "textLabel": "Tekst",
+      "proseLabel": "Proza",
+      "quoteLabel": "Citaat",
+      "codeLabel": "Code",
+      "clickToType": "[ KLIK OM TE TYPEN ]",
+      "wpmLabel": "WPM",
+      "strikesLabel": "Fouten",
+      "diff_beginner": "Kleine letters · 60s · Geen foutenlimiet",
+      "diff_easy": "Eenvoudige zinnen · 60s · Geen limiet",
+      "diff_normal": "Volledige alinea's · 60s · Max. 10 fouten",
+      "diff_hard": "Codefragmenten · 60s · Max. 5 fouten",
+      "diff_professional": "Symbolen & cijfers · 45s · Max. 3 fouten"
+    },
+    "sequence": {
+      "title": "Volgorde-geheugenspel",
+      "subtitle": "PATROONVOLGORDE ONTHOUDEN",
+      "cardTitle": "Herhaal de volgorde",
+      "desc": "Onthoud de volgorde waarin de vakjes oplichten en kies ze in exact dezelfde volgorde.",
+      "watchCarefully": "Kijk goed…",
+      "yourTurn": "Jouw beurt!",
+      "stageLabel": "Niveau",
+      "comboLabel": "Reeks",
+      "mismatchNote": "Verkeerde volgorde of tijd is om.",
+      "diff_beginner": "4 vakjes · Langzaam · 3 levens",
+      "diff_easy": "4 vakjes · Gemiddeld · 2 levens",
+      "diff_normal": "4 vakjes · Snel · 1 leven",
+      "diff_hard": "9 vakjes · Met timer · 1 leven",
+      "diff_professional": "16 vakjes · Zeer snel · Met timer"
+    }
+  },
+  "ui": {
+    "start": "Start",
+    "playAgain": "Speel opnieuw",
+    "daily": "Dagelijkse puzzel",
+    "practice": "Oefenen",
+    "untimed": "Zonder tijdslimiet",
+    "difficulty": "Moeilijkheid",
+    "time": "Tijd",
+    "correct": "Juiste antwoorden",
+    "accuracy": "Nauwkeurigheid",
+    "hints": "Hints",
+    "undo": "Ongedaan maken",
+    "reset": "Opnieuw instellen",
+    "copyResult": "Resultaat kopiëren",
+    "howToPlay": "Zo speel je",
+    "complete": "Voltooid",
+    "tryAgain": "Probeer opnieuw",
+    "copied": "Gekopieerd",
+    "share": "Delen",
+    "personalBest": "Persoonlijk record",
+    "spoilerFreeNotice": "Samenvatting zonder spoilers klaar om te delen.",
+    "clipboardFallback": "Klembord geweigerd. Kopieer de bovenstaande tekst handmatig.",
+    "storageUnavailable": "Apparaatopslag niet beschikbaar. Je kunt spelen zonder geschiedenis op te slaan."
   }
 }

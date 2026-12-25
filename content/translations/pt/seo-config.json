@@ -1,7 +1,7 @@
 {
   "sequence-memory": {
-    "title": "Teste de Memória de Sequência - Benchmark de Recordação de Padrões | Reflextry",
-    "description": "Pratique a recordação de padrões de luz espacial em expansão com o nosso Teste de Memória de Sequência gratuito. Leia as regras de pontuação e compare as suas próprias sessões.",
+    "title": "Jogo de memória de sequência | Reflextry",
+    "description": "Observe a ordem em que os quadrados acendem e repita exatamente na mesma ordem.",
     "keywords": [
       "teste de memoria de sequencia",
       "jogo de memoria de sequencia",
@@ -74,8 +74,8 @@
     ]
   },
   "color-memory": {
-    "title": "Teste de Memória de Cores - Jogo de Recordação de Sequência Visual | Reflextry",
-    "description": "Desafie a sua memória cromática e atenção visual. Memorize sequências de cores em rápida alteração e treine a sua flexibilidade cognitiva com o nosso Teste de Memória de Cores gratuito.",
+    "title": "Jogo de Cores e Efeito Stroop | Reflextry",
+    "description": "Escolha a cor da tinta ou a palavra conforme a regra ativa neste desafio cronometrado de atenção.",
     "keywords": [
       "teste de memoria de cores",
       "teste de recordacao de cores",
@@ -262,8 +262,8 @@
     ]
   },
   "reaction-time": {
-    "title": "Teste de Tempo de Reação - Benchmark em Milissegundos (ms) | Reflextry",
-    "description": "Teste e melhore seu tempo de reação visual em milissegundos. Faça nosso teste de reação gratuito em ms, compare com pro players e acompanhe a evolução dos seus reflexos.",
+    "title": "Teste de tempo de reação | Reflextry",
+    "description": "Espere o sinal ficar verde e clique ou toque assim que puder em 5 rodadas.",
     "keywords": [
       "teste de tempo de reação",
       "teste de reação ms",
@@ -531,8 +531,8 @@
     ]
   },
   "speed-math": {
-    "title": "Teste de Velocidade de Matemática Mental - Quiz de Cálculo Rápido | Reflextry",
-    "description": "Aprimore a aritmética mental e a velocidade de cálculo. Resolva adições, subtrações, multiplicações e divisões rápidas com limite de tempo para melhorar a fluência matemática.",
+    "title": "Teste de cálculo mental | Reflextry",
+    "description": "Quantas contas você consegue resolver em um minuto? Escolha Normal, toque em Jogar e digite as respostas.",
     "keywords": [
       "teste de velocidade de matemática",
       "teste de velocidade de matemática mental",
@@ -551,8 +551,8 @@
     ]
   },
   "math-speed": {
-    "title": "Teste de Velocidade de Matemática Mental - Quiz de Cálculo Rápido | Reflextry",
-    "description": "Aprimore a aritmética mental e a velocidade de cálculo. Resolva adições, subtrações, multiplicações e divisões rápidas com limite de tempo para melhorar a fluência matemática.",
+    "title": "Teste de cálculo mental | Reflextry",
+    "description": "Quantas contas você consegue resolver em um minuto? Escolha Normal, toque em Jogar e digite as respostas.",
     "keywords": [
       "teste de velocidade de matemática",
       "teste de velocidade de matemática mental",
@@ -571,8 +571,8 @@
     ]
   },
   "typing-speed": {
-    "title": "Teste de Velocidade de Digitação - Benchmark de WPM Online Grátis | Reflextry",
-    "description": "Teste palavras por minuto (WPM) e precisão com o nosso Teste de Velocidade de Digitação gratuito de 1 minuto. Avalie a sua velocidade no teclado, monitorize taxas de erro e melhore a digitação por toque.",
+    "title": "Teste de velocidade de digitação | Reflextry",
+    "description": "Escolha o tempo, digite o texto exibido e veja suas palavras por minuto e a precisão.",
     "keywords": [
       "teste de velocidade de digitação",
       "teste de wpm online grátis",
@@ -723,7 +723,7 @@
     ]
   },
   "precision-click": {
-    "title": "Teste de Clique de Precis��o - Precisão de Alvo do Mouse | Reflextry",
+    "title": "Teste de Clique de Precisão - Precisão de Alvo do Mouse | Reflextry",
     "description": "Aprimore a precisão do mouse e a precisão em micro-alvos. Clique em alvos pequenos e específicos sem errar para refinar o controle motor fino e a precisão do cursor para jogos.",
     "keywords": [
       "teste de clique de precisão",
@@ -891,7 +891,7 @@
   },
   "stroop-drop": {
     "title": "Teste do Efeito Stroop - Jogo de Impulso e Atenção | Reflextry",
-    "description": "Desafie seu controle inibit��rio com o jogo interativo Stroop Drop. Resolva a interferência cognitiva entre palavras de cores caindo e suas tonalidades de tinta.",
+    "description": "Desafie seu controle inibitório com o jogo interativo Stroop Drop. Resolva a interferência cognitiva entre palavras de cores caindo e suas tonalidades de tinta.",
     "keywords": [
       "teste do efeito stroop online grátis",
       "jogo de teste de palavra de cor stroop",

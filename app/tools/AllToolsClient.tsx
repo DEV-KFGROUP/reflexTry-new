@@ -43,6 +43,7 @@ import {
 } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/context";
 import { ToolIcon } from "@/components/ToolIcon";
+import { ToolThumbnail } from "@/components/ToolThumbnail";
 import { SpotlightSurface } from "@/components/motion/MotionPrimitives";
 import { SketchArtFrame, SketchBackdrop } from "@/components/graphics/SketchBackdrop";
 import {
@@ -50,6 +51,7 @@ import {
   type ControlQuickFilter,
   type DurationQuickFilter,
 } from "@/lib/tool-clarity";
+import { PUZZLE_LIST } from "@/lib/puzzles/meta";
 
 interface ToolItem {
   id: string;
@@ -70,7 +72,7 @@ interface CategoryConfig {
 const CATEGORIES: CategoryConfig[] = [
   {
     id: "puzzles",
-    label: "Mensa Logic & Word Puzzles",
+    label: "Daily Logic & Word Puzzles",
     shortLabel: "Logic Puzzles",
     icon: Crown,
     tools: [
@@ -85,6 +87,14 @@ const CATEGORIES: CategoryConfig[] = [
       { id: "crossclimb", href: "/puzzles/crossclimb", icon: ArrowUpDown, title: "Crossclimb Ladder (1,200+)", desc: "Order 1-letter-different trivia ladder words to unlock top and bottom clues." },
       { id: "mini-crossword", href: "/puzzles/mini-crossword", icon: Grid3X3, title: "5×5 Daily Mini Crossword", desc: "Solve a crisp daily 5×5 crossword with Across & Down clues, hints, and shareable times." },
       { id: "connections", href: "/puzzles/connections", icon: LayoutGrid, title: "Connections 4×4", desc: "Group 16 words into four hidden categories with One Away feedback and emoji share cards." },
+      { id: "nonogram", href: "/puzzles/nonogram", icon: LayoutGrid, title: "Daily Nonogram (5×5 & 10×10)", desc: "Use row and column run clues to reveal the verified unique picture grid." },
+      { id: "sudoku", href: "/puzzles/sudoku", icon: Grid3X3, title: "Classic 9×9 Sudoku", desc: "Fill each row, column, and 3×3 box with digits 1–9 without repeats." },
+      { id: "word-search", href: "/puzzles/word-search", icon: Compass, title: "Native Word Search (16 Languages)", desc: "Find curated native-language theme words horizontally, vertically, or diagonally." },
+      { id: "kakuro", href: "/puzzles/kakuro", icon: Layers, title: "Daily Kakuro Cross Sums", desc: "Fill crossing horizontal and vertical runs with unique digits matching each sum." },
+      { id: "hashi", href: "/puzzles/hashi", icon: Route, title: "Hashi Bridges", desc: "Connect numbered islands into one single network without crossing bridges." },
+      { id: "minesweeper", href: "/puzzles/minesweeper", icon: Target, title: "Daily Minesweeper", desc: "Clear all safe cells using adjacent mine counts in Classic or No-Guess mode." },
+      { id: "anagram", href: "/puzzles/anagram", icon: Type, title: "Daily Word Scramble", desc: "Reorder scrambled native letter tiles into valid themed words across 16 languages." },
+      { id: "print", href: "/puzzles/print", icon: BookOpen, title: "Printable Puzzle Packs", desc: "Print grayscale A4 or US Letter Sudoku, Nonogram, Kakuro, and Word Search sheets." },
     ],
   },
   {
@@ -357,11 +367,11 @@ export default function AllToolsClient() {
             {
               href: "/puzzles",
               artId: "zip",
-              badge: "9 PUZZLES · 10,800+ LVL",
-              kicker: "9 Mensa Puzzles · 10,800+ Levels",
+              badge: `${PUZZLE_LIST.length} PUZZLES + PRINT PACKS`,
+              kicker: `${PUZZLE_LIST.length} Daily Puzzles · Printable Sheets`,
               kickerAccent: true,
               title: "Daily Logic & Word Puzzles",
-              desc: "Queens, Tango, Zip, Mini Sudoku, Patches, Sumbreak, Wend, Pinpoint & Crossclimb",
+              desc: "Nonogram, 9×9 Sudoku, Queens, Tango, Zip, Word Search, Kakuro, Hashi & Minesweeper",
             },
             {
               href: getLocalizedHref("/productivity"),
@@ -610,58 +620,53 @@ export default function AllToolsClient() {
                   </Link>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-[#E6E3DB] bg-white rounded-2xl overflow-hidden shadow-[0_1px_2px_rgba(22,22,20,0.03)]">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
                   {category.tools.map((tool) => {
                     const clarity = getToolClarity(tool.href);
                     const isExpanded = expandedHref === tool.href;
                     return (
                       <article
                         key={tool.id}
-                        className="p-5 border-r border-b border-[#E6E3DB] hover:bg-[#FAF9F6]/70 transition-colors flex flex-col justify-between gap-4 h-full"
+                        className="group rounded-2xl border border-[#E6E3DB] bg-white overflow-hidden shadow-xs hover:border-[#1E40AF] hover:shadow-md transition-all flex flex-col justify-between h-full"
                       >
-                        <div className="space-y-3">
-                          <div className="flex items-start gap-3">
-                            <ToolIcon
-                              toolId={tool.href}
-                              variant="3d"
-                              size="md"
-                              interactive
+                        <div>
+                          <Link href={getLocalizedHref(tool.href)} prefetch={false} className="block">
+                            <ToolThumbnail
+                              href={tool.href}
                               title={clarity.title}
-                              className="shrink-0 mt-0.5"
+                              badge={`${clarity.duration} · ${clarity.controls}`}
                             />
-                            <div className="min-w-0 flex-1 space-y-0.5">
-                              <Link
-                                href={getLocalizedHref(tool.href)}
-                                prefetch={false}
-                                className="block text-[15px] font-semibold text-[#161614] hover:text-[#1E40AF] transition-colors leading-snug"
-                              >
-                                {clarity.title}
-                              </Link>
-                              <p className="text-[11px] font-mono text-[#78756C]">
-                                {clarity.duration} · {clarity.controls}
-                              </p>
-                            </div>
+                          </Link>
+
+                          <div className="p-4 space-y-2">
+                            <Link
+                              href={getLocalizedHref(tool.href)}
+                              prefetch={false}
+                              className="block text-[15px] font-semibold text-[#161614] hover:text-[#1E40AF] transition-colors leading-snug"
+                            >
+                              {clarity.title}
+                            </Link>
+
+                            <p className="text-xs text-[#3F3E39] leading-relaxed">
+                              {clarity.plainSummary}
+                            </p>
+
+                            {isExpanded && (
+                              <ol className="pt-2.5 border-t border-[#EFECE4] space-y-1.5 text-xs text-[#57554E]">
+                                {clarity.steps.map((step, idx) => (
+                                  <li key={step} className="flex items-baseline gap-2 leading-snug">
+                                    <span className="font-mono font-semibold text-[#1E40AF] tabular-nums shrink-0">
+                                      0{idx + 1}
+                                    </span>
+                                    <span className="text-[#161614]">{step}</span>
+                                  </li>
+                                ))}
+                              </ol>
+                            )}
                           </div>
-
-                          <p className="text-xs sm:text-[13px] text-[#3F3E39] leading-relaxed">
-                            {clarity.plainSummary}
-                          </p>
-
-                          {isExpanded && (
-                            <ol className="pt-2.5 border-t border-[#EFECE4] space-y-1.5 text-xs text-[#57554E]">
-                              {clarity.steps.map((step, idx) => (
-                                <li key={step} className="flex items-baseline gap-2 leading-snug">
-                                  <span className="font-mono font-semibold text-[#1E40AF] tabular-nums shrink-0">
-                                    0{idx + 1}
-                                  </span>
-                                  <span className="text-[#161614]">{step}</span>
-                                </li>
-                              ))}
-                            </ol>
-                          )}
                         </div>
 
-                        <div className="flex items-center justify-between pt-3 border-t border-[#F0EDE6] gap-2">
+                        <div className="flex items-center justify-between px-4 py-2.5 border-t border-[#F0EDE6] bg-[#FAF9F6] gap-2">
                           <button
                             type="button"
                             onClick={() => setExpandedHref(isExpanded ? null : tool.href)}

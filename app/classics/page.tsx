@@ -5,7 +5,7 @@ import { ArrowUpRight } from "lucide-react";
 import { getCategoryMetadata } from "@/lib/seo-utils";
 import { SchemaInjector } from "@/components/SchemaInjector";
 import { ToolIcon } from "@/components/ToolIcon";
-import { ToolPreviewArt } from "@/components/graphics/ToolPreviewArt";
+import { ToolThumbnail } from "@/components/ToolThumbnail";
 import { SpotlightSurface } from "@/components/motion/MotionPrimitives";
 import { SketchBackdrop } from "@/components/graphics/SketchBackdrop";
 import {
@@ -116,9 +116,9 @@ export default async function ClassicsHubPage() {
                                 className="group flex flex-col justify-between h-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#1E40AF]"
                             >
                                 <div>
-                                    <ToolPreviewArt
-                                        artId={item.slug}
-                                        className="h-44"
+                                    <ToolThumbnail
+                                        href={item.href}
+                                        title={item.title}
                                         badge={item.kicker}
                                     />
                                     <div className="p-6 space-y-2.5">

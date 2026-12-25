@@ -13,24 +13,27 @@ import {
     PROGRESS_LINKS,
     RESEARCH_LINKS,
     COMPANY_LEGAL_LINKS,
+    SITE_CATEGORIES,
 } from "@/lib/site-navigation";
 
+const CATEGORY_COUNTS = Object.fromEntries(SITE_CATEGORIES.map((c) => [c.href, c.toolCount]));
+
 const FOOTER_BENCHMARKS = [
-    { label: "Reflex Arena", href: "/reflex", count: 13 },
-    { label: "Memory Arena", href: "/memory", count: 12 },
-    { label: "Speed Arena", href: "/speed", count: 8 },
-    { label: "Accuracy Arena", href: "/accuracy", count: 8 },
-    { label: "Gaming Arena", href: "/gaming", count: 7 },
+    { label: "Reflex Arena", href: "/reflex", count: CATEGORY_COUNTS["/reflex"] ?? 13 },
+    { label: "Memory Arena", href: "/memory", count: CATEGORY_COUNTS["/memory"] ?? 12 },
+    { label: "Speed Arena", href: "/speed", count: CATEGORY_COUNTS["/speed"] ?? 9 },
+    { label: "Accuracy Arena", href: "/accuracy", count: CATEGORY_COUNTS["/accuracy"] ?? 9 },
+    { label: "Gaming Arena", href: "/gaming", count: CATEGORY_COUNTS["/gaming"] ?? 7 },
     { label: `All ${TOOL_COUNT} Tools`, href: "/tools" },
 ];
 
 const FOOTER_PUZZLES_AND_LABS = [
-    { label: "Logic & Word Puzzles", href: "/puzzles", count: 9 },
-    { label: "Flagship Classics", href: "/classics", count: 3 },
-    { label: "Student & Work Suite", href: "/productivity", count: 7 },
-    { label: "STEM & Physics Lab", href: "/stem", count: 4 },
-    { label: "3D Interactive Lab", href: "/lab-3d", count: 2 },
-    { label: "2-Player Battle Arena", href: "/multiplayer", count: 3 },
+    { label: "Logic & Word Puzzles", href: "/puzzles", count: CATEGORY_COUNTS["/puzzles"] ?? 16 },
+    { label: "Flagship Classics", href: "/classics", count: CATEGORY_COUNTS["/classics"] ?? 3 },
+    { label: "Student & Work Suite", href: "/productivity", count: CATEGORY_COUNTS["/productivity"] ?? 7 },
+    { label: "STEM & Physics Lab", href: "/stem", count: CATEGORY_COUNTS["/stem"] ?? 4 },
+    { label: "3D Interactive Lab", href: "/lab-3d", count: CATEGORY_COUNTS["/lab-3d"] ?? 2 },
+    { label: "2-Player Battle Arena", href: "/multiplayer", count: CATEGORY_COUNTS["/multiplayer"] ?? 3 },
 ];
 
 export function Footer() {

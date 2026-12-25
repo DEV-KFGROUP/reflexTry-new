@@ -10,7 +10,14 @@ export type PuzzleId =
     | "tango"
     | "queens"
     | "pinpoint"
-    | "crossclimb";
+    | "crossclimb"
+    | "nonogram"
+    | "sudoku"
+    | "word-search"
+    | "kakuro"
+    | "hashi"
+    | "minesweeper"
+    | "anagram";
 
 export type PuzzleGroup = "logic" | "word" | "spatial";
 
@@ -41,7 +48,7 @@ export const PUZZLES_META: Record<PuzzleId, PuzzleMetaEntry> = {
         shortTitle: "Queens",
         tagline: "Place one queen per row, column, and colored region without conflicts.",
         description:
-            "Solve 1,200+ Mensa-grade Queens puzzles from 5×5 Warmup to 9×9 Grandmaster. Place one queen per row, column, and color region with zero touching diagonals.",
+            "Play 1,200+ deterministic Queens logic boards from 5×5 Warmup to 9×9 Grandmaster. Place one queen per row, column, and region with zero touching squares.",
         group: "logic",
         groupLabel: "Logic Grid",
         path: "/puzzles/queens",
@@ -51,10 +58,10 @@ export const PUZZLES_META: Record<PuzzleId, PuzzleMetaEntry> = {
         accentText: "text-indigo-700",
         keywords: [
             "queens puzzle online",
-            "linkedin queens game free",
+            "queens logic puzzle free",
             "star battle logic puzzle",
             "daily queens puzzle unlimited",
-            "mensa logic grid game",
+            "region queens grid game",
         ],
         rules: [
             "Place exactly one Queen in every row, every column, and every colored region.",
@@ -64,7 +71,7 @@ export const PUZZLES_META: Record<PuzzleId, PuzzleMetaEntry> = {
         guidePoints: [
             "Start with single-row or single-column colored regions to eliminate entire lines immediately.",
             "Enable Auto-X to automatically rule out conflicting rows, columns, and adjacent diagonal squares when you place a Queen.",
-            "Advance from 5×5 Warmup boards up to 9×9 Mensa Grandmaster layouts across 1,200 unique levels.",
+            "Advance from 5×5 Warmup boards up to 9×9 Grandmaster layouts across 1,200 deterministic levels.",
         ],
         faqs: [
             {
@@ -78,9 +85,9 @@ export const PUZZLES_META: Record<PuzzleId, PuzzleMetaEntry> = {
                     "You can play 1,200+ deterministic Queens boards ranging from 5×5 Warmup up to 9×9 Grandmaster, plus a fresh Daily Queens challenge every day with zero sign-up required.",
             },
             {
-                question: "Are all Queens puzzles solvable without guessing?",
+                question: "How are Queens boards generated and checked?",
                 answer:
-                    "Yes. Every generated board is verified to have a valid constraint-satisfying placement, and Auto-X plus live conflict highlights help you deduce placements cleanly.",
+                    "Each board starts from a valid non-touching queen placement and grows connected color regions around it, with Auto-X and live conflict highlights while you deduce.",
             },
         ],
         levelCount: 1200,
@@ -164,7 +171,7 @@ export const PUZZLES_META: Record<PuzzleId, PuzzleMetaEntry> = {
         guidePoints: [
             "Drag smoothly across cells or click adjacent squares; drag backwards along your trail to backtrack cleanly.",
             "Dead-end corners and walled corridors have only one way in and out—route through them before moving on.",
-            "Higher tiers introduce interior walls and larger 7×7 to 8×8 Mensa path layouts.",
+            "Higher tiers introduce interior walls and larger 7×7 to 8×8 Grandmaster path layouts.",
         ],
         faqs: [
             {
@@ -191,7 +198,7 @@ export const PUZZLES_META: Record<PuzzleId, PuzzleMetaEntry> = {
         shortTitle: "Mini Sudoku",
         tagline: "Fill each row, column, and 2×3 shaded region with 1 through 6 once.",
         description:
-            "Master 1,200+ uniquely solvable 6×6 Mini Sudoku puzzles with pencil notes, instant conflict checks, keyboard entry, and Mensa difficulty tiers.",
+            "Master 1,200+ uniquely solvable 6×6 Mini Sudoku puzzles with pencil notes, instant conflict checks, keyboard entry, and Grandmaster difficulty tiers.",
         group: "logic",
         groupLabel: "Logic Grid",
         path: "/puzzles/mini-sudoku",
@@ -204,7 +211,7 @@ export const PUZZLES_META: Record<PuzzleId, PuzzleMetaEntry> = {
             "fast daily sudoku",
             "6x6 sudoku unlimited",
             "shaded region sudoku",
-            "mensa mini sudoku",
+            "daily mini sudoku",
         ],
         rules: [
             "Fill every empty square with a digit from 1 to 6.",
@@ -254,7 +261,7 @@ export const PUZZLES_META: Record<PuzzleId, PuzzleMetaEntry> = {
             "shikaku logic puzzle online",
             "spatial area grid game",
             "rectangle partition puzzle",
-            "mensa spatial puzzle",
+            "daily spatial puzzle",
         ],
         rules: [
             "Drag across the grid to draw a rectangle for each numbered clue.",
@@ -280,7 +287,7 @@ export const PUZZLES_META: Record<PuzzleId, PuzzleMetaEntry> = {
             {
                 question: "How many Patches grid sizes and levels are included?",
                 answer:
-                    "Reflextry includes 1,200+ structured levels scaling from 5×5 introductory layouts up to dense 8×8 Mensa spatial boards, plus a shared Daily puzzle.",
+                    "Reflextry includes 1,200+ structured levels scaling from 5×5 introductory layouts up to dense 8×8 Grandmaster spatial boards, plus a shared Daily puzzle.",
             },
         ],
         levelCount: 1200,
@@ -391,7 +398,7 @@ export const PUZZLES_META: Record<PuzzleId, PuzzleMetaEntry> = {
         shortTitle: "Pinpoint",
         tagline: "Deduce the shared category behind up to five clues in minimal reveals.",
         description:
-            "Test lateral thinking across 1,200+ Mensa Pinpoint word association puzzles. Deduce the hidden category behind 5 progressive clues in minimal reveals.",
+            "Test lateral thinking across 1,200+ Pinpoint word association puzzles. Deduce the hidden category behind 5 progressive clues in minimal reveals.",
         group: "word",
         groupLabel: "Word & Trivia",
         path: "/puzzles/pinpoint",
@@ -404,7 +411,7 @@ export const PUZZLES_META: Record<PuzzleId, PuzzleMetaEntry> = {
             "guess the category puzzle",
             "5 clues word association",
             "daily pinpoint unlimited",
-            "mensa lateral thinking game",
+            "lateral thinking word game",
         ],
         rules: [
             "Start with 1 revealed clue word and guess the shared theme connecting all five clues.",
@@ -414,7 +421,7 @@ export const PUZZLES_META: Record<PuzzleId, PuzzleMetaEntry> = {
         guidePoints: [
             "Think broadly on Clue 1: consider phrases, wordplay ('Words before ...'), science, geography, and pop culture.",
             "Smart answer matching accepts close phrasing and common synonyms automatically.",
-            "Advance through 1,200+ curated and lateral-association puzzles spanning Warmup to Mensa tiers.",
+            "Advance through 1,200+ curated and lateral-association puzzles spanning Warmup to Grandmaster tiers.",
         ],
         faqs: [
             {
@@ -454,7 +461,7 @@ export const PUZZLES_META: Record<PuzzleId, PuzzleMetaEntry> = {
             "trivia word ladder puzzle",
             "one letter different word game",
             "daily crossclimb unlimited",
-            "mensa word ladder",
+            "daily word ladder game",
         ],
         rules: [
             "Phase 1: Solve all 5 middle word clues (each word is the same length).",
@@ -485,18 +492,368 @@ export const PUZZLES_META: Record<PuzzleId, PuzzleMetaEntry> = {
         ],
         levelCount: 1200,
     },
+    nonogram: {
+        id: "nonogram",
+        title: "Free Daily Nonogram — Picture Logic Puzzle | Reflextry",
+        shortTitle: "Nonogram",
+        tagline: "Use row and column run clues to reveal the verified hidden picture grid.",
+        description:
+            "Solve free 5×5 and 10×10 Daily Nonogram puzzles online with unique-solution verification, Fill and Empty toggles, logic hints, and untimed practice.",
+        group: "logic",
+        groupLabel: "Logic Grid",
+        path: "/puzzles/nonogram",
+        accentColor: "#1E40AF",
+        accentBg: "bg-blue-50",
+        accentBorder: "border-blue-200",
+        accentText: "text-blue-800",
+        keywords: [
+            "daily nonogram online",
+            "picross picture logic puzzle",
+            "5x5 nonogram free",
+            "10x10 nonogram solver",
+            "nonogram logic game",
+        ],
+        rules: [
+            "Row and column numbers tell you the lengths of consecutive filled runs in that order.",
+            "Separate every filled run in the same line by at least one empty cell.",
+            "Use Fill and Empty modes or keyboard arrows and Space/X to mark every square cleanly.",
+        ],
+        guidePoints: [
+            "Look for overlap in long runs first: a 3 clue in a 5-cell line always fills the center cell.",
+            "Mark known empty cells with X so crossing lines immediately narrow down remaining possibilities.",
+            "Every puzzle is checked with an independent solver to verify a unique binary grid solution.",
+        ],
+        faqs: [
+            {
+                question: "What does a Nonogram clue number mean?",
+                answer:
+                    "Each number gives the length of a consecutive group of filled squares in that row or column, separated from adjacent runs by one or more empty squares.",
+            },
+            {
+                question: "Are the Daily Nonogram grids verified for a unique solution?",
+                answer:
+                    "Yes. Every generated Nonogram board passes an independent line-constraint and backtracking counter that rejects grids with multiple solutions.",
+            },
+            {
+                question: "How do I play Nonogram comfortably on mobile?",
+                answer:
+                    "Switch between Fill and Empty using the explicit mode buttons above the board—no right-click or long-press required.",
+            },
+        ],
+        levelCount: 1200,
+    },
+    sudoku: {
+        id: "sudoku",
+        title: "9×9 Sudoku Online — Daily & Practice Grids | Reflextry",
+        shortTitle: "Classic Sudoku",
+        tagline: "Fill each row, column, and 3×3 box with digits 1 through 9 without repeats.",
+        description:
+            "Play classic 9×9 Sudoku online with Daily and 1,200+ practice boards, pencil candidate notes, single-solution verification, and step-by-step logic hints.",
+        group: "spatial",
+        groupLabel: "Number Grid",
+        path: "/puzzles/sudoku",
+        accentColor: "#047857",
+        accentBg: "bg-emerald-50",
+        accentBorder: "border-emerald-200",
+        accentText: "text-emerald-800",
+        keywords: [
+            "classic 9x9 sudoku online",
+            "daily sudoku free",
+            "sudoku with pencil notes",
+            "unique solution sudoku",
+            "9x9 number puzzle",
+        ],
+        rules: [
+            "Fill every empty cell so each row, column, and 3×3 box holds digits 1 to 9 exactly once.",
+            "Locked given digits from the starting board cannot be changed.",
+            "Use Pencil Notes mode to track candidate digits separately from final entries.",
+        ],
+        guidePoints: [
+            "Scan rows, columns, and boxes for naked singles where only one digit remains legal.",
+            "Look for hidden singles where a digit fits only one cell inside a row, column, or 3×3 region.",
+            "Distinct from 6×6 Mini Sudoku: classic 9×9 adds deeper cross-box interactions and full 1–9 sets.",
+        ],
+        faqs: [
+            {
+                question: "How is 9×9 Sudoku different from Mini Sudoku?",
+                answer:
+                    "Classic Sudoku uses a full 9×9 grid divided into nine 3×3 boxes with digits 1–9, whereas Mini Sudoku uses smaller 6×6 grids with digits 1–6.",
+            },
+            {
+                question: "Do pencil notes count as solved digits?",
+                answer:
+                    "No. Candidate pencil notes stay completely separate from final cell values and are helpful scratch marks only.",
+            },
+            {
+                question: "Is every generated 9×9 Sudoku guaranteed to have one unique solution?",
+                answer:
+                    "Yes. Every clue removal step is verified with an independent MRV solver capped at 2 solutions to reject ambiguous boards.",
+            },
+        ],
+        levelCount: 1200,
+    },
+    "word-search": {
+        id: "word-search",
+        title: "Native Word Search — Multilingual Daily Puzzles | Reflextry",
+        shortTitle: "Word Search",
+        tagline: "Locate curated native-language words horizontally, vertically, or diagonally.",
+        description:
+            "Play curated Native Word Search puzzles across 16 languages with grapheme-aware letter grids, tap or keyboard path selection, and directional hints.",
+        group: "word",
+        groupLabel: "Native Word Grid",
+        path: "/puzzles/word-search",
+        accentColor: "#B45309",
+        accentBg: "bg-amber-50",
+        accentBorder: "border-amber-200",
+        accentText: "text-amber-800",
+        keywords: [
+            "word search puzzle online",
+            "multilingual word search",
+            "daily word search free",
+            "sopa de letras online",
+            "native vocabulary word grid",
+        ],
+        rules: [
+            "Find every listed theme word along a straight line of adjacent squares.",
+            "Words may run horizontally, vertically, or diagonally in forward or reverse order.",
+            "Drag across letters, tap start then end cells, or use keyboard arrows + Space to select.",
+        ],
+        guidePoints: [
+            "Scan for the rarest starting letter or unique grapheme pair in each hidden word first.",
+            "Switch between languages anytime; each language uses its own curated vocabulary rather than literal translations.",
+            "Compare completion times within the same language and board theme rather than across scripts.",
+        ],
+        faqs: [
+            {
+                question: "How do I select a word without dragging?",
+                answer:
+                    "Click or tap the first letter of the word and then tap the last letter—if the straight path matches a listed word, it is marked found automatically.",
+            },
+            {
+                question: "Are non-English word searches translated literally from English?",
+                answer:
+                    "No. Each supported language uses curated native vocabulary themes segmented by grapheme clusters for its writing system.",
+            },
+            {
+                question: "Can I compare Word Search times across different languages?",
+                answer:
+                    "Character density and script complexity differ per language, so compare your repeat sessions inside the same language and board.",
+            },
+        ],
+        levelCount: 1200,
+    },
+    kakuro: {
+        id: "kakuro",
+        title: "Daily Kakuro — Cross Sums Number Puzzle | Reflextry",
+        shortTitle: "Kakuro",
+        tagline: "Fill crossing horizontal and vertical runs with unique digits 1–9 matching each sum.",
+        description:
+            "Solve verified Kakuro cross-sums puzzles online with diagonal sum clues, unique digit constraints, assisted combination hints, and pencil candidate notes.",
+        group: "spatial",
+        groupLabel: "Cross Sums",
+        path: "/puzzles/kakuro",
+        accentColor: "#6D28D9",
+        accentBg: "bg-violet-50",
+        accentBorder: "border-violet-200",
+        accentText: "text-violet-800",
+        keywords: [
+            "kakuro puzzle online",
+            "cross sums game free",
+            "daily kakuro puzzle",
+            "unique solution kakuro",
+            "math logic grid",
+        ],
+        rules: [
+            "Place digits 1 through 9 inside white cells so each run totals its clue.",
+            "No digit may repeat within the same continuous horizontal or vertical run.",
+            "Top-right triangles give the across sum; bottom-left triangles give the down sum.",
+        ],
+        guidePoints: [
+            "Start with short unique sums like 3 in two cells (1+2) or 4 in two cells (1+3), where 2+2 is invalid.",
+            "Use Assisted Mode to preview valid non-repeating digit combinations for the selected cell's run.",
+            "Intersect horizontal and vertical combination sets to lock forced digits early.",
+        ],
+        faqs: [
+            {
+                question: "Why cannot a 2-cell Kakuro sum of 4 use 2 and 2?",
+                answer:
+                    "Standard Kakuro forbids repeated digits within any single horizontal or vertical sum run, so a 2-cell sum of 4 must be 1 and 3.",
+            },
+            {
+                question: "How is Kakuro different from Sudoku?",
+                answer:
+                    "Both prevent repeated digits inside constrained groups, but Kakuro matches arithmetic run sums instead of fixed 9-cell rows, columns, and boxes.",
+            },
+            {
+                question: "Are the Kakuro grids verified for a unique solution?",
+                answer:
+                    "Yes. Every board passes an independent crossing-run backtracking check limited to 2 solutions so only unique grids are served.",
+            },
+        ],
+        levelCount: 1200,
+    },
+    hashi: {
+        id: "hashi",
+        title: "Hashi Bridges Logic Puzzle Online | Reflextry",
+        shortTitle: "Hashi Bridges",
+        tagline: "Connect all numbered islands into one network with single or double orthogonal bridges.",
+        description:
+            "Play Hashi (Bridges) online: connect numbered islands with non-crossing horizontal or vertical bridges so every island degree matches and forms one graph.",
+        group: "logic",
+        groupLabel: "Graph Logic",
+        path: "/puzzles/hashi",
+        accentColor: "#0F766E",
+        accentBg: "bg-teal-50",
+        accentBorder: "border-teal-200",
+        accentText: "text-teal-800",
+        keywords: [
+            "hashi bridges puzzle",
+            "hashiwokakero online",
+            "bridges logic game free",
+            "daily hashi puzzle",
+            "island bridge puzzle",
+        ],
+        rules: [
+            "Connect pairs of islands using straight horizontal or vertical bridges (0, 1, or 2 parallel).",
+            "Bridges cannot cross each other or pass through another island.",
+            "Every island's connected bridge count must equal its number, and all islands must form one connected group.",
+        ],
+        guidePoints: [
+            "Satisfying each island's degree is necessary but not sufficient—always check whole-board connectivity.",
+            "Corner 3s with only two neighbors and high-degree islands (6, 7, 8) often force immediate bridges.",
+            "Select an island and pick an adjacent neighbor button or tap a neighbor directly to cycle 0 → 1 → 2 bridges.",
+        ],
+        faqs: [
+            {
+                question: "Why isn't my Hashi solved when all islands show green counts?",
+                answer:
+                    "Hashi also requires every island to be connected into one single network—two isolated loops with matching local counts do not solve the puzzle.",
+            },
+            {
+                question: "Can bridges run diagonally or cross over another bridge?",
+                answer:
+                    "No. All bridges must be strictly horizontal or vertical between direct line-of-sight neighbors without crossing any bridge or island.",
+            },
+            {
+                question: "How can I place bridges without dragging on mobile?",
+                answer:
+                    "Select any island, then tap an adjacent highlighted neighbor island or use the directional bridge action buttons to cycle 0, 1, or 2 bridges.",
+            },
+        ],
+        levelCount: 1200,
+    },
+    minesweeper: {
+        id: "minesweeper",
+        title: "Daily Minesweeper — Classic & No-Guess Modes | Reflextry",
+        shortTitle: "Minesweeper",
+        tagline: "Clear all safe cells using adjacent mine counts without triggering hidden mines.",
+        description:
+            "Play Daily Minesweeper online with guaranteed safe first click, zero-cell flood-fill, explicit Reveal/Flag touch toggle, and Verified No-Guess logic mode.",
+        group: "logic",
+        groupLabel: "Deduction Grid",
+        path: "/puzzles/minesweeper",
+        accentColor: "#B42318",
+        accentBg: "bg-rose-50",
+        accentBorder: "border-rose-200",
+        accentText: "text-rose-800",
+        keywords: [
+            "minesweeper online free",
+            "no guess minesweeper",
+            "daily minesweeper puzzle",
+            "minesweeper keyboard controls",
+            "logic minefield game",
+        ],
+        rules: [
+            "Reveal every safe cell on the grid without uncovering a hidden mine.",
+            "Each revealed number shows how many mines lie in its 8 surrounding neighbor cells.",
+            "Use the Flag toggle, right-click, or press F to mark suspected mines safely on any device.",
+        ],
+        guidePoints: [
+            "A 1 next to a single unrevealed neighbor guarantees that neighbor is a mine.",
+            "Once an adjacent clue already has all its mines flagged, its other untouched neighbors are safe to reveal.",
+            "Use No-Guess Mode when you want boards verified by an inference solver to finish without blind coin-flips.",
+        ],
+        faqs: [
+            {
+                question: "What is the difference between Classic and Verified No-Guess Minesweeper?",
+                answer:
+                    "Classic Minesweeper places mines uniformly with a guaranteed safe opening area, whereas Verified No-Guess boards are tested with an inference solver so every step from the safe opening can be deduced logically.",
+            },
+            {
+                question: "Do I need to place every flag to win?",
+                answer:
+                    "No—winning requires revealing every non-mine square cleanly without uncovering a mine; flags are a visual marker to help deduction.",
+            },
+            {
+                question: "How do I flag mines on a touchscreen?",
+                answer:
+                    "Tap the Reveal / Flag mode toggle above the grid to place or remove flags with a single tap—no long-press needed.",
+            },
+        ],
+        levelCount: 1200,
+    },
+    anagram: {
+        id: "anagram",
+        title: "Daily Word Scramble & Anagrams in 16 Languages | Reflextry",
+        shortTitle: "Word Scramble",
+        tagline: "Reorder native letter tiles to form valid themed words across 16 languages.",
+        description:
+            "Play Daily Word Scramble and Native Anagram puzzles across 16 languages with grapheme-safe tiles, alternative valid word acceptance, and untimed practice.",
+        group: "word",
+        groupLabel: "Word Scramble",
+        path: "/puzzles/anagram",
+        accentColor: "#0369A1",
+        accentBg: "bg-sky-50",
+        accentBorder: "border-sky-200",
+        accentText: "text-sky-800",
+        keywords: [
+            "word scramble game online",
+            "daily anagram puzzle",
+            "native word scramble",
+            "unscramble letters game",
+            "multilingual anagram puzzle",
+        ],
+        rules: [
+            "Arrange every scrambled letter tile into a valid target word matching the clue.",
+            "Tap tiles or type directly on your keyboard to fill or remove positions.",
+            "Valid listed alternative anagrams from the same letter multiset are also accepted.",
+        ],
+        guidePoints: [
+            "Look for common prefixes, suffixes, or syllable blocks before arranging individual letters.",
+            "Use the Shuffle button when a visual letter order stalls your pattern recognition.",
+            "Switch languages to play native vocabulary sets tailored to each script cleanly.",
+        ],
+        faqs: [
+            {
+                question: "What if the scrambled letters form another valid word?",
+                answer:
+                    "Our validator compares normalized grapheme multisets against all accepted words in the active puzzle list, so valid alternate anagrams in the dictionary count.",
+            },
+            {
+                question: "Are tiles safe for accents and non-Latin scripts?",
+                answer:
+                    "Yes. Letter scrambling and comparisons split text into Unicode grapheme clusters so accented characters and syllables remain intact.",
+            },
+            {
+                question: "Can I practice without a timer pressure?",
+                answer:
+                    "Yes. Use Untimed focus mode or take hints whenever needed while tracking completed rounds locally.",
+            },
+        ],
+        levelCount: 1200,
+    },
 };
 
 export const PUZZLES_HUB_FAQS: { question: string; answer: string }[] = [
     {
-        question: "Are all 9 Mensa logic and word puzzles completely free to play?",
+        question: "Are all Reflextry logic and word puzzles completely free to play?",
         answer:
-            "Yes. Queens, Tango, Zip, Mini Sudoku, Patches, Sumbreak, Wend, Pinpoint, and Crossclimb are 100% free in your browser with zero account sign-up, zero paywalls, and 1,200+ levels per game.",
+            "Yes. Every logic, number, and native word puzzle on Reflextry runs 100% free in your browser with zero account sign-up, zero paywalls, and daily plus practice modes.",
     },
     {
         question: "Do these puzzles include both Daily mode and unlimited levels?",
         answer:
-            "Every game features a synchronized Daily Challenge that refreshes at midnight alongside 1,200+ deterministic campaign levels spanning Warmup, Club, Expert, Master, and Mensa Grandmaster tiers.",
+            "Every game features a synchronized Daily Challenge that refreshes at midnight alongside 1,200+ deterministic campaign levels spanning Warmup, Club, Scholar, Master, and Grandmaster tiers.",
     },
     {
         question: "How is my puzzle progress and streak saved?",
@@ -506,11 +863,18 @@ export const PUZZLES_HUB_FAQS: { question: string; answer: string }[] = [
 ];
 
 export const PUZZLE_LIST: PuzzleMetaEntry[] = [
+    PUZZLES_META.nonogram,
+    PUZZLES_META.sudoku,
+    PUZZLES_META["word-search"],
     PUZZLES_META.queens,
     PUZZLES_META.tango,
     PUZZLES_META.zip,
     PUZZLES_META["mini-sudoku"],
     PUZZLES_META.patches,
+    PUZZLES_META.kakuro,
+    PUZZLES_META.hashi,
+    PUZZLES_META.minesweeper,
+    PUZZLES_META.anagram,
     PUZZLES_META.sumbreak,
     PUZZLES_META.wend,
     PUZZLES_META.pinpoint,

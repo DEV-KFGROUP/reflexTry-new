@@ -199,7 +199,8 @@ export default function FocusSprintGame() {
                     setStage("summary");
                     ScoreHistory.save("focus-sprint", avg, "ms", `${Math.round(durationSec / 60)}m`, {
                         higherIsBetter: false,
-                        configuration: `sprint-${durationSec}s`,
+                        configuration: `sprint-${durationSec}s-v2`,
+                        version: 2,
                     });
                 }
             } else {
@@ -242,7 +243,7 @@ export default function FocusSprintGame() {
                             { id: "preCheck", label: "1. Pre-Check" },
                             { id: "sprint", label: "2. Focus Sprint" },
                             { id: "postCheck", label: "3. Post-Check" },
-                            { id: "summary", label: "4. Fatigue Delta" },
+                            { id: "summary", label: "4. Comparison" },
                         ] as { id: Stage; label: string }[]
                     ).map((step) => (
                         <span
@@ -466,7 +467,7 @@ export default function FocusSprintGame() {
                     <div className="max-w-xl mx-auto text-center space-y-6 py-4">
                         <Activity className="w-10 h-10 text-teal-600 mx-auto" />
                         <div>
-                            <h2 className="text-2xl font-extrabold text-[#161614]">Focus Fatigue Report</h2>
+                            <h2 className="text-2xl font-extrabold text-[#161614]">Focus Session Snapshot Comparison</h2>
                             <p className="text-sm text-[#57554E] mt-1">
                                 Focused for {Math.max(1, Math.round(actualSprintSec / 60))} minute(s) on:{" "}
                                 <strong className="text-[#161614]">{taskGoal}</strong>
@@ -475,21 +476,15 @@ export default function FocusSprintGame() {
 
                         <div className="grid grid-cols-3 gap-3 font-mono tabular-nums">
                             <div className="rounded-xl bg-[#FAF9F6] border border-[#E6E3DB] p-4">
-                                <div className="text-[11px] uppercase text-[#78756C]">Pre-Sprint</div>
+                                <div className="text-[11px] uppercase text-[#78756C]">Pre-Check</div>
                                 <div className="text-2xl font-bold text-[#161614]">{preAvgMs} ms</div>
                             </div>
                             <div className="rounded-xl bg-[#FAF9F6] border border-[#E6E3DB] p-4">
-                                <div className="text-[11px] uppercase text-[#78756C]">Post-Sprint</div>
+                                <div className="text-[11px] uppercase text-[#78756C]">Post-Check</div>
                                 <div className="text-2xl font-bold text-[#161614]">{postAvgMs} ms</div>
                             </div>
-                            <div
-                                className={`rounded-xl border p-4 ${
-                                    deltaMs <= 10
-                                        ? "bg-emerald-50 border-emerald-300 text-emerald-800"
-                                        : "bg-amber-50 border-amber-300 text-amber-800"
-                                }`}
-                            >
-                                <div className="text-[11px] uppercase">Fatigue Delta</div>
+                            <div className="rounded-xl border border-[#CBD5E1] bg-[#FAF9F6] p-4 text-[#161614]">
+                                <div className="text-[11px] uppercase text-[#78756C]">Pre/Post Change</div>
                                 <div className="text-2xl font-extrabold">
                                     {deltaMs > 0 ? `+${deltaMs}` : deltaMs} ms
                                 </div>
@@ -499,11 +494,7 @@ export default function FocusSprintGame() {
                         <div className="rounded-xl bg-[#FAF9F6] border border-[#E6E3DB] p-4 text-sm text-[#3F3E39] flex items-start gap-2.5 text-left">
                             <CheckCircle2 className="w-5 h-5 text-teal-600 shrink-0 mt-0.5" />
                             <span>
-                                {deltaMs <= 0
-                                    ? "Your reaction latency sharpened during the sprint—you hit strong cognitive warm-up and flow."
-                                    : deltaMs <= 20
-                                    ? "Minimal cognitive fatigue detected. Take a 3–5 minute movement break before starting another block."
-                                    : "Measurable reaction slowing detected (+20ms+). Step away from the screen for 10 minutes and hydrate to restore peak alertness."}
+                                This illustrative snapshot compares two short reaction checks before and after your timed block. Small shifts reflect trial variance, screen/device timing, and pacing rather than an attention or fatigue diagnosis.
                             </span>
                         </div>
 

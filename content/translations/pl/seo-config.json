@@ -1,7 +1,7 @@
 {
   "sequence-memory": {
-    "title": "Test Pamięci Sekwencyjnej – Benchmark Zapamiętywania Wzorów | Reflextry",
-    "description": "Ćwicz odtwarzanie rozszerzających się przestrzennych wzorów świetlnych w naszym darmowym teście pamięci sekwencyjnej. Sprawdź zasady punktacji i porównaj swoje wyniki.",
+    "title": "Gra pamięciowa: sekwencje | Reflextry",
+    "description": "Zapamiętaj kolejność podświetlanych pól i odtwórz ją dokładnie tak samo.",
     "keywords": [
       "test pamięci sekwencyjnej",
       "gra pamięć sekwencyjna",
@@ -74,8 +74,8 @@
     ]
   },
   "color-memory": {
-    "title": "Test Pamięci Kolorów – Gra w Sekwencje Barw | Reflextry",
-    "description": "Zmierz się ze swoją pamięcią chromatyczną i uwagi wzrokową. Zapamiętuj szybko zmieniające się sekwencje kolorów i trenuj elastyczność poznawczą w naszym darmowym teście.",
+    "title": "Dopasowanie kolorów i test Stroopa | Reflextry",
+    "description": "Wybieraj kolor tekstu lub słowo zgodnie z aktywną zasadą w czasowej grze uwagi wybiórczej.",
     "keywords": [
       "test pamięci kolorów",
       "test zapamiętywania kolorów",
@@ -262,8 +262,8 @@
     ]
   },
   "reaction-time": {
-    "title": "Test Czasu Reakcji - Benchmark w Milisekundach (ms) | Reflextry",
-    "description": "Przetestuj i popraw swój wzrokowy czas reakcji w milisekundach. Wykonaj nasz darmowy test reakcji w ms, porównaj się z pro graczami i śledź postępy swojego czasu refleksu.",
+    "title": "Test czasu reakcji | Reflextry",
+    "description": "Poczekaj na zielony sygnał i kliknij lub dotknij ekranu jak najszybciej przez 5 prób.",
     "keywords": [
       "test czasu reakcji",
       "test reakcji ms",
@@ -531,8 +531,8 @@
     ]
   },
   "speed-math": {
-    "title": "Test Szybkości Matematycznej - Szybki Quiz z Obliczeń | Reflextry",
-    "description": "Doskonal arytmetykę pamięciową i szybkość obliczeń. Rozwiązuj szybkie dodawanie, odejmowanie, mnożenie i dzielenie z timerem, aby poprawić płynność matematyczną.",
+    "title": "Test liczenia w pamięci | Reflextry",
+    "description": "Ile działań rozwiążesz w minutę? Wybierz Normalny, naciśnij Graj i wpisuj odpowiedzi.",
     "keywords": [
       "test szybkości matematycznej",
       "test szybkiego liczenia w pamięci",
@@ -551,8 +551,8 @@
     ]
   },
   "math-speed": {
-    "title": "Test Szybkości Matematycznej - Szybki Quiz z Obliczeń | Reflextry",
-    "description": "Doskonal arytmetykę pamięciową i szybkość obliczeń. Rozwiązuj szybkie dodawanie, odejmowanie, mnożenie i dzielenie z timerem, aby poprawić płynność matematyczną.",
+    "title": "Test liczenia w pamięci | Reflextry",
+    "description": "Ile działań rozwiążesz w minutę? Wybierz Normalny, naciśnij Graj i wpisuj odpowiedzi.",
     "keywords": [
       "test szybkości matematycznej",
       "test szybkiego liczenia w pamięci",
@@ -571,8 +571,8 @@
     ]
   },
   "typing-speed": {
-    "title": "Test Prędkości Pisania - Darmowy Benchmark WPM Online | Reflextry",
-    "description": "Przetestuj słowa na minutę (WPM) i dokładność w naszym darmowym 1-minutowym teście prędkości pisania. Sprawdź szybkość pisania na klawiaturze, śledź błędy i udoskonal pisanie bezwzrokowe.",
+    "title": "Test szybkości pisania | Reflextry",
+    "description": "Wybierz czas testu, przepisz wyświetlony tekst i sprawdź szybkość oraz dokładność.",
     "keywords": [
       "test prędkości pisania",
       "test wpm online za darmo",

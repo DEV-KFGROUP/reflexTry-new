@@ -10,7 +10,7 @@ export async function generateMetadata(): Promise<Metadata> {
     const locale = headersList.get('x-locale') || 'en';
     return generateSEOMetadata({
         title: "Achievements & Cognitive Milestone Badges | Reflextry",
-        description: "Explore all Reflextry milestone badges across reaction speed, memory spans, typing accuracy, daily streaks, and Mensa logic puzzles.",
+        description: "Explore all Reflextry milestone badges across reaction speed, memory spans, typing accuracy, daily streaks, and logic puzzles.",
         keywords: ["cognitive achievements", "brain training badges", "reaction time milestones", "streak rewards", "reflextry badges"],
         url: `/achievements`,
         type: "website",
@@ -29,7 +29,7 @@ export default async function AchievementsPage() {
 
     const webPageSchema = generateWebPageSchema(
         "Achievements & Cognitive Milestone Badges | Reflextry",
-        "Explore all Reflextry milestone badges across reaction speed, memory spans, typing accuracy, daily streaks, and Mensa logic puzzles.",
+        "Explore all Reflextry milestone badges across reaction speed, memory spans, typing accuracy, daily streaks, and logic puzzles.",
         "/achievements",
         locale
     );

@@ -15,7 +15,7 @@ export const LEVEL_TIERS: LevelTier[] = [
     { id: "club", label: "Club", start: 201, end: 450, accentClass: "text-sky-700" },
     { id: "scholar", label: "Scholar", start: 451, end: 750, accentClass: "text-indigo-700" },
     { id: "master", label: "Master", start: 751, end: 1000, accentClass: "text-amber-700" },
-    { id: "mensa", label: "Mensa", start: 1001, end: 1200, accentClass: "text-rose-700" },
+    { id: "mensa", label: "Grandmaster", start: 1001, end: 1200, accentClass: "text-rose-700" },
 ];
 
 export function getTierForLevel(level: number): LevelTier {

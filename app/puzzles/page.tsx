@@ -29,8 +29,8 @@ export default async function PuzzlesHubPage() {
         locale
     );
     const webPageSchema = generateWebPageSchema(
-        "Mensa Logic & Word Puzzles — 9 Games, 10,800+ Levels",
-        "Play Queens, Tango, Zip, Mini Sudoku, Patches, Sumbreak, Wend, Pinpoint, and Crossclimb with 1,200+ deterministic levels each and daily challenges.",
+        `Daily Logic & Word Puzzles — ${PUZZLE_LIST.length} Games`,
+        "Play Nonogram, 9×9 Sudoku, Word Search, Queens, Tango, Zip, Mini Sudoku, Kakuro, Hashi, Minesweeper, and printable daily puzzle sheets.",
         "/puzzles",
         locale
     );

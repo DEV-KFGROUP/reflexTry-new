@@ -343,7 +343,7 @@
       },
       {
         "question": "Đọc sách có giúp ích gì về lâu dài không?",
-        "answer": "��ọc sách rộng giúp phát triển vốn từ vựng và kỹ năng nhận diện từ ngữ."
+        "answer": "Đọc sách rộng giúp phát triển vốn từ vựng và kỹ năng nhận diện từ ngữ."
       },
       {
         "question": "Trò chơi này có giống với trí nhớ chuỗi (sequence memory) không?",
@@ -661,7 +661,7 @@
       },
       {
         "question": "Độ tuổi có ảnh hưởng đến hiệu suất Trí nhớ Chuỗi không?",
-        "answer": "Người trẻ tuổi có th�� nhanh nhạy hơn, nhưng bất kỳ ai cũng có thể cải thiện nhờ luyện tập. Người lớn tuổi cũng nhận được nhiều lợi ích từ việc rèn luyện trí nhớ."
+        "answer": "Người trẻ tuổi có thể nhanh nhạy hơn, nhưng bất kỳ ai cũng có thể cải thiện nhờ luyện tập. Người lớn tuổi cũng nhận được nhiều lợi ích từ việc rèn luyện trí nhớ."
       },
       {
         "question": "Tôi nên làm gì nếu bị kẹt ở một độ dài chuỗi nhất định?",
@@ -677,7 +677,7 @@
       },
       {
         "question": "Mất bao lâu để thấy được sự tiến bộ?",
-        "answer": "Hầu hết mọi người thấy sự cải thiện sau 1-2 tuần. Những bước tiến lớn xảy ra trong vòng 4-8 tuần. Hãy tiếp tục luyện tập để đạt được kết quả lâu dài."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       }
     ]
   },
@@ -755,7 +755,7 @@
       },
       {
         "question": "Tại sao giới hạn thời gian lại thay đổi?",
-        "answer": "Chúng tôi cho bạn nhiều thời gian hơn đối với các con số dài hơn để đảm bảo bạn có cơ hội công b��ng trong việc mã hóa thông tin. Thử thách phải là dung lượng lưu trữ, chứ không chỉ là tốc độ đọc."
+        "answer": "Chúng tôi cho bạn nhiều thời gian hơn đối với các con số dài hơn để đảm bảo bạn có cơ hội công bằng trong việc mã hóa thông tin. Thử thách phải là dung lượng lưu trữ, chứ không chỉ là tốc độ đọc."
       },
       {
         "question": "Tôi có thể sử dụng bàn phím không?",
@@ -829,7 +829,7 @@
     "howToUse": [
       {
         "title": "Bắt Đầu",
-        "content": "Để bắt đầu hành trình luyện tập Visual Memory của bạn, hãy chọn trò chơi từ phần công c�� trí nhớ. Giao diện được thiết kế trực quan và thân thiện với người dùng, cho phép bạn tập trung hoàn toàn vào thử thách nhận thức về việc ghi nhớ các mẫu hình không gian."
+        "content": "Để bắt đầu hành trình luyện tập Visual Memory của bạn, hãy chọn trò chơi từ phần công cụ trí nhớ. Giao diện được thiết kế trực quan và thân thiện với người dùng, cho phép bạn tập trung hoàn toàn vào thử thách nhận thức về việc ghi nhớ các mẫu hình không gian."
       },
       {
         "title": "Thiết Lập Ban Đầu",
@@ -917,7 +917,7 @@
       },
       {
         "question": "Có kích thước lưới tối đa nào mà tôi có thể đạt được không?",
-        "answer": "Mặc dù dung lượng của mỗi người là khác nhau, hầu hết mọi người đều có thể cải thiện đáng k��� trí nhớ thị giác của mình thông qua luyện tập. Một số người chơi đạt tới lưới 7x7 hoặc lớn hơn. Tuy nhiên, mục tiêu không nhất thiết phải là kích thước tối đa — việc cải thiện độ chính xác và tốc độ ở cấp độ hiện tại của bạn cũng có giá trị tương đương."
+        "answer": "Mặc dù dung lượng của mỗi người là khác nhau, hầu hết mọi người đều có thể cải thiện đáng kể trí nhớ thị giác của mình thông qua luyện tập. Một số người chơi đạt tới lưới 7x7 hoặc lớn hơn. Tuy nhiên, mục tiêu không nhất thiết phải là kích thước tối đa — việc cải thiện độ chính xác và tốc độ ở cấp độ hiện tại của bạn cũng có giá trị tương đương."
       },
       {
         "question": "Tôi nên tập trung vào tốc độ hay độ chính xác?",
@@ -925,7 +925,7 @@
       },
       {
         "question": "Trẻ em có thể hưởng lợi từ việc luyện tập Visual Memory không?",
-        "answer": "Chắc chắn rồi. Visual Memory rất tuyệt vời cho sự phát triển nhận thức của trẻ em. Nó nâng cao nhận thức không gian, nhận diện m��u hình và xử lý thị giác — những kỹ năng rất quan trọng cho thành công học tập trong các môn học như hình học, địa lý và khoa học."
+        "answer": "Chắc chắn rồi. Visual Memory rất tuyệt vời cho sự phát triển nhận thức của trẻ em. Nó nâng cao nhận thức không gian, nhận diện mẫu hình và xử lý thị giác — những kỹ năng rất quan trọng cho thành công học tập trong các môn học như hình học, địa lý và khoa học."
       },
       {
         "question": "Độ tuổi có ảnh hưởng đến hiệu suất của Visual Memory không?",
@@ -945,200 +945,35 @@
       },
       {
         "question": "Mất bao lâu để thấy được sự cải thiện?",
-        "answer": "Hầu hết người chơi nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập liên tục. Những bước tiến đáng kể thường diễn ra trong khoảng 4-8 tuần. Sự cải thiện lâu dài tiếp tục trong nhiều tháng với việc luyện tập thường xuyên. Theo dõi điểm số của bạn để trực quan hóa tiến trình của mình theo thời gian."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       }
     ]
   },
   "color-memory": {
     "description": [
       {
-        "title": "Giới thiệu về Trí nhớ Màu sắc",
-        "content": "Trí nhớ Màu sắc (Color Memory), dựa trên Hiệu ứng Stroop nổi tiếng, là một công cụ rèn luyện nhận thức nâng cao được thiết kế để thử thách và nâng cao khả năng ức chế sự can thiệp nhận thức của bạn. Bài kiểm tra hấp dẫn này đo lường năng lực của não bộ trong việc xử lý thông tin màu sắc đồng thời kìm hãm phản ứng đọc tự động, rèn luyện sự chú ý có chọn lọc và tính linh hoạt trong nhận thức."
-      },
-      {
-        "title": "Hiểu về Hiệu ứng Stroop",
-        "content": "Hiệu ứng Stroop minh họa sự can thiệp vào thời gian phản ứng khi xử lý các thông tin mâu thuẫn. Khi bạn nhìn thấy từ 'ĐỎ' được viết bằng mực xanh dương, não bộ của bạn sẽ trải qua xung đột giữa phản ứng đọc tự động và nhiệm vụ nhận diện màu sắc có ý thức. Trí nhớ Màu sắc rèn luyện bạn vượt qua sự can thiệp này, nâng cao khả năng kiểm soát nhận thức và chú ý có chọn lọc."
-      },
-      {
-        "title": "Khoa học đằng sau Trí nhớ Màu sắc",
-        "content": "Nghiên cứu trong tâm lý học nhận thức chứng minh rằng việc luyện tập thường xuyên với Trí nhớ Màu sắc giúp củng cố các đường dẫn thần kinh chịu trách nhiệm kiểm soát ức chế, cải thiện khả năng tập trung chú ý và kìm hãm các phản ứng tự động."
-      },
-      {
-        "title": "Tại sao Trí nhớ Màu sắc lại quan trọng",
-        "content": "Trong thế giới tràn ngập thông tin của chúng ta, khả năng lọc bỏ thông tin không liên quan và tập trung vào những gì thực sự quan trọng là vô giá. Việc luyện tập Trí nhớ Màu sắc phát triển năng lực chú ý có chọn lọc, tính linh hoạt trong nhận thức và khả năng kiểm soát xung động của bạn—những kỹ năng thiết yếu cho việc ra quyết định, giải quyết vấn đề và duy trì sự tập trung trong môi trường có nhiều yếu tố xao nhãng. Những chuyên gia trong các lĩnh vực yêu cầu ra quyết định nhanh chóng, chẳng hạn như y tế, hàng không và dịch vụ khẩn cấp, nhận được lợi ích đáng kể từ khả năng kiểm soát nhận thức mạnh mẽ."
-      },
-      {
-        "title": "Lợi ích đối với học sinh, sinh viên",
-        "content": "Học sinh, sinh viên có thể cải thiện đáng kể kết quả học tập bằng cách nâng cao khả năng kiểm soát nhận thức thông qua việc luyện tập Trí nhớ Màu sắc. Cho dù là tập trung vào thông tin quan trọng trong khi bỏ qua các yếu tố xao nhãng, chuyển đổi giữa các tác vụ hiệu quả, hay duy trì sự chú ý trong suốt các bài giảng, khả năng kiểm soát nhận thức mạnh mẽ sẽ giúp học tập tốt hơn và đạt thành công trong mọi môn học."
-      },
-      {
-        "title": "Lợi ích đối với người đi làm và chuyên gia",
-        "content": "Các chuyên gia trong nhiều ngành nghề khác nhau đều nhận được lợi ích từ việc cải thiện khả năng kiểm soát nhận thức. Nhân viên y tế đưa ra quyết định tốt hơn dưới áp lực, phi công duy trì sự tập trung trong các thao tác phức tạp và nhà quản lý lọc thông tin liên quan hiệu quả hơn. Những lợi thế nhận thức đạt được từ việc luyện tập Trí nhớ Màu sắc sẽ chuyển hóa trực tiếp thành hiệu suất làm việc và năng lực chuyên môn."
-      },
-      {
-        "title": "Trí nhớ Màu sắc hoạt động như thế nào",
-        "content": "Trò chơi hiển thị các từ chỉ màu sắc (như 'ĐỎ', 'XANH', 'VÀNG') được viết bằng các màu mực khác nhau. Nhiệm vụ của bạn là nhận diện màu mực trong khi phớt lờ chính từ ngữ đó. Điều này tạo ra xung đột nhận thức mà bạn phải vượt qua thông tin sự tập trung cao độ và khả năng kiểm soát ức chế. Khi bạn tiến bộ, thử thách sẽ tăng lên với tốc độ hiển thị nhanh hơn và các kết hợp từ-màu sắc phức tạp hơn."
-      },
-      {
-        "title": "Các cấp độ khó",
-        "content": "Trí nhớ Màu sắc thích ứng với cấp độ kỹ năng của bạn, bắt đầu với tốc độ hiển thị chậm hơn và tăng dần độ phức tạp. Người chơi nâng cao có thể gặp các tổ hợp từ-màu sắc xuất hiện liên tục đòi hỏi khả năng kiểm soát ức chế nhanh và sự chú ý bền bỉ. Độ khó tăng dần này đảm bảo sự phát triển nhận thức liên tục và sự cải thiện có thể đo lường được."
-      },
-      {
-        "title": "Ứng dụng trong thế giới thực",
-        "content": "Các kỹ năng phát triển thông qua việc luyện tập Trí nhớ Màu sắc vượt xa khỏi khuôn khổ trò chơi. Khả năng kiểm soát nhận thức được cải thiện giúp nâng cao khả năng tập trung trong môi trường ồn ào, ra quyết định dưới áp lực, lọc bỏ sự xao nhãng và duy trì sự chú ý trong các tác vụ phức tạp. Những ứng dụng thực tế này làm cho việc luyện tập Trí nhớ Màu sắc trở nên giá trị đối với tất cả mọi người, bất kể độ tuổi hay nghề nghiệp."
+        "title": "Trò chơi Khớp Màu & Hiệu ứng Stroop",
+        "content": "Chọn màu mực hoặc từ hiển thị theo quy tắc đang bật trong bài luyện tập chú ý có tính giờ."
       }
     ],
     "howToUse": [
       {
-        "title": "Bắt đầu với Trí nhớ Màu sắc",
+        "title": "Tính nhẩm nhanh",
         "steps": [
-          "Chọn trò chơi từ phần công cụ trí nhớ",
-          "Giao diện trực quan và thân thiện với người dùng"
-        ]
-      },
-      {
-        "title": "Thiết lập ban đầu",
-        "steps": [
-          "Đảm bảo bạn đang ở trong một không gian yên tĩnh, không bị xao nhãng",
-          "Ngồi thoải mái với thiết bị đặt ngang tầm mắt",
-          "Đảm bảo có đủ ánh sáng và màn hình hiển thị rõ ràng"
-        ]
-      },
-      {
-        "title": "Hiểu về giao diện",
-        "steps": [
-          "Màn hình trò chơi hiển thị các từ chỉ màu sắc với các nút màu bên dưới",
-          "Mỗi từ xuất hiện với một màu mực cụ thể",
-          "Làm quen với các nút màu và vị trí của chúng"
-        ]
-      },
-      {
-        "title": "Cơ chế trò chơi",
-        "steps": [
-          "Nhấp vào 'Bắt đầu trò chơi' để bắt đầu",
-          "Nhấp vào nút tương ứng với MÀU MỰC của từ, không phải bản thân từ đó",
-          "Kìm hãm phản ứng đọc tự động và tập trung vào việc nhận diện màu sắc"
-        ]
-      },
-      {
-        "title": "Chiến lược tiến bộ",
-        "steps": [
-          "Bắt đầu chậm rãi và tập trung vào độ chính xác thay vì tốc độ",
-          "Đừng nản lòng trước những lỗi sai ban đầu",
-          "Khi luyện tập, bạn sẽ phát triển khả năng kiểm soát ức chế tốt hơn"
-        ]
-      },
-      {
-        "title": "Khuyến nghị luyện tập",
-        "steps": [
-          "Luyện tập 10-15 phút mỗi ngày",
-          "Sự đều đặn quan tr���ng hơn việc chơi kéo dài trong một lần",
-          "Theo dõi tỷ lệ chính xác và thời gian phản ứng của bạn"
-        ]
-      },
-      {
-        "title": "Kỹ thuật nhận thức",
-        "steps": [
-          "Tập trung sự chú ý vào hình dạng trực quan của các chữ cái",
-          "Làm mờ tầm nhìn của bạn một chút hoặc tập trung hoàn toàn vào màu sắc",
-          "Thử nghiệm với các chiến lược tập trung khác nhau"
+          "Chọn màu mực hoặc từ hiển thị theo quy tắc đang bật trong bài luyện tập chú ý có tính giờ."
         ]
       }
     ],
     "howToImprove": [
       {
-        "title": "Chiến lược nâng cao hiệu suất Trí nhớ Màu sắc của bạn",
-        "content": "Cải thiện kỹ năng Trí nhớ Màu sắc đòi hỏi sự kết hợp giữa kỹ thuật, luyện tập và hiểu biết về các nguyên tắc nhận thức."
-      },
-      {
-        "title": "Chiến lược tập trung chú ý",
-        "content": "Rèn luyện bản thân tập trung vào các đặc tính trực quan của văn bản thay vì đọc nó. Hãy nhìn vào chính màu sắc, hình dạng của các chữ cái hoặc diện mạo tổng thể. Một số người chơi thấy hữu ích khi 'làm mờ' từ đó trong tâm trí hoặc tập trung vào màu mực như một yếu tố trực quan tách biệt với ý nghĩa của từ."
-      },
-      {
-        "title": "Luyện tập kiểm soát ức chế",
-        "content": "Thực hành kìm hãm phản ứng đọc tự động. Khi bạn nhìn thấy một từ chỉ màu sắc, hãy cố ý tạm dừng trước khi phản hồi và chuyển hướng sự chú ý của bạn sang màu sắc. Khoảng tạm dừng này cho phép não bộ ức chế quá trình đọc tự động và kích hoạt đường dẫn nhận diện màu sắc."
-      },
-      {
-        "title": "Kỹ thuật xử lý trực quan",
-        "content": "Phát triển khả năng nhận diện màu sắc nhanh hơn bằng cách luyện tập nhận diện màu một cách riêng biệt. Dành thời gian nhận diện màu sắc nhanh chóng mà không bị sự can thiệp của từ ngữ. Điều này củng cố đường dẫn xử lý màu sắc, giúp nó cạnh tranh tốt hơn với đường dẫn đọc trong các bài kiểm tra Stroop."
-      },
-      {
-        "title": "Sự tập trung và chú ý",
-        "content": "Loại bỏ hoàn toàn các yếu tố xao nhãng trong khi chơi. Đóng các tab trình duyệt không cần thiết, tắt thông báo và tạo một không gian luyện tập chuyên biệt. Sự tập trung hoàn toàn sẽ cải thiện đáng kể cả độ chính xác lẫn thời gian phản ứng. Sự xao nhãng làm tăng tải trọng nhận thức và khiến việc kiểm soát ức chế trở nên khó khăn hơn."
-      },
-      {
-        "title": "Luyện tập tiến bộ",
-        "content": "Bắt đầu với tốc độ hiển thị chậm hơn và tăng dần khi kỹ năng của bạn được cải thiện. Đừng vội vàng chuyển lên các cấp độ nâng cao; việc làm chủ khả năng kiểm soát ức chế ở tốc độ chậm hơn sẽ tạo nền tảng vững chắc cho hiệu suất nhanh hơn. Sự tiến bộ đều đặn giúp ngăn ngừa sự nản lòng và đảm bảo sự cải thiện ổn định."
-      },
-      {
-        "title": "Lịch luyện tập thường xuyên",
-        "content": "Thiết lập một thói quen luyện tập hàng ngày. Nghiên cứu cho thấy 10-15 phút luyện tập tập trung mỗi ngày mang lại kết quả tốt hơn so với các buổi chơi dài nhưng ít thường xuyên hơn. Sự đều đặn xây dựng các đường dẫn kiểm soát ức chế hiệu quả hơn so với việc luyện tập cường độ cao rời rạc."
-      },
-      {
-        "title": "Các yếu tố sức khỏe thể chất",
-        "content": "Đảm bảo ngủ đủ giấc, dinh dưỡng hợp lý và tập thể dục đều đặn. Hiệu suất nhận thức liên quan trực tiếp đến sức khỏe thể chất. Bộ não được nghỉ ngơi đầy đủ sẽ xử lý thông tin hiệu quả hơn và duy trì khả năng kiểm soát ức chế tốt hơn."
-      },
-      {
-        "title": "Phân tích lỗi sai",
-        "content": "Khi bạn mắc lỗi, hãy phân tích điều gì đã sai. Bạn đã đọc từ đó thay vì nhận diện màu sắc phải không? Bạn có bị xao nhãng không? Việc hiểu rõ các kiểu lỗi của mình sẽ giúp bạn phát triển các chiến lược cải thiện có mục tiêu."
-      },
-      {
-        "title": "Đa luyện tập (Cross-Training)",
-        "content": "Kết hợp luyện tập Trí nhớ Màu sắc với các bài tập chú ý và kiểm soát nhận thức khác. Đa luyện tập giúp phát triển các kỹ năng nhận thức đa dạng bổ sung cho nhau, tạo ra một hệ thống kiểm soát nhận thức tổng thể vững chắc hơn."
-      },
-      {
-        "title": "Sự kiên nhẫn và kiên trì",
-        "content": "Sự cải thiện trong Trí nhớ Màu sắc diễn ra từ từ nhưng có thể đo lường được. Hãy kiên nhẫn với sự tiến bộ của bản thân và duy trì việc luyện tập đều đặn. Qua các tuần và các tháng, bạn sẽ nhận thấy những cải thiện đáng kể về cả độ chính xác lẫn thời gian phản ứng."
+        "title": "Trò chơi Khớp Màu & Hiệu ứng Stroop",
+        "content": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       }
     ],
     "faqs": [
       {
-        "question": "Tại sao Bài kiểm tra Stroop lại khó đến vậy?",
-        "answer": "Bài kiểm tra Stroop khó vì việc đọc từ là một quá trình tự động và đã được luyện tập nhiều, trong khi gọi tên màu sắc đòi hỏi nhiều nỗ lực có ý thức hơn. Não b��� của bạn phải kìm hãm phản ứng đọc tự động để nhận diện màu sắc, tạo ra xung đột nhận thức. Sự xung đột này làm cho nhiệm vụ trở nên thử thách nhưng có thể rèn luyện được."
-      },
-      {
-        "question": "Điểm độ chính xác thế nào là tốt?",
-        "answer": "Duy trì độ chính xác trên 95% trong khi trả lời nhanh là dấu hiệu của khả năng kiểm soát nhận thức mạnh mẽ. Ban đầu, độ chính xác có thể thấp hơn khi bạn học cách vượt qua Hiệu ứng Stroop. Hãy tập trung cải thiện độ chính xác trước, sau đó dần dần tăng tốc độ trong khi vẫn duy trì độ chính xác cao."
-      },
-      {
-        "question": "Tôi nên luyện tập Trí nhớ Màu sắc bao thường xuyên?",
-        "answer": "Để có kết quả tối ưu, hãy luyện tập 10-15 phút mỗi ngày. Sự đều đặn có giá trị hơn việc kéo dài một buổi chơi đơn lẻ. Luyện tập hàng ngày đều đặn tạo ra các đường dẫn kiểm soát ức chế mạnh mẽ hơn so với việc luyện tập cường độ cao rời rạc. Nếu bạn bỏ lỡ một ngày, đừng lo lắng—chỉ cần tiếp tục thói quen vào ngày hôm sau."
-      },
-      {
-        "question": "Trí nhớ Màu sắc có thể cải thiện sự tập trung trong cuộc sống hàng ngày không?",
-        "answer": "Có, nghiên cứu chứng minh rằng việc luyện tập Stroop có thể chuyển hóa sang các nhiệm vụ chú ý và tập trung trong thế giới thực. Các kỹ năng nhận thức được phát triển—chú ý có chọn lọc, kiểm soát ức chế và tính linh hoạt trong nhận thức—áp dụng rộng rãi vào các tình huống đòi hỏi sự tập trung cao độ và khả năng chống lại sự xao nhãng."
-      },
-      {
-        "question": "Tại sao có lúc tôi chơi tốt hơn những lúc khác?",
-        "answer": "Hiệu suất thay đổi dựa trên nhiều yếu tố: sự mệt mỏi, mức độ căng thẳng, thời điểm trong ngày, các yếu tố xao nhãng và sức khỏe thể chất. Hiệu suất tốt nhất của bạn thường xảy ra khi bạn được nghỉ ngơi đầy đủ, tập trung và ở trong một môi trường yên tĩnh. Theo dõi các xu hướng hiệu suất của bạn để xác định thời điểm luyện tập tối ưu."
-      },
-      {
-        "question": "Tôi nên tập trung vào tốc độ hay độ chính xác?",
-        "answer": "Ban đầu, hãy ưu tiên độ chính xác hơn tốc độ. Nắm vững các nguyên tắc cơ bản về nhận diện màu sắc chính xác trong khi kìm hãm phản ứng đọc trước khi cố gắng đạt tốc độ nhanh hơn. Một khi độ chính xác đã ổn định, hãy dần dần tăng tốc độ. Những người chơi giỏi nhất là những người kết hợp được cả độ chính xác cao và thời gian phản ứng nhanh."
-      },
-      {
-        "question": "Trẻ em có thể nhận được lợi ích từ việc luyện tập Trí nhớ Màu sắc không?",
-        "answer": "Chắc chắn rồi. Trí nhớ Màu sắc rất tuyệt vời cho sự phát triển nhận thức của trẻ em. Nó nâng cao khả năng chú ý có chọn lọc, kiểm soát ức chế và tính linh hoạt trong nhận thức—những kỹ năng cốt yếu cho thành công trong học tập và khả năng tự điều tiết. Hãy giám sát trẻ nhỏ và điều chỉnh mức độ khó cho phù hợp."
-      },
-      {
-        "question": "Độ tuổi có ảnh hưởng đến hiệu suất Trí nhớ Màu sắc không?",
-        "answer": "Mặc dù những người trẻ tuổi thường có lợi thế về tốc độ xử lý, nhưng mọi người ở mọi lứa tuổi đều có thể cải thiện khả năng kiểm soát nhận thức thông qua luyện tập. Người lớn tuổi nhận được lợi ích đáng kể từ việc luyện tập Stroop, giúp duy trì và thậm chí cải thiện chức năng kiểm soát ức chế."
-      },
-      {
-        "question": "Tôi nên làm gì nếu tôi không thấy tiến bộ?",
-        "answer": "Nếu sự tiến bộ bị chững lại, hãy thử các chiến lược khác nhau: kỹ thuật tập trung chú ý, tốc độ luyện tập chậm hơn hoặc nghỉ giải lao ngắn giữa các hiệp chơi. Đôi khi một khoảng thời gian nghỉ ngơi ngắn giúp não bộ củng cố việc học. Đồng thời hãy đảm bảo bạn được nghỉ ngơi tốt và luyện tập trong một môi trường không bị xao nhãng."
-      },
-      {
-        "question": "Trí nhớ Màu sắc có thể giúp ích cho các rối loạn chú ý không?",
-        "answer": "Việc luyện tập Trí nhớ Màu sắc có thể có lợi cho việc cải thiện sự chú ý, vì nó đòi hỏi sự tập trung bền bỉ và kiểm soát ức chế. Tuy nhiên, nó không thể thay thế cho việc điều trị chuyên nghiệp. Hãy tham khảo ý kiến của các chuyên gia y tế để quản lý chứng rối loạn chú ý một cách toàn diện."
-      },
-      {
-        "question": "Có tốt hơn không nếu luyện tập vào cùng một thời điểm mỗi ngày?",
-        "answer": "Mặc dù tính đều đặn là có giá trị, việc luyện tập vào thời điểm tối ưu trong ngày của bạn có thể quan trọng hơn. Một số người chơi tốt hơn vào buổi sáng khi còn tỉnh táo, trong khi những người khác đạt đỉnh vào buổi chiều. Hãy thử nghiệm để tìm ra thời điểm luyện tập cá nhân tốt nhất của bạn."
-      },
-      {
-        "question": "Mất bao lâu để thấy được sự cải thiện?",
-        "answer": "Hầu hết người chơi nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập đều đặn. Những bước tiến đáng kể thường diễn ra trong khoảng 4-8 tuần. Sự cải thiện lâu dài tiếp tục diễn ra trong nhiều tháng với việc luyện tập thường xuyên. Hãy theo dõi độ chính xác và thời gian phản ứng của bạn để trực quan hóa sự tiến bộ theo thời gian."
+        "question": "Trò chơi Khớp Màu & Hiệu ứng Stroop",
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       }
     ]
   },
@@ -1308,7 +1143,7 @@
         "answer": "Hiệu suất thay đổi dựa trên nhiều yếu tố: sự mệt mỏi, mức độ căng thẳng, thời điểm trong ngày, các yếu tố xao lãng và sức khỏe thể chất. Hiệu suất tốt nhất của bạn thường diễn ra khi bạn được nghỉ ngơi đầy đủ, tập trung và ở trong một môi trường yên tĩnh. Theo dõi các mẫu hiệu suất của bạn để xác định thời điểm luyện tập tối ưu."
       },
       {
-        "question": "Thế nào là m��t điểm số tốt trong Trí nhớ hình dạng?",
+        "question": "Thế nào là một điểm số tốt trong Trí nhớ hình dạng?",
         "answer": "Điểm số tốt thay đổi tùy theo độ phức tạp của lưới và độ tương đồng của mục tiêu. Hãy tập trung duy trì độ chính xác cao ( trên 95%) trong khi cải thiện tốc độ. Sự tiến bộ của bản thân theo thời gian quan trọng hơn việc so sánh với người khác. Theo dõi tiến trình của chính bạn để đo lường thành công."
       },
       {
@@ -1317,7 +1152,7 @@
       },
       {
         "question": "Trẻ em có thể hưởng lợi từ việc luyện tập Trí nhớ hình dạng không?",
-        "answer": "Chắc chắn rồi. Trí nh�� hình dạng rất tuyệt vời cho sự phát triển nhận thức của trẻ em. Nó nâng cao khả năng xử lý thị giác, sự chú ý chọn lọc và nhận diện mẫu hình—những kỹ năng rất quan trọng cho thành công trong học tập. Hãy giám sát trẻ nhỏ và điều chỉnh cấp độ khó cho phù hợp."
+        "answer": "Chắc chắn rồi. Trí nhớ hình dạng rất tuyệt vời cho sự phát triển nhận thức của trẻ em. Nó nâng cao khả năng xử lý thị giác, sự chú ý chọn lọc và nhận diện mẫu hình—những kỹ năng rất quan trọng cho thành công trong học tập. Hãy giám sát trẻ nhỏ và điều chỉnh cấp độ khó cho phù hợp."
       },
       {
         "question": "Độ tuổi có ảnh hưởng đến hiệu suất Trí nhớ hình dạng không?",
@@ -1333,7 +1168,7 @@
       },
       {
         "question": "Mất bao lâu để thấy sự cải thiện?",
-        "answer": "Hầu hết người chơi nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập đều đặn. Những bước tiến đáng kể thường diễn ra trong khoảng 4-8 tuần. Sự cải thiện lâu dài tiếp tục trong nhiều tháng với việc luyện tập thường xuyên. Theo dõi điểm số và tỷ lệ chính xác của bạn để trực quan hóa tiến trình theo thời gian."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       }
     ]
   },
@@ -1349,7 +1184,7 @@
       },
       {
         "title": "Khoa học đằng sau Trí nhớ Biểu tượng",
-        "content": "Nghiên cứu trong tâm lý học nhận thức chứng minh rằng việc luyện tập thường xuyên với các bài tập ghép c���p trí nhớ có thể cải thiện đáng kể dung lượng trí nhớ không gian và tốc độ nhận diện thị giác. Khả năng ghi nhớ vị trí đồ vật của não bộ và liên kết chúng với các chi tiết trực quan là hoàn toàn có thể rèn luyện được, và việc luyện tập đều đặn sẽ củng cố các đường dẫn thần kinh chịu trách nhiệm cho trí nhớ không gian và xử lý thị giác. Mỗi lần ghép cặp thành công sẽ củng cố các đường dẫn này, giúp việc gợi nhớ trong tương lai nhanh hơn và chính xác hơn."
+        "content": "Nghiên cứu trong tâm lý học nhận thức chứng minh rằng việc luyện tập thường xuyên với các bài tập ghép cặp trí nhớ có thể cải thiện đáng kể dung lượng trí nhớ không gian và tốc độ nhận diện thị giác. Khả năng ghi nhớ vị trí đồ vật của não bộ và liên kết chúng với các chi tiết trực quan là hoàn toàn có thể rèn luyện được, và việc luyện tập đều đặn sẽ củng cố các đường dẫn thần kinh chịu trách nhiệm cho trí nhớ không gian và xử lý thị giác. Mỗi lần ghép cặp thành công sẽ củng cố các đường dẫn này, giúp việc gợi nhớ trong tương lai nhanh hơn và chính xác hơn."
       },
       {
         "title": "Tại sao Trí nhớ Biểu tượng lại quan trọng",
@@ -1447,7 +1282,7 @@
       },
       {
         "title": "Khám phá có hệ thống",
-        "content": "Phát triển một mô hình khám phá nhất quán chẳng hạn như theo từng hàng hoặc từng cột. Khám phá có hệ thống giúp b���n xây dựng một bản đồ tâm trí hoàn chỉnh về vị trí các biểu tượng hiệu quả hơn so với việc nhấp chuột ngẫu nhiên."
+        "content": "Phát triển một mô hình khám phá nhất quán chẳng hạn như theo từng hàng hoặc từng cột. Khám phá có hệ thống giúp bạn xây dựng một bản đồ tâm trí hoàn chỉnh về vị trí các biểu tượng hiệu quả hơn so với việc nhấp chuột ngẫu nhiên."
       },
       {
         "title": "Kỹ thuật liên kết biểu tượng",
@@ -1471,7 +1306,7 @@
       },
       {
         "title": "Phân tích lỗi sai",
-        "content": "Khi bạn mắc lỗi, hãy phân tích điều gì đã xảy ra. Bạn đã quên vị trí của một biểu tượng? Nhầm lẫn các biểu tượng giống nhau? Hay thực hiện các nước đi kém hiệu quả? Hiểu rõ các mẫu lỗi sai giúp bạn phát triển chi��n lược cải thiện có mục tiêu."
+        "content": "Khi bạn mắc lỗi, hãy phân tích điều gì đã xảy ra. Bạn đã quên vị trí của một biểu tượng? Nhầm lẫn các biểu tượng giống nhau? Hay thực hiện các nước đi kém hiệu quả? Hiểu rõ các mẫu lỗi sai giúp bạn phát triển chiến lược cải thiện có mục tiêu."
       },
       {
         "title": "Luyện tập chéo",
@@ -1521,7 +1356,7 @@
       },
       {
         "question": "Trí nhớ Biểu tượng có giúp ích cho các kỹ năng tổ chức sắp xếp không?",
-        "answer": "Có, trí nhớ không gian được cải thiện giúp nâng cao khả năng tổ chức bằng cách cho phép ghi nhớ tốt hơn vị trí đồ vật, lập kế hoạch không gian hiệu quả hơn và cải thiện khả năng nhớ vị trí đặt đồ đạc. Các kỹ năng này chuyển đổi trực tiếp sang các tác vụ t�� chức sắp xếp."
+        "answer": "Có, trí nhớ không gian được cải thiện giúp nâng cao khả năng tổ chức bằng cách cho phép ghi nhớ tốt hơn vị trí đồ vật, lập kế hoạch không gian hiệu quả hơn và cải thiện khả năng nhớ vị trí đặt đồ đạc. Các kỹ năng này chuyển đổi trực tiếp sang các tác vụ tổ chức sắp xếp."
       },
       {
         "question": "Khám phá có hệ thống hay ngẫu nhiên sẽ tốt hơn?",
@@ -1529,7 +1364,7 @@
       },
       {
         "question": "Mất bao lâu để thấy sự cải thiện?",
-        "answer": "Hầu hết người chơi nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập đều đặn. Những bước tiến đáng kể thường diễn ra trong vòng 4-8 tuần. Sự cải thiện lâu dài tiếp tục diễn ra trong nhiều tháng nếu luyện tập thường xuyên. Hãy theo dõi số nước đi của bạn để trực quan hóa tiến trình theo thời gian."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       }
     ]
   },
@@ -1553,7 +1388,7 @@
       },
       {
         "title": "Lợi ích đối với Vận động viên",
-        "content": "Các vận đ���ng viên có thể cải thiện đáng kể hiệu suất thi đấu bằng cách nâng cao tốc độ phản ứng thông qua luyện tập. Cho dù là phản ứng trước chuyển động của đối thủ, ứng phó với các tình huống trong trận đấu, hay thực hiện các động tác chính xác, tốc độ phản ứng nhanh đều mang lại hiệu suất thể thao tốt hơn và lợi thế cạnh tranh trong mọi môn thể thao."
+        "content": "Các vận động viên có thể cải thiện đáng kể hiệu suất thi đấu bằng cách nâng cao tốc độ phản ứng thông qua luyện tập. Cho dù là phản ứng trước chuyển động của đối thủ, ứng phó với các tình huống trong trận đấu, hay thực hiện các động tác chính xác, tốc độ phản ứng nhanh đều mang lại hiệu suất thể thao tốt hơn và lợi thế cạnh tranh trong mọi môn thể thao."
       },
       {
         "title": "Lợi ích đối với Game thủ",
@@ -1617,7 +1452,7 @@
       },
       {
         "title": "Phối hợp Tay-Mắt",
-        "content": "Cải thiện khả năng phối hợp tay-mắt thông qua các bài tập có mục tiêu. Các hoạt động đòi hỏi chuyển động tay chính xác để đáp lại các kích thích thị gi��c sẽ củng cố mối liên hệ giữa quá trình xử lý thị giác và phản ứng vận động, qua đó trực tiếp cải thiện tốc độ phản ứng."
+        "content": "Cải thiện khả năng phối hợp tay-mắt thông qua các bài tập có mục tiêu. Các hoạt động đòi hỏi chuyển động tay chính xác để đáp lại các kích thích thị giác sẽ củng cố mối liên hệ giữa quá trình xử lý thị giác và phản ứng vận động, qua đó trực tiếp cải thiện tốc độ phản ứng."
       },
       {
         "title": "Loại bỏ Yếu tố Xao lãng",
@@ -1666,7 +1501,7 @@
         "answer": "Giới hạn tối thiểu lý thuyết cho phản ứng thị giác thực sự (không có sự dự đoán trước) là khoảng 100-150ms, bị giới hạn bởi tốc độ truyền tín hiệu thần kinh. Hầu hết mọi người có thể cải thiện tốc độ phản ứng thông qua luyện tập, nhưng giới hạn cá nhân sẽ khác nhau tùy theo độ tuổi, di truyền và thể trạng."
       },
       {
-        "question": "Tôi nên tập trung vào tốc đ�� hay độ chính xác?",
+        "question": "Tôi nên tập trung vào tốc độ hay độ chính xác?",
         "answer": "Đối với các bài kiểm tra tốc độ phản ứng, hãy tập trung vào tốc độ trong khi vẫn duy trì độ chính xác. Mục tiêu là phản hồi nhanh nhất có thể khi bạn nhìn thấy kích thích. Tuy nhiên, hãy tránh nhấp chuột quá sớm trước khi kích thích xuất hiện, vì điều đó không đo lường đúng tốc độ phản ứng thực tế."
       },
       {
@@ -1683,7 +1518,7 @@
       },
       {
         "question": "Bài kiểm tra Tốc độ Phản ứng có thể giúp ích cho sự an toàn khi lái xe không?",
-        "answer": "Có, tốc độ phản ứng đ��ợc cải thiện giúp nâng cao sự an toàn khi lái xe bằng cách cho phép phản ứng nhanh hơn trước các mối nguy hiểm trên đường, thay đổi giao thông và các tình huống khẩn cấp. Tuy nhiên, lái xe an toàn đòi hỏi nhiều kỹ năng vượt ra ngoài tốc độ phản ứng, vì vậy hãy sử dụng điều này như một thành phần trong các thói quen lái xe an toàn."
+        "answer": "Có, tốc độ phản ứng được cải thiện giúp nâng cao sự an toàn khi lái xe bằng cách cho phép phản ứng nhanh hơn trước các mối nguy hiểm trên đường, thay đổi giao thông và các tình huống khẩn cấp. Tuy nhiên, lái xe an toàn đòi hỏi nhiều kỹ năng vượt ra ngoài tốc độ phản ứng, vì vậy hãy sử dụng điều này như một thành phần trong các thói quen lái xe an toàn."
       },
       {
         "question": "Có nên luyện tập vào cùng một thời điểm mỗi ngày không?",
@@ -1691,7 +1526,7 @@
       },
       {
         "question": "Mất bao lâu để thấy được sự cải thiện?",
-        "answer": "Hầu hết mọi người nhận thấy sự cải thiện trong vòng 1-2 tuần luy��n tập đều đặn. Những bước tiến đáng kể thường diễn ra trong khoảng 4-8 tuần. Sự cải thiện dài hạn tiếp tục diễn ra trong nhiều tháng với việc luyện tập thường xuyên. Theo dõi tốc độ phản ứng trung bình và tốt nhất để trực quan hóa tiến trình của bạn theo thời gian."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       }
     ]
   },
@@ -1804,7 +1639,7 @@
       },
       {
         "question": "Khả năng thính giác có ảnh hưởng đến thời gian phản ứng không?",
-        "answer": "Có, độ nhạy thính giác có thể ảnh hưởng đến thời gian phản ứng. Những cá nhân có thính giác tốt hơn có thể đạt được thời gian phản ứng nhanh hơn. Tuy nhiên, việc luyện tập và rèn luyện có thể cải thiện thời gian phản ứng bất kể khả năng thính gi��c nền tảng."
+        "answer": "Có, độ nhạy thính giác có thể ảnh hưởng đến thời gian phản ứng. Những cá nhân có thính giác tốt hơn có thể đạt được thời gian phản ứng nhanh hơn. Tuy nhiên, việc luyện tập và rèn luyện có thể cải thiện thời gian phản ứng bất kể khả năng thính giác nền tảng."
       },
       {
         "question": "Tôi nên làm gì nếu thời gian phản ứng của mình không cải thiện?",
@@ -1815,13 +1650,13 @@
         "answer": "Có, thời gian phản ứng âm thanh được cải thiện giúp nâng cao khả năng phản ứng trong tình huống khẩn cấp bằng cách cho phép phản ứng nhanh hơn với báo động, cảnh báo và các cảnh báo bằng âm thanh. Tuy nhiên, phản ứng khẩn cấp đòi hỏi nhiều kỹ năng vượt ra ngoài thời gian phản ứng."
       },
       {
-        "question": "Mất bao lâu để th���y được sự cải thiện?",
-        "answer": "Hầu hết mọi người nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập đều đặn. Những bước tiến đáng kể thường diễn ra trong khoảng 4-8 tuần. Sự cải thiện lâu dài vẫn tiếp tục diễn ra trong nhiều tháng với việc luyện tập thường xuyên. Theo dõi thời gian phản ứng của bạn để trực quan hóa sự tiến bộ."
+        "question": "Mất bao lâu để thấy được sự cải thiện?",
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       }
     ]
   },
   "grid-shot": {
-    "description": "\n            <h2>Giới thiệu về Grid Shot</h2>\n            <p>Grid Shot giúp bạn click mục tiêu nhanh hơn và chính xác hơn. Trò chơi này kiểm tra tốc độ tìm kiếm và click vào các mục tiêu trên lưới của bạn. Bạn sẽ cải thiện được khả năng phối hợp tay mắt và kiểm soát chuột.</p>\n            \n            <h2>Grid Shot là gì?</h2>\n            <p>Grid Shot rèn luyện mắt và tay của bạn hoạt động cùng nhau. Khi chơi, bạn sử dụng ba phần của bộ não:</p>\n            <ul>\n                <li>Xử lý thị giác - để nhìn thấy mục tiêu</li>\n                <li>Nhận thức không gian - để biết vị trí của mục tiêu</li>\n                <li>Kiểm soát vận động - để click chính xác</li>\n            </ul>\n            \n            <h3>Luyện tập giúp ích như thế nào</h3>\n            <p>Luyện tập thường xuyên giúp bạn nhanh nhẹn và chính xác hơn. Bộ não của bạn học cách tìm mục tiêu nhanh chóng. Nó cũng học cách di chuyển chuột chính xác. Mỗi lần click thành công sẽ củng cố các kỹ năng này.</p>\n            \n            <h3>Tại sao các kỹ năng trong Grid Shot lại quan trọng</h3>\n            <p>Kỹ năng ngắm bắn tốt giúp ích trong nhiều lĩnh vực:</p>\n            <ul>\n                <li>Hiệu suất chơi game</li>\n                <li>Công việc máy tính chuyên nghiệp</li>\n                <li>Sử dụng máy tính hàng ngày</li>\n            </ul>\n            \n            <h4>Dành cho game thủ</h4>\n            <p>Grid Shot giúp game thủ:</p>\n            <ul>\n                <li>Ngắm bắn tốt hơn trong các game bắn súng</li>\n                <li>Click các phần tử giao diện (UI) nhanh hơn</li>\n                <li>Thực hiện các chuyển động chính xác</li>\n                <li>Cạnh tranh ở các cấp độ cao hơn</li>\n            </ul>\n            \n            <h4>Dành cho dân chuyên nghiệp</h4>\n            <p>Kỹ năng ngắm bắn tốt giúp những người làm việc chuyên nghiệp:</p>\n            <ul>\n                <li>Làm việc trên máy tính nhanh hơn</li>\n                <li>Click các nút chính xác hơn</li>\n                <li>Kiểm soát chuột tốt hơn</li>\n                <li>Hoàn thành công việc hiệu quả hơn</li>\n            </ul>\n            \n            <h2>Trò chơi hoạt động như thế nào</h2>\n            <p>Các mục tiêu xuất hiện ngẫu nhiên trên lưới. Nhiệm vụ của bạn là:</p>\n            <ol>\n                <li>Tìm nhanh từng mục tiêu</li>\n                <li>Click vào đó một cách chính xác</li>\n                <li>Thực hiện việc này trước khi mục tiêu biến mất</li>\n            </ol>\n            <p>Mục tiêu xuất hiện nhanh hơn khi bạn tiến bộ. Điều này giữ cho trò chơi luôn thử thách.</p>\n            \n            <h3>Các cấp độ khó</h3>\n            <p>Trò chơi bắt đầu dễ dàng với các mục tiêu xuất hiện chậm. Khi bạn giỏi hơn, các mục tiêu sẽ xuất hiện nhanh hơn. Người chơi nâng cao s�� đối mặt với các mục tiêu rất nhanh. Điều này giúp bạn tiếp tục cải thiện.</p>\n            \n            <h2>Ứng dụng trong thế giới thực</h2>\n            <p>Những kỹ năng này giúp bạn:</p>\n            <ul>\n                <li>Sử dụng máy tính hiệu quả hơn</li>\n                <li>Chơi game giỏi hơn</li>\n                <li>Kiểm soát chuột chính xác</li>\n                <li>Hoàn thành công việc nhanh hơn</li>\n            </ul>\n        ",
+    "description": "\n            <h2>Giới thiệu về Grid Shot</h2>\n            <p>Grid Shot giúp bạn click mục tiêu nhanh hơn và chính xác hơn. Trò chơi này kiểm tra tốc độ tìm kiếm và click vào các mục tiêu trên lưới của bạn. Bạn sẽ cải thiện được khả năng phối hợp tay mắt và kiểm soát chuột.</p>\n            \n            <h2>Grid Shot là gì?</h2>\n            <p>Grid Shot rèn luyện mắt và tay của bạn hoạt động cùng nhau. Khi chơi, bạn sử dụng ba phần của bộ não:</p>\n            <ul>\n                <li>Xử lý thị giác - để nhìn thấy mục tiêu</li>\n                <li>Nhận thức không gian - để biết vị trí của mục tiêu</li>\n                <li>Kiểm soát vận động - để click chính xác</li>\n            </ul>\n            \n            <h3>Luyện tập giúp ích như thế nào</h3>\n            <p>Luyện tập thường xuyên giúp bạn nhanh nhẹn và chính xác hơn. Bộ não của bạn học cách tìm mục tiêu nhanh chóng. Nó cũng học cách di chuyển chuột chính xác. Mỗi lần click thành công sẽ củng cố các kỹ năng này.</p>\n            \n            <h3>Tại sao các kỹ năng trong Grid Shot lại quan trọng</h3>\n            <p>Kỹ năng ngắm bắn tốt giúp ích trong nhiều lĩnh vực:</p>\n            <ul>\n                <li>Hiệu suất chơi game</li>\n                <li>Công việc máy tính chuyên nghiệp</li>\n                <li>Sử dụng máy tính hàng ngày</li>\n            </ul>\n            \n            <h4>Dành cho game thủ</h4>\n            <p>Grid Shot giúp game thủ:</p>\n            <ul>\n                <li>Ngắm bắn tốt hơn trong các game bắn súng</li>\n                <li>Click các phần tử giao diện (UI) nhanh hơn</li>\n                <li>Thực hiện các chuyển động chính xác</li>\n                <li>Cạnh tranh ở các cấp độ cao hơn</li>\n            </ul>\n            \n            <h4>Dành cho dân chuyên nghiệp</h4>\n            <p>Kỹ năng ngắm bắn tốt giúp những người làm việc chuyên nghiệp:</p>\n            <ul>\n                <li>Làm việc trên máy tính nhanh hơn</li>\n                <li>Click các nút chính xác hơn</li>\n                <li>Kiểm soát chuột tốt hơn</li>\n                <li>Hoàn thành công việc hiệu quả hơn</li>\n            </ul>\n            \n            <h2>Trò chơi hoạt động như thế nào</h2>\n            <p>Các mục tiêu xuất hiện ngẫu nhiên trên lưới. Nhiệm vụ của bạn là:</p>\n            <ol>\n                <li>Tìm nhanh từng mục tiêu</li>\n                <li>Click vào đó một cách chính xác</li>\n                <li>Thực hiện việc này trước khi mục tiêu biến mất</li>\n            </ol>\n            <p>Mục tiêu xuất hiện nhanh hơn khi bạn tiến bộ. Điều này giữ cho trò chơi luôn thử thách.</p>\n            \n            <h3>Các cấp độ khó</h3>\n            <p>Trò chơi bắt đầu dễ dàng với các mục tiêu xuất hiện chậm. Khi bạn giỏi hơn, các mục tiêu sẽ xuất hiện nhanh hơn. Người chơi nâng cao sự đối mặt với các mục tiêu rất nhanh. Điều này giúp bạn tiếp tục cải thiện.</p>\n            \n            <h2>Ứng dụng trong thế giới thực</h2>\n            <p>Những kỹ năng này giúp bạn:</p>\n            <ul>\n                <li>Sử dụng máy tính hiệu quả hơn</li>\n                <li>Chơi game giỏi hơn</li>\n                <li>Kiểm soát chuột chính xác</li>\n                <li>Hoàn thành công việc nhanh hơn</li>\n            </ul>\n        ",
     "howToUse": [
       {
         "title": "Bắt đầu",
@@ -1829,7 +1664,7 @@
       },
       {
         "title": "Thiết lập",
-        "content": "Tìm một chỗ ngồi thoải mái. Đảm bảo bạn có thể nhìn rõ màn hình. Chuẩn bị sẵn chuột hoặc bàn di chuột. Điều chỉnh độ nhạy của chu��t nếu cần."
+        "content": "Tìm một chỗ ngồi thoải mái. Đảm bảo bạn có thể nhìn rõ màn hình. Chuẩn bị sẵn chuột hoặc bàn di chuột. Điều chỉnh độ nhạy của chuột nếu cần."
       },
       {
         "title": "Cách trò chơi hoạt động",
@@ -1941,12 +1776,12 @@
       },
       {
         "question": "Mất bao lâu để thấy sự tiến bộ?",
-        "answer": "Hầu hết người chơi nhận thấy sự tiến bộ trong vòng 1-2 tuần luyện tập đều đặn. Những bước ti��n đáng kể thường diễn ra trong vòng 4-8 tuần. Sự cải thiện lâu dài tiếp tục diễn ra trong nhiều tháng với việc luyện tập thường xuyên. Hãy theo dõi điểm số của bạn để trực quan hóa sự tiến bộ."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       }
     ]
   },
   "peripheral-vision": {
-    "description": "\n            <h2>Giới thiệu về Bài kiểm tra Tầm nhìn Ngoại vi</h2>\n            <p>Bài kiểm tra Tầm nhìn Ngoại vi là một công cụ huấn luyện nhận thức tiên tiến được thiết kế để thử thách và nâng cao khả năng phát hiện và phản ứng với các kích thích xuất hiện trong trường thị giác ngoại vi của bạn. Bài kiểm tra hấp dẫn này đo lường nhận thức ngoại vi của bạn, huấn luyện bộ não xử lý thông tin từ các góc nhìn rộng hơn và cải thiện kh�� năng sử dụng toàn bộ trường thị giác của bạn.</p>\n            \n            <h2>Hiểu về Tầm nhìn Ngoại vi</h2>\n            <p>Tầm nhìn ngoại vi là khả năng nhìn thấy các vật thể và chuyển động ngoài tầm nhìn trực diện. Trong khi thị giác trung tâm cung cấp thông tin chi tiết và tập trung, tầm nhìn ngoại vi phát hiện chuyển động, hình dạng và các thay đổi trong trường thị giác. Khi bạn thực hành Bài kiểm tra Tầm nhìn Ngoại vi, bạn đang huấn luyện bộ não mở rộng nhận thức vượt ra ngoài tiêu点 trung tâm, cải thiện khả năng phát hiện thông tin quan trọng từ các góc nhìn rộng hơn.</p>\n            \n            <h3>Khoa học đằng sau Tầm nhìn Ngoại vi</h3>\n            <p>Nghiên cứu chứng minh rằng việc huấn luyện tầm nhìn ngoại vi có thể cải thiện đáng kể nhận thức về trường thị giác và khả năng phát hiện chuyển động. Võng mạc ngoại vi chứa nhiều tế bào que hơn, vốn nhạy cảm với chuyển động và ánh sáng yếu, trong khi võng mạc trung tâm chứa nhiều tế bào nón hơn để nhìn chi tiết. Huấn luyện nhận thức ngoại vi củng cố các đường dẫn thần kinh chịu trách nhiệm xử lý thông tin từ các góc nhìn rộng hơn.</p>\n            \n            <h3>Tại sao Tầm nhìn Ngoại vi lại quan trọng</h3>\n            <p>Trong thế giới năng động của chúng ta, nhận thức ngoại vi đóng vai trò cực kỳ quan trọng đối với sự an toàn, hiệu suất thể thao và các hoạt động hàng ngày. Từ việc phát hiện các phương tiện đang tới gần khi lái xe đến việc chú ý các chuyển động của đối thủ trong thể thao, tầm nhìn ngoại vi đóng vai trò thiết yếu trong nhận thức tình huống. Các chuyên gia trong các lĩnh vực như an ninh, thể thao và lái xe phụ thuộc rất nhiều vào tầm nhìn ngoại vi mạnh mẽ.</p>\n            \n            <h4>Lợi ích cho Vận động viên</h4>\n            <p>Các vận động viên có thể cải thiện đáng kể hiệu suất của mình bằng cách nâng cao tầm nhìn ngoại vi. Cho dù là theo dõi nhiều người chơi, phát hiện chuyển động hay duy trì nhận thức về sân đấu, tầm nhìn ngoại vi được cải thiện giúp mang lại hiệu suất thể thao tốt hơn và lợi thế cạnh tranh.</p>\n            \n            <h4>Lợi ích cho Tài xế</h4>\n            <p>Tài xế nhận được lợi ích đáng kể từ việc cải thiện tầm nhìn ngoại vi. Nhận thức nâng cao về các phương tiện, người đi bộ và các mối nguy hiểm trong trường ngoại vi giúp cải thiện sự an toàn khi lái xe và giảm nguy cơ tai nạn. Các kỹ năng phát triển thông qua việc luyện tập Bài kiểm tra Tầm nhìn Ngoại vi có thể áp dụng trực tiếp để lái xe an toàn hơn.</p>\n            \n            <h2>Cách thức hoạt động của Bài kiểm tra Tầm nhìn Ngoại vi</h2>\n            <p>Bài kiểm tra hiển thị các kích thích xuất hiện trong trường thị giác ngoại vi trong khi bạn duy trì tiêu điểm trung tâm. Nhiệm vụ của bạn là phát hiện và phản ứng với các kích thích ngoại vi này mà không di chuyển mắt khỏi trung tâm. Bài kiểm tra đo lường độ chính xác phát hiện và thời gian phản ứng của bạn đối với các kích thích ở các góc độ khác nhau tính từ tâm.</p>\n            \n            <h3>Huấn luyện Trường thị giác</h3>\n            <p>Bài kiểm tra Tầm nhìn Ngoại vi rèn luyện khả năng phát hiện chuyển động và các thay đổi trong trường ngoại vi của bạn trong khi vẫn duy trì tiêu điểm trung tâm. Kỹ năng chú ý kép này rất quan trọng đối với nhiều hoạt động trong thế giới thực đòi hỏi nhận thức góc rộng.</p>\n            \n            <h2>Ứng dụng thực tế</h2>\n            <p>Các kỹ năng phát triển thông qua việc luyện tập Bài kiểm tra Tầm nhìn Ngoại vi vượt xa khỏi phạm vi của bài kiểm tra. Nhận thức ngoại vi được cải thiện giúp nâng cao khả năng lái xe an toàn, chơi thể thao hiệu quả, duy trì nhận thức tình huống và phát hiện thông tin quan trọng từ các góc nhìn rộng hơn. Những ứng dụng thực tế này làm cho việc huấn luyện tầm nhìn ngoại vi trở nên có giá trị đối với tất cả mọi người.</p>\n        ",
+    "description": "\n            <h2>Giới thiệu về Bài kiểm tra Tầm nhìn Ngoại vi</h2>\n            <p>Bài kiểm tra Tầm nhìn Ngoại vi là một công cụ huấn luyện nhận thức tiên tiến được thiết kế để thử thách và nâng cao khả năng phát hiện và phản ứng với các kích thích xuất hiện trong trường thị giác ngoại vi của bạn. Bài kiểm tra hấp dẫn này đo lường nhận thức ngoại vi của bạn, huấn luyện bộ não xử lý thông tin từ các góc nhìn rộng hơn và cải thiện khả năng sử dụng toàn bộ trường thị giác của bạn.</p>\n            \n            <h2>Hiểu về Tầm nhìn Ngoại vi</h2>\n            <p>Tầm nhìn ngoại vi là khả năng nhìn thấy các vật thể và chuyển động ngoài tầm nhìn trực diện. Trong khi thị giác trung tâm cung cấp thông tin chi tiết và tập trung, tầm nhìn ngoại vi phát hiện chuyển động, hình dạng và các thay đổi trong trường thị giác. Khi bạn thực hành Bài kiểm tra Tầm nhìn Ngoại vi, bạn đang huấn luyện bộ não mở rộng nhận thức vượt ra ngoài tiêu点 trung tâm, cải thiện khả năng phát hiện thông tin quan trọng từ các góc nhìn rộng hơn.</p>\n            \n            <h3>Khoa học đằng sau Tầm nhìn Ngoại vi</h3>\n            <p>Nghiên cứu chứng minh rằng việc huấn luyện tầm nhìn ngoại vi có thể cải thiện đáng kể nhận thức về trường thị giác và khả năng phát hiện chuyển động. Võng mạc ngoại vi chứa nhiều tế bào que hơn, vốn nhạy cảm với chuyển động và ánh sáng yếu, trong khi võng mạc trung tâm chứa nhiều tế bào nón hơn để nhìn chi tiết. Huấn luyện nhận thức ngoại vi củng cố các đường dẫn thần kinh chịu trách nhiệm xử lý thông tin từ các góc nhìn rộng hơn.</p>\n            \n            <h3>Tại sao Tầm nhìn Ngoại vi lại quan trọng</h3>\n            <p>Trong thế giới năng động của chúng ta, nhận thức ngoại vi đóng vai trò cực kỳ quan trọng đối với sự an toàn, hiệu suất thể thao và các hoạt động hàng ngày. Từ việc phát hiện các phương tiện đang tới gần khi lái xe đến việc chú ý các chuyển động của đối thủ trong thể thao, tầm nhìn ngoại vi đóng vai trò thiết yếu trong nhận thức tình huống. Các chuyên gia trong các lĩnh vực như an ninh, thể thao và lái xe phụ thuộc rất nhiều vào tầm nhìn ngoại vi mạnh mẽ.</p>\n            \n            <h4>Lợi ích cho Vận động viên</h4>\n            <p>Các vận động viên có thể cải thiện đáng kể hiệu suất của mình bằng cách nâng cao tầm nhìn ngoại vi. Cho dù là theo dõi nhiều người chơi, phát hiện chuyển động hay duy trì nhận thức về sân đấu, tầm nhìn ngoại vi được cải thiện giúp mang lại hiệu suất thể thao tốt hơn và lợi thế cạnh tranh.</p>\n            \n            <h4>Lợi ích cho Tài xế</h4>\n            <p>Tài xế nhận được lợi ích đáng kể từ việc cải thiện tầm nhìn ngoại vi. Nhận thức nâng cao về các phương tiện, người đi bộ và các mối nguy hiểm trong trường ngoại vi giúp cải thiện sự an toàn khi lái xe và giảm nguy cơ tai nạn. Các kỹ năng phát triển thông qua việc luyện tập Bài kiểm tra Tầm nhìn Ngoại vi có thể áp dụng trực tiếp để lái xe an toàn hơn.</p>\n            \n            <h2>Cách thức hoạt động của Bài kiểm tra Tầm nhìn Ngoại vi</h2>\n            <p>Bài kiểm tra hiển thị các kích thích xuất hiện trong trường thị giác ngoại vi trong khi bạn duy trì tiêu điểm trung tâm. Nhiệm vụ của bạn là phát hiện và phản ứng với các kích thích ngoại vi này mà không di chuyển mắt khỏi trung tâm. Bài kiểm tra đo lường độ chính xác phát hiện và thời gian phản ứng của bạn đối với các kích thích ở các góc độ khác nhau tính từ tâm.</p>\n            \n            <h3>Huấn luyện Trường thị giác</h3>\n            <p>Bài kiểm tra Tầm nhìn Ngoại vi rèn luyện khả năng phát hiện chuyển động và các thay đổi trong trường ngoại vi của bạn trong khi vẫn duy trì tiêu điểm trung tâm. Kỹ năng chú ý kép này rất quan trọng đối với nhiều hoạt động trong thế giới thực đòi hỏi nhận thức góc rộng.</p>\n            \n            <h2>Ứng dụng thực tế</h2>\n            <p>Các kỹ năng phát triển thông qua việc luyện tập Bài kiểm tra Tầm nhìn Ngoại vi vượt xa khỏi phạm vi của bài kiểm tra. Nhận thức ngoại vi được cải thiện giúp nâng cao khả năng lái xe an toàn, chơi thể thao hiệu quả, duy trì nhận thức tình huống và phát hiện thông tin quan trọng từ các góc nhìn rộng hơn. Những ứng dụng thực tế này làm cho việc huấn luyện tầm nhìn ngoại vi trở nên có giá trị đối với tất cả mọi người.</p>\n        ",
     "howToUse": [
       {
         "title": "Bắt đầu",
@@ -1962,7 +1797,7 @@
       },
       {
         "title": "Cơ chế Bài kiểm tra",
-        "content": "Khi bạn nhấp vào 'Bắt đầu kiểm tra' (Start Test), hãy duy trì sự tập trung vào điểm trung tâm. Các kích thích ngoại vi sẽ xuất hiện ở các góc độ khác nhau. Phản ứng với các kích thích này nhanh nhất có thể trong khi vẫn giữ m���t ở trung tâm. Độ chính xác phát hiện và thời gian phản ứng của bạn sẽ được đo lường."
+        "content": "Khi bạn nhấp vào 'Bắt đầu kiểm tra' (Start Test), hãy duy trì sự tập trung vào điểm trung tâm. Các kích thích ngoại vi sẽ xuất hiện ở các góc độ khác nhau. Phản ứng với các kích thích này nhanh nhất có thể trong khi vẫn giữ mắt ở trung tâm. Độ chính xác phát hiện và thời gian phản ứng của bạn sẽ được đo lường."
       },
       {
         "title": "Chiến lược Kiểm tra",
@@ -1973,7 +1808,7 @@
         "content": "Để đạt kết quả tối ưu, hãy luyện tập Bài kiểm tra Tầm nhìn Ngoại vi trong 10-15 phút mỗi ngày. Sự kiên trì quan trọng hơn việc tập luyện kéo dài trong một lần duy nhất. Luyện tập thường xuyên giúp cải thiện nhận thức ngoại vi và mở rộng trường thị giác hiệu quả của bạn. Theo dõi độ chính xác phát hiện của bạn để theo dõi sự tiến bộ."
       },
       {
-        "title": "Điều kiện T��i ưu",
+        "title": "Điều kiện Tối ưu",
         "content": "Hãy kiểm tra khi bạn nghỉ ngơi đầy đủ và tỉnh táo. Đảm bảo ánh sáng tốt và khả năng hiển thị màn hình. Tránh kiểm tra khi đang mệt mỏi hoặc trong điều kiện ánh sáng kém, vì các yếu tố này ảnh hưởng đáng kể đến khả năng phát hiện ngoại vi."
       }
     ],
@@ -2016,7 +1851,7 @@
       },
       {
         "title": "Kiên nhẫn và Bền bỉ",
-        "content": "Sự cải thiện trong tầm nhìn ngoại vi diễn ra từ từ nhưng có thể đo lường được. Hãy kiên nhẫn với tiến trình của bạn và duy trì việc luyện tập đều đặn. Qua các tuần và tháng, bạn sẽ nhận thấy những cải thiện đáng kể về độ chính xác phát hiện và nhận thức về trư��ng thị giác."
+        "content": "Sự cải thiện trong tầm nhìn ngoại vi diễn ra từ từ nhưng có thể đo lường được. Hãy kiên nhẫn với tiến trình của bạn và duy trì việc luyện tập đều đặn. Qua các tuần và tháng, bạn sẽ nhận thấy những cải thiện đáng kể về độ chính xác phát hiện và nhận thức về trường thị giác."
       }
     ],
     "faqs": [
@@ -2066,12 +1901,12 @@
       },
       {
         "question": "Mất bao lâu để thấy được sự cải thiện?",
-        "answer": "Hầu hết mọi người nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập đều đặn. Những tiến bộ đáng kể thường diễn ra trong vòng 4-8 tuần. Sự cải thiện lâu dài tiếp tục diễn ra trong nhiều tháng nếu luyện tập đều đặn. Theo dõi độ chính xác phát hiện của bạn để trực quan hóa tiến trình."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       }
     ]
   },
   "directional-reflex": {
-    "description": "\n            <h2>Giới thiệu về Bài kiểm tra Phản xạ Hướng</h2>\n            <p>Bài kiểm tra Phản xạ Hướng là một công cụ rèn luyện nhận thức nâng cao được thiết kế nhằm thử thách và nâng cao khả năng nhận biết và phản ứng nhanh chóng với các tín hiệu hướng. Bài kiểm tra thú vị này đo lường tốc độ xử lý không gian, độ chính xác khi nhận diện mũi tên và độ chuẩn xác trong phản hồi, giúp huấn luyện bộ não của bạn xử lý thông tin định hướng thật nhanh và thực hiện phản ứng chính xác.</p>\n            \n            <h2>Hiểu về Phản xạ Hướng</h2>\n            <p>Phản xạ hướng là khả năng xử lý nhanh thông tin không gian và phản hồi bằng các hành động điều hướng phù hợp. Khi luyện tập Bài kiểm tra Phản xạ Hướng, bạn đang rèn luyện nhiều hệ thống nhận thức cùng lúc, bao gồm xử lý không gian, nhận diện thị giác và phối hợp phản ứng vận động. Bài kiểm tra này buộc não bộ của bạn phải giải mã nhanh các ký hiệu hướng và đưa ra phản hồi chính xác.</p>\n            \n            <h3>Khoa học đằng sau Phản xạ Hướng</h3>\n            <p>Nghiên cứu chỉ ra rằng quá trình xử lý hướng liên quan đến nhiều vùng não bộ, bao gồm thùy đỉnh (parietal lobe) để nhận thức không gian, thùy chẩm (occipital lobe) để xử lý thị giác và vỏ não vận động (motor cortex) để thực thi phản hồi. Việc luyện tập thường xuyên sẽ củng cố các đường dẫn thần kinh kết nối những vùng này, giúp cải thiện cả tốc độ xử lý lẫn độ chính xác của phản hồi.</p>\n            \n            <h3>Tại sao Phản xạ Hướng lại quan trọng?</h3>\n            <p>Trong thế giới ngập tràn các hướng đi này, việc xử lý định hướng nhanh là cực kỳ quan trọng cho nhiều hoạt động. Từ việc làm theo chỉ đường GPS, đọc bản đồ, phản ứng với các biển báo giao thông cho đến việc chơi các tựa game định hướng, phản xạ hướng đóng vai trò thiết yếu trong sinh hoạt hàng ngày. Các chuyên gia trong các lĩnh vực như điều hướng, logistics và chơi game rất cần những kỹ năng xử lý hướng nhạy bén.</p>\n            \n            <h4>Lợi ích đối với việc điều hướng</h4>\n            <p>Phản xạ hướng được cải thiện sẽ nâng cao khả năng định hướng bằng cách giúp xử lý các tín hiệu hướng nhanh hơn, đọc bản đồ lẹ hơn và di chuyển theo lộ trình hiệu quả hơn. Những kỹ năng này được chuyển hóa trực tiếp vào các tác vụ điều hướng ngoài đời thực.</p>\n            \n            <h4>Lợi ích khi chơi game</h4>\n            <p>Game thủ nhận được lợi ích vô cùng lớn từ việc cải thiện phản xạ hướng. Khả năng nhận diện mũi tên và phản hồi nhanh hơn giúp chơi tốt hơn trong các tựa game nhịp điệu (rhythm games), game giải đố và bất kỳ trò chơi nào yêu cầu phản ứng định hướng tức thì. Những kỹ năng phát triển qua việc luyện tập Bài kiểm tra Phản xạ Hướng có thể áp dụng trực tiếp vào hiệu suất chơi game của bạn.</p>\n            \n            <h2>Cách thức hoạt động của Bài kiểm tra Phản xạ Hướng</h2>\n            <p>Bài kiểm tra sẽ hiển thị các mũi tên hướng (lên, xuống, trái, phỏng) mà bạn phải nhận diện và phản ứng thật nhanh. Nhiệm vụ của bạn là nhấn phím hướng tương ứng hoặc click vào hướng khớp với mũi tên nhanh và chuẩn xác nhất có thể. Bài kiểm tra đo lường cả tốc độ nhận diện lẫn độ chính xác phản hồi của bạn.</p>\n            \n            <h3>Huấn luyện phản hồi</h3>\n            <p>Bài kiểm tra Phản xạ Hướng rèn luyện khả năng liên kết nhanh các ký hiệu hướng trực quan với các phản ứng vận động. Sự liên kết thị giác-vận động này đóng vai trò cốt lõi trong nhiều hoạt động yêu cầu phản hồi định hướng chớp nhoáng.</p>\n            \n            <h2>Ứng dụng trong thực tế</h2>\n            <p>Các kỹ năng phát triển từ việc luyện tập Bài kiểm tra Phản xạ Hướng có phạm vi ứng dụng vượt xa khỏi bài kiểm tra. Quá trình xử lý hướng được cải thiện giúp bạn điều hướng hiệu quả hơn, nắm bắt hướng đi nhanh chóng, phản ứng linh hoạt với các tín hiệu hướng và th���c thi các tác vụ đòi hỏi phản hồi không gian tức thì. Những ứng dụng thực tế này làm cho việc luyện tập phản xạ hướng trở nên giá trị đối với bất kỳ ai.</p>\n        ",
+    "description": "\n            <h2>Giới thiệu về Bài kiểm tra Phản xạ Hướng</h2>\n            <p>Bài kiểm tra Phản xạ Hướng là một công cụ rèn luyện nhận thức nâng cao được thiết kế nhằm thử thách và nâng cao khả năng nhận biết và phản ứng nhanh chóng với các tín hiệu hướng. Bài kiểm tra thú vị này đo lường tốc độ xử lý không gian, độ chính xác khi nhận diện mũi tên và độ chuẩn xác trong phản hồi, giúp huấn luyện bộ não của bạn xử lý thông tin định hướng thật nhanh và thực hiện phản ứng chính xác.</p>\n            \n            <h2>Hiểu về Phản xạ Hướng</h2>\n            <p>Phản xạ hướng là khả năng xử lý nhanh thông tin không gian và phản hồi bằng các hành động điều hướng phù hợp. Khi luyện tập Bài kiểm tra Phản xạ Hướng, bạn đang rèn luyện nhiều hệ thống nhận thức cùng lúc, bao gồm xử lý không gian, nhận diện thị giác và phối hợp phản ứng vận động. Bài kiểm tra này buộc não bộ của bạn phải giải mã nhanh các ký hiệu hướng và đưa ra phản hồi chính xác.</p>\n            \n            <h3>Khoa học đằng sau Phản xạ Hướng</h3>\n            <p>Nghiên cứu chỉ ra rằng quá trình xử lý hướng liên quan đến nhiều vùng não bộ, bao gồm thùy đỉnh (parietal lobe) để nhận thức không gian, thùy chẩm (occipital lobe) để xử lý thị giác và vỏ não vận động (motor cortex) để thực thi phản hồi. Việc luyện tập thường xuyên sẽ củng cố các đường dẫn thần kinh kết nối những vùng này, giúp cải thiện cả tốc độ xử lý lẫn độ chính xác của phản hồi.</p>\n            \n            <h3>Tại sao Phản xạ Hướng lại quan trọng?</h3>\n            <p>Trong thế giới ngập tràn các hướng đi này, việc xử lý định hướng nhanh là cực kỳ quan trọng cho nhiều hoạt động. Từ việc làm theo chỉ đường GPS, đọc bản đồ, phản ứng với các biển báo giao thông cho đến việc chơi các tựa game định hướng, phản xạ hướng đóng vai trò thiết yếu trong sinh hoạt hàng ngày. Các chuyên gia trong các lĩnh vực như điều hướng, logistics và chơi game rất cần những kỹ năng xử lý hướng nhạy bén.</p>\n            \n            <h4>Lợi ích đối với việc điều hướng</h4>\n            <p>Phản xạ hướng được cải thiện sẽ nâng cao khả năng định hướng bằng cách giúp xử lý các tín hiệu hướng nhanh hơn, đọc bản đồ lẹ hơn và di chuyển theo lộ trình hiệu quả hơn. Những kỹ năng này được chuyển hóa trực tiếp vào các tác vụ điều hướng ngoài đời thực.</p>\n            \n            <h4>Lợi ích khi chơi game</h4>\n            <p>Game thủ nhận được lợi ích vô cùng lớn từ việc cải thiện phản xạ hướng. Khả năng nhận diện mũi tên và phản hồi nhanh hơn giúp chơi tốt hơn trong các tựa game nhịp điệu (rhythm games), game giải đố và bất kỳ trò chơi nào yêu cầu phản ứng định hướng tức thì. Những kỹ năng phát triển qua việc luyện tập Bài kiểm tra Phản xạ Hướng có thể áp dụng trực tiếp vào hiệu suất chơi game của bạn.</p>\n            \n            <h2>Cách thức hoạt động của Bài kiểm tra Phản xạ Hướng</h2>\n            <p>Bài kiểm tra sẽ hiển thị các mũi tên hướng (lên, xuống, trái, phỏng) mà bạn phải nhận diện và phản ứng thật nhanh. Nhiệm vụ của bạn là nhấn phím hướng tương ứng hoặc click vào hướng khớp với mũi tên nhanh và chuẩn xác nhất có thể. Bài kiểm tra đo lường cả tốc độ nhận diện lẫn độ chính xác phản hồi của bạn.</p>\n            \n            <h3>Huấn luyện phản hồi</h3>\n            <p>Bài kiểm tra Phản xạ Hướng rèn luyện khả năng liên kết nhanh các ký hiệu hướng trực quan với các phản ứng vận động. Sự liên kết thị giác-vận động này đóng vai trò cốt lõi trong nhiều hoạt động yêu cầu phản hồi định hướng chớp nhoáng.</p>\n            \n            <h2>Ứng dụng trong thực tế</h2>\n            <p>Các kỹ năng phát triển từ việc luyện tập Bài kiểm tra Phản xạ Hướng có phạm vi ứng dụng vượt xa khỏi bài kiểm tra. Quá trình xử lý hướng được cải thiện giúp bạn điều hướng hiệu quả hơn, nắm bắt hướng đi nhanh chóng, phản ứng linh hoạt với các tín hiệu hướng và thực thi các tác vụ đòi hỏi phản hồi không gian tức thì. Những ứng dụng thực tế này làm cho việc luyện tập phản xạ hướng trở nên giá trị đối với bất kỳ ai.</p>\n        ",
     "howToUse": [
       {
         "title": "Bắt đầu",
@@ -2183,12 +2018,12 @@
       },
       {
         "question": "Mất bao lâu để thấy được sự cải thiện?",
-        "answer": "Hầu hết mọi người nhận thấy sự tiến bộ trong vòng 1-2 tuần luyện tập đều đặn. Những bước tiến đáng kể thường xuất hiện sau 4-8 tuần. Sự cải thiện dài hạn sẽ tiếp tục diễn ra trong nhiều tháng nếu duy trì tập luyện thường xuyên. Hãy theo dõi thời gian phản ứng của bạn để trực quan hóa sự tiến bộ."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       }
     ]
   },
   "cps-test": {
-    "description": "\n            <h2>Giới thiệu về Kiểm tra CPS</h2>\n            <p>Kiểm tra CPS (Cộng tác Clicks Per Second - Số lần nhấp mỗi giây) là một công cụ rèn luyện độ chính xác được thiết kế để đo lường và cải thiện tốc độ nhấp chuột, sự khéo léo của ngón tay và sự phối hợp của bàn tay. Bài kiểm tra thú vị này thách thức khả năng nhấp chuột nhanh nhất có thể trong thời gian giới hạn, giúp rèn luyện các ngón tay di chuyển nhanh hơn, hiệu quả hơn mà v���n duy trì được độ chính xác.</p>\n            \n            <h2>Hiểu về Tốc độ Nhấp chuột</h2>\n            <p>Tốc độ nhấp chuột, được đo bằng số lần nhấp mỗi giây (CPS), là chỉ báo về sự khéo léo của ngón tay, khả năng phối hợp tay và kiểm soát vận động. Khi bạn thực hiện Bài kiểm tra CPS, bạn đang đo lường khả năng thực hiện nhanh các chuyển động nhấp chuột, rèn luyện vỏ não vận động và các cơ ngón tay để phối hợp với nhau một cách hiệu quả. Kỹ năng này rất có giá trị trong chơi game, nhập liệu và bất kỳ hoạt động nào đòi hỏi nhấp chuột nhanh.</p>\n            \n            <h3>Khoa học đằng sau CPS</h3>\n            <p>Nghiên cứu chứng minh rằng tốc độ nhấp chuột bị ảnh hưởng bởi sự khéo léo của ngón tay, sự phối hợp tay-mắt, trí nhớ cơ bắp và luyện tập. Người bình thường có thể đạt 5-7 lần nhấp mỗi giây, trong khi những người được rèn luyện có thể đạt từ 10+ CPS trở lên. Luyện tập thường xuyên giúp tăng cường cơ ngón tay, cải thiện các đường dẫn thần kinh và nâng cao khả năng phối hợp vận động, dẫn đến tốc độ nhấp chuột nhanh hơn.</p>\n            \n            <h3>Tại sao CPS lại quan trọng</h3>\n            <p>Trong thế giới kỹ thuật số của chúng ta, tốc độ nhấp chuột rất có giá trị đối với chơi game, năng suất làm việc và các hoạt động cạnh tranh. Từ chơi game cạnh tranh đòi hỏi nhấp chuột liên tục đến các tác vụ nhập liệu và quy trình làm việc năng suất, các kỹ năng CPS đóng một vai trò quan trọng trong sự thành thạo kỹ thuật số. Game thủ, chuyên viên nhập liệu và bất kỳ ai sử dụng máy tính thường xuyên đều có thể hưởng lợi từ việc cải thiện tốc độ nhấp chuột.</p>\n            \n            <h4>Lợi ích cho Game thủ</h4>\n            <p>Game thủ có thể cải thiện đáng kể hiệu suất chơi game bằng cách nâng cao CPS. Cho dù chơi các tựa game cần nhấp nhiều, thực hiện các thao tác nhanh hay tham gia thi đấu CPS, tốc độ nhấp chuột được cải thiện sẽ giúp mang lại hiệu suất chơi game tốt hơn và lợi thế cạnh tranh.</p>\n            \n            <h4>Lợi ích cho Năng suất</h4>\n            <p>Tốc độ nhấp chuột được cải thiện giúp nâng cao năng suất bằng cách cho phép điều hướng nhanh hơn, quản lý tệp nhanh chóng hơn và sử dụng máy tính hiệu quả hơn. Dù không phải lúc nào cũng là yếu tố giới hạn, việc nhấp chuột nhanh hơn có thể cải thiện hiệu suất quy trình làm việc tổng thể.</p>\n            \n            <h2>Cách thức hoạt động của Kiểm tra CPS</h2>\n            <p>Bài kiểm tra cung cấp một khu vực nhấp chuột và giới hạn thời gian (thường là 1, 5 hoặc 10 giây). Nhiệm vụ của bạn là nhấp càng nhiều lần càng tốt trong thời gian giới hạn đó. Điểm CPS của bạn được tính bằng cách lấy tổng số lần nhấp chia cho số giây. Bài kiểm tra sẽ theo dõi điểm số cao nhất và hiệu suất trung bình của bạn theo thời gian.</p>\n            \n            <h3>Các kỹ thuật nhấp chuột</h3>\n            <p>Nhiều kỹ thuật nhấp chuột khác nhau có thể cải thiện CPS, bao gồm jitter clicking (rung ngón tay nhanh), butterfly clicking (dùng hai ngón tay thay phiên nhau) và drag clicking (sử dụng ma sát). Tuy nhiên, các kỹ thuật nhấp chuột tiêu chuẩn là đủ cho hầu hết người dùng và an toàn hơn khi sử dụng lâu dài.</p>\n            \n            <h2>Ứng dụng thực tế</h2>\n            <p>Các kỹ năng phát triển thông qua việc luyện tập Kiểm tra CPS có thể áp dụng vào chơi game, năng suất công việc và bất kỳ hoạt động nào đòi hỏi nhấp chuột nhanh. Mặc dù không phải lúc nào cũng bắt buộc, tốc độ nhấp chuột được cải thiện có thể nâng cao hiệu suất trong các nhiệm vụ đòi hỏi nhấp nhiều và các hoạt động cạnh tranh.</p>\n        ",
+    "description": "\n            <h2>Giới thiệu về Kiểm tra CPS</h2>\n            <p>Kiểm tra CPS (Cộng tác Clicks Per Second - Số lần nhấp mỗi giây) là một công cụ rèn luyện độ chính xác được thiết kế để đo lường và cải thiện tốc độ nhấp chuột, sự khéo léo của ngón tay và sự phối hợp của bàn tay. Bài kiểm tra thú vị này thách thức khả năng nhấp chuột nhanh nhất có thể trong thời gian giới hạn, giúp rèn luyện các ngón tay di chuyển nhanh hơn, hiệu quả hơn mà vẫn duy trì được độ chính xác.</p>\n            \n            <h2>Hiểu về Tốc độ Nhấp chuột</h2>\n            <p>Tốc độ nhấp chuột, được đo bằng số lần nhấp mỗi giây (CPS), là chỉ báo về sự khéo léo của ngón tay, khả năng phối hợp tay và kiểm soát vận động. Khi bạn thực hiện Bài kiểm tra CPS, bạn đang đo lường khả năng thực hiện nhanh các chuyển động nhấp chuột, rèn luyện vỏ não vận động và các cơ ngón tay để phối hợp với nhau một cách hiệu quả. Kỹ năng này rất có giá trị trong chơi game, nhập liệu và bất kỳ hoạt động nào đòi hỏi nhấp chuột nhanh.</p>\n            \n            <h3>Khoa học đằng sau CPS</h3>\n            <p>Nghiên cứu chứng minh rằng tốc độ nhấp chuột bị ảnh hưởng bởi sự khéo léo của ngón tay, sự phối hợp tay-mắt, trí nhớ cơ bắp và luyện tập. Người bình thường có thể đạt 5-7 lần nhấp mỗi giây, trong khi những người được rèn luyện có thể đạt từ 10+ CPS trở lên. Luyện tập thường xuyên giúp tăng cường cơ ngón tay, cải thiện các đường dẫn thần kinh và nâng cao khả năng phối hợp vận động, dẫn đến tốc độ nhấp chuột nhanh hơn.</p>\n            \n            <h3>Tại sao CPS lại quan trọng</h3>\n            <p>Trong thế giới kỹ thuật số của chúng ta, tốc độ nhấp chuột rất có giá trị đối với chơi game, năng suất làm việc và các hoạt động cạnh tranh. Từ chơi game cạnh tranh đòi hỏi nhấp chuột liên tục đến các tác vụ nhập liệu và quy trình làm việc năng suất, các kỹ năng CPS đóng một vai trò quan trọng trong sự thành thạo kỹ thuật số. Game thủ, chuyên viên nhập liệu và bất kỳ ai sử dụng máy tính thường xuyên đều có thể hưởng lợi từ việc cải thiện tốc độ nhấp chuột.</p>\n            \n            <h4>Lợi ích cho Game thủ</h4>\n            <p>Game thủ có thể cải thiện đáng kể hiệu suất chơi game bằng cách nâng cao CPS. Cho dù chơi các tựa game cần nhấp nhiều, thực hiện các thao tác nhanh hay tham gia thi đấu CPS, tốc độ nhấp chuột được cải thiện sẽ giúp mang lại hiệu suất chơi game tốt hơn và lợi thế cạnh tranh.</p>\n            \n            <h4>Lợi ích cho Năng suất</h4>\n            <p>Tốc độ nhấp chuột được cải thiện giúp nâng cao năng suất bằng cách cho phép điều hướng nhanh hơn, quản lý tệp nhanh chóng hơn và sử dụng máy tính hiệu quả hơn. Dù không phải lúc nào cũng là yếu tố giới hạn, việc nhấp chuột nhanh hơn có thể cải thiện hiệu suất quy trình làm việc tổng thể.</p>\n            \n            <h2>Cách thức hoạt động của Kiểm tra CPS</h2>\n            <p>Bài kiểm tra cung cấp một khu vực nhấp chuột và giới hạn thời gian (thường là 1, 5 hoặc 10 giây). Nhiệm vụ của bạn là nhấp càng nhiều lần càng tốt trong thời gian giới hạn đó. Điểm CPS của bạn được tính bằng cách lấy tổng số lần nhấp chia cho số giây. Bài kiểm tra sẽ theo dõi điểm số cao nhất và hiệu suất trung bình của bạn theo thời gian.</p>\n            \n            <h3>Các kỹ thuật nhấp chuột</h3>\n            <p>Nhiều kỹ thuật nhấp chuột khác nhau có thể cải thiện CPS, bao gồm jitter clicking (rung ngón tay nhanh), butterfly clicking (dùng hai ngón tay thay phiên nhau) và drag clicking (sử dụng ma sát). Tuy nhiên, các kỹ thuật nhấp chuột tiêu chuẩn là đủ cho hầu hết người dùng và an toàn hơn khi sử dụng lâu dài.</p>\n            \n            <h2>Ứng dụng thực tế</h2>\n            <p>Các kỹ năng phát triển thông qua việc luyện tập Kiểm tra CPS có thể áp dụng vào chơi game, năng suất công việc và bất kỳ hoạt động nào đòi hỏi nhấp chuột nhanh. Mặc dù không phải lúc nào cũng bắt buộc, tốc độ nhấp chuột được cải thiện có thể nâng cao hiệu suất trong các nhiệm vụ đòi hỏi nhấp nhiều và các hoạt động cạnh tranh.</p>\n        ",
     "howToUse": [
       {
         "title": "Bắt đầu với Kiểm tra CPS",
@@ -2272,7 +2107,7 @@
       },
       {
         "question": "Tôi có thể cải thiện CPS khi dùng bàn di chuột (trackpad) không?",
-        "answer": "Có, bạn hoàn toàn có thể cải thi���n CPS bằng trackpad, mặc dù chuột máy tính thường cho phép nhấp nhanh hơn. Hãy sử dụng thiết bị đầu vào nào mà bạn thấy thoải mái nhất. Sự kiên trì và luyện tập quan trọng hơn thiết bị cụ thể."
+        "answer": "Có, bạn hoàn toàn có thể cải thiện CPS bằng trackpad, mặc dù chuột máy tính thường cho phép nhấp nhanh hơn. Hãy sử dụng thiết bị đầu vào nào mà bạn thấy thoải mái nhất. Sự kiên trì và luyện tập quan trọng hơn thiết bị cụ thể."
       },
       {
         "question": "Tôi nên làm gì nếu các ngón tay bị mỏi?",
@@ -2292,7 +2127,7 @@
       },
       {
         "question": "Mất bao lâu để thấy được sự tiến bộ?",
-        "answer": "Hầu hết mọi người nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập đều đặn. Sự gia tăng đáng kể thường diễn ra trong khoảng 4-8 tuần. Sự cải thiện lâu dài vẫn tiếp tục diễn ra trong nhiều tháng nếu luyện tập thường xuyên. Hãy theo dõi điểm số tốt nhất để thấy rõ tiến trình."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       },
       {
         "question": "Kiểm tra CPS có thể gây chấn thương không?",
@@ -2304,7 +2139,7 @@
     "description": [
       {
         "title": "Giới thiệu về Kiểm tra Tốc độ Gõ phím",
-        "content": "Kiểm tra Tốc độ Gõ phím là một công cụ luyện tập toàn diện được thiết kế nhằm đo lường và nâng cao tốc độ, độ chính xác cũng như sự thành thạo bàn phím của bạn. Bài kiểm tra hấp dẫn này thử thách khả năng gõ văn bản nhanh chóng và chính xác của bạn, đo lường số từ trên phút (WPM) và tỷ lệ chính xác. Việc luyện tập thường xuyên giúp cải thiện tốc độ gõ, giảm thiểu l��i và nâng cao năng suất sử dụng máy tính nói chung."
+        "content": "Kiểm tra Tốc độ Gõ phím là một công cụ luyện tập toàn diện được thiết kế nhằm đo lường và nâng cao tốc độ, độ chính xác cũng như sự thành thạo bàn phím của bạn. Bài kiểm tra hấp dẫn này thử thách khả năng gõ văn bản nhanh chóng và chính xác của bạn, đo lường số từ trên phút (WPM) và tỷ lệ chính xác. Việc luyện tập thường xuyên giúp cải thiện tốc độ gõ, giảm thiểu lỗi và nâng cao năng suất sử dụng máy tính nói chung."
       },
       {
         "title": "Hiểu về Tốc độ Gõ phím",
@@ -2341,7 +2176,7 @@
     ],
     "howToUse": [
       {
-        "title": "Bắt đ���u",
+        "title": "Bắt đầu",
         "steps": [
           "Chọn Kiểm tra Tốc độ Gõ phím từ các công cụ tốc độ",
           "Đảm bảo bàn phím của bạn được đặt ở vị trí thoải mái",
@@ -2410,7 +2245,7 @@
       },
       {
         "question": "Tôi nên tập trung vào tốc độ hay độ chính xác?",
-        "answer": "Ban đầu hãy ưu tiên độ chính xác hơn tốc độ. Độ chính xác cao với tốc độ vừa phải sẽ tốt hơn tốc độ cao nhưng mắc nhiều lỗi. Khi độ chính xác được cải thiện ( trên 95%), hãy dần tăng tốc độ lên trong khi vẫn duy trì c��c tiêu chuẩn chính xác."
+        "answer": "Ban đầu hãy ưu tiên độ chính xác hơn tốc độ. Độ chính xác cao với tốc độ vừa phải sẽ tốt hơn tốc độ cao nhưng mắc nhiều lỗi. Khi độ chính xác được cải thiện ( trên 95%), hãy dần tăng tốc độ lên trong khi vẫn duy trì các tiêu chuẩn chính xác."
       },
       {
         "question": "Gõ mười ngón là gì?",
@@ -2446,7 +2281,7 @@
       },
       {
         "question": "Mất bao lâu để nhận thấy sự tiến bộ?",
-        "answer": "Hầu hết mọi người nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập đều đặn. Những bước tiến đáng kể thường diễn ra sau 4-8 tuần. Sự cải thiện lâu dài sẽ tiếp tục diễn ra trong nhiều tháng nếu duy trì luyện tập thường xuyên. Hãy theo dõi WPM và độ chính xác để trực quan hóa sự tiến bộ của bạn."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       }
     ]
   },
@@ -2462,7 +2297,7 @@
       },
       {
         "title": "Khoa học đằng sau Speed Math",
-        "content": "Nghiên cứu chỉ ra rằng việc luyện tập tính nhẩm thường xuyên sẽ củng cố các đường dẫn thần kinh ở thùy đỉnh (chịu trách nhiệm xử lý số học) và vỏ não trước trán (tham gia vào trí nhớ làm việc và giải quyết vấn đề). Thực hành nhất quán giúp cải thiện cảm quan về số (number sense), nâng cao dung lượng trí nhớ làm việc v�� phát triển các chiến lược tính toán hiệu quả. Khả năng xử lý và thao tác với các con số của não bộ được cải thiện đáng kể khi được rèn luyện thường xuyên."
+        "content": "Nghiên cứu chỉ ra rằng việc luyện tập tính nhẩm thường xuyên sẽ củng cố các đường dẫn thần kinh ở thùy đỉnh (chịu trách nhiệm xử lý số học) và vỏ não trước trán (tham gia vào trí nhớ làm việc và giải quyết vấn đề). Thực hành nhất quán giúp cải thiện cảm quan về số (number sense), nâng cao dung lượng trí nhớ làm việc và phát triển các chiến lược tính toán hiệu quả. Khả năng xử lý và thao tác với các con số của não bộ được cải thiện đáng kể khi được rèn luyện thường xuyên."
       },
       {
         "title": "Tại sao Speed Math lại quan trọng",
@@ -2486,7 +2321,7 @@
       },
       {
         "title": "Ứng dụng trong Thế giới Thực",
-        "content": "Các kỹ năng phát triển thông qua việc luyện tập Speed Math vượt xa giới hạn của trò chơi. Khả năng tính nhẩm được cải thiện giúp bạn tính tiền boa, ước tính chi phí, giải quyết vấn đề nhanh chóng, ��ưa ra quyết định chớp nhoáng và làm việc với các con số một cách tự tin hơn. Những ứng dụng thực tế này làm cho việc luyện tập tính toán nhanh trở nên có giá trị đối với tất cả mọi người, bất kể độ tuổi hay nghề nghiệp."
+        "content": "Các kỹ năng phát triển thông qua việc luyện tập Speed Math vượt xa giới hạn của trò chơi. Khả năng tính nhẩm được cải thiện giúp bạn tính tiền boa, ước tính chi phí, giải quyết vấn đề nhanh chóng, đưa ra quyết định chớp nhoáng và làm việc với các con số một cách tự tin hơn. Những ứng dụng thực tế này làm cho việc luyện tập tính toán nhanh trở nên có giá trị đối với tất cả mọi người, bất kể độ tuổi hay nghề nghiệp."
       }
     ],
     "howToUse": [
@@ -2568,7 +2403,7 @@
       },
       {
         "question": "Tại sao tôi lại mắc lỗi tính toán?",
-        "answer": "Lỗi có thể xảy ra do vội vàng, chiến lược kém, quá tải trí nhớ làm việc hoặc thiếu luyện tập. Hãy chậm lại, tập trung vào độ chính xác, phát triển các chiến lược hi��u quả và luyện tập thường xuyên để giảm thiểu sai sót."
+        "answer": "Lỗi có thể xảy ra do vội vàng, chiến lược kém, quá tải trí nhớ làm việc hoặc thiếu luyện tập. Hãy chậm lại, tập trung vào độ chính xác, phát triển các chiến lược hiệu quả và luyện tập thường xuyên để giảm thiểu sai sót."
       },
       {
         "question": "Trẻ em có nhận được lợi ích từ việc luyện tập Speed Math không?",
@@ -2592,7 +2427,7 @@
       },
       {
         "question": "Mất bao lâu để nhận thấy sự tiến bộ?",
-        "answer": "Hầu hết mọi người nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập đều đặn. Những bước tiến đáng kể thường diễn ra sau 4-8 tuần. Sự cải thiện lâu dài sẽ tiếp tục diễn ra trong nhiều tháng nếu luyện tập thường xuyên. Hãy theo dõi điểm số để trực quan hóa tiến độ của bạn."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       },
       {
         "question": "Tôi nên tập trung vào tốc độ hay độ chính xác?",
@@ -2701,7 +2536,7 @@
       },
       {
         "question": "Mất bao lâu để thấy được sự tiến bộ?",
-        "answer": "Hầu hết mọi người nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập đều đặn. Những bước tiến đáng kể thường diễn ra trong khoảng 4-8 tuần. Sự cải thiện lâu dài sẽ tiếp tục diễn ra trong nhiều tháng nếu luyện tập thường xuyên. Hãy theo dõi tỷ lệ chính xác của bạn để trực quan hóa sự tiến bộ."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       },
       {
         "question": "Tôi nên tập trung vào tốc độ hay độ chính tả?",
@@ -2818,7 +2653,7 @@
       },
       {
         "question": "Mất bao lâu để thấy được sự tiến bộ?",
-        "answer": "Hầu hết mọi người nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập liên tục. Những bước tiến đáng kể thường diễn ra sau 4-8 tuần. Sự cải thiện dài hạn tiếp tục diễn ra trong nhiều tháng nếu luyện tập thường xuyên. Hãy theo dõi điểm số để thấy rõ quá trình tiến bộ của bạn."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       },
       {
         "question": "Tôi nên tập trung vào tốc độ hay độ chính xác?",
@@ -2854,7 +2689,7 @@
       },
       {
         "title": "Aim Trainer hoạt động như thế nào",
-        "content": "Trò chơi sẽ hiển thị các mục tiêu xuất hiện ngẫu nhiên trên màn hình. Nhiệm v�� của bạn là nhanh chóng nhận diện từng mục tiêu và click chuẩn xác vào chúng trước khi chúng biến mất. Mục tiêu có thể thay đổi kích thước, xuất hiện với các tốc độ khác nhau và đòi hỏi thao tác click chính xác. Độ chính xác và tốc độ của bạn sẽ được đo lường, và độ khó sẽ tăng dần khi bạn tiến bộ."
+        "content": "Trò chơi sẽ hiển thị các mục tiêu xuất hiện ngẫu nhiên trên màn hình. Nhiệm vụ của bạn là nhanh chóng nhận diện từng mục tiêu và click chuẩn xác vào chúng trước khi chúng biến mất. Mục tiêu có thể thay đổi kích thước, xuất hiện với các tốc độ khác nhau và đòi hỏi thao tác click chính xác. Độ chính xác và tốc độ của bạn sẽ được đo lường, và độ khó sẽ tăng dần khi bạn tiến bộ."
       },
       {
         "title": "Độ khó Tăng dần",
@@ -2910,7 +2745,7 @@
       },
       {
         "title": "Sẵn sàng về Thể chất",
-        "content": "Đảm bảo tay của bạn đã được làm ấm và tư thế ng���i tỉnh táo. Sự căng thẳng cơ bắp có thể làm chậm chuyển động ban đầu của bạn."
+        "content": "Đảm bảo tay của bạn đã được làm ấm và tư thế ngồi tỉnh táo. Sự căng thẳng cơ bắp có thể làm chậm chuyển động ban đầu của bạn."
       },
       {
         "title": "Tập trung Tâm lý",
@@ -2960,7 +2795,7 @@
       },
       {
         "question": "Aim Trainer có giúp ích gì cho công việc máy tính chuyên nghiệp không?",
-        "answer": "Có, nhắm mục tiêu tốt hơn giúp nâng cao công việc máy tính chuyên nghiệp bằng cách cho phép điều khiển chu���t nhanh và chính xác hơn, điều hướng giao diện UI tốt hơn và thành thạo máy tính tổng thể hơn. Các kỹ năng này chuyển hóa trực tiếp vào năng suất làm việc."
+        "answer": "Có, nhắm mục tiêu tốt hơn giúp nâng cao công việc máy tính chuyên nghiệp bằng cách cho phép điều khiển chuột nhanh và chính xác hơn, điều hướng giao diện UI tốt hơn và thành thạo máy tính tổng thể hơn. Các kỹ năng này chuyển hóa trực tiếp vào năng suất làm việc."
       },
       {
         "question": "Tôi nên tập trung vào tốc độ hay độ chính xác?",
@@ -2980,7 +2815,7 @@
       },
       {
         "question": "Mất bao lâu để thấy được sự tiến bộ?",
-        "answer": "Hầu hết mọi người nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập đều đặn. Những bước nhảy vọt đáng kể thường diễn ra trong khoảng 4-8 tuần. Sự cải thiện dài hạn sẽ tiếp tục trong nhiều tháng nếu luyện tập thường xuyên. Hãy theo dõi độ chính xác để trực quan hóa quá trình tiến bộ."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       },
       {
         "question": "Aim Trainer có gây mỏi tay không?",
@@ -3008,7 +2843,7 @@
       },
       {
         "title": "Lợi ích dành cho Game thủ",
-        "content": "Game thủ có thể cải thiện đáng kể thành tích của mình bằng cách nâng cao các kỹ năng phản xạ. Cho dù chơi các tựa game hành ��ộng, game nhập vai (RPG) hay bất kỳ trò chơi nào đòi hỏi phản ứng nhanh, thời gian phản xạ được cải thiện sẽ giúp đạt hiệu suất tốt hơn và có lợi thế cạnh tranh. Các kỹ năng phát triển thông qua việc luyện tập Kiểm tra Phản xạ RPG sẽ được áp dụng trực tiếp vào thành công trong khi chơi game."
+        "content": "Game thủ có thể cải thiện đáng kể thành tích của mình bằng cách nâng cao các kỹ năng phản xạ. Cho dù chơi các tựa game hành động, game nhập vai (RPG) hay bất kỳ trò chơi nào đòi hỏi phản ứng nhanh, thời gian phản xạ được cải thiện sẽ giúp đạt hiệu suất tốt hơn và có lợi thế cạnh tranh. Các kỹ năng phát triển thông qua việc luyện tập Kiểm tra Phản xạ RPG sẽ được áp dụng trực tiếp vào thành công trong khi chơi game."
       },
       {
         "title": "Lợi ích cho Cuộc sống Hàng ngày",
@@ -3016,7 +2851,7 @@
       },
       {
         "title": "Cách thức hoạt động của Kiểm tra Phản xạ RPG",
-        "content": "Bài kiểm tra sẽ hiển thị các tín hiệu thị giác hoặc các kịch bản mà bạn phải phản ứng lại thật nhanh. Các tín hiệu có thể xuất hiện bất ngờ, đòi hỏi phản ���ng ngay lập tức, hoặc yêu cầu các phản hồi dựa trên thời gian chính xác. Thời gian phản xạ và độ chính xác của bạn sẽ được đo lường, và độ khó sẽ tăng lên khi bạn tiến bộ hơn."
+        "content": "Bài kiểm tra sẽ hiển thị các tín hiệu thị giác hoặc các kịch bản mà bạn phải phản ứng lại thật nhanh. Các tín hiệu có thể xuất hiện bất ngờ, đòi hỏi phản ứng ngay lập tức, hoặc yêu cầu các phản hồi dựa trên thời gian chính xác. Thời gian phản xạ và độ chính xác của bạn sẽ được đo lường, và độ khó sẽ tăng lên khi bạn tiến bộ hơn."
       }
     ],
     "howToUse": [
@@ -3045,7 +2880,7 @@
       },
       {
         "title": "Yếu tố Sức khỏe Thể chất",
-        "content": "Đảm bảo ngủ đủ giấc, dinh dưỡng hợp lý và tập thể dục đều đặn. Hiệu suất nhận thức gắn liền trực ti��p với sức khỏe thể chất. Bộ não và cơ thể được nghỉ ngơi đầy đủ sẽ xử lý thông tin hiệu quả hơn và thực hiện phản ứng nhanh chóng hơn."
+        "content": "Đảm bảo ngủ đủ giấc, dinh dưỡng hợp lý và tập thể dục đều đặn. Hiệu suất nhận thức gắn liền trực tiếp với sức khỏe thể chất. Bộ não và cơ thể được nghỉ ngơi đầy đủ sẽ xử lý thông tin hiệu quả hơn và thực hiện phản ứng nhanh chóng hơn."
       },
       {
         "title": "Chuẩn bị Tinh thần",
@@ -3057,7 +2892,7 @@
       },
       {
         "title": "Nghỉ ngơi và Phục hồi",
-        "content": "Đảm bảo thời gian nghỉ ngơi thích hợp giữa c��c phiên luyện tập. Tập luyện quá sức có thể dẫn đến mệt mỏi và làm thời gian phản xạ chậm lại. Hãy để bộ não và hệ thần kinh có thời gian hồi phục giữa các phiên nhằm đạt được sự cải thiện hiệu suất tối ưu."
+        "content": "Đảm bảo thời gian nghỉ ngơi thích hợp giữa các phiên luyện tập. Tập luyện quá sức có thể dẫn đến mệt mỏi và làm thời gian phản xạ chậm lại. Hãy để bộ não và hệ thần kinh có thời gian hồi phục giữa các phiên nhằm đạt được sự cải thiện hiệu suất tối ưu."
       },
       {
         "title": "Theo dõi Tiến độ của bạn",
@@ -3070,7 +2905,7 @@
         "answer": "Thời gian phản xạ tốt dao động từ 200-250 mili-giây (ms). Thời gian phản xạ xuất sắc là dưới 200ms và đặc biệt xuất sắc là dưới 180ms. Hãy tập trung cải thiện kỷ lục cá nhân thay vì so sánh với người khác."
       },
       {
-        "question": "Tôi nên luy���n tập Kiểm tra Phản xạ RPG thường xuyên như thế nào?",
+        "question": "Tôi nên luyện tập Kiểm tra Phản xạ RPG thường xuyên như thế nào?",
         "answer": "Để đạt kết quả tối ưu, hãy luyện tập 10-15 phút mỗi ngày. Sự đều đặn quan trọng hơn việc kéo dài thời gian trong một buổi duy nhất. Luyện tập đều đặn hàng ngày tạo ra các đường dẫn thần kinh mạnh mẽ hơn so với việc luyện tập cường độ cao rời rạc."
       },
       {
@@ -3099,7 +2934,7 @@
       },
       {
         "question": "Mất bao lâu để thấy sự cải thiện?",
-        "answer": "Hầu hết mọi người nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập đều đặn. Những bước tiến đáng kể thường diễn ra sau 4-8 tuần. Sự cải thiện lâu dài sẽ tiếp tục duy trì trong nhiều tháng nếu bạn luyện tập thường xuyên. Hãy theo dõi thời gian phản xạ của bạn để trực quan hóa tiến trình."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       }
     ]
   },
@@ -3123,7 +2958,7 @@
       },
       {
         "title": "Lợi ích đối với học sinh",
-        "content": "Học sinh có thể cải thiện đáng kể kết quả học tập bằng cách nâng cao kỹ năng toán học thông qua việc luyện tập thẻ flash card. Cho dù là gi���i bài toán đại số, tính toán thống kê hay xử lý các phương trình vật lý, khả năng tính nhẩm nhanh hơn sẽ giúp giải quyết vấn đề nhanh hơn và đạt kết quả kiểm tra tốt hơn. Các kỹ năng này chuyển hóa trực tiếp sang môn toán, khoa học và các môn học định lượng khác."
+        "content": "Học sinh có thể cải thiện đáng kể kết quả học tập bằng cách nâng cao kỹ năng toán học thông qua việc luyện tập thẻ flash card. Cho dù là giải bài toán đại số, tính toán thống kê hay xử lý các phương trình vật lý, khả năng tính nhẩm nhanh hơn sẽ giúp giải quyết vấn đề nhanh hơn và đạt kết quả kiểm tra tốt hơn. Các kỹ năng này chuyển hóa trực tiếp sang môn toán, khoa học và các môn học định lượng khác."
       },
       {
         "title": "Lợi ích cho cuộc sống hàng ngày",
@@ -3188,7 +3023,7 @@
       },
       {
         "title": "Chiến lược tính nhẩm",
-        "content": "Học và thực hành các kỹ thuật tính nhẩm khác nhau. Các phương pháp như tách số thành các phần, sử dụng làm tròn, áp dụng tính chất số và nhận biết quy luật có thể tăng tốc đáng kể c��c phép tính. Phát triển một bộ công cụ chiến lược cho các dạng bài toán khác nhau."
+        "content": "Học và thực hành các kỹ thuật tính nhẩm khác nhau. Các phương pháp như tách số thành các phần, sử dụng làm tròn, áp dụng tính chất số và nhận biết quy luật có thể tăng tốc đáng kể các phép tính. Phát triển một bộ công cụ chiến lược cho các dạng bài toán khác nhau."
       },
       {
         "title": "Rèn luyện bộ nhớ làm việc",
@@ -3200,7 +3035,7 @@
       },
       {
         "title": "Cân bằng tốc độ và độ chính xác",
-        "content": "Cân bằng giữa tốc độ và độ chính x��c. Ban đầu hãy ưu tiên độ chính xác hơn tốc độ. Khi độ chính xác được cải thiện, hãy dần tăng tốc độ trong khi vẫn duy trì các tiêu chuẩn chính xác cao. Vội vàng sẽ dẫn đến sai sót, vì vậy hãy tìm nhịp độ tối ưu cho bạn."
+        "content": "Cân bằng giữa tốc độ và độ chính xác. Ban đầu hãy ưu tiên độ chính xác hơn tốc độ. Khi độ chính xác được cải thiện, hãy dần tăng tốc độ trong khi vẫn duy trì các tiêu chuẩn chính xác cao. Vội vàng sẽ dẫn đến sai sót, vì vậy hãy tìm nhịp độ tối ưu cho bạn."
       },
       {
         "title": "Phân tích lỗi sai",
@@ -3212,7 +3047,7 @@
       },
       {
         "title": "Yếu tố sức khỏe thể chất",
-        "content": "Đảm bảo ng�� đủ giấc, dinh dưỡng hợp lý và tập thể dục đều đặn. Hiệu suất nhận thức gắn liền trực tiếp với sức khỏe thể chất. Bộ não được nghỉ ngơi đầy đủ sẽ xử lý thông tin số học hiệu quả hơn, dẫn đến hiệu suất tính toán tốt hơn."
+        "content": "Đảm bảo ngủ đủ giấc, dinh dưỡng hợp lý và tập thể dục đều đặn. Hiệu suất nhận thức gắn liền trực tiếp với sức khỏe thể chất. Bộ não được nghỉ ngơi đầy đủ sẽ xử lý thông tin số học hiệu quả hơn, dẫn đến hiệu suất tính toán tốt hơn."
       },
       {
         "title": "Sự kiên nhẫn và bền bỉ",
@@ -3233,7 +3068,7 @@
         "answer": "Có, tính nhẩm được cải thiện giúp nâng cao kết quả kiểm tra bằng cách cho phép giải quyết vấn đề nhanh hơn, quản lý thời gian tốt hơn và tăng sự tự tin. Các kỹ năng này được chuyển hóa trực tiếp vào các kỳ thi toán học và đánh giá định lượng."
       },
       {
-        "question": "Tôi nên học thuộc câu trả lời hay học các chi��n lược?",
+        "question": "Tôi nên học thuộc câu trả lời hay học các chiến lược?",
         "answer": "Tập trung phát triển các chiến lược giải quyết vấn đề thay vì ghi nhớ các câu trả lời cụ thể. Các chiến lược có thể áp dụng cho các bài toán mới, trong khi việc ghi nhớ chỉ giúp ích cho các bài toán cụ thể. Hiểu được mối quan hệ giữa các con số giúp giải quyết vấn đề nhanh hơn."
       },
       {
@@ -3258,7 +3093,7 @@
       },
       {
         "question": "Mất bao lâu để thấy được sự cải thiện?",
-        "answer": "Hầu hết mọi người nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập đều đặn. Những bước tiến đáng kể thường diễn ra trong khoảng 4-8 tuần. Sự cải thiện lâu dài tiếp tục diễn ra trong nhiều tháng với việc luyện tập thường xuyên. Theo dõi điểm số của bạn để hình dung sự tiến bộ."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       },
       {
         "question": "Tôi nên tập trung vào tốc độ hay độ chính xác?",
@@ -3274,7 +3109,7 @@
     "description": [
       {
         "title": "Giới thiệu về Trắc nghiệm Địa lý",
-        "content": "Trắc nghiệm Địa lý là một công cụ giáo dục toàn diện được thiết kế để thử thách và nâng cao kiến thức của bạn về địa lý thế giới, các quốc gia, thủ đô, thắng cảnh và các đặc điểm địa lý. Bài trắc nghiệm hấp dẫn này kiểm tra sự hiểu biết của bạn về địa lý toàn cầu, đồng thời xây dựng kiến thức của bạn về thế giới thông qua các câu hỏi tương tác và phản hồi t��c thì."
+        "content": "Trắc nghiệm Địa lý là một công cụ giáo dục toàn diện được thiết kế để thử thách và nâng cao kiến thức của bạn về địa lý thế giới, các quốc gia, thủ đô, thắng cảnh và các đặc điểm địa lý. Bài trắc nghiệm hấp dẫn này kiểm tra sự hiểu biết của bạn về địa lý toàn cầu, đồng thời xây dựng kiến thức của bạn về thế giới thông qua các câu hỏi tương tác và phản hồi tức thì."
       },
       {
         "title": "Hiểu về Kiến thức Địa lý",
@@ -3298,7 +3133,7 @@
       },
       {
         "title": "Cách Trắc nghiệm Địa lý Hoạt động",
-        "content": "Bài trắc nghiệm đưa ra các câu hỏi về địa lý thế giới bao gồm các quốc gia, thủ đô, thắng cảnh, đặc điểm địa lý và các vùng văn hóa. Nhiệm vụ của bạn là trả lời các câu hỏi một cách chính xác. Bài trắc nghi���m cung cấp phản hồi tức thì, theo dõi độ chính xác của bạn và có thể tăng độ khó khi bạn tiến bộ hơn. Cách tiếp cận tương tác này làm cho việc học trở nên thú vị và hiệu quả."
+        "content": "Bài trắc nghiệm đưa ra các câu hỏi về địa lý thế giới bao gồm các quốc gia, thủ đô, thắng cảnh, đặc điểm địa lý và các vùng văn hóa. Nhiệm vụ của bạn là trả lời các câu hỏi một cách chính xác. Bài trắc nghiệm cung cấp phản hồi tức thì, theo dõi độ chính xác của bạn và có thể tăng độ khó khi bạn tiến bộ hơn. Cách tiếp cận tương tác này làm cho việc học trở nên thú vị và hiệu quả."
       },
       {
         "title": "Học tập Tiến bộ",
@@ -3333,7 +3168,7 @@
         "steps": [
           "Sử dụng 'Chế độ Học tập' để ôn lại các kiến thức trước khi làm trắc nghiệm",
           "Kiểm tra phần giải thích chi tiết cho các câu trả lời sai",
-          "Sử dụng tính năng bản đồ để khám phá các v��� trí",
+          "Sử dụng tính năng bản đồ để khám phá các vị trí",
           "Ghi chép lại các vùng khó"
         ]
       },
@@ -3408,7 +3243,7 @@
       },
       {
         "question": "Nghiên cứu bản đồ có giúp làm bài trắc nghiệm địa lý không?",
-        "answer": "Có, việc nghiên cứu bản đồ thường xuyên giúp cải thiện đáng kể kết quả trắc nghiệm địa lý bằng cách xây dựng trí nhớ thị giác về các vị trí và mối quan hệ không gian. Trí nhớ th��� giác hỗ trợ việc lưu giữ và cải thiện khả năng gợi nhớ trong các bài trắc nghiệm."
+        "answer": "Có, việc nghiên cứu bản đồ thường xuyên giúp cải thiện đáng kể kết quả trắc nghiệm địa lý bằng cách xây dựng trí nhớ thị giác về các vị trí và mối quan hệ không gian. Trí nhớ thị giác hỗ trợ việc lưu giữ và cải thiện khả năng gợi nhớ trong các bài trắc nghiệm."
       },
       {
         "question": "Tôi nên làm gì nếu liên tục trả lời sai một số danh mục nhất định?",
@@ -3424,7 +3259,7 @@
       },
       {
         "question": "Mất bao lâu để thấy sự tiến bộ?",
-        "answer": "Hầu hết mọi người nhận thấy sự tiến bộ trong vòng 1-2 tuần luyện tập đều đặn. Các mức tăng trưởng đáng kể thường diễn ra trong khoảng 4-8 tuần. Sự cải thiện dài hạn tiếp tục trong nhiều tháng với việc luyện tập thường xuyên. Theo dõi độ chính xác của bạn để thấy rõ sự tiến bộ."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       },
       {
         "question": "Tôi nên tập trung vào tốc độ hay độ chính xác?",
@@ -3448,7 +3283,7 @@
       },
       {
         "title": "Khoa học đằng sau Nhận diện Hình ảnh",
-        "content": "Nghiên cứu chứng minh rằng nhận diện hình ảnh liên quan đến các đường dẫn thần kinh phức tạp ở thùy chẩm (xử lý thị giác) và thùy thái dương (nhận diện đối tượng). Việc luyện tập thường xuyên với các tác vụ nhận diện hình ảnh sẽ củng c�� các đường dẫn này, cải thiện tốc độ xử lý thị giác và nâng cao khả năng nhận diện mẫu. Khả năng nhanh chóng xác định và phân loại thông tin hình ảnh của bộ não sẽ cải thiện đáng kể qua quá trình luyện tập."
+        "content": "Nghiên cứu chứng minh rằng nhận diện hình ảnh liên quan đến các đường dẫn thần kinh phức tạp ở thùy chẩm (xử lý thị giác) và thùy thái dương (nhận diện đối tượng). Việc luyện tập thường xuyên với các tác vụ nhận diện hình ảnh sẽ củng cố các đường dẫn này, cải thiện tốc độ xử lý thị giác và nâng cao khả năng nhận diện mẫu. Khả năng nhanh chóng xác định và phân loại thông tin hình ảnh của bộ não sẽ cải thiện đáng kể qua quá trình luyện tập."
       },
       {
         "title": "Tại sao Nhận diện Hình ảnh lại quan trọng",
@@ -3456,7 +3291,7 @@
       },
       {
         "title": "Lợi ích đối với Chuyên gia",
-        "content": "Các chuyên gia có thể cải thiện hiệu suất làm việc bằng cách nâng cao kỹ năng nh���n diện hình ảnh. Các nhà thiết kế nhận diện các mẫu trực quan nhanh hơn, nhân viên an ninh phát hiện các điểm bất thường chính xác hơn và các nhà phân tích dữ liệu nhận ra các mẫu trong hình ảnh trực quan với độ chính xác cao hơn. Các kỹ năng này được chuyển đổi trực tiếp vào hiệu suất làm việc."
+        "content": "Các chuyên gia có thể cải thiện hiệu suất làm việc bằng cách nâng cao kỹ năng nhận diện hình ảnh. Các nhà thiết kế nhận diện các mẫu trực quan nhanh hơn, nhân viên an ninh phát hiện các điểm bất thường chính xác hơn và các nhà phân tích dữ liệu nhận ra các mẫu trong hình ảnh trực quan với độ chính xác cao hơn. Các kỹ năng này được chuyển đổi trực tiếp vào hiệu suất làm việc."
       },
       {
         "title": "Lợi ích cho Cuộc sống Hàng ngày",
@@ -3464,7 +3299,7 @@
       },
       {
         "title": "Cách Kiểm tra Nhận diện Hình ảnh hoạt động",
-        "content": "Bài kiểm tra trình bày các hình ảnh mà bạn phải xác định, phân loại hoặc nhận biết. Hình ảnh có thể hiển thị các đối tượng, mẫu, cảnh hoặc th��ng tin trực quan. Nhiệm vụ của bạn là xác định hoặc phân loại chính xác các hình ảnh đó. Bài kiểm tra đo lường độ chính xác và tốc độ nhận diện của bạn, đồng thời cung cấp phản hồi về hiệu suất của bạn."
+        "content": "Bài kiểm tra trình bày các hình ảnh mà bạn phải xác định, phân loại hoặc nhận biết. Hình ảnh có thể hiển thị các đối tượng, mẫu, cảnh hoặc thông tin trực quan. Nhiệm vụ của bạn là xác định hoặc phân loại chính xác các hình ảnh đó. Bài kiểm tra đo lường độ chính xác và tốc độ nhận diện của bạn, đồng thời cung cấp phản hồi về hiệu suất của bạn."
       },
       {
         "title": "Huấn luyện Xử lý Thị giác",
@@ -3472,7 +3307,7 @@
       },
       {
         "title": "Ứng dụng trong Thế giới Thực",
-        "content": "Các kỹ năng được phát triển thông qua việc luyện tập Kiểm tra Nhận diện Hình ảnh mở rộng vượt ra ngoài phạm vi của chính bài kiểm tra. Nhận diện hình ảnh được cải thiện giúp nâng cao khả năng xác định nhanh các đối tượng, nhận ra các mẫu trong dữ liệu, xử lý thông tin hình ảnh hiệu quả và thực hi��n các nhiệm vụ đòi hỏi phân tích thị giác. Những ứng dụng thực tế này làm cho việc huấn luyện nhận diện hình ảnh trở nên có giá trị đối với tất cả mọi người."
+        "content": "Các kỹ năng được phát triển thông qua việc luyện tập Kiểm tra Nhận diện Hình ảnh mở rộng vượt ra ngoài phạm vi của chính bài kiểm tra. Nhận diện hình ảnh được cải thiện giúp nâng cao khả năng xác định nhanh các đối tượng, nhận ra các mẫu trong dữ liệu, xử lý thông tin hình ảnh hiệu quả và thực hiện các nhiệm vụ đòi hỏi phân tích thị giác. Những ứng dụng thực tế này làm cho việc huấn luyện nhận diện hình ảnh trở nên có giá trị đối với tất cả mọi người."
       }
     ],
     "howToUse": [
@@ -3499,7 +3334,7 @@
         "steps": [
           "Kiểm tra từng hình ảnh một cách cẩn thận",
           "Xác định các tính năng và mẫu chính",
-          "Phân lo��i hoặc nhận diện hình ảnh một cách chính xác",
+          "Phân loại hoặc nhận diện hình ảnh một cách chính xác",
           "Gửi câu trả lời của bạn ngay lập tức"
         ]
       },
@@ -3591,11 +3426,11 @@
       },
       {
         "question": "Có nên luyện tập vào cùng một thời điểm mỗi ngày không?",
-        "answer": "Mặc dù sự nhất quán rất có giá trị, nhưng việc luyện tập vào lúc bạn tỉnh táo và đôi mắt được nghỉ ngơi có thể quan trọng hơn. Một số người thể hi��n tốt hơn khi được nghỉ ngơi đầy đủ. Hãy thử nghiệm để tìm ra điều kiện luyện tập tối ưu cho bạn."
+        "answer": "Mặc dù sự nhất quán rất có giá trị, nhưng việc luyện tập vào lúc bạn tỉnh táo và đôi mắt được nghỉ ngơi có thể quan trọng hơn. Một số người thể hiện tốt hơn khi được nghỉ ngơi đầy đủ. Hãy thử nghiệm để tìm ra điều kiện luyện tập tối ưu cho bạn."
       },
       {
         "question": "Mất bao lâu để thấy được sự cải thiện?",
-        "answer": "Hầu hết mọi người nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập đều đặn. Các mức tăng trưởng đáng kể thường diễn ra trong vòng 4-8 tuần. Sự cải thiện dài hạn tiếp tục diễn ra trong nhiều tháng với việc luyện tập thường xuyên. Theo dõi độ chính xác của bạn để trực quan hóa tiến trình."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       },
       {
         "question": "Tôi nên tập trung vào tốc độ hay độ chính xác?",
@@ -3611,7 +3446,7 @@
       },
       {
         "title": "Nhập liệu là gì?",
-        "content": "Nhập liệu là quá trình gõ thông tin từ tài liệu giấy hoặc màn hình v��o máy tính. Khi luyện tập, bạn sẽ rèn giũa ba kỹ năng: đọc dữ liệu nguồn nhanh chóng, ghi nhớ nội dung đã đọc và gõ chính xác không sai sót."
+        "content": "Nhập liệu là quá trình gõ thông tin từ tài liệu giấy hoặc màn hình vào máy tính. Khi luyện tập, bạn sẽ rèn giũa ba kỹ năng: đọc dữ liệu nguồn nhanh chóng, ghi nhớ nội dung đã đọc và gõ chính xác không sai sót."
       },
       {
         "title": "Lợi ích của việc luyện tập",
@@ -3739,7 +3574,7 @@
       },
       {
         "title": "Thiết lập không gian làm việc",
-        "content": "Đảm bảo không gian làm việc thoải mái: ghế ở độ cao phù hợp, bàn phím ��� vị trí tốt, màn hình ngang tầm mắt. Thiết lập tốt giúp giảm mệt mỏi và giúp bạn làm việc lâu hơn."
+        "content": "Đảm bảo không gian làm việc thoải mái: ghế ở độ cao phù hợp, bàn phím ở vị trí tốt, màn hình ngang tầm mắt. Thiết lập tốt giúp giảm mệt mỏi và giúp bạn làm việc lâu hơn."
       },
       {
         "title": "Cân bằng tốc độ và độ chính xác",
@@ -3797,7 +3632,7 @@
       },
       {
         "question": "Mất bao lâu để thấy sự cải thiện?",
-        "answer": "Hầu hết mọi người nhận thấy sự cải thiện trong vòng 1-2 tuần luyện tập đều đặn. Những bước tiến đáng kể thường diễn ra sau 4-8 tuần. Sự cải thiện lâu dài tiếp tục diễn ra trong nhiều tháng với việc luyện tập đều đặn. Theo dõi độ chính xác và tốc độ để trực quan hóa sự tiến bộ của bạn."
+        "answer": "Tiến độ khác nhau tùy từng người và thiết bị. Hãy so sánh các lượt lặp lại ở cùng chế độ và thiết bị."
       },
       {
         "question": "Bài kiểm tra Nhập liệu có giúp ích cho các tác vụ gõ phím khác không?",
@@ -3817,7 +3652,7 @@
       },
       {
         "title": "So với Phản xạ Đơn giản",
-        "content": "Phản xạ đơn giản (Simple RT) là một k��ch thích, một phản hồi. Ở đây, bạn phải lọc các yếu tố gây xao lãng và áp dụng quy tắc dưới áp lực thời gian."
+        "content": "Phản xạ đơn giản (Simple RT) là một kích thích, một phản hồi. Ở đây, bạn phải lọc các yếu tố gây xao lãng và áp dụng quy tắc dưới áp lực thời gian."
       },
       {
         "title": "Các loại Hướng dẫn",
@@ -4117,7 +3952,7 @@
         "title": "Tiến độ",
         "steps": [
           "Mong đợi thời gian chớp hình ngắn hơn ở các màn sau.",
-          "Duy trì ��ộ chính xác cao hơn là chạy theo tốc độ."
+          "Duy trì độ chính xác cao hơn là chạy theo tốc độ."
         ]
       }
     ],
@@ -4241,7 +4076,7 @@
         "title": "Thích ứng",
         "steps": [
           "Khi mục tiêu nhỏ lại, hãy làm chậm giai đoạn tiếp cận cuối.",
-          "Cài đặt lại cách cầm chuột n��u độ căng cơ tăng lên."
+          "Cài đặt lại cách cầm chuột nếu độ căng cơ tăng lên."
         ]
       }
     ],
@@ -4530,7 +4365,7 @@
       },
       {
         "question": "Suy giảm nhẹ vẫn nhìn thấy một số tấm thẻ?",
-        "answer": "Phổ biến trên các tấm thẻ có độ tương ph��n cao."
+        "answer": "Phổ biến trên các tấm thẻ có độ tương phản cao."
       },
       {
         "question": "Trẻ em?",
@@ -4813,7 +4648,7 @@
       },
       {
         "title": "Nó đo lường những gì",
-        "content": "Sự sẵn sàng vận động nhanh chóng kết hợp với khả năng kiểm soát ức chế—khả năng hủy bỏ một hành động đã chuẩn b�� khi tín hiệu yêu cầu dừng lại."
+        "content": "Sự sẵn sàng vận động nhanh chóng kết hợp với khả năng kiểm soát ức chế—khả năng hủy bỏ một hành động đã chuẩn bị khi tín hiệu yêu cầu dừng lại."
       },
       {
         "title": "Cấu trúc lượt chơi",
@@ -4829,7 +4664,7 @@
       },
       {
         "title": "Nó xuất hiện ở đâu",
-        "content": "Khả năng kiểm soát xung động dưới áp lực tốc độ rất quan trọng trong lái xe, thể thao và thao tác giao diện nhanh—đây là bài kiểm tra dạng phòng thí nghiệm chứ không ph���i bộ đánh giá lâm sàng đầy đủ."
+        "content": "Khả năng kiểm soát xung động dưới áp lực tốc độ rất quan trọng trong lái xe, thể thao và thao tác giao diện nhanh—đây là bài kiểm tra dạng phòng thí nghiệm chứ không phải bộ đánh giá lâm sàng đầy đủ."
       },
       {
         "title": "Phản ứng tiềm tàng",
@@ -4958,7 +4793,7 @@
       },
       {
         "title": "Kiểm Soát Xung Đột",
-        "content": "Các lượt không đồng nhất kích hoạt hai k�� hoạch phản hồi. Hệ thống tiền trán/chú ý của bạn phải kìm hãm kế hoạch của mũi tên phụ và thực hiện kế hoạch của mũi tên giữa. Chi phí xung đột đó thể hiện qua RT chậm hơn và nhiều lỗi hơn."
+        "content": "Các lượt không đồng nhất kích hoạt hai kế hoạch phản hồi. Hệ thống tiền trán/chú ý của bạn phải kìm hãm kế hoạch của mũi tên phụ và thực hiện kế hoạch của mũi tên giữa. Chi phí xung đột đó thể hiện qua RT chậm hơn và nhiều lỗi hơn."
       },
       {
         "title": "Kỷ Luật Tầm Nhìn",
@@ -5208,7 +5043,7 @@
       },
       {
         "title": "Khái niệm Tầm nhìn",
-        "content": "Mục tiêu là mở rộng vùng mà bạn có thể nhận di��n một chữ số mà không cần đảo mắt đến từng ô. Tập trung mềm là một kỹ năng; thoạt đầu có vẻ mơ hồ và sau đó sẽ đột nhiên quen dần."
+        "content": "Mục tiêu là mở rộng vùng mà bạn có thể nhận diện một chữ số mà không cần đảo mắt đến từng ô. Tập trung mềm là một kỹ năng; thoạt đầu có vẻ mơ hồ và sau đó sẽ đột nhiên quen dần."
       },
       {
         "title": "Bệnh lý tìm kiếm",

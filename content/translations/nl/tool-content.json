@@ -677,7 +677,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat je verbetering ziet?",
-        "answer": "De meeste mensen zien binnen 1-2 weken verbetering. Grote verbeteringen treden op na 4-8 weken. Blijf oefenen voor resultaten op de lange termijn."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       }
     ]
   },
@@ -945,200 +945,35 @@
       },
       {
         "question": "Hoe lang duurt het voordat ik verbetering zie?",
-        "answer": "De meeste spelers merken binnen 1 tot 2 weken van consistent oefenen al verbetering. Aanzienlijke winst treedt doorgaans op over een periode van 4 tot 8 weken. Langetermijnverbetering blijft maandenlang doorgaan bij regelmatig oefenen. Houd je scores bij om je voortgang in de loop van de tijd te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       }
     ]
   },
   "color-memory": {
     "description": [
       {
-        "title": "Over Color Memory",
-        "content": "Color Memory, gebaseerd op het beroemde Stroop-effect, is een geavanceerde cognitieve trainingstool die is ontworpen om je vermogen om cognitieve interferentie te onderdrukken uit te dagen en te verbeteren. Deze boeiende test meet het vermogen van je hersenen om kleurinformatie te verwerken terwijl automatische leesreacties worden onderdrukt, wat selectieve aandacht en cognitieve flexibiliteit train."
-      },
-      {
-        "title": "Het Stroop-effect begrijpen",
-        "content": "Het Stroop-effect toont interferentie in de reactietijd bij het verwerken van tegenstrijdige informatie. Wanneer je het woord 'ROOD' in blauwe inkt ziet geschreven, ervaren je hersenen een conflict tussen de automatische leesreactie en de bewuste kleuridentificatietaak. Color Memory leert je om deze interferentie te overwinnen, waardoor je cognitieve controle en selectieve aandachtsvaardigheden worden verbeterd."
-      },
-      {
-        "title": "De wetenschap achter Color Memory",
-        "content": "Onderzoek in de cognitieve psychologie toont aan dat regelmatige oefening met Color Memory de neurale paden versterkt die verantwoordelijk zijn voor remmende controle, waardoor je vermogen om de aandacht te focussen en automatische reacties te onderdrukken verbetert."
-      },
-      {
-        "title": "Waarom Color Memory belangrijk is",
-        "content": "In onze informatierijke wereld is het vermogen om irrelevante informatie te filteren en te focussen op wat belangrijk is van onschatbare waarde. Color Memory-training ontwikkelt je capaciteit voor selectieve aandacht, cognitieve flexibiliteit en impulsbeheersing—vaardigheden die essentieel zijn voor besluitvorming, probleemoplossing en het behouden van focus in afleidende omgevingen. Professionals in vakgebieden die snelle besluitvorming vereisen, zoals de gezondheidszorg, de luchtvaart en de hulpdiensten, profiteren aanzienlijk van sterke cognitieve controle."
-      },
-      {
-        "title": "Voordelen voor studenten",
-        "content": "Studenten kunnen hun academische prestaties drastisch verbeteren door de cognitieve controle te versterken via Color Memory-training. Of het nu gaat om het focussen op belangrijke informatie terwijl afleiding wordt genegeerd, efficiënt schakelen tussen taken, of het vasthouden van de aandacht tijdens hoorcolleges, sterke cognitieve controle maakt beter leren en academisch succes in alle vakken mogelijk."
-      },
-      {
-        "title": "Voordelen voor professionals",
-        "content": "Professionals in verschillende industrieën profiteren van een verbeterde cognitieve controle. Zorgverleners nemen betere beslissingen onder druk, piloten behouden hun focus tijdens complexe operaties en managers filteren relevante informatie efficiënter. De cognitieve voordelen die worden behaald door het oefenen met Color Memory vertalen zich direct naar prestaties op de werkplek en professionele competentie."
-      },
-      {
-        "title": "Hoe Color Memory werkt",
-        "content": "De game presenteert kleurenwoorden (zoals 'ROOD', 'BLAUW', 'GROEN') in verschillende inktkleuren. Jouw taak is om de inktkleur te identificeren en tegelijkertijd het woord zelf te negeren. Dit creëert een cognitief conflict dat je moet overwinnen door gerichte aandacht en remmende controle. Naarmate je vordert, neemt de uitdaging toe met een snellere presentatie en complexere kleur-woordcombinaties."
-      },
-      {
-        "title": "Moeilijkheidsgraden",
-        "content": "Color Memory past zich aan jouw vaardigheidsniveau aan, beginnend met langzamere presentatiesnelheden en geleidelijk toenemende complexiteit. Gevorderde spelers kunnen snelle kleur-woordcombinaties tegenkomen die snelle remmende controle en aanhoudende aandacht vereisen. Deze progressieve moeilijkheidsgraad zorgt voor continue cognitieve ontwikkeling en meetbare verbetering."
-      },
-      {
-        "title": "Toepassingen in de echte wereld",
-        "content": "De vaardigheden die worden ontwikkeld door het oefenen met Color Memory reiken veel verder dan de game zelf. Een verbeterde cognitieve controle vergroot je vermogen om te focussen in lawaaierige omgevingen, beslissingen te nemen onder druk, afleidingen te filteren en de aandacht vast te houden tijdens complexe taken. Deze praktische toepassingen maken Color Memory-training waardevol voor iedereen, ongeacht leeftijd of beroep."
+        "title": "Kleurmatching & Stroop-spel",
+        "content": "Kies de bijpassende inktkleur of het geschreven woord volgens de actieve regel in dit Stroop-spel."
       }
     ],
     "howToUse": [
       {
-        "title": "Aan de slag met Color Memory",
+        "title": "Snel Hoofdrekenen",
         "steps": [
-          "Selecteer de game in het gedeelte met geheugentools",
-          "De interface is intuïtief en gebruiksvriendelijk"
-        ]
-      },
-      {
-        "title": "Initiële instelling",
-        "steps": [
-          "Zorg ervoor dat je je in een rustige omgeving bevindt die vrij is van afleiding",
-          "Ga comfortabel zitten met je apparaat op ooghoogte",
-          "Zorg voor voldoende verlichting en een goede schermzichtbaarheid"
-        ]
-      },
-      {
-        "title": "De interface begrijpen",
-        "steps": [
-          "Het gamescherm toont kleurenwoorden met gekleurde knoppen eronder",
-          "Elk woord verschijnt in een specifieke inktkleur",
-          "Maak jezelf vertrouwd met de kleurknoppen en hun posities"
-        ]
-      },
-      {
-        "title": "Gameplay-mechanica",
-        "steps": [
-          "Klik op 'Game starten' om te beginnen",
-          "Klik op de knop die overeenkomt met de INKTKLEUR van het woord, niet het woord zelf",
-          "Onderdruk de automatische leesreactie en focus op kleuridentificatie"
-        ]
-      },
-      {
-        "title": "Voortgangsstrategie",
-        "steps": [
-          "Begin langzaam en focus op nauwkeurigheid in plaats van snelheid",
-          "Laat je niet ontmoedigen door vroege fouten",
-          "Naarmate je oefent, ontwikkel je een betere remmende controle"
-        ]
-      },
-      {
-        "title": "Aanbevelingen voor oefenen",
-        "steps": [
-          "Oefen dagelijks 10-15 minuten",
-          "Consistentie is belangrijker dan langdurige individuele sessies",
-          "Houd je nauwkeurigheidspercentage en reactietijden bij"
-        ]
-      },
-      {
-        "title": "Cognitieve technieken",
-        "steps": [
-          "Richt je aandacht op het visuele uiterlijk van de letters",
-          "Vervaag je blik lichtjes of focus op de kleur zelf",
-          "Experimenteer met verschillende aandrachtsstrategieën"
+          "Kies de bijpassende inktkleur of het geschreven woord volgens de actieve regel in dit Stroop-spel."
         ]
       }
     ],
     "howToImprove": [
       {
-        "title": "Strategieën om je Color Memory-prestaties te verbeteren",
-        "content": "Het verbeteren van je Color Memory-vaardigheden vereist een combinatie van techniek, oefening en begrip van cognitieve principes."
-      },
-      {
-        "title": "Aandachtsfocusstrategieën",
-        "content": "Train jezelf om te focussen op de visuele eigenschappen van de tekst in plaats deze te lezen. Kijk naar de kleur zelf, de vorm van de letters of het algehele uiterlijk. Sommige spelers vinden het nuttig om het woord mentaal te 'vervaagen' of zich te concentreren op de inktkleur als een visueel element dat losstaat van de betekenis van de tekst."
-      },
-      {
-        "title": "Training in remmende controle",
-        "content": "Oefen met het onderdrukken van de automatische leesreactie. Wanneer je een kleurenwoord ziet, pauzeer dan bewust voordat je reageert en richt je aandacht op de kleur. Deze pauze stelt je hersenen in staat om het automatische leesproces te remmen en het kleuridentificatiepad te activeren."
-      },
-      {
-        "title": "Visuele verwerkingstechnieken",
-        "content": "Ontwikkel een snellere herkenning door kleuridentificatie apart te oefenen. Besteed tijd aan het snel identificeren van kleuren zonder woordinterferentie. Dit versterkt het kleurverwerkingspad, waardoor het beter kan concurreren met het leespad tijdens Stroop-taken."
-      },
-      {
-        "title": "Focus en concentratie",
-        "content": "Elimineer afleidingen volledig tijdens de gameplay. Sluit onnodige browsertabbladen, demp meldingen en creëer een toegewijde oefenruimte. Volledige aandacht verbetert zowel de nauwkeurigheid als de reactietijd drastisch. Afleidingen verhogen de cognitieve belasting en maken remmende controle moeilijker."
-      },
-      {
-        "title": "Progressieve training",
-        "content": "Begin met langzamere presentatiesnelheden en voer dit geleidelijk op naarmate je vaardigheden verbeteren. Haast je niet naar geavanceerde levels; het beheersen van remmende controle bij lagere snelheden vormt een solide basis voor snellere prestaties. Consistente progressie voorkomt frustratie en zorgt voor een gestage verbetering."
-      },
-      {
-        "title": "Regelmatig oefenschema",
-        "content": "Stel een dagelijkse oefenroutine op. Onderzoek toont aan dat dagelijks 10-15 minuten gefocust oefenen betere resultaten oplevert dan langere, minder frequent uitgevoerde sessies. Consistentie bouwt remmende controlepaden effectiever op dan incidentele intensieve training."
-      },
-      {
-        "title": "Factoren van fysieke gezondheid",
-        "content": "Zorg voor voldoende slaap, goede voeding en regelmatige lichaamsbeweging. Cognitieve prestaties zijn direct gekoppeld aan de fysieke gezondheid. Uitgeruste hersenen verwerken informatie efficiënter en behouden een betere remmende controle."
-      },
-      {
-        "title": "Foutenanalyse",
-        "content": "Wanneer je fouten maakt, analyseer dan wat er misging. Las je het woord in plaats van de kleur te identificeren? Was je afgeleid? Het begrijpen van je foutenpatronen helpt je om gerichte verbeterstrategieën te ontwikkelen."
-      },
-      {
-        "title": "Crosstraining",
-        "content": "Combineer Color Memory-oefeningen met andere aandachts- en cognitieve controletaken. Crosstraining ontwikkelt diverse cognitieve vaardigheden die elkaar aanvullen, waardoor er per saldo een robuuster systeem voor cognitieve controle ontstaat."
-      },
-      {
-        "title": "Geduld en doorzettingsvermogen",
-        "content": "Verbetering in Color Memory verloopt geleidelijk maar is meetbaar. Blijf geduldig met je voortgang en houd een consistente oefening aan. Over weken en maanden zul je aanzienlijke verbeteringen opmerken in zowel nauwkeurigheid als reactietijd."
+        "title": "Kleurmatching & Stroop-spel",
+        "content": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       }
     ],
     "faqs": [
       {
-        "question": "Waarom is de Stroop-test zo moeilijk?",
-        "content": "De Stroop-test is moeilijk omdat het lezen van woorden een automatisch, veelgeoefend proces is, terwijl het benoemen van kleuren meer bewuste inspanning vereist. Je hersenen moeten de automatische leesreactie onderdrukken om de kleur te identificeren, wat cognitieve interferentie creëert. Dit conflict maakt de taak uitdagend, maar trainbaar."
-      },
-      {
-        "question": "Wat is een goede nauwkeurigheidsscore?",
-        "content": "Het handhaven van een nauwkeurigheid van meer dan 95% terwijl je snel antwoordt, is een teken van sterke cognitieve controle. In het begin kan de nauwkeurigheid lager zijn naarmate je leert om het Stroop-effect te overwinnen. Focus eerst op het verbeteren van de nauwkeurigheid en verhoog daarna geleidelijk de snelheid met behoud van een hoge nauwkeurigheid."
-      },
-      {
-        "question": "Hoe vaak moet ik Color Memory oefenen?",
-        "content": "Voor het beste resultaat oefen je dagelijks 10-15 minuten. Consistentie is waardevoller dan langdurige individuele sessies. Regelmatig dagelijks oefenen creëert sterkere remmende controlepaden dan incidentele intensieve praktijk. Als je een dag mist, maak je dan geen zorgen—pak je routine de volgende dag gewoon weer op."
-      },
-      {
-        "question": "Kan Color Memory mijn focus in het dagelijks leven verbeteren?",
-        "content": "Ja, onderzoek toont aan dat Stroop-training zich vertaalt naar aandacht- en focustaken in de echte wereld. De ontwikkelde cognitieve vaardigheden—selectieve aandacht, remmende controle en cognitieve flexibiliteit—zijn breed toepasbaar in situaties die gerichte aandacht en weerstand tegen afleiding vereisen."
-      },
-      {
-        "question": "Waarom presteer ik de ene keer beter dan de andere keer?",
-        "content": "Prestaties variëren op basis van meerdere factoren: vermoeidheid, stressniveaus, tijdstip van de dag, afleiding en fysieke gezondheid. Je beste prestaties treden doorgaans op wanneer je uitgerust en gefocust bent in een rustige omgeving. Houd je prestatiepatronen bij om de optimale oefentijden te identificeren."
-      },
-      {
-        "question": "Moet ik focussen op snelheid of nauwkeurigheid?",
-        "content": "Geef in het begin prioriteit aan nauwkeurigheid boven snelheid. Beheers de grondbeginselen van nauwkeurige kleuridentificatie terwijl je leesreacties onderdrukt voordat je snellere prestaties probeert. Zodra de nauwkeurigheid consistent is, verhoog je geleidelijk de snelheid. De beste performers combineren zowel een hoge nauwkeurigheid als snelle reactietijden."
-      },
-      {
-        "question": "Kunnen kinderen profiteren van Color Memory-training?",
-        "content": "Absoluut. Color Memory is uitstekend voor de cognitieve ontwikkeling van kinderen. Het verbetert de selectieve aandacht, remmende controle en cognitieve flexibiliteit—vaardigheden die cruciaal zijn voor academisch succes en zelfregulatie. Houd jongere kinderen in de gaten en pas de moeilijkheidsgraden hierop aan."
-      },
-      {
-        "question": "Heeft leeftijd invloed op Color Memory-prestaties?",
-        "content": "Hoewel jongere individuen vaak voordelen hebben qua verwerkingssnelheid, kunnen mensen van alle leeftijden hun cognitieve controle verbeteren door te oefenen. Ouderen profiteren aanzienlijk van Stroop-training, waarbij de functie van de remmende controle behouden blijft en zelfs verbetert."
-      },
-      {
-        "question": "Wat moet ik doen als ik niet vooruitga?",
-        "content": "Als de voortgang stagneert, probeer dan andere strategieën: aandachtsfocus-technieken, langzamere oefensnelheden, of neem korte pauzes tussen sessies door. Soms zorgt een korte rustperiode ervoor dat je hersenen het geleerde kunnen consolideren. Zorg er ook voor dat je goed uitgerust bent en oefent in een afleidingsvrije omgeving."
-      },
-      {
-        "question": "Kan Color Memory helpen bij aandachtsstoornissen?",
-        "content": "Color Memory-training kan gunstig zijn voor het verbeteren van de aandacht, omdat het aanhoudende focus en remmende controle vereist. Het is echter geen vervanging voor een professionele behandeling. Raadpleeg zorgverleners voor een alomvattend beheer van aandachtsstoornissen."
-      },
-      {
-        "question": "Is het beter om elke dag op dezelfde tijd te oefenen?",
-        "content": "Hoewel consistentie waardevol is, is oefenen op jouw optimale tijdstip van de dag misschien belangrijker. Sommige mensen presteren 's ochtends beter wanneer ze fris zijn, terwijl anderen 's middags pieken. Experimenteer om je persoonlijke beste oefentijd te vinden."
-      },
-      {
-        "question": "Hoe lang duurt het voordat ik verbetering zie?",
-        "content": "De meeste spelers merken binnen 1 tot 2 weken consistent oefenen al verbetering. Significante winst treedt meestal op binnen 4 tot 8 weken. Langetermijnverbetering zet zich maandenlang voort bij regelmatig oefenen. Houd je nauwkeurigheid en reactietijden bij om je voortgang in de loop van de tijd te visualiseren."
+        "question": "Kleurmatching & Stroop-spel",
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       }
     ]
   },
@@ -1333,7 +1168,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat ik verbetering zie?",
-        "answer": "De meeste spelers merken binnen 1-2 weken van consistente oefening verbetering op. Aanzienlijke winst treedt doorgaans op over een periode van 4-8 weken. Langdurige verbetering zet maandenlang door bij regelmatige oefening. Houd je scores en nauwkeurigheidspercentages bij om je voortgang in de loop van de tijd te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       }
     ]
   },
@@ -1529,7 +1364,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat je verbetering ziet?",
-        "answer": "De meeste spelers merken binnen 1-2 weken van consistente oefening verbetering. Aanzienlijke winst treedt meestal op over een periode van 4-8 weken. Langetermijnverbetering zet zich gedurende maanden voort bij regelmatige oefening. Houd je zet-totalen bij om je vooruitgang in de loop van de tijd te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       }
     ]
   },
@@ -1691,7 +1526,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat ik verbetering zie?",
-        "answer": "De meeste mensen merken binnen 1 tot 2 weken consistent oefenen al verbetering. Significante winst treedt meestal op in een periode van 4 tot 8 weken. Langetermijnverbetering zet maandenlang door bij regelmatige oefening. Houd je gemiddelde en beste reactietijden bij om je vooruitgang in de loop der tijd te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       }
     ]
   },
@@ -1816,7 +1651,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat ik verbetering zie?",
-        "answer": "De meeste mensen merken binnen 1-2 weken van consistent oefenen al verbetering. Aanzienlijke winst treedt doorgaans op over een periode van 4-8 weken. Langdurige verbetering zet zich maandenlang voort bij regelmatig oefenen. Houd je reactietijden bij om de vooruitgang te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       }
     ]
   },
@@ -1941,7 +1776,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat ik verbetering zie?",
-        "answer": "De meeste spelers merken al binnen 1 tot 2 weken consistent oefenen verbetering. Significante sprongen vinden doorgaans plaats na 4 tot 8 weken. Langetermijnverbetering zet zich maandenlang voort bij regelmatige oefening. Houd je scores bij om de vooruitgang te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       }
     ]
   },
@@ -2066,7 +1901,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat je verbetering ziet?",
-        "answer": "De meeste mensen merken binnen 1-2 weken van consistente oefening verbetering. Aanzienlijke winst treedt meestal op binnen 4 tot 8 weken. Langetermijnverbetering zet zich maandenlang voort bij regelmatige oefening. Volg je detectienauwkeurigheid om je vooruitgang te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       }
     ]
   },
@@ -2183,7 +2018,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat ik verbetering zie?",
-        "answer": "De meeste mensen merken binnen 1 tot 2 weken na consistent oefenen al verbetering. Aanzienlijke winst treedt meestal op na 4 tot 8 weken. Langetermijnverbetering zet zich maandenlang voort bij regelmatige training. Houd je reactietijden bij om je vooruitgang visueel te maken."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       }
     ]
   },
@@ -2292,7 +2127,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat ik verbetering zie?",
-        "answer": "De meeste mensen merken binnen 1 tot 2 weken consistent oefenen al verbetering. Aanzienlijke winst treedt meestal op na 4 tot 8 weken. Langetermijnverbetering zet maandenlang door bij regelmatige oefening. Houd je records bij om de voortgang te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       },
       {
         "question": "Kan de CPS Test letsel veroorzaken?",
@@ -2446,7 +2281,7 @@
       },
       {
         "question": "Hoe lang duurt het om vooruitgang te zien?",
-        "answer": "De meeste mensen merken binnen 1-2 weken na consistent oefenen al verbetering. Significante winst treedt meestal op na 4-8 weken. Langdurige verbetering zet maandelijks door bij regelmatig oefenen. Houd je WPM en nauwkeurigheid bij om de voortgang te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       }
     ]
   },
@@ -2592,7 +2427,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat je verbetering ziet?",
-        "answer": "De meeste mensen merken binnen 1 tot 2 weken consistent oefenen al verbetering. Aanzienlijke winst treedt meestal op na 4 tot 8 weken. Langdurige verbetering houdt maandenlang aan bij regelmatige oefening. Houd je scores bij om de voortgang te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       },
       {
         "question": "Moet ik focussen op snelheid of nauwkeurigheid?",
@@ -2701,7 +2536,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat ik verbetering zie?",
-        "answer": "De meeste mensen merken binnen 1 tot 2 weken consistent oefenen al verbetering. Aanzienlijke winst treedt meestal op in een periode van 4 tot 8 weken. Langetermijnverbetering zet maandenlang door bij regelmatig oefenen. Houd je nauwkeurigheidspercentage bij om je voortgang te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       },
       {
         "question": "Moet ik me focussen op snelheid of op nauwkeurigheid?",
@@ -2818,7 +2653,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat je verbetering ziet?",
-        "answer": "De meeste mensen merken binnen 1-2 weken na consistente oefening verbetering. Aanzienlijke winst treedt meestal op in de loop van 4-8 weken. Langdurige verbetering zet zich maandenlang voort bij regelmatig oefenen. Houd je scores bij om de voortgang te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       },
       {
         "question": "Moet ik me concentreren op snelheid of nauwkeurigheid?",
@@ -2980,7 +2815,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat ik vooruitgang zie?",
-        "answer": "De meeste mensen merken binnen 1 tot 2 weken van consistent oefenen al verbetering. Aanzienlijke vooruitgang treedt doorgaans op na 4 tot 8 weken. Langetermijnverbetering zet maandenlang door bij regelmatige training. Houd je nauwkeurigheid bij om je progressie visueel te maken."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       },
       {
         "question": "Kan Aim Trainer handklachten of RSI veroorzaken?",
@@ -3099,7 +2934,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat ik verbetering zie?",
-        "answer": "De meeste mensen merken binnen 1 tot 2 weken consistent oefenen al vooruitgang. Grote stappen zie je doorgaans na 4 tot 8 weken. Langetermijnverbetering zet zich gedurende maanden voort bij regelmatige training. Houd je tijden bij om je vooruitgang te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       }
     ]
   },
@@ -3258,7 +3093,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat ik verbetering zie?",
-        "answer": "De meeste mensen merken binnen 1-2 weken na consistent oefenen al verbetering. Aanzienlijke winst treedt meestal op over een periode van 4-8 weken. Langetermijnverbetering zet maandenlang door bij regelmatige oefening. Houd je scores bij om de voortgang te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       },
       {
         "question": "Moet ik me focussen op snelheid of nauwkeurigheid?",
@@ -3424,7 +3259,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat ik verbetering zie?",
-        "answer": "De meeste mensen merken binnen 1-2 weken na consistent oefenen al verbetering. Aanzienlijke vooruitgang treedt meestal op in 4-8 weken. Langetermijnverbetering zet maandenlang door bij regelmatig oefenen. Houd je nauwkeurigheid bij om de vooruitgang te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       },
       {
         "question": "Moet ik focussen op snelheid of nauwkeurigheid?",
@@ -3595,7 +3430,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat ik verbetering zie?",
-        "answer": "De meeste mensen merken binnen 1 tot 2 weken van consequent oefenen al verbetering. Significante winst treedt doorgaans op na 4 tot 8 weken. Langetermijnverbetering zet maandenlang door bij regelmatig oefenen. Houd je nauwkeurigheid bij om de vooruitgang te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       },
       {
         "question": "Moet ik focussen op snelheid of nauwkeurigheid?",
@@ -3797,7 +3632,7 @@
       },
       {
         "question": "Hoe lang duurt het voordat je verbetering ziet?",
-        "answer": "De meeste mensen merken binnen 1 tot 2 weken consistent oefenen al verbetering. Aanzienlijke winst treedt meestal op over een periode van 4 tot 8 weken. Langetermijnverbetering zet zich maandenlang voort bij regelmatig oefenen. Houd je nauwkeurigheid en snelheid bij om de voortgang te visualiseren."
+        "answer": "Vooruitgang verschilt per persoon en apparaat. Vergelijk herhaalde sessies met exact dezelfde instellingen."
       },
       {
         "question": "Kan de Data-invoertest helpen bij andere typetaken?",

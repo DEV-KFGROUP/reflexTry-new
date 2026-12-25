@@ -6,6 +6,7 @@ import { useGameTimers } from "@/hooks/useGameTimers";
 import { useLatestCallback } from "@/hooks/useLatestCallback";
 import { useStimulusClock } from "@/hooks/useStimulusClock";
 import { useToolProgress } from "@/hooks/useToolProgress";
+import { useTranslation } from "@/lib/i18n/context";
 import { safeStorage } from "@/utils/safeStorage";
 import { useGameSound } from "@/hooks/useGameSound";
 import { AnimatePresence, motion } from "framer-motion";
@@ -142,8 +143,11 @@ function DifficultyCard({
   highScore: number;
   disabled: boolean;
 }) {
+  const { t } = useTranslation();
   const d = DIFFICULTIES[diffKey];
   const Icon = d.icon;
+  const label = t(`game.diff${diffKey.charAt(0).toUpperCase()}${diffKey.slice(1)}`, d.label);
+  const desc = t(`priorityGames.reaction.diff_${diffKey}`, d.description);
   return (
     <button
       type="button"
@@ -168,7 +172,7 @@ function DifficultyCard({
         </div>
         <div className="flex-1 min-w-0">
           <div className="flex items-center justify-between gap-2">
-            <span className="font-semibold text-xs tracking-tight truncate">{d.label}</span>
+            <span className="font-semibold text-xs tracking-tight truncate">{label}</span>
             {highScore > 0 && highScore !== 999 ? (
               <span
                 className={`text-[11px] font-mono font-semibold tabular-nums shrink-0 ${
@@ -179,7 +183,7 @@ function DifficultyCard({
               </span>
             ) : selected ? (
               <span className="text-[10px] font-mono uppercase tracking-wider text-[#FAF9F6]/70 shrink-0">
-                Selected
+                {t("game.active", "Active")}
               </span>
             ) : null}
           </div>
@@ -188,7 +192,7 @@ function DifficultyCard({
               selected ? "text-[#FAF9F6]/75" : "text-[#57554E]"
             }`}
           >
-            {d.description}
+            {desc}
           </p>
         </div>
       </div>
@@ -200,6 +204,7 @@ function DifficultyCard({
    MAIN BENCHMARK COMPONENT
 ───────────────────────────────────────────── */
 export default function ReactionGame() {
+  const { t } = useTranslation();
   const { setTimeout, clearTimeout, cancelTimers } = useGameTimers();
   const { play } = useGameSound();
 
@@ -399,10 +404,10 @@ export default function ReactionGame() {
             <div className="text-left">
               <div className="hidden sm:inline-flex items-center gap-2 text-[10px] font-mono font-semibold uppercase tracking-[0.14em] text-[#78756C]">
                 <span className="h-[1px] w-4 bg-[#1E40AF]" aria-hidden="true" />
-                <span>Reflex Arena · Millisecond Calibration</span>
+                <span>{t("priorityGames.reaction.subtitle", "VISUAL RESPONSE TEST (MS)")}</span>
               </div>
               <h1 className="font-serif text-2xl sm:text-3xl md:text-[2.25rem] font-medium tracking-[-0.02em] text-[#161614] leading-[1.1]">
-                Reaction Time Test
+                {t("priorityGames.reaction.title", "Reaction Time Test (Milliseconds)")}
               </h1>
             </div>
           </div>
@@ -417,7 +422,7 @@ export default function ReactionGame() {
             {/* Difficulty Selector */}
             <div className="game-difficulty surface-elevated rounded-2xl p-4">
               <div className="text-[11px] font-mono font-semibold text-[#78756C] uppercase tracking-[0.12em] mb-2.5">
-                Difficulty Level
+                {t("game.difficultyLevel", "Difficulty Level")}
               </div>
               <div className="flex flex-col gap-1.5">
                 {DIFF_ORDER.map((key) => (
@@ -438,12 +443,12 @@ export default function ReactionGame() {
             {/* Session Stats */}
             <div className="game-stats surface-elevated rounded-2xl p-4">
               <div className="text-[11px] font-mono font-semibold text-[#78756C] uppercase tracking-[0.12em] mb-2.5">
-                Session Stats
+                {t("game.sessionStats", "Session Stats")}
               </div>
               <div className="grid grid-cols-2 gap-2.5">
                 <div className="bg-[#FAF9F6] border border-[#E6E3DB] rounded-xl p-2.5">
                   <div className="text-[10px] font-mono font-medium text-[#78756C] uppercase tracking-wider">
-                    Attempt
+                    {t("stats.attempt", "Attempt")}
                   </div>
                   <div className="text-lg font-mono font-bold text-[#161614] tabular-nums mt-0.5">
                     {currentAttempt}/{diff.attemptsCount}
@@ -451,7 +456,7 @@ export default function ReactionGame() {
                 </div>
                 <div className="bg-[#FAF9F6] border border-[#E6E3DB] rounded-xl p-2.5">
                   <div className="text-[10px] font-mono font-medium text-[#78756C] uppercase tracking-wider">
-                    Avg Speed
+                    {t("stats.avgspeed", "Avg Speed")}
                   </div>
                   <div className="text-lg font-mono font-bold text-[#161614] tabular-nums mt-0.5">
                     {averageScore > 0 ? `${averageScore}ms` : "—"}
@@ -459,7 +464,7 @@ export default function ReactionGame() {
                 </div>
                 <div className="bg-[#FAF9F6] border border-[#E6E3DB] rounded-xl p-2.5">
                   <div className="text-[10px] font-mono font-medium text-[#78756C] uppercase tracking-wider">
-                    Best Click
+                    {t("stats.bestclick", "Best Click")}
                   </div>
                   <div className="text-lg font-mono font-bold text-emerald-700 tabular-nums mt-0.5">
                     {bestScore > 0 ? `${bestScore}ms` : "—"}
@@ -467,10 +472,10 @@ export default function ReactionGame() {
                 </div>
                 <div className="bg-[#FAF9F6] border border-[#E6E3DB] rounded-xl p-2.5">
                   <div className="text-[10px] font-mono font-medium text-[#78756C] uppercase tracking-wider">
-                    Early Penalty
+                    {t("stats.failpenalty", "Early Penalty")}
                   </div>
                   <div className="text-xs font-mono font-bold text-rose-700 tabular-nums mt-1.5">
-                    {diff.earlyClickPenalty ? "1000ms" : "None"}
+                    {diff.earlyClickPenalty ? "1000ms" : t("priorityGames.reaction.penaltyNone", "None")}
                   </div>
                 </div>
               </div>
@@ -480,7 +485,7 @@ export default function ReactionGame() {
                   <Trophy className={`w-4 h-4 shrink-0 ${diff.accentText}`} aria-hidden="true" />
                   <div className="min-w-0">
                     <div className="text-[10px] font-mono text-[#78756C] uppercase tracking-wider">
-                      Personal Best ({diff.label})
+                      {t("stats.best", "Best")} ({t(`game.diff${diffId.charAt(0).toUpperCase()}${diffId.slice(1)}`, diff.label)})
                     </div>
                     <div className={`text-sm font-mono font-bold tabular-nums ${diff.accentText}`}>
                       {highScores[diffId]}ms
@@ -503,7 +508,7 @@ export default function ReactionGame() {
                 ) : (
                   <Volume2 className="w-4 h-4 shrink-0" aria-hidden="true" />
                 )}
-                <span>{muted ? "Sound Muted" : "Sound On"}</span>
+                <span>{muted ? t("game.unmute", "Sound Muted") : t("game.soundOn", "Sound On")}</span>
               </button>
             </div>
           </div>
@@ -514,10 +519,12 @@ export default function ReactionGame() {
               {/* Architectural Console Status Strip */}
               <div className="hidden sm:flex items-center justify-between gap-4 px-5 py-3 border-b border-[#E6E3DB] bg-lab-dots bg-[#FAF9F6] text-[11px] font-mono text-[#78756C] tabular-nums">
                 <span>
-                  {diff.label} Mode · {diff.attemptsCount} Rounds
+                  {t(`game.diff${diffId.charAt(0).toUpperCase()}${diffId.slice(1)}`, diff.label)} · {diff.attemptsCount} {t("stats.round", "Rounds")}
                 </span>
                 <span>
-                  Target: {diff.targetMode === "anywhere" ? "Full Surface" : "Dynamic Target Dot"}
+                  {diff.targetMode === "anywhere"
+                    ? t("priorityGames.reaction.targetFull", "Full Surface")
+                    : t("priorityGames.reaction.targetDot", "Dynamic Target Dot")}
                 </span>
               </div>
 
@@ -537,13 +544,13 @@ export default function ReactionGame() {
                       </div>
                       <div className="space-y-2">
                         <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#161614] tracking-tight">
-                          Visual Reaction Benchmark
+                          {t("priorityGames.reaction.cardTitle", "Visual Reaction Test")}
                         </h2>
                         <p className="text-sm text-[#57554E] max-w-sm mx-auto leading-relaxed">
-                          Wait for the pad to turn emerald green, then tap or press Space as quickly as you can across {diff.attemptsCount} measured trials.
+                          {t("priorityGames.reaction.desc", `Wait until the pad turns emerald green, then click, tap, or press Space as quickly as you can across ${diff.attemptsCount} measured trials.`)}
                         </p>
                         <p className={`game-level-description text-xs font-mono font-semibold ${diff.accentText} pt-1`}>
-                          {diff.label}: {diff.description}
+                          {t(`game.diff${diffId.charAt(0).toUpperCase()}${diffId.slice(1)}`, diff.label)}: {t(`priorityGames.reaction.diff_${diffId}`, diff.description)}
                         </p>
                       </div>
                       <button
@@ -552,7 +559,7 @@ export default function ReactionGame() {
                         className="inline-flex items-center justify-center gap-2.5 min-h-[48px] px-9 py-3.5 rounded-xl bg-[#161614] hover:bg-[#2C2B27] active:scale-[0.99] text-[#FAF9F6] text-sm font-semibold tracking-wide shadow-sm transition-all cursor-pointer touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E40AF] focus-visible:ring-offset-2"
                       >
                         <Play className="w-4 h-4 fill-current" aria-hidden="true" />
-                        <span>Start Benchmark</span>
+                        <span>{t("priorityGames.reaction.startBtn", "Start Benchmark")}</span>
                       </button>
                     </motion.div>
                   )}
@@ -614,10 +621,10 @@ export default function ReactionGame() {
                             <Zap className="w-5 h-5 text-[#1E40AF]" aria-hidden="true" />
                           </div>
                           <h3 className="font-serif text-2xl font-medium text-[#161614]">
-                            Tap or press Space to arm
+                            {t("priorityGames.reaction.armPrompt", "Tap or press Space to arm")}
                           </h3>
                           <p className="text-xs font-mono text-[#78756C]">
-                            Round {currentAttempt} of {diff.attemptsCount}
+                            {t("stats.round", "Round")} {currentAttempt} / {diff.attemptsCount}
                           </p>
                         </div>
                       )}
@@ -626,10 +633,10 @@ export default function ReactionGame() {
                         <div className="text-center space-y-3 px-4">
                           <div className="w-3 h-3 rounded-full bg-amber-600 mx-auto" />
                           <h3 className="font-serif text-2xl font-medium text-amber-950">
-                            Wait for green...
+                            {t("priorityGames.reaction.waitPrompt", "Wait for green...")}
                           </h3>
                           <p className="text-xs font-mono text-amber-800/80">
-                            Hold steady until the signal fires
+                            {t("priorityGames.reaction.waitHint", "Hold steady until the signal fires")}
                           </p>
                         </div>
                       )}
@@ -637,10 +644,10 @@ export default function ReactionGame() {
                       {phase === "faux" && (
                         <div className="text-center space-y-2 px-4">
                           <h3 className="font-serif text-2xl font-semibold text-[#161614]">
-                            Hold — distraction flash
+                            {t("priorityGames.reaction.fauxTitle", "Hold — distraction flash")}
                           </h3>
                           <p className="text-xs font-mono text-[#161614]/80">
-                            Wait for emerald green
+                            {t("priorityGames.reaction.fauxHint", "Wait for emerald green")}
                           </p>
                         </div>
                       )}
@@ -674,10 +681,10 @@ export default function ReactionGame() {
                       {phase === "ready" && diff.targetMode === "anywhere" && (
                         <div className="text-center space-y-2 px-4">
                           <div className="font-serif text-4xl sm:text-5xl font-medium text-white tracking-tight">
-                            Tap now!
+                            {t("priorityGames.reaction.tapNow", "Tap now!")}
                           </div>
                           <span className="text-xs font-mono text-emerald-100 uppercase tracking-widest">
-                            Click anywhere or press Space
+                            {t("priorityGames.reaction.tapHint", "Click anywhere or press Space")}
                           </span>
                         </div>
                       )}
@@ -686,12 +693,12 @@ export default function ReactionGame() {
                         <div className="text-center space-y-3 p-4 max-w-sm">
                           <ShieldAlert className="w-10 h-10 text-rose-600 mx-auto" aria-hidden="true" />
                           <h3 className="font-serif text-2xl font-medium text-rose-900">
-                            Too early
+                            {t("priorityGames.reaction.tooEarly", "Too early")}
                           </h3>
                           <p className="text-sm text-rose-800/90 leading-relaxed">
                             {diff.earlyClickPenalty
-                              ? "Registered before green. A 1000ms penalty was added. Tap anywhere to continue."
-                              : "Registered before the green signal. Tap anywhere to retry this round."}
+                              ? t("priorityGames.reaction.earlyPenaltyMsg", "Registered before green. A 1000ms penalty was added. Tap anywhere to continue.")
+                              : t("priorityGames.reaction.earlyFreeMsg", "Registered before the green signal. Tap anywhere to retry this round.")}
                           </p>
                         </div>
                       )}
@@ -699,7 +706,7 @@ export default function ReactionGame() {
                       {phase === "result" && (
                         <div className="text-center space-y-4 px-4">
                           <div className="text-xs font-mono font-semibold text-[#78756C] uppercase tracking-[0.12em]">
-                            Round {currentAttempt} Recorded
+                            {t("stats.round", "Round")} {currentAttempt}
                           </div>
                           <div className="bg-white border border-[#E6E3DB] px-8 py-4 rounded-2xl shadow-xs inline-block">
                             <span className="text-4xl sm:text-5xl font-mono font-bold text-[#1E40AF] tabular-nums">
@@ -708,7 +715,7 @@ export default function ReactionGame() {
                             </span>
                           </div>
                           <p className="text-xs font-mono text-[#57554E]">
-                            Tap anywhere or press Space for next trial
+                            {t("priorityGames.reaction.nextTrialHint", "Tap anywhere or press Space for next trial")}
                           </p>
                         </div>
                       )}
@@ -729,17 +736,17 @@ export default function ReactionGame() {
                       </div>
                       <div className="space-y-1">
                         <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#161614]">
-                          Session Complete
+                          {t("game.roundComplete", "Session Complete")}
                         </h2>
                         <p className="text-xs font-mono text-[#78756C]">
-                          {diff.label} mode · Average across {diff.attemptsCount} trials
+                          {t(`game.diff${diffId.charAt(0).toUpperCase()}${diffId.slice(1)}`, diff.label)} · {diff.attemptsCount} {t("stats.round", "trials")}
                         </p>
                       </div>
 
                       <div className="grid grid-cols-2 gap-3 text-left max-w-sm mx-auto">
                         <div className="bg-[#FAF9F6] border border-[#E6E3DB] rounded-xl p-4">
                           <div className="text-[11px] font-mono text-[#78756C] uppercase tracking-wider mb-1">
-                            Average
+                            {t("common.average", "Average")}
                           </div>
                           <div className="text-2xl text-[#1E40AF] font-mono font-bold tabular-nums">
                             {averageScore}ms
@@ -747,7 +754,7 @@ export default function ReactionGame() {
                         </div>
                         <div className="bg-[#FAF9F6] border border-[#E6E3DB] rounded-xl p-4">
                           <div className="text-[11px] font-mono text-[#78756C] uppercase tracking-wider mb-1">
-                            Fastest
+                            {t("stats.bestclick", "Fastest")}
                           </div>
                           <div className="text-2xl text-emerald-700 font-mono font-bold tabular-nums">
                             {bestScore}ms
@@ -758,7 +765,7 @@ export default function ReactionGame() {
                       {/* Trial Log */}
                       <div className="bg-[#FAF9F6] border border-[#E6E3DB] rounded-xl p-3 text-left">
                         <div className="text-[10px] font-mono font-semibold text-[#78756C] uppercase tracking-wider mb-2">
-                          Trial Breakdown
+                          {t("priorityGames.reaction.breakdownLabel", "Trial Breakdown")}
                         </div>
                         <div className="grid grid-cols-5 gap-2 text-center">
                           {attempts.slice(0, 5).map((time, idx) => (
@@ -791,14 +798,14 @@ export default function ReactionGame() {
                           className="flex-1 min-h-[48px] px-5 py-3 rounded-xl bg-[#161614] hover:bg-[#2C2B27] text-[#FAF9F6] text-sm font-semibold flex items-center justify-center gap-2 transition-colors cursor-pointer touch-manipulation"
                         >
                           <RotateCcw className="w-4 h-4" aria-hidden="true" />
-                          <span>Run Again</span>
+                          <span>{t("game.playAgain", "Run Again")}</span>
                         </button>
                         <button
                           type="button"
                           onClick={() => setPhase("select")}
                           className="flex-1 min-h-[48px] px-5 py-3 rounded-xl bg-white border border-[#D8D4C9] hover:bg-[#F3F1EB] text-[#161614] text-sm font-semibold flex items-center justify-center gap-2 transition-colors cursor-pointer touch-manipulation"
                         >
-                          <span>Change Difficulty</span>
+                          <span>{t("game.selectLevel", "Change Difficulty")}</span>
                         </button>
                       </div>
                     </motion.div>
@@ -819,7 +826,7 @@ export default function ReactionGame() {
                   }}
                   className="text-xs font-mono text-[#78756C] hover:text-rose-700 transition-colors cursor-pointer py-1 px-2"
                 >
-                  End round ×
+                  {t("game.endRound", "End round")} ×
                 </button>
               </div>
             )}

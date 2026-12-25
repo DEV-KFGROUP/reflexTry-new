@@ -1,0 +1,24 @@
+---
+title: 'Kakuro: Understand a Sum Clue'
+description: 'Learn how Kakuro combines number sums, no-repeat rules and crossing clues, starting with a two-cell example.'
+publishedAt: '2026-12-25'
+updatedAt: '2026-12-25'
+author:
+  name: 'Reflextry Editorial'
+category: 'Puzzles'
+tags: ['kakuro', 'cross-sums', 'logic-puzzles']
+readingTime: '3 min read'
+---
+Kakuro grids have white squares for answers and clue squares that give the required sums. A run contains digits 1–9 without repeats under standard Kakuro rules.
+
+## Start with a small sum
+If two cells must total 3, only digits 1 and 2 fit. They can be arranged as 1,2 or 2,1. Don't pick the order by chance: look at the vertical runs that cross those cells.
+
+If two cells must total 4, digits 1 and 3 work; 2 and 2 would violate the no-repeat rule. This is why simply finding a sum is not enough.
+
+## Let crossing clues reduce options
+List the valid combinations for a short run, then see which digits are compatible with its crossing runs. Once a cell is forced, use it to revise the possibilities on both sides.
+
+**FAQ:** Is Kakuro the same as Sudoku? No; both use number constraints, but Kakuro uses sums across runs rather than fixed 1–9 units.
+
+**Play:** Try [Daily Kakuro](/puzzles/kakuro) with assisted combination hints and notes.

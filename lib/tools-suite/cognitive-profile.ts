@@ -104,19 +104,19 @@ export function scoreCognitiveProfile(metrics: CognitiveProfileMetrics): Cogniti
     const composite = Math.round(reflex * 0.25 + memory * 0.25 + speed * 0.25 + logic * 0.25);
 
     let tierLabel = "Calibrating";
-    let percentileLabel = "Top 50%";
+    let percentileLabel = "Score Band 0–44";
     if (composite >= 88) {
         tierLabel = "Grandmaster Focus";
-        percentileLabel = "Top 5%";
+        percentileLabel = "Score Band 88–100";
     } else if (composite >= 76) {
         tierLabel = "Sharp Analyst";
-        percentileLabel = "Top 15%";
+        percentileLabel = "Score Band 76–87";
     } else if (composite >= 62) {
         tierLabel = "Focused Performer";
-        percentileLabel = "Top 30%";
+        percentileLabel = "Score Band 62–75";
     } else if (composite >= 45) {
         tierLabel = "Steady Baseline";
-        percentileLabel = "Top 55%";
+        percentileLabel = "Score Band 45–61";
     }
 
     return { reflex, memory, speed, logic, composite, tierLabel, percentileLabel };

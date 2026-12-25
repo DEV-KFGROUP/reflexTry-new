@@ -7,40 +7,22 @@ import {
     ArrowUpRight,
     ChevronDown,
     ChevronUp,
-    Clock,
     Compass,
     HelpCircle,
-    Keyboard,
     Search,
-    Volume2,
-    Users,
-    MousePointerClick,
     X,
 } from "lucide-react";
 import { useTranslation } from "@/lib/i18n/context";
-import { ToolIcon } from "@/components/ToolIcon";
+import { ToolThumbnail } from "@/components/ToolThumbnail";
+import { TOOL_COUNT } from "@/config/tool-mapping";
 import {
     USER_GOALS,
     getGoalMeta,
     searchToolsPlainEnglish,
-    type ToolControlType,
     type UserGoalId,
 } from "@/lib/tool-clarity";
 
 type FinderTabId = "popular" | UserGoalId;
-
-function ControlIcon({ controls }: { controls: ToolControlType }) {
-    if (controls === "Keyboard") {
-        return <Keyboard className="w-3.5 h-3.5 text-[#66635B] shrink-0" aria-hidden="true" />;
-    }
-    if (controls === "Audio + Tap") {
-        return <Volume2 className="w-3.5 h-3.5 text-[#66635B] shrink-0" aria-hidden="true" />;
-    }
-    if (controls === "2 Players") {
-        return <Users className="w-3.5 h-3.5 text-[#66635B] shrink-0" aria-hidden="true" />;
-    }
-    return <MousePointerClick className="w-3.5 h-3.5 text-[#66635B] shrink-0" aria-hidden="true" />;
-}
 
 interface ToolFinderSectionProps {
     initialLimit?: number;
@@ -80,70 +62,54 @@ export function ToolFinderSection({
                         return (
                             <article
                                 key={tool.href}
-                                className="border-r border-b border-[#E6E3DB] p-5 sm:p-6 flex flex-col justify-between gap-4 hover:bg-[#FAF9F6]/70 transition-colors"
+                                className="group border-r border-b border-[#E6E3DB] flex flex-col justify-between hover:bg-[#FAF9F6]/70 transition-colors"
                             >
-                                <div className="space-y-3.5">
-                                    {/* Icon + Title + Unboxed Duration/Controls Meta */}
-                                    <div className="flex items-start gap-3.5">
-                                        <ToolIcon
-                                            toolId={tool.href}
-                                            variant="3d"
-                                            size="md"
+                                <div>
+                                    <Link href={getLocalizedHref(tool.href)} className="block">
+                                        <ToolThumbnail
+                                            href={tool.href}
                                             title={tool.title}
-                                            className="shrink-0 mt-0.5"
+                                            badge={`${tool.duration} · ${tool.controls}`}
                                         />
-                                        <div className="min-w-0 flex-1 space-y-1">
-                                            <Link
-                                                href={getLocalizedHref(tool.href)}
-                                                className="block text-base font-semibold text-[#161614] hover:text-[#1E40AF] transition-colors leading-snug focus-visible:outline-none focus-visible:underline"
-                                            >
-                                                {tool.title}
-                                            </Link>
-                                            <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-mono text-[#66635B]">
-                                                <span className="inline-flex items-center gap-1">
-                                                    <Clock
-                                                        className="w-3 h-3 shrink-0"
-                                                        aria-hidden="true"
-                                                    />
-                                                    {tool.duration}
-                                                </span>
-                                                <span aria-hidden="true">·</span>
-                                                <span className="inline-flex items-center gap-1">
-                                                    <ControlIcon controls={tool.controls} />
-                                                    {tool.controls}
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </div>
+                                    </Link>
 
-                                    {/* Plain-English "What You Do" Sentence */}
-                                    <p className="text-sm text-[#3F3E39] leading-relaxed">
-                                        {tool.plainSummary}
-                                    </p>
-
-                                    {/* Optional Expandable 3-Step Preview */}
-                                    {isExpanded && (
-                                        <ol
-                                            className="pt-3 border-t border-[#EFECE4] space-y-2 text-xs text-[#57554E]"
-                                            data-testid="tool-steps-preview"
+                                    <div className="p-5 space-y-2.5">
+                                        <Link
+                                            href={getLocalizedHref(tool.href)}
+                                            className="block text-base font-semibold text-[#161614] hover:text-[#1E40AF] transition-colors leading-snug focus-visible:outline-none focus-visible:underline"
                                         >
-                                            {tool.steps.map((step, idx) => (
-                                                <li
-                                                    key={step}
-                                                    className="flex items-baseline gap-2.5 leading-snug"
-                                                >
-                                                    <span className="font-mono font-semibold text-[#1E40AF] tabular-nums shrink-0">
-                                                        0{idx + 1}
-                                                    </span>
-                                                    <span className="text-[#161614]">{step}</span>
-                                                </li>
-                                            ))}
-                                        </ol>
-                                    )}
+                                            {tool.title}
+                                        </Link>
+
+                                        {/* Plain-English "What You Do" Sentence */}
+                                        <p className="text-sm text-[#3F3E39] leading-relaxed">
+                                            {tool.plainSummary}
+                                        </p>
+
+                                        {/* Optional Expandable 3-Step Preview */}
+                                        {isExpanded && (
+                                            <ol
+                                                className="pt-3 border-t border-[#EFECE4] space-y-2 text-xs text-[#57554E]"
+                                                data-testid="tool-steps-preview"
+                                            >
+                                                {tool.steps.map((step, idx) => (
+                                                    <li
+                                                        key={step}
+                                                        className="flex items-baseline gap-2.5 leading-snug"
+                                                    >
+                                                        <span className="font-mono font-semibold text-[#1E40AF] tabular-nums shrink-0">
+                                                            0{idx + 1}
+                                                        </span>
+                                                        <span className="text-[#161614]">{step}</span>
+                                                    </li>
+                                                ))}
+                                            </ol>
+                                        )}
+                                    </div>
                                 </div>
 
                                 {/* Card Footer: How to Play Toggle + Direct Launch */}
-                                <div className="flex items-center justify-between gap-2 pt-3 border-t border-[#F0EDE6]">
+                                <div className="flex items-center justify-between gap-2 px-5 py-3 border-t border-[#F0EDE6] bg-[#FAF9F6]">
                                     <button
                                         type="button"
                                         onClick={() =>
@@ -341,7 +307,7 @@ export function ToolFinderSection({
                     href={getLocalizedHref("/tools")}
                     className="inline-flex items-center gap-1.5 min-h-[44px] py-1 text-sm font-semibold text-[#1E40AF] hover:text-[#161614] transition-colors touch-manipulation"
                 >
-                    <span>Browse full 80-tool directory</span>
+                    <span>Browse full {TOOL_COUNT}-tool directory</span>
                     <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </Link>
             </div>

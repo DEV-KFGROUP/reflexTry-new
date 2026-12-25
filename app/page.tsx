@@ -21,7 +21,7 @@ export default function Home() {
     ], locale);
 
     const arenaListSchema = generateItemListSchema([
-        { position: 1, name: "Mensa Logic & Word Puzzles (9 Games)", url: "/puzzles", description: "Queens, Tango, Zip, Mini Sudoku, Patches, Sumbreak, Wend, Pinpoint & Crossclimb — 1,200+ levels each." },
+        { position: 1, name: "Daily Logic & Word Puzzles", url: "/puzzles", description: "Nonogram, 9×9 Sudoku, Word Search, Queens, Tango, Zip, Kakuro, Hashi, Minesweeper & printable packs." },
         { position: 2, name: "Reaction Time & Reflex Benchmarks", url: "/reflex", description: "Millisecond visual, audio, choice, Go/No-Go, and Flanker reaction tests." },
         { position: 3, name: "Working Memory Tests", url: "/memory", description: "Number span, visual patterns, sequence memory, Chimp Test, verbal recall, and Dual N-Back." },
         { position: 4, name: "Flagship Classic Games", url: "/classics", description: "Daily & Unlimited Wordle, 60fps SRS Tetris, and full-rules Chess vs Alpha-Beta AI." },

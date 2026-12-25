@@ -1,6 +1,8 @@
 import { ImageResponse } from "next/og";
+import { TOOL_COUNT } from "@/config/tool-mapping";
+import { PUZZLE_LIST } from "@/lib/puzzles/meta";
 
-export const alt = "Reflextry — 76 Free Cognitive Benchmarks & 9 Mensa Logic Puzzles";
+export const alt = `Reflextry — ${TOOL_COUNT} Free Cognitive Benchmarks & ${PUZZLE_LIST.length} Daily Logic Puzzles`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -65,7 +67,7 @@ export default function OpenGraphImage() {
               color: "#ffffff",
             }}
           >
-            Brain Speed, Reflex &amp; Mensa Logic Puzzles
+            Brain Speed, Reflex &amp; Daily Logic Puzzles
           </div>
           <div
             style={{
@@ -90,7 +92,7 @@ export default function OpenGraphImage() {
             fontWeight: 600,
           }}
         >
-          <span>76 Free Browser Tools</span>
+          <span>{TOOL_COUNT} Free Browser Tools</span>
           <span style={{ color: "#64748b" }}>·</span>
           <span>10,800+ Puzzle Levels</span>
           <span style={{ color: "#64748b" }}>·</span>

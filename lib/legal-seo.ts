@@ -4,12 +4,11 @@ import { generateSEOMetadata } from "@/components/SEO";
 export function getLegalPageMetadata(page: "privacy" | "cookies" | "terms" | "contact" | "about", locale?: string): Metadata {
     const configs = {
         about: {
-            title: "About Us - Our Mission & Team",
-            description: "Learn about Reflextry's mission to improve cognitive performance. Discover our evidence-based approach to memory, reaction time, and speed training.",
+            title: "About Reflextry: Free Browser Tests and Games",
+            description: "Reflextry brings browser-based games and practice benchmarks into one place, explaining how each tool scores performance and device limits.",
             keywords: [
-                "about us", "our mission", "team", "brain training", "cognitive enhancement",
-                "memory training", "reaction time", "speed training", "brain games",
-                "cognitive performance", "mental training", "brain health", "cognitive skills"
+                "about reflextry", "reflextry team", "testing methodology", "browser games",
+                "cognitive practice tools", "memory games", "reaction time test", "speed benchmarks"
             ],
         },
         privacy: {
@@ -62,12 +61,12 @@ export function getLegalPageMetadata(page: "privacy" | "cookies" | "terms" | "co
 
 export function getLeaderboardMetadata(locale?: string): Metadata {
     return generateSEOMetadata({
-        title: "Leaderboard - Track Your Personal Bests",
-        description: "View your personal best scores across all Reflextry tools. Track your progress in memory games, reaction tests, typing speed, and more.",
+        title: "Personal Records and Reflextry Leaderboards",
+        description: "Review your recorded personal bests across Reflextry games and compare repeat sessions under matching device and difficulty settings.",
         keywords: [
             "leaderboard", "high scores", "personal bests", "score tracking",
             "game scores", "best scores", "performance tracking", "personal records",
-            "score history", "cognitive benchmark rankings"
+            "score history", "session comparison"
         ],
         url: `/leaderboard`,
         type: "website",

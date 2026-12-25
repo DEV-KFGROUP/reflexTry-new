@@ -1,7 +1,7 @@
 {
   "sequence-memory": {
-    "title": "Bài kiểm tra Trí nhớ Trình tự - Đo lường khả năng ghi nhớ mẫu | Reflextry",
-    "description": "Luyện tập ghi nhớ các mẫu ánh sáng không gian đang mở rộng với Bài kiểm tra Trí nhớ Trình tự miễn phí của chúng tôi. Đọc quy tắc tính điểm và so sánh kết quả của bạn.",
+    "title": "Trò chơi ghi nhớ thứ tự | Reflextry",
+    "description": "Ghi nhớ thứ tự các ô sáng lên rồi chọn lại đúng thứ tự.",
     "keywords": [
       "kiểm tra trí nhớ trình tự",
       "trò chơi trí nhớ trình tự",
@@ -74,8 +74,8 @@
     ]
   },
   "color-memory": {
-    "title": "Bài kiểm tra Trí nhớ Màu sắc - Trò chơi hồi tưởng chuỗi thị giác | Reflextry",
-    "description": "Thách thức trí nhớ sắc độ và sự tập trung thị giác của bạn. Ghi nhớ các chuỗi màu thay đổi liên tục và rèn luyện sự linh hoạt nhận thức với Bài kiểm tra Trí nhớ Màu sắc miễn phí.",
+    "title": "Trò chơi Khớp Màu & Hiệu ứng Stroop | Reflextry",
+    "description": "Chọn màu mực hoặc từ hiển thị theo quy tắc đang bật trong bài luyện tập chú ý có tính giờ.",
     "keywords": [
       "kiểm tra trí nhớ màu sắc",
       "kiểm tra nhớ màu",
@@ -191,7 +191,7 @@
       "trò chơi trí nhớ tinh tinh",
       "bạn có thông minh hơn chimp test",
       "kiểm tra trí nhớ khỉ trực tuyến",
-      "kỷ lục th��� giới chimp test",
+      "kỷ lục thế giới chimp test",
       "chơi chimp test",
       "kiểm tra trí nhớ người và chimp",
       "kiểm tra não chimp",
@@ -262,8 +262,8 @@
     ]
   },
   "reaction-time": {
-    "title": "Kiểm Tra Thời Gian Phản Ứng - Chuẩn Mili Giây (ms) | Reflextry",
-    "description": "Kiểm tra và cải thiện thời gian phản ứng thị giác của bạn tính bằng mili giây. Tham gia bài kiểm tra phản xạ mili giây miễn phí của chúng tôi, so sánh với các game thủ chuyên nghiệp và theo dõi tiến độ phản xạ của bạn.",
+    "title": "Bài kiểm tra tốc độ phản xạ | Reflextry",
+    "description": "Chờ tín hiệu xanh xuất hiện rồi nhấp hoặc chạm nhanh nhất có thể qua 5 lượt.",
     "keywords": [
       "kiểm tra thời gian phản ứng",
       "kiểm tra phản ứng ms",
@@ -311,7 +311,7 @@
     "description": "Khởi động kỹ năng ngắm bắn và tốc độ chuột của bạn với Grid Shot. Nhấp vào các mục tiêu xuất hiện liên tục trên lưới để tăng cường khả năng phối hợp tay mắt cho các tựa game FPS như Valorant và CS2.",
     "keywords": [
       "kiểm tra phản xạ lưới",
-      "luyện ng��m grid shot",
+      "luyện ngắm grid shot",
       "kiểm tra ngắm lưới",
       "phản ứng nhấp lưới",
       "trò chơi lưới phản xạ",
@@ -496,7 +496,7 @@
     "description": "Đo lường thời gian phản ứng lựa chọn trên 2–4 mục tiêu có màu. Nhấp vào ô sáng nhanh nhất có thể và đánh bại điểm số RT trung bình của bạn tính bằng mili-giây.",
     "keywords": [
       "kiểm tra thời gian phản ứng lựa chọn",
-      "test RT ��a lựa chọn",
+      "test RT đa lựa chọn",
       "thời gian phản ứng 4 lựa chọn",
       "kiểm tra phản ứng ô màu",
       "thời gian phản ứng phân ly",
@@ -531,8 +531,8 @@
     ]
   },
   "speed-math": {
-    "title": "Kiểm Tra Tốc Độ Toán Nhẩm - Trắc Nghiệm Tính Nhanh | Reflextry",
-    "description": "Nâng cao khả năng tính nhẩm và tốc độ tính toán. Giải nhanh các bài toán cộng, trừ, nhân, chia trong thời gian giới hạn để cải thiện sự linh hoạt về toán học.",
+    "title": "Thử thách tính nhẩm trong 60 giây | Reflextry",
+    "description": "Bạn giải được bao nhiêu phép tính trong một phút? Chọn Bình thường, nhấn Bắt đầu và nhập đáp án.",
     "keywords": [
       "kiểm tra tốc độ toán học",
       "kiểm tra tốc độ toán nhẩm",
@@ -551,8 +551,8 @@
     ]
   },
   "math-speed": {
-    "title": "Kiểm Tra Tốc Độ Toán Nhẩm - Trắc Nghiệm Tính Nhanh | Reflextry",
-    "description": "Nâng cao khả năng tính nhẩm và tốc độ tính toán. Giải nhanh các bài toán cộng, trừ, nhân, chia trong thời gian giới hạn để cải thiện sự linh hoạt về toán học.",
+    "title": "Thử thách tính nhẩm trong 60 giây | Reflextry",
+    "description": "Bạn giải được bao nhiêu phép tính trong một phút? Chọn Bình thường, nhấn Bắt đầu và nhập đáp án.",
     "keywords": [
       "kiểm tra tốc độ toán học",
       "kiểm tra tốc độ toán nhẩm",
@@ -571,8 +571,8 @@
     ]
   },
   "typing-speed": {
-    "title": "Kiểm Tra Tốc Độ Gõ Phím - Chuẩn WPM Trực Tuyến Miễn Phí | Reflextry",
-    "description": "Kiểm tra số từ trên phút (WPM) và độ chính xác với Bài kiểm tra tốc độ gõ phím 1 phút miễn phí. Đánh giá tốc độ gõ bàn phím, theo dõi tỷ lệ lỗi và cải thiện kỹ năng gõ 10 ngón.",
+    "title": "Kiểm tra tốc độ đánh máy | Reflextry",
+    "description": "Chọn thời lượng, gõ đoạn văn hiển thị rồi kiểm tra tốc độ và độ chính xác.",
     "keywords": [
       "kiểm tra tốc độ gõ phím",
       "kiểm tra wpm trực tuyến miễn phí",
@@ -797,7 +797,7 @@
       "bài kiểm tra màu rgb",
       "phân biệt màu sắc thị giác",
       "trò chơi khớp màu trực tuyến",
-      "bài ki��m tra độ lệch màu tinh tế",
+      "bài kiểm tra độ lệch màu tinh tế",
       "giải pháp thay thế farnsworth munsell",
       "bài kiểm tra độ nhạy màu sắc",
       "bài kiểm tra độ nhạy sắc thái"
@@ -818,7 +818,7 @@
       "bài kiểm tra khiếm khuyết thị lực màu",
       "kiểm tra mù màu miễn phí",
       "sàng lọc khiếm khuyết màu sắc",
-      "kiểm tra biểu ��ồ ishihara",
+      "kiểm tra biểu đồ ishihara",
       "đánh giá mù màu"
     ]
   },
@@ -866,7 +866,7 @@
       "kiểm tra tốc độ phản xạ esports",
       "kiểm tra phản xạ rpg",
       "game phản xạ qte trực tuyến",
-      "ki���m tra phản xạ chơi game",
+      "kiểm tra phản xạ chơi game",
       "thời gian phản xạ trung bình của game thủ chuyên nghiệp",
       "kiểm tra phản xạ lợi thế người nhìn trộm cs2",
       "chuẩn mực thời gian phản xạ valorant",
@@ -906,7 +906,7 @@
   },
   "target-tracking": {
     "title": "Trình Huấn Luyện Ngắm Mục Tiêu Tracking - Khởi Động Ngắm Chuột | Reflextry",
-    "description": "Làm chủ kỹ n��ng tracking chuột mượt mà cho các tựa game FPS cạnh tranh. Luyện tập ngắm bắn chính xác liên tục chống lại các mục tiêu di chuyển né tránh với độ mượt của chuột bằng không.",
+    "description": "Làm chủ kỹ năng tracking chuột mượt mà cho các tựa game FPS cạnh tranh. Luyện tập ngắm bắn chính xác liên tục chống lại các mục tiêu di chuyển né tránh với độ mượt của chuột bằng không.",
     "keywords": [
       "trình huấn luyện aim tracking mượt mà",
       "kiểm tra aim tracking mục tiêu trực tuyến",
@@ -942,7 +942,7 @@
       "kiểm tra thời gian nhịp điệu trực tuyến",
       "kiểm tra phản xạ gõ theo nhịp",
       "kiểm tra nhịp điệu nghe nhìn",
-      "khởi động nhịp điệu osu tr��n trình duyệt",
+      "khởi động nhịp điệu osu trên trình duyệt",
       "kiểm tra độ chính xác gõ theo nhịp",
       "trò chơi phản xạ nhịp điệu miễn phí",
       "kiểm tra thời gian âm nhạc trực tuyến",

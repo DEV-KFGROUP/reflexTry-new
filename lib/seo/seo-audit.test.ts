@@ -5,7 +5,8 @@ import path from "node:path";
 import { SEO_CONFIGS } from "@/config/seo-config";
 import { PUZZLE_LIST, PUZZLES_HUB_FAQS } from "@/lib/puzzles/meta";
 import { FLAGSHIP_TOOLS_META } from "@/lib/flagship-tools-meta";
-import { fitMetaDescription, formatSeoTitle } from "@/components/SEO";
+import { fitMetaDescription, formatSeoTitle, generateSEOMetadata } from "@/components/SEO";
+import { getToolContent } from "@/lib/tool-content";
 import { getHomeMetadata } from "@/lib/seo-utils";
 import {
     generateArticleStructuredData,
@@ -78,8 +79,8 @@ describe("Full-Site Technical & On-Page SEO Audit", () => {
         }
     });
 
-    it("all 9 Mensa logic puzzles have zero-truncation metadata, >=3 FAQs, and valid JSON-LD", () => {
-        assert.equal(PUZZLE_LIST.length, 9, "Expected exactly 9 Mensa puzzles");
+    it("all logic & word puzzles have zero-truncation metadata, >=3 FAQs, and valid JSON-LD", () => {
+        assert.ok(PUZZLE_LIST.length >= 16, `Expected >=16 puzzles, found ${PUZZLE_LIST.length}`);
         assert.ok(PUZZLES_HUB_FAQS.length >= 3, "Expected >=3 hub FAQs");
 
         const hubFaqLd = generateFAQPageSchema(PUZZLES_HUB_FAQS);
@@ -174,7 +175,7 @@ describe("Full-Site Technical & On-Page SEO Audit", () => {
 
         const orgLd = generateOrganizationSchema();
         assert.equal(orgLd["@type"], "Organization");
-        assert.ok(orgLd.knowsAbout.includes("Mensa Logic Puzzles"));
+        assert.ok(orgLd.knowsAbout.includes("Logic & Word Puzzles"));
 
         const listLd = generateItemListSchema([
             { position: 1, name: "Mensa Logic Puzzles", url: "/puzzles", description: "9 logic games" },
@@ -460,6 +461,100 @@ describe("Full-Site Technical & On-Page SEO Audit", () => {
         assert.equal(isRouteTranslatedInLocale("/accuracy/precision-click", "it"), false, "/accuracy/precision-click has no Italian tool-content translation");
         assert.equal(isRouteTranslatedInLocale("/accuracy/data", "tr"), false, "/accuracy/data has no Turkish tool-content translation");
         assert.equal(getTranslatedLocalesForRoute("/about")[0], "en");
+    });
+
+    it("guarantees zero U+FFFD corruption, complete Quick Setup steps, full TR guide translation, and noindex on untranslated fallbacks", () => {
+        // 1. Zero U+FFFD in content/ and lib/i18n/dictionaries/
+        for (const dir of ["content", "lib", "app", "components", "config"]) {
+            const walk = (d: string) => {
+                for (const entry of fs.readdirSync(d, { withFileTypes: true })) {
+                    const full = path.join(d, entry.name);
+                    if (entry.isDirectory()) {
+                        walk(full);
+                    } else if (/\.(ts|tsx|js|mjs|json|mdx)$/.test(entry.name)) {
+                        const txt = fs.readFileSync(full, "utf8");
+                        assert.ok(!txt.includes("\ufffd"), `Found U+FFFD replacement character in ${full}`);
+                    }
+                }
+            };
+            walk(path.join(ROOT, dir));
+        }
+
+        // 2. All 15 Quick Setup tools have non-empty step copy and ToolContentBase renders step.description || step.content
+        const toolContentBaseSrc = fs.readFileSync(path.join(ROOT, "components/ToolContentBase.tsx"), "utf8");
+        assert.match(
+            toolContentBaseSrc,
+            /step\.description \|\| step\.content/,
+            "ToolContentBase renderHowToUse must render both step.description and step.content"
+        );
+
+        const quickSetupTools: Array<[string, string]> = [
+            ["visual-memory", "Visual Memory"],
+            ["word-recall", "Word Recall"],
+            ["reaction-time", "Reaction Time"],
+            ["sound-reaction", "Sound Reaction"],
+            ["whack-a-mole", "Whack-a-Mole"],
+            ["color-switch", "Color Switch"],
+            ["number-rush", "Number Rush"],
+            ["quick-sort", "Quick Sort"],
+            ["angle-estimation", "Angle Estimation"],
+            ["color-match", "Color Match"],
+            ["endless-dodge", "Endless Dodge"],
+            ["stroop-drop", "Stroop Drop"],
+            ["target-tracking", "Target Tracking"],
+            ["flick-shot", "Flick Shot"],
+            ["rhythm-tap", "Rhythm Tap"],
+        ];
+        for (const [id, name] of quickSetupTools) {
+            const data = getToolContent(id, name, "en");
+            assert.ok(Array.isArray(data.howToUse) && data.howToUse.length >= 3, `${id}: expected >=3 howToUse steps`);
+            for (const step of data.howToUse as Array<{ title: string; description?: string; content?: string; steps?: string[]; subSteps?: string[] }>) {
+                const hasBody = Boolean(
+                    (step.description && step.description.trim().length > 10) ||
+                    (step.content && step.content.trim().length > 10) ||
+                    (step.steps && step.steps.length > 0) ||
+                    (step.subSteps && step.subSteps.length > 0)
+                );
+                assert.ok(hasBody, `${id}: empty Quick Setup step "${step.title}"`);
+            }
+        }
+
+        // 3. Turkish article completeness vs English source
+        const enBlog = fs.readFileSync(path.join(ROOT, "content/blog/complete-guide-reflex-accuracy-tools.mdx"), "utf8");
+        const trBlog = fs.readFileSync(path.join(ROOT, "content/translations/tr/blog/complete-guide-reflex-accuracy-tools.mdx"), "utf8");
+        const enHeadings = enBlog.match(/^##\s+/gm) || [];
+        const trHeadings = trBlog.match(/^##\s+/gm) || [];
+        assert.equal(trHeadings.length, enHeadings.length, `TR article section count (${trHeadings.length}) must match EN (${enHeadings.length})`);
+
+        // 4. Untranslated locale fallbacks emit robots index:false while canonical stays on English
+        const fallbackMeta = generateSEOMetadata({
+            title: "Queens | Reflextry",
+            description: "Solve Queens puzzle online free with clean logic rules and unlimited daily boards.",
+            keywords: ["queens", "logic", "puzzle"],
+            url: "/puzzles/queens",
+            locale: "es",
+        });
+        assert.deepEqual(fallbackMeta.robots, { index: false, follow: true });
+        assert.equal(fallbackMeta.alternates?.canonical, "/puzzles/queens");
+
+        const idFallbackMeta = generateSEOMetadata({
+            title: "Reaction Time Test | Reflextry",
+            description: "Measure your visual reaction latency in milliseconds across five trials in browser.",
+            keywords: ["reaction time", "reflex", "test"],
+            url: "/reflex/reaction",
+            locale: "id",
+        });
+        assert.deepEqual(idFallbackMeta.robots, { index: false, follow: true });
+
+        const translatedMeta = generateSEOMetadata({
+            title: "Prueba de Tiempo de Reacción | Reflextry",
+            description: "Mide tu velocidad de reacción visual en milisegundos con cinco intentos en tu navegador.",
+            keywords: ["reacción", "reflejos", "test"],
+            url: "/reflex/reaction",
+            locale: "es",
+        });
+        assert.equal((translatedMeta.robots as { index?: boolean })?.index, true);
+        assert.equal(translatedMeta.alternates?.canonical, "/es/reflex/reaction");
     });
 });
 

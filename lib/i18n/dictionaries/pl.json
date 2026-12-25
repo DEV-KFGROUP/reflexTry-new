@@ -136,7 +136,7 @@
     "initializeTest": "Rozpocznij Test",
     "calibrationComplete": "Kalibracja Zakończona",
     "finalScore": "Wynik Końcowy:",
-    "newRecord": "Nowy Rekord!",
+    "newRecord": "Nowy rekord!",
     "recalibrate": "Powtórz",
     "menu": "Menu",
     "seen": "Widziane",
@@ -147,7 +147,18 @@
     "diffHard": "Trudny",
     "diffProfessional": "Profesjonalista",
     "diffExpert": "Ekspert",
-    "telemetryStream": "STRUMIEŃ_TELEMETRII"
+    "telemetryStream": "STRUMIEŃ_TELEMETRII",
+    "play": "Graj",
+    "playAgain": "Zagraj ponownie",
+    "selectLevel": "Wybierz poziom",
+    "remainingLives": "Pozostałe życia",
+    "accuracy": "Dokładność",
+    "submit": "Sprawdź",
+    "roundComplete": "Runda zakończona",
+    "roundOver": "Koniec rundy",
+    "endRound": "Zakończ",
+    "pts": "pkt",
+    "mode": "Tryb"
   },
   "stats": {
     "score": "Wynik",
@@ -211,12 +222,12 @@
       "desc": "Popraw pamięć wizualną i rozpoznawanie wzorców przestrzennych. Przetestuj swoją pamięć wzrokową, odtwarzając układy podświetlonych pól na rosnącej macierzy. Darmowe narzędzie human benchmark."
     },
     "color-memory": {
-      "title": "Test Pamięci Kolorów",
-      "desc": "Zmierz się ze swoją pamięcią chromatyczną i uwagi wzrokową. Zapamiętuj szybko zmieniające się sekwencje kolorów i trenuj elastyczność poznawczą w naszym darmowym teście."
+      "title": "Dopasowanie kolorów i test Stroopa",
+      "desc": "Wybieraj kolor tekstu lub słowo zgodnie z aktywną zasadą w czasowej grze uwagi wybiórczej."
     },
     "color": {
-      "title": "Test Pamięci Kolorów",
-      "desc": "Zmierz się ze swoją pamięcią chromatyczną i uwagi wzrokową. Zapamiętuj szybko zmieniające się sekwencje kolorów i trenuj elastyczność poznawczą w naszym darmowym teście."
+      "title": "Dopasowanie kolorów i test Stroopa",
+      "desc": "Wybieraj kolor tekstu lub słowo zgodnie z aktywną zasadą w czasowej grze uwagi wybiórczej."
     },
     "shape-memory": {
       "title": "Test Pamięci Kształtów",
@@ -511,7 +522,7 @@
     "reflex": {
       "heroTitle": "Trening refleksu i gry reakcyjne",
       "heroSubtitle": "Zmierz swój wzrokowy i słuchowy czas reakcji z dokładnością do milisekundy.",
-      "heroDesc": "W sporcie profesjonalnym, e-sporcie i prowadzeniu pojazdów czas refleksu ma kluczowe znaczenie. Nasz pakiet refleksu izoluje różne ścieżki sensoryczne – wzrokową, słuchową i kierunkową – dzięki czemu możesz wskaza�� swoje najszybsze czasy reakcji i trenować w celu obniżenia opóźnień.",
+      "heroDesc": "W sporcie profesjonalnym, e-sporcie i prowadzeniu pojazdów czas refleksu ma kluczowe znaczenie. Nasz pakiet refleksu izoluje różne ścieżki sensoryczne – wzrokową, słuchową i kierunkową – dzięki czemu możesz wskazać swoje najszybsze czasy reakcji i trenować w celu obniżenia opóźnień.",
       "whatItCovers": "Co obejmuje ta strefa",
       "whatItCoversDesc": "Wzrokowe i słuchowe testy reakcji mierzone w milisekundach – prosta reakcja, sygnały dźwiękowe, klikanie w siatkę, cele na obrzeżach ekranu i wybory wielobodźcowe. Stworzone do izolowania opóźnienia na linii bodźc-reakcja w celach treningowych i rozgrzewkowych.",
       "benefit1Title": "Refleks wzrokowy",
@@ -666,7 +677,7 @@
     "generalInquiries": "Ogólne zapytania",
     "generalInquiriesDesc": "W sprawach ogólnych, partnerskich i prasowych.",
     "technicalSupport": "Wsparcie techniczne",
-    "technicalSupportDesc": "W sprawie zgłoszeń b��ędów, problemów z urządzeniami lub pytań o punktację.",
+    "technicalSupportDesc": "W sprawie zgłoszeń błędów, problemów z urządzeniami lub pytań o punktację.",
     "feedbackTitle": "Opinie i pomysły",
     "feedbackDesc": "Zaproponuj nowy moduł lub ulepszenia istniejących gier.",
     "formName": "Twoje imię",
@@ -740,7 +751,7 @@
   "categorySeo": {
     "reflex": {
       "sec0Heading": "Jak działa czas reakcji",
-      "sec0Text": "Twój czas reakcji składa się z trzech etapów: percepcji (wykrycie bodźca), poznania (podjęcie decyzji, co zrobić) oraz egzekucji motorycznej (wykonanie ruchu). Każdy etap można trenować niezależnie. Szybkość percepcji poprawia się wraz z zaznajomieniem z bod��cem — im częściej ćwiczysz reagowanie na zielony błysk, tym szybciej kora wzrokowa go rozpoznaje. Przetwarzanie poznawcze przyspiesza, gdy podejmowanie decyzji staje się automatyczne. Egzekucja motoryczna poprawia się dzięki mielinizacji często używanych szlaków nerwowych, co dosłownie zwiększa prędkość przesyłania sygnałów.",
+      "sec0Text": "Twój czas reakcji składa się z trzech etapów: percepcji (wykrycie bodźca), poznania (podjęcie decyzji, co zrobić) oraz egzekucji motorycznej (wykonanie ruchu). Każdy etap można trenować niezależnie. Szybkość percepcji poprawia się wraz z zaznajomieniem z bodźcem — im częściej ćwiczysz reagowanie na zielony błysk, tym szybciej kora wzrokowa go rozpoznaje. Przetwarzanie poznawcze przyspiesza, gdy podejmowanie decyzji staje się automatyczne. Egzekucja motoryczna poprawia się dzięki mielinizacji często używanych szlaków nerwowych, co dosłownie zwiększa prędkość przesyłania sygnałów.",
       "sec1Heading": "Czynniki wpływające na czas reakcji",
       "sec1Text": "Na Twój czas reakcji w danym dniu wpływa kilka zmiennych. Pozbawienie snu może dodać 20–50 ms do Twojej bazy — badania pokazują, że 24 godziny bez snu pogarszają czas reakcji bardziej niż poziom alkoholu we krwi wynoszący 0,10%. Kofeina zazwyczaj skraca czas reakcji o 10–20 ms na 3–5 godzin. Sprawność fizyczna koreluje z szybszym czasem przetwarzania. Wiek odgrywa rolę: czas reakcji osiąga szczyt między 18. a 25. rokiem życia, a następnie stopniowo zwalnia, choć trening może znacznie zniwelować ten spadek.",
       "sec2Heading": "Zastosowania w rzeczywistości",
@@ -936,9 +947,112 @@
       "benchmarksDesc": "Gracze e-sportowi często wykazują szybsze reakcje sensoryczno-motoryczne niż okazjonalni użytkownicy, a badania katalogowane przez Narodowe Centrum Informacji Biotechnologicznej (NCBI) wiążą praktykę gier akcji ze wzrostem uwagi wzrokowej i kontroli motorycznej. Na Reflextry traktuj Flick Shot i Target Tracking jako izolowane ćwiczenia mechaniki: rejestruj własne wartości bazowe na tej samej myszy i poziomie trudności, a następnie szukaj stabilniejszej dokładności i czystszego czasu trafienia w cel na przestrzeni tygodni.",
       "faqTitle": "Często zadawane pytania",
       "faq1Q": "Czy trening celowania naprawdę poprawia moją grę?",
-      "faq1A": "Tak. Aim trainery izolują fizyczną mechanikę korzystania z myszy, taką jak śledzenie i szybkie ruchy (flicks). Oddzielając je od zmysłu gry, świadomości mapy i strategii, możesz zbudowa�� surową mechaniczną pamięć mięśniową znacznie szybciej niż po prostu grając.",
+      "faq1A": "Tak. Aim trainery izolują fizyczną mechanikę korzystania z myszy, taką jak śledzenie i szybkie ruchy (flicks). Oddzielając je od zmysłu gry, świadomości mapy i strategii, możesz zbudować surową mechaniczną pamięć mięśniową znacznie szybciej niż po prostu grając.",
       "faq2Q": "Jaki jest najlepszy sposób na rozgrzewkę przed meczem rankingowym?",
       "faq2A": "Solidna rozgrzewka przed meczem powinna trwać 5-10 minut i obejmować coraz szybsze ruchy. Zalecamy następującą sekwencję: 2 minuty Aim Trainer w celu ustalenia bazowej dokładności, 3 minuty Target Tracking dla płynnych ruchów oraz 2 minuty Flick Shot, aby przesunąć granice prędkości."
     }
+  },
+  "priorityGames": {
+    "speedMath": {
+      "title": "Test liczenia w pamięci: 60 sekund",
+      "subtitle": "SZYBKIE LICZENIE NA CZAS",
+      "engineLabel": "STOPER GOTOWY",
+      "cardTitle": "Szybkie liczenie",
+      "desc": "Ile działań rozwiążesz w minutę? Wybierz Normalny, naciśnij Graj i wpisuj odpowiedzi.",
+      "answerPlaceholder": "Wpisz wynik...",
+      "submitBtn": "SPRAWDŹ",
+      "diff_beginner": "Dodawanie i odejmowanie · 1–10 · 45s · 5 żyć",
+      "diff_easy": "Dodawanie, odejmowanie, mnożenie · 1–12 · 45s · 3 życia",
+      "diff_normal": "Wszystkie cztery działania · 1–20 · 60s · 3 życia",
+      "diff_hard": "Działania złożone · 1–30 · 60s · 3 życia",
+      "diff_professional": "Równania (wyznacz x) · 60s · 3 życia"
+    },
+    "reaction": {
+      "title": "Test czasu reakcji",
+      "subtitle": "REAKCJA WZROKOWA (MS)",
+      "cardTitle": "Test reakcji wzrokowej",
+      "desc": "Poczekaj na zielony sygnał i kliknij lub dotknij ekranu jak najszybciej przez 5 prób.",
+      "startBtn": "Graj",
+      "armPrompt": "Kliknij lub naciśnij Spację",
+      "waitPrompt": "Czekaj na zielony...",
+      "waitHint": "Nie klikaj przed sygnałem",
+      "fauxTitle": "Czekaj — zmyłka",
+      "fauxHint": "Reaguj tylko na zielony",
+      "tapNow": "Kliknij teraz!",
+      "tapHint": "Kliknij lub Spacja",
+      "tooEarly": "Za wcześnie",
+      "earlyPenaltyMsg": "Kliknięcie przed zielonym (+1000 ms). Kliknij dalej.",
+      "earlyFreeMsg": "Kliknięcie przed zielonym. Kliknij ponownie.",
+      "nextTrialHint": "Kliknij lub naciśnij Spację, aby kontynuować",
+      "breakdownLabel": "Wyniki prób",
+      "targetFull": "Cały ekran",
+      "targetDot": "Ruchomy cel",
+      "penaltyNone": "Brak",
+      "diff_beginner": "Dowolne miejsce · Długie czekanie · Bez kary",
+      "diff_easy": "Dowolne miejsce · Standard · Ostrzeżenie",
+      "diff_normal": "Dowolne miejsce · Standard · Błędy się liczą",
+      "diff_hard": "Zmyłki · Krótkie czekanie · Błędy się liczą",
+      "diff_professional": "Ruchomy cel · Zmyłki · Szybko"
+    },
+    "typing": {
+      "title": "Test szybkości pisania",
+      "subtitle": "WPM I DOKŁADNOŚĆ",
+      "engineLabel": "LICZNIK GOTOWY",
+      "cardTitle": "Test pisania",
+      "desc": "Wybierz czas testu, przepisz wyświetlony tekst i sprawdź szybkość oraz dokładność.",
+      "timeLabel": "Czas",
+      "textLabel": "Tekst",
+      "proseLabel": "Proza",
+      "quoteLabel": "Cytat",
+      "codeLabel": "Kod",
+      "clickToType": "[ KLIKNIJ, ABY PISAĆ ]",
+      "wpmLabel": "WPM",
+      "strikesLabel": "Błędy",
+      "diff_beginner": "Małe litery · 60s · Bez limitu błędów",
+      "diff_easy": "Proste zdania · 60s · Bez limitu",
+      "diff_normal": "Pełne akapity · 60s · Maks. 10 błędów",
+      "diff_hard": "Kod źródłowy · Znaki · 60s · Maks. 5 błędów",
+      "diff_professional": "Znaki i cyfry · 45s · Maks. 3 błędy"
+    },
+    "sequence": {
+      "title": "Gra pamięciowa: sekwencje",
+      "subtitle": "ZAPAMIĘTYWANIE KOLEJNOŚCI",
+      "cardTitle": "Powtórz kolejność",
+      "desc": "Zapamiętaj kolejność podświetlanych pól i odtwórz ją dokładnie tak samo.",
+      "watchCarefully": "Patrz uważnie…",
+      "yourTurn": "Twoja kolej!",
+      "stageLabel": "Etap",
+      "comboLabel": "Seria",
+      "mismatchNote": "Błędna kolejność lub upłynął czas.",
+      "diff_beginner": "4 pola · Wolno · 3 życia",
+      "diff_easy": "4 pola · Średnio · 2 życia",
+      "diff_normal": "4 pola · Szybko · 1 życie",
+      "diff_hard": "9 pól · Limit czasu · 1 życie",
+      "diff_professional": "16 pól · Bardzo szybko · Limit czasu"
+    }
+  },
+  "ui": {
+    "start": "Rozpocznij",
+    "playAgain": "Zagraj ponownie",
+    "daily": "Wyzwanie dnia",
+    "practice": "Trening",
+    "untimed": "Bez limitu czasu",
+    "difficulty": "Poziom trudności",
+    "time": "Czas",
+    "correct": "Poprawne odpowiedzi",
+    "accuracy": "Dokładność",
+    "hints": "Podpowiedzi",
+    "undo": "Cofnij",
+    "reset": "Zresetuj",
+    "copyResult": "Kopiuj wynik",
+    "howToPlay": "Jak grać",
+    "complete": "Ukończono",
+    "tryAgain": "Spróbuj ponownie",
+    "copied": "Skopiowano",
+    "share": "Udostępnij",
+    "personalBest": "Rekord osobisty",
+    "spoilerFreeNotice": "Podsumowanie bez spoilerów gotowe do skopiowania.",
+    "clipboardFallback": "Brak dostępu do schowka. Skopiuj tekst powyżej ręcznie.",
+    "storageUnavailable": "Pamięć urządzenia niedostępna. Możesz grać bez zapisywania historii."
   }
 }

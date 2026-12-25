@@ -136,7 +136,7 @@
     "initializeTest": "Mulai Tes",
     "calibrationComplete": "Kalibrasi Selesai",
     "finalScore": "Skor Akhir:",
-    "newRecord": "Rekor Baru!",
+    "newRecord": "Rekor baru!",
     "recalibrate": "Kalibrasi Ulang",
     "menu": "Menu",
     "seen": "Pernah",
@@ -147,7 +147,18 @@
     "diffHard": "Sulit",
     "diffProfessional": "Profesional",
     "diffExpert": "Pakar",
-    "telemetryStream": "ALIRAN_TELEMETRI"
+    "telemetryStream": "ALIRAN_TELEMETRI",
+    "play": "Mulai",
+    "playAgain": "Main lagi",
+    "selectLevel": "Pilih level",
+    "remainingLives": "Sisa nyawa",
+    "accuracy": "Akurasi",
+    "submit": "Kirim",
+    "roundComplete": "Ronde selesai",
+    "roundOver": "Ronde berakhir",
+    "endRound": "Akhiri",
+    "pts": "poin",
+    "mode": "Mode"
   },
   "stats": {
     "score": "Skor",
@@ -211,12 +222,12 @@
       "desc": "Tingkatkan retensi visual dan pengenalan pola spasial. Uji memori visualmu dengan mengingat pola grid kilat pada matriks yang meluas. Alat human benchmark gratis."
     },
     "color-memory": {
-      "title": "Tes Memori Warna",
-      "desc": "Tantang memori kromatik dan perhatian visualmu. Hafalkan urutan warna yang berubah dengan cepat dan latih fleksibilitas kognitif dengan Tes Memori Warna gratis kami."
+      "title": "Permainan Pencocokan Warna & Stroop",
+      "desc": "Pilih warna tinta atau kata tertulis sesuai aturan aktif dalam latihan perhatian selektif berbasis waktu."
     },
     "color": {
-      "title": "Tes Memori Warna",
-      "desc": "Tantang memori kromatik dan perhatian visualmu. Hafalkan urutan warna yang berubah dengan cepat dan latih fleksibilitas kognitif dengan Tes Memori Warna gratis kami."
+      "title": "Permainan Pencocokan Warna & Stroop",
+      "desc": "Pilih warna tinta atau kata tertulis sesuai aturan aktif dalam latihan perhatian selektif berbasis waktu."
     },
     "shape-memory": {
       "title": "Tes Memori Bentuk",
@@ -940,5 +951,45 @@
       "faq2Q": "Apa cara terbaik untuk melakukan pemanasan sebelum pertandingan berperingkat?",
       "faq2A": "Pemanasan pra-gim yang solid harus berlangsung selama 5-10 menit dan melibatkan gerakan yang semakin cepat. Kami merekomendasikan urutan ini: 2 menit Aim Trainer untuk menetapkan akurasi dasar, 3 menit Target Tracking untuk gerakan yang mulus, dan 2 menit Flick Shot untuk mendorong batas kecepatan Anda."
     }
+  },
+  "priorityGames": {
+    "speedMath": {
+      "title": "Tes hitung cepat: tantangan 60 detik",
+      "subtitle": "LATIHAN ARITMETIKA BERWAKTU",
+      "engineLabel": "PENGATUR WAKTU SIAP",
+      "cardTitle": "Hitung Cepat",
+      "desc": "Berapa soal yang bisa kamu selesaikan dalam satu menit? Pilih Normal, klik Mulai, lalu masukkan jawaban.",
+      "answerPlaceholder": "Ketik jawaban...",
+      "submitBtn": "KIRIM JAWABAN",
+      "diff_beginner": "Tambah & kurang · 1–10 · 45d · 5 nyawa",
+      "diff_easy": "Tambah, kurang, kali · 1–12 · 45d · 3 nyawa",
+      "diff_normal": "Empat operasi · 1–20 · 60d · 3 nyawa",
+      "diff_hard": "Operasi campuran · 1–30 · 60d · 3 nyawa",
+      "diff_professional": "Persamaan aljabar (cari x) · 60d · 3 nyawa"
+    }
+  },
+  "ui": {
+    "start": "Mulai",
+    "playAgain": "Main lagi",
+    "daily": "Harian",
+    "practice": "Latihan",
+    "untimed": "Tanpa batas waktu",
+    "difficulty": "Tingkat kesulitan",
+    "time": "Waktu",
+    "correct": "Jawaban benar",
+    "accuracy": "Akurasi",
+    "hints": "Petunjuk",
+    "undo": "Urungkan",
+    "reset": "Atur ulang",
+    "copyResult": "Salin hasil",
+    "howToPlay": "Cara bermain",
+    "complete": "Selesai",
+    "tryAgain": "Coba lagi",
+    "copied": "Tersalin",
+    "share": "Bagikan",
+    "personalBest": "Rekor pribadi",
+    "spoilerFreeNotice": "Ringkasan bebas spoiler siap dibagikan.",
+    "clipboardFallback": "Akses papan klip diblokir. Salin teks pratinjau di atas secara manual.",
+    "storageUnavailable": "Penyimpanan perangkat tidak tersedia. Permainan tetap berjalan tanpa riwayat."
   }
 }

@@ -28,19 +28,21 @@ import {
     buildAllPagesDirectory,
 } from "@/lib/site-navigation";
 
+const CATEGORY_COUNTS = Object.fromEntries(SITE_CATEGORIES.map((c) => [c.href, c.toolCount]));
+
 const MOBILE_CORE_ARENAS = [
-    { label: "Logic Puzzles", href: "/puzzles", count: 9 },
-    { label: "Classics", href: "/classics", count: 3 },
-    { label: "Reflex Arena", href: "/reflex", count: 13 },
-    { label: "Memory Arena", href: "/memory", count: 12 },
-    { label: "Speed Arena", href: "/speed", count: 8 },
-    { label: "Accuracy Arena", href: "/accuracy", count: 8 },
-    { label: "Gaming Arena", href: "/gaming", count: 7 },
-    { label: "Study & Work", href: "/productivity", count: 7 },
-    { label: "STEM Lab", href: "/stem", count: 4 },
-    { label: "3D Lab", href: "/lab-3d", count: 2 },
-    { label: "2-Player Arena", href: "/multiplayer", count: 3 },
-    { label: "All 76 Tools", href: "/tools", count: TOOL_COUNT },
+    { label: "Logic Puzzles", href: "/puzzles", count: CATEGORY_COUNTS["/puzzles"] ?? 16 },
+    { label: "Classics", href: "/classics", count: CATEGORY_COUNTS["/classics"] ?? 3 },
+    { label: "Reflex Arena", href: "/reflex", count: CATEGORY_COUNTS["/reflex"] ?? 13 },
+    { label: "Memory Arena", href: "/memory", count: CATEGORY_COUNTS["/memory"] ?? 12 },
+    { label: "Speed Arena", href: "/speed", count: CATEGORY_COUNTS["/speed"] ?? 9 },
+    { label: "Accuracy Arena", href: "/accuracy", count: CATEGORY_COUNTS["/accuracy"] ?? 9 },
+    { label: "Gaming Arena", href: "/gaming", count: CATEGORY_COUNTS["/gaming"] ?? 7 },
+    { label: "Study & Work", href: "/productivity", count: CATEGORY_COUNTS["/productivity"] ?? 7 },
+    { label: "STEM Lab", href: "/stem", count: CATEGORY_COUNTS["/stem"] ?? 4 },
+    { label: "3D Lab", href: "/lab-3d", count: CATEGORY_COUNTS["/lab-3d"] ?? 2 },
+    { label: "2-Player Arena", href: "/multiplayer", count: CATEGORY_COUNTS["/multiplayer"] ?? 3 },
+    { label: `All ${TOOL_COUNT} Tools`, href: "/tools", count: TOOL_COUNT },
 ];
 
 export function Navbar() {
@@ -108,6 +110,7 @@ export function Navbar() {
         { name: t("nav.reflex", "Benchmarks"), href: "/reflex" },
         { name: "Classics", href: "/classics" },
         { name: "Study & Labs", href: "/productivity" },
+        { name: t("nav.blog", "Blog"), href: "/blog" },
     ];
 
     const puzzleClassicsCats = SITE_CATEGORIES.filter((c) => c.group === "puzzles-classics");

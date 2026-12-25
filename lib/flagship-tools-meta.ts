@@ -22,9 +22,9 @@ export const FLAGSHIP_TOOLS_META: Record<string, FlagshipMetaEntry> = {
         path: "/productivity/graphing-calculator",
         keywords: ["graphing calculator online", "scientific calculator", "plot y = f(x)", "math function grapher"],
         guidePoints: [
-            "Enter up to 5 simultaneous functions using sin, cos, tan, sqrt, log, ln, exp, pi, and powers (^).",
-            "Hover directly over the coordinate grid to inspect exact f(x) values along every plotted curve.",
-            "Switch to Scientific Keypad mode for rapid arithmetic, trigonometry (DEG/RAD), and reusable history tape.",
+            "Worked check: plot y = x^2 alongside y = 2*x in Function Grapher to visually inspect their intersections at x = 0 and x = 2.",
+            "Enter up to 5 simultaneous functions using sin, cos, tan, sqrt, log, ln, exp, pi, and powers (^), adjusting domain zoom as needed.",
+            "Hover or tap along the coordinate grid to inspect plotted (x, y) coordinates, or switch to Scientific Keypad (DEG/RAD) with history tape.",
         ],
         faqs: [
             {
@@ -40,7 +40,7 @@ export const FLAGSHIP_TOOLS_META: Record<string, FlagshipMetaEntry> = {
             {
                 question: "Is this online graphing calculator free for students?",
                 answer:
-                    "Yes. It runs 100% locally in your browser with zero ads, zero login, and instant history tape recall.",
+                    "Yes. It runs locally in your browser with zero mandatory sign-up and instant history tape recall.",
             },
         ],
     },
@@ -53,9 +53,9 @@ export const FLAGSHIP_TOOLS_META: Record<string, FlagshipMetaEntry> = {
         path: "/productivity/unit-converter",
         keywords: ["scientific unit converter", "physics formula solver", "energy converter", "metric imperial converter"],
         guidePoints: [
-            "Bidirectional real-time conversion across 7 scientific and everyday unit systems.",
-            "Automatic reference table displays your input across all units in the selected category simultaneously.",
-            "Built-in calculators for Kinetic Energy, Ohm's Law & Power, Kinematics displacement, and Compound Growth.",
+            "Example conversion: enter 2 in Meters to read 200 cm (and millimeter, kilometer, and inch equivalents) simultaneously in the reference table.",
+            "Bidirectional real-time conversion across 7 units—Length, Mass, Temperature (offset C/F/K aware), Speed, Energy, Pressure, and Digital Data.",
+            "Built-in STEM formula solvers compute Kinetic Energy (½mv²), Ohm's Law (V=IR and power), Kinematics displacement, and compound growth.",
         ],
         faqs: [
             {
@@ -84,8 +84,8 @@ export const FLAGSHIP_TOOLS_META: Record<string, FlagshipMetaEntry> = {
         path: "/productivity/gpa-calculator",
         keywords: ["gpa calculator", "college gpa calculator", "final exam grade calculator", "weighted grade solver"],
         guidePoints: [
-            "Add unlimited courses with custom credit weights and standard 4.0 letter grades — automatically saved in your browser.",
-            "Combine your current semester with prior cumulative GPA and earned credits for accurate degree tracking.",
+            "Worked credit weighting: an A (4.0) in a 4-credit course plus a B (3.0) in a 2-credit course equals (16 + 6) / 6 = 3.67 GPA (institutional scales can vary).",
+            "Add courses with custom credit hours and combine them with prior cumulative GPA and earned credits—saved privately in browser storage.",
             "Use the Final Exam Target Grade Solver to find the exact percentage required on your final exam.",
         ],
         faqs: [

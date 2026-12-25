@@ -75,12 +75,15 @@ export default function MentalMathSprintPage() {
                 <QuickHowItWorksBar href="/speed/mental-math-sprint" />
                 <MentalMathSprintClient />
 
-                <section className="max-w-3xl mx-auto rounded-2xl border border-[#E6E3DB] bg-white p-6 sm:p-8 space-y-3">
+                <section className="max-w-3xl mx-auto rounded-2xl border border-[#E6E3DB] bg-white p-6 sm:p-8 space-y-4">
                     <h2 className="font-serif text-2xl font-medium text-[#161614]">
-                        Benchmarks for the Classic 120s Sprint
+                        How to Run the Sprint &amp; Personal Baselines
                     </h2>
                     <p className="text-sm text-[#57554E] leading-relaxed">
-                        On Standard mixed operations, 30–40 problems in 120 seconds is a solid everyday baseline, 55+ reflects crisp numerical fluency, and 75+ puts you in competitive quant-interview territory. Every division prompt is generated from clean integer factors so you can stay in pure calculation rhythm.
+                        Choose Standard or Quant ranges, toggle the operations (+, −, ×, ÷) you want to practice, pick 60s, 120s, or 180s, and start. Type your answer directly—for example, typing <span className="font-mono font-semibold text-[#161614]">14</span> for <span className="font-mono font-semibold text-[#161614]">8 + 6</span> advances automatically to the next problem without pressing Enter.
+                    </p>
+                    <p className="text-sm text-[#57554E] leading-relaxed">
+                        Treat your first completed run as your baseline and compare only runs with identical duration, tier, and enabled operations. A 60-second sprint and a 180-second sprint are separate sessions rather than interchangeable totals.
                     </p>
                 </section>
             </main>

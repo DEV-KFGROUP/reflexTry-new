@@ -136,7 +136,7 @@
     "initializeTest": "Iniciar Teste",
     "calibrationComplete": "Calibração Concluída",
     "finalScore": "Pontuação Final:",
-    "newRecord": "Novo Recorde!",
+    "newRecord": "Novo recorde!",
     "recalibrate": "Recalibrar",
     "menu": "Menu",
     "seen": "Visto",
@@ -147,7 +147,18 @@
     "diffHard": "Difícil",
     "diffProfessional": "Profissional",
     "diffExpert": "Especialista",
-    "telemetryStream": "FLUXO_TELEMETRIA"
+    "telemetryStream": "FLUXO_TELEMETRIA",
+    "play": "Jogar",
+    "playAgain": "Jogar novamente",
+    "selectLevel": "Escolher nível",
+    "remainingLives": "Vidas restantes",
+    "accuracy": "Precisão",
+    "submit": "Enviar",
+    "roundComplete": "Rodada concluída",
+    "roundOver": "Fim de jogo",
+    "endRound": "Encerrar rodada",
+    "pts": "pts",
+    "mode": "Modo"
   },
   "stats": {
     "score": "Pontuação",
@@ -211,12 +222,12 @@
       "desc": "Melhore a sua retenção visual e o reconhecimento de padrões espaciais. Teste a sua memória visual recordando padrões de grelha luminosa numa matriz em expansão. Ferramenta de human benchmark gratuita."
     },
     "color-memory": {
-      "title": "Teste de Memória de Cores",
-      "desc": "Desafie a sua memória cromática e atenção visual. Memorize sequências de cores em rápida alteração e treine a sua flexibilidade cognitiva com o nosso Teste de Memória de Cores gratuito."
+      "title": "Jogo de Cores e Efeito Stroop",
+      "desc": "Escolha a cor da tinta ou a palavra conforme a regra ativa neste desafio cronometrado de atenção."
     },
     "color": {
-      "title": "Teste de Memória de Cores",
-      "desc": "Desafie a sua memória cromática e atenção visual. Memorize sequências de cores em rápida alteração e treine a sua flexibilidade cognitiva com o nosso Teste de Memória de Cores gratuito."
+      "title": "Jogo de Cores e Efeito Stroop",
+      "desc": "Escolha a cor da tinta ou a palavra conforme a regra ativa neste desafio cronometrado de atenção."
     },
     "shape-memory": {
       "title": "Teste de Memória de Formas",
@@ -408,7 +419,7 @@
     },
     "stroop-drop": {
       "title": "Teste do Efeito Stroop",
-      "desc": "Desafie seu controle inibit��rio com o jogo interativo Stroop Drop. Resolva a interferência cognitiva entre palavras de cores caindo e suas tonalidades de tinta."
+      "desc": "Desafie seu controle inibitório com o jogo interativo Stroop Drop. Resolva a interferência cognitiva entre palavras de cores caindo e suas tonalidades de tinta."
     },
     "target-tracking": {
       "title": "Treinador de Mira Target Tracking",
@@ -439,7 +450,7 @@
       "desc": "Melhore o reconhecimento de padrões visuais e o raciocínio não verbal. Correlacione padrões de matrizes complexas e sequências geométricas para testar acuidade visual e pensamento analítico."
     },
     "precision-click": {
-      "title": "Teste de Clique de Precis��o",
+      "title": "Teste de Clique de Precisão",
       "desc": "Aprimore a precisão do mouse e a precisão em micro-alvos. Clique em alvos pequenos e específicos sem errar para refinar o controle motor fino e a precisão do cursor para jogos."
     },
     "angle-estimation": {
@@ -639,7 +650,7 @@
     "q2": "Eu preciso criar uma conta?",
     "a2": "Não. Tudo é totalmente gratuito e acessível agora mesmo. Vamos adicionar contas opcionais mais tarde, caso você queira salvar seu progresso em vários dispositivos ou competir em placares globais, mas as ferramentas principais serão sempre abertas.",
     "q3": "Por onde devo começar?",
-    "a3": "Se você joga de tiro, vá direto para o Treinador de Mira ou para o Teste de Tempo de Rea��ão. Se você veio para o treinamento cognitivo, experimente a Memória de Sequência ou Memória Numérica. Recomendamos testar alguns para ver qual é a sua linha de base.",
+    "a3": "Se você joga de tiro, vá direto para o Treinador de Mira ou para o Teste de Tempo de Reação. Se você veio para o treinamento cognitivo, experimente a Memória de Sequência ou Memória Numérica. Recomendamos testar alguns para ver qual é a sua linha de base.",
     "q4": "O treinamento cerebral realmente funciona?",
     "a4": "Sim, isso é chamado de 'transferência próxima' na neurociência. Se você praticar a memorização de sequências numéricas diariamente, seu cérebro se adapta fisicamente (neuroplasticidade) e você fica melhor em reter informações na memória de curto prazo. É como ir à academia, mas para o seu sistema nervoso central.",
     "q5": "Quanto tempo até ver resultados?",
@@ -937,8 +948,111 @@
       "faqTitle": "Perguntas Frequentes",
       "faq1Q": "O treinamento de mira realmente melhora meu jogo?",
       "faq1A": "Sim. Os aim trainers isolam a mecânica física de usar um mouse, como rastreamento e flick. Ao separar isso da noção de jogo, consciência de mapa e estratégia, você pode construir memória muscular mecânica bruta muito mais rápido do que apenas jogando o jogo.",
-      "faq2Q": "Qual �� a melhor maneira de aquecer antes de uma partida ranqueada?",
+      "faq2Q": "Qual é a melhor maneira de aquecer antes de uma partida ranqueada?",
       "faq2A": "Um aquecimento pré-jogo sólido deve durar de 5 a 10 minutos e envolver movimentos progressivamente mais rápidos. Recomendamos esta sequência: 2 minutos de Aim Trainer para estabelecer a precisão base, 3 minutos de Target Tracking para movimentos suaves e 2 minutos de Flick Shot para empurrar seus limites de velocidade."
     }
+  },
+  "priorityGames": {
+    "speedMath": {
+      "title": "Teste de cálculo mental: desafio de 60 segundos",
+      "subtitle": "PRÁTICA DE CÁLCULO COM TEMPO",
+      "engineLabel": "CRONÔMETRO PRONTO",
+      "cardTitle": "Cálculo Mental Rápido",
+      "desc": "Quantas contas você consegue resolver em um minuto? Escolha Normal, toque em Jogar e digite as respostas.",
+      "answerPlaceholder": "Digite a resposta...",
+      "submitBtn": "ENVIAR RESPOSTA",
+      "diff_beginner": "Adição e subtração · 1–10 · 45s · 5 vidas",
+      "diff_easy": "Adição, subtração e multiplicação · 1–12 · 45s · 3 vidas",
+      "diff_normal": "Quatro operações · 1–20 · 60s · 3 vidas",
+      "diff_hard": "Expressões em etapas · 1–30 · 60s · 3 vidas",
+      "diff_professional": "Equações (encontre x) · 60s · 3 vidas"
+    },
+    "reaction": {
+      "title": "Teste de tempo de reação",
+      "subtitle": "TESTE DE RESPOSTA VISUAL (MS)",
+      "cardTitle": "Teste de Reação Visual",
+      "desc": "Espere o sinal ficar verde e clique ou toque assim que puder em 5 rodadas.",
+      "startBtn": "Jogar",
+      "armPrompt": "Toque ou pressione Espaço para iniciar",
+      "waitPrompt": "Espere o verde...",
+      "waitHint": "Aguarde até o sinal aparecer",
+      "fauxTitle": "Segure — sinal de distração",
+      "fauxHint": "Espere o verde esmeralda",
+      "tapNow": "Clique agora!",
+      "tapHint": "Clique ou pressione Espaço",
+      "tooEarly": "Cedo demais",
+      "earlyPenaltyMsg": "Clicou antes do verde (+1000ms). Toque para continuar.",
+      "earlyFreeMsg": "Clicou antes do verde. Toque para tentar de novo.",
+      "nextTrialHint": "Toque ou pressione Espaço para a próxima tentativa",
+      "breakdownLabel": "Resumo das tentativas",
+      "targetFull": "Área inteira",
+      "targetDot": "Alvo móvel",
+      "penaltyNone": "Nenhuma",
+      "diff_beginner": "Toque em qualquer área · Espera longa · Sem penalidade",
+      "diff_easy": "Toque em qualquer área · Espera padrão · Só aviso",
+      "diff_normal": "Toque em qualquer área · Ritmo padrão · Erros contam",
+      "diff_hard": "Sinais falsos · Espera curta · Erros contam",
+      "diff_professional": "Alvo móvel · Sinais falsos · Rápido"
+    },
+    "typing": {
+      "title": "Teste de velocidade de digitação",
+      "subtitle": "PPM E PRECISÃO",
+      "engineLabel": "CONTADOR PPM PRONTO",
+      "cardTitle": "Teste de Digitação",
+      "desc": "Escolha o tempo, digite o texto exibido e veja suas palavras por minuto e a precisão.",
+      "timeLabel": "Tempo",
+      "textLabel": "Texto",
+      "proseLabel": "Prosa",
+      "quoteLabel": "Citação",
+      "codeLabel": "Código",
+      "clickToType": "[ CLIQUE PARA DIGITAR ]",
+      "wpmLabel": "PPM",
+      "strikesLabel": "Erros",
+      "diff_beginner": "Minúsculas · Frases curtas · 60s · Sem limite de erros",
+      "diff_easy": "Frases simples · Pontuação básica · 60s · Sem limite",
+      "diff_normal": "Parágrafos completos · 60s · Máx. 10 erros",
+      "diff_hard": "Trechos de código · Símbolos · 60s · Máx. 5 erros",
+      "diff_professional": "Símbolos e números mistos · 45s · Máx. 3 erros"
+    },
+    "sequence": {
+      "title": "Jogo de memória de sequência",
+      "subtitle": "RECORDAÇÃO DE PADRÕES",
+      "cardTitle": "Repita a sequência",
+      "desc": "Observe a ordem em que os quadrados acendem e repita exatamente na mesma ordem.",
+      "watchCarefully": "Observe com atenção…",
+      "yourTurn": "Sua vez!",
+      "stageLabel": "Etapa",
+      "comboLabel": "Sequência",
+      "mismatchNote": "A rodada terminou antes de completar a ordem exata.",
+      "diff_beginner": "4 botões · Brilho lento · 3 vidas",
+      "diff_easy": "4 botões · Brilho médio · 2 vidas",
+      "diff_normal": "4 botões · Brilho rápido · 1 vida",
+      "diff_hard": "9 botões · Com cronômetro · 1 vida",
+      "diff_professional": "16 botões · Ultrarrápido · Cronometrado"
+    }
+  },
+  "ui": {
+    "start": "Começar",
+    "playAgain": "Jogar novamente",
+    "daily": "Diário",
+    "practice": "Prática",
+    "untimed": "Sem limite de tempo",
+    "difficulty": "Dificuldade",
+    "time": "Tempo",
+    "correct": "Acertos",
+    "accuracy": "Precisão",
+    "hints": "Dicas",
+    "undo": "Desfazer",
+    "reset": "Reiniciar",
+    "copyResult": "Copiar resultado",
+    "howToPlay": "Como jogar",
+    "complete": "Concluído",
+    "tryAgain": "Tentar novamente",
+    "copied": "Copiado",
+    "share": "Compartilhar",
+    "personalBest": "Recorde pessoal",
+    "spoilerFreeNotice": "Resumo sem spoilers pronto para compartilhar.",
+    "clipboardFallback": "O acesso à área de transferência foi bloqueado. Copie o texto acima manualmente.",
+    "storageUnavailable": "Armazenamento do dispositivo indisponível. Você pode jogar sem salvar o histórico."
   }
 }

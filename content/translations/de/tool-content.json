@@ -607,7 +607,7 @@
       },
       {
         "title": "Leicht anfangen",
-        "content": "Beginne mit kurzen Sequenzen. Werde darin erst richtig gut. Gehe erst danach zu l��ngeren über. Überstürze nichts."
+        "content": "Beginne mit kurzen Sequenzen. Werde darin erst richtig gut. Gehe erst danach zu längeren über. Überstürze nichts."
       },
       {
         "title": "Täglich üben",
@@ -677,7 +677,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Menschen sehen innerhalb von 1 bis 2 Wochen Verbesserungen. Größere Fortschritte stellen sich nach 4 bis 8 Wochen ein. Übe weiter für langfristige Erfolge."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       }
     ]
   },
@@ -807,7 +807,7 @@
       },
       {
         "title": "Vorteile für Schüler und Studenten",
-        "content": "Schüler und Studierende können ihre akademischen Leistungen durch die Verbesserung des visuellen Gedächtnisses drastisch steigern. Ob beim Einprägen von Diagrammen, Karten, Schaubildern, wissenschaftlichen Strukturen oder geometrischen Mustern – ein starkes visuelles Gedächtnis erm��glicht schnelleres Lernen und eine bessere Merkfähigkeit. Die durch das Visual Memory-Training entwickelten kognitiven Fähigkeiten übertragen sich direkt auf den akademischen Erfolg in Fächern, die räumliches Verständnis erfordern."
+        "content": "Schüler und Studierende können ihre akademischen Leistungen durch die Verbesserung des visuellen Gedächtnisses drastisch steigern. Ob beim Einprägen von Diagrammen, Karten, Schaubildern, wissenschaftlichen Strukturen oder geometrischen Mustern – ein starkes visuelles Gedächtnis ermöglicht schnelleres Lernen und eine bessere Merkfähigkeit. Die durch das Visual Memory-Training entwickelten kognitiven Fähigkeiten übertragen sich direkt auf den akademischen Erfolg in Fächern, die räumliches Verständnis erfordern."
       },
       {
         "title": "Vorteile für Berufstätige",
@@ -945,200 +945,35 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Spieler bemerken innerhalb von 1 bis 2 Wochen nach konsequentem Training Verbesserungen. Signifikante Zuwächse treten typischerweise im Zeitraum von 4 bis 8 Wochen auf. Langfristige Verbesserungen setzen sich bei regelmäßigem Training über Monate hinweg fort. Verfolge deine Ergebnisse, um deinen Fortschritt im Laufe der Zeit zu visualisieren."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       }
     ]
   },
   "color-memory": {
     "description": [
       {
-        "title": "Über Color Memory",
-        "content": "Color Memory, basierend auf dem bekannten Stroop-Effekt, ist ein fortschrittliches kognitives Trainingswerkzeug, das entwickelt wurde, um deine Fähigkeit zur Hemmung kognitiver Interferenzen herauszufordern und zu verbessern. Dieser fesselnde Test misst die Kapazität deines Gehirns, Farbinformationen zu verarbeiten und gleichzeitig automatische Lesereaktionen zu unterdrücken. Dabei trainiert er die selektive Aufmerksamkeit und kognitive Flexibilität."
-      },
-      {
-        "title": "Den Stroop-Effekt verstehen",
-        "content": "Der Stroop-Effekt demonstriert Interferenzen bei der Reaktionszeit beim Verarbeiten widersprüchlicher Informationen. Wenn du das Wort ‚ROT‘ in blauer Tinte geschrieben siehst, erlebt dein Gehirn einen Konflikt zwischen der automatischen Lesereaktion und der bewussten Farbidentifikationsaufgabe. Color Memory trainiert dich darin, diese Interferenz zu überwinden, wodurch deine kognitive Kontrolle und deine selektiven Aufmerksamkeitsfähigkeiten gestärkt werden."
-      },
-      {
-        "title": "Die Wissenschaft hinter Color Memory",
-        "content": "Forschungen in der kognitiven Psychologie zeigen, dass regelmäßiges Üben mit Color Memory die neuronalen Bahnen stärkt, die für die inhibitorische Kontrolle verantwortlich sind. Dies verbessert deine Fähigkeit, die Aufmerksamkeit zu fokussieren und automatische Reaktionen zu unterdrücken."
-      },
-      {
-        "title": "Warum Color Memory wichtig ist",
-        "content": "In unserer an Informationen reichen Welt ist die Fähigkeit, irrelevante Informationen herauszufiltern und sich auf das Wesentliche zu konzentrieren, von unschätzbarem Wert. Das Training mit Color Memory entwickelt deine Kapazität für selektive Aufmerksamkeit, kognitive Flexibilität und Impulskontrolle – Fähigkeiten, die für die Entscheidungsfindung, Problemlösung und die Aufrechterhaltung der Konzentration in ablenkenden Umgebungen unerlässlich sind. Berufstätige in Bereichen, die schnelle Entscheidungen erfordern (wie Gesundheitswesen, Luftfahrt und Rettungsdienste), profitieren erheblich von einer starken kognitiven Kontrolle."
-      },
-      {
-        "title": "Vorteile für Schüler und Studierende",
-        "content": "Schüler und Studierende können ihre akademische Leistung drastisch verbessern, indem sie ihre kognitive Kontrolle durch Color Memory-Training stärken. Ob es darum geht, sich auf wichtige Informationen zu konzentrieren und Ablenkungen zu ignorieren, effizient zwischen Aufgaben zu wechseln oder während Vorlesungen die Aufmerksamkeit aufrechtzuerhalten – eine starke kognitive Kontrolle ermöglicht ein besseres Lernen und akademischen Erfolg über alle Fächer hinweg."
-      },
-      {
-        "title": "Vorteile für Berufstätige",
-        "content": "Berufstätige aus verschiedenen Branchen profitieren von einer verbesserten kognitiven Kontrolle. Beschäftigte im Gesundheitswesen treffen unter Druck bessere Entscheidungen, Piloten bewahren bei komplexen Operationen den Fokus und Manager filtern relevante Informationen effizienter. Die kognitiven Vorteile aus dem Color Memory-Training übertragen sich direkt auf die Arbeitsleistung und berufliche Kompetenz."
-      },
-      {
-        "title": "Wie Color Memory funktioniert",
-        "content": "Das Spiel zeigt Farbwörter (wie ‚ROT‘, ‚BLAU‘, ‚GRÜN‘) in verschiedenen Tintenfarben an. Deine Aufgabe besteht darin, die Tintenfarben zu identifizieren und dabei das Wort selbst zu ignorieren. Dies erzeugt einen kognitiven Konflikt, den du durch fokussierte Aufmerksamkeit und inhibitorische Kontrolle überwinden musst. Mit fortschreitendem Spiel steigt die Herausforderung durch schnellere Darstellungen und komplexere Farb-Wort-Kombinationen."
-      },
-      {
-        "title": "Schwierigkeitsgrade",
-        "content": "Color Memory passt sich deinem Skill-Level an: Es beginnt mit langsameren Präsentationsgeschwindigkeiten und steigert die Komplexität schrittweise. Fortgeschrittene Spieler können auf rasante Farb-Wort-Kombinationen treffen, die eine schnelle inhibitorische Kontrolle und anhaltende Aufmerksamkeit erfordern. Diese progressive Schwierigkeit sorgt für eine kontinuierliche kognitive Entwicklung und messbare Verbesserungen."
-      },
-      {
-        "title": "Anwendungen in der Praxis",
-        "content": "Die durch das Color Memory-Training entwickelten Fähigkeiten gehen weit über das Spiel hinaus. Eine verbesserte kognitive Kontrolle stärkt deine Fähigkeit, dich in lauten Umgebungen zu konzentrieren, unter Druck Entscheidungen zu treffen, Ablenkungen auszublenden und bei komplexen Aufgaben die Aufmerksamkeit aufrechtzuerhalten. Diese praktischen Anwendungen machen Color Memory zu einem wertvollen Training für jeden – unabhängig von Alter oder Beruf."
+        "title": "Farbzuordnung & Stroop-Spiel",
+        "content": "Wähle je nach Regel die passende Schriftfarbe oder das geschriebene Wort im zeitgesteuerten Stroop-Test."
       }
     ],
     "howToUse": [
       {
-        "title": "Erste Schritte mit Color Memory",
+        "title": "Kopfrechnen-Test",
         "steps": [
-          "Wähle das Spiel im Bereich der Gedächtnis-Tools aus",
-          "Die Benutzeroberfläche ist intuitiv und benutzerfreundlich gestaltet"
-        ]
-      },
-      {
-        "title": "Ersteinrichtung",
-        "steps": [
-          "Stelle sicher, dass du dich in einer ruhigen und ablenkungsfreien Umgebung befindest",
-          "Setze dich bequem hin und platziere dein Gerät auf Augenhöhe",
-          "Achtele auf ausreichende Beleuchtung und eine gute Sichtbarkeit des Bildschirms"
-        ]
-      },
-      {
-        "title": "Die Benutzeroberfläche verstehen",
-        "steps": [
-          "Der Spielbildschirm zeigt Farbwörter mit farbigen Buttons darunter",
-          "Jedes Wort erscheint in einer bestimmten Tintenfarbe",
-          "Mach dich mit den Farb-Buttons und deren Positionen vertraut"
-        ]
-      },
-      {
-        "title": "Spielmechanik",
-        "steps": [
-          "Klicke auf ‚Spiel starten‘, um zu beginnen",
-          "Klicke auf den Button, der zur TINTENFARBE des Wortes passt, nicht zum Wort selbst",
-          "Unterdrücke die automatische Lesereaktion und konzentriere dich auf die Farbidentifikation"
-        ]
-      },
-      {
-        "title": "Progressions-Strategie",
-        "steps": [
-          "Fange langsam an und konzentriere dich auf Genauigkeit statt auf Geschwindigkeit",
-          "Lass dich von anfänglichen Fehlern nicht entmutigen",
-          "Mit zunehmender Übung entwickelst du eine bessere inhibitorische Kontrolle"
-        ]
-      },
-      {
-        "title": "Übungsempfehlungen",
-        "steps": [
-          "Übe täglich 10 bis 15 Minuten",
-          "Konsistenz ist wichtiger als ausgedehnte Einzelsitzungen",
-          "Verfolge deine Genauigkeit in Prozent und deine Reaktionszeiten"
-        ]
-      },
-      {
-        "title": "Kognitive Techniken",
-        "steps": [
-          "Richte deine Aufmerksamkeit auf das visuelle Erscheinungsbild der Buchstaben",
-          "Verschwimme deinen Blick leicht oder konzentriere dich direkt auf die Farbe",
-          "Experimentiere mit verschiedenen Aufmerksamkeitsstrategien"
+          "Wähle je nach Regel die passende Schriftfarbe oder das geschriebene Wort im zeitgesteuerten Stroop-Test."
         ]
       }
     ],
     "howToImprove": [
       {
-        "title": "Strategien zur Verbesserung deiner Color Memory-Leistung",
-        "content": "Die Verbesserung deiner Color Memory-Fähigkeiten erfordert eine Kombination aus Technik, Praxis und dem Verständnis kognitiver Prinzipien."
-      },
-      {
-        "title": "Strategien zur Aufmerksamkeitsfokussierung",
-        "content": "Trainiere dich darauf, dich auf die visuellen Eigenschaften des Textes zu konzentrieren, anstatt ihn zu lesen. Betrachte die Farbe selbst, die Form der Buchstaben oder das gesamte Erscheinungsbild. Einige Spieler finden es hilfreich, das Wort mental zu ‚verschwimmen‘ lassen oder sich auf die Tintenfarbe als ein von der Wortbedeutung unabhängiges visuelles Element zu konzentrieren."
-      },
-      {
-        "title": "Training der inhibitorischen Kontrolle",
-        "content": "Übe die Unterdrückung der automatischen Lesereaktion. Wenn du ein Farbwort siehst, halte kurz inne, bevor du reagierst, und lenke deine Aufmerksamkeit auf die Farbe. Diese Pause ermöglicht es deinem Gehirn, den automatischen Leseprozess zu hemmen und den Farbidentifikationspfad zu aktivieren."
-      },
-      {
-        "title": "Visuelle Verarbeitungstechniken",
-        "content": "Entwickle eine schnellere Farberkennung, indem du die Farbidentifikation separat übst. Verbring damit Zeit, Farben schnell und ohne Wortinterferenz zu identifizieren. Dies stärkt den Farbverarbeitungspfad, sodass er während der Stroop-Aufgaben besser mit dem Lesepfad konkurrieren kann."
-      },
-      {
-        "title": "Fokus und Konzentration",
-        "content": "Schalte Ablenkungen während des Spielens komplett aus. Schließe unnötige Browser-Tabs, schalte Benachrichtigungen stumm und richte dir einen dedizierten Übungsbereich ein. Volle Aufmerksamkeit verbessert sowohl die Genauigkeit als auch die Reaktionszeit drastisch. Ablenkungen erhöhen die kognitive Belastung und erschweren die inhibitorische Kontrolle."
-      },
-      {
-        "title": "Progressives Training",
-        "content": "Beginne mit langsameren Präsentationsgeschwindigkeiten und steigere diese schrittweise, während sich deine Fähigkeiten verbessern. Stürze dich nicht zu früh auf fortgeschrittene Level; das Meistern der inhibitorischen Kontrolle bei niedrigerem Tempo schafft ein solides Fundament für eine schnellere Leistung. Konstante Progression verhindert Frustration und sorgt für stetige Verbesserungen."
-      },
-      {
-        "title": "Regelmäßiger Übungsplan",
-        "content": "Etabliere eine tägliche Übungsroutine. Untersuchungen zeigen, dass 10 bis 15 Minuten konzentriertes Training pro Tag bessere Ergebnisse erzielen als längere, seltener stattfindende Sitzungen. Konsistenz baut die Pfade für die inhibitorische Kontrolle effektiver auf als sporadisches, intensives Training."
-      },
-      {
-        "title": "Faktoren der körperlichen Gesundheit",
-        "content": "Sorge für ausreichend Schlaf, richtige Ernährung und regelmäßige Bewegung. Die kognitive Leistungsfähigkeit ist direkt mit der körperlichen Gesundheit verknüpft. Ein gut ausgeruhtes Gehirn verarbeitet Informationen effizienter und behält eine bessere inhibitorische Kontrolle bei."
-      },
-      {
-        "title": "Fehleranalyse",
-        "content": "Wenn dir Fehler unterlaufen, analysiere, was schiefgegangen ist. Hast du das Wort gelesen, anstatt die Farbe zu identifizieren? Warst du abgelenkt? Das Verständnis deiner Fehler-Muster hilft dir dabei, gezielte Strategien zur Verbesserung zu entwickeln."
-      },
-      {
-        "title": "Cross-Training",
-        "content": "Kombiniere das Color Memory-Training mit anderen Übungen für Aufmerksamkeit und kognitive Kontrolle. Cross-Training entwickelt diverse kognitive Fähigkeiten, die sich gegenseitig ergänzen, und sorgt insgesamt für ein robusteres System der kognitiven Kontrolle."
-      },
-      {
-        "title": "Geduld und Ausdauer",
-        "content": "Die Verbesserung bei Color Memory verläuft schrittweise, ist aber messbar. Bleibe geduldiger bei deinen Fortschritten und halte das Training konstant aufrecht. Über Wochen und Monate hinweg wirst du signifikante Verbesserungen sowohl bei der Genauigkeit als auch bei der Reaktionszeit feststellen."
+        "title": "Farbzuordnung & Stroop-Spiel",
+        "content": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       }
     ],
     "faqs": [
       {
-        "question": "Warum ist der Stroop-Test so schwierig?",
-        "answer": "Der Stroop-Test ist schwierig, weil das Lesen von Wörtern ein automatischer, stark eingeübter Prozess ist, während das Benennen von Farben mehr bewusste Anstrengung erfordert. Dein Gehirn muss die automatische Lesereaktion unterdrücken, um die Farbe zu identifizieren, wodurch ein kognitiver Konflikt entsteht. Dieser Konflikt macht die Aufgabe zwar anspruchsvoll, aber trainierbar."
-      },
-      {
-        "question": "Was ist ein guter Genauigkeitswert?",
-        "answer": "Eine Genauigkeit von über 95 % bei gleichzeitiger schneller Antwort ist ein Zeichen für starke kognitive Kontrolle. Anfangs kann die Genauigkeit niedriger sein, während du lernst, den Stroop-Effekt zu überwinden. Konzentriere dich zuerst darauf, die Genauigkeit zu verbessern, und steigere dann schrittweise die Geschwindigkeit, während das hohe Genauigkeitsniveau erhalten bleibt."
-      },
-      {
-        "question": "Wie oft sollte ich Color Memory üben?",
-        "answer": "Für optimale Ergebnisse solltest du täglich 10 bis 15 Minuten üben. Konsistenz ist wertvoller als ausgedehnte Einzelsitzungen. Regelmäßiges tägliches Training schafft stärkere Pfade für die inhibitorische Kontrolle als sporadisches Intensivtraining. Wenn du mal einen Tag verpasst, ist das kein Problem – mach am nächsten Tag einfach mit deiner Routine weiter."
-      },
-      {
-        "question": "Kann Color Memory meinen Fokus im täglichen Leben verbessern?",
-        "answer": "Ja, Untersuchungen zeigen, dass sich das Stroop-Training auf reale Aufmerksamkeits- und Fokussierungsaufgaben überträgt. Die entwickelten kognitiven Fähigkeiten – selektive Aufmerksamkeit, inhibitorische Kontrolle und kognitive Flexibilität – lassen sich breit auf Situationen anwenden, die konzentrierte Aufmerksamkeit und Ablenkungsresistenz erfordern."
-      },
-      {
-        "question": "Warum laufe ich manchmal besser zur Höchstform auf als zu anderen Zeiten?",
-        "answer": "Die Leistung variiert aufgrund mehrerer Faktoren: Ermüdung, Stresslevel, Tageszeit, Ablenkungen und körperliche Gesundheit. Deine Bestleistung erzielst du typischerweise, wenn du gut ausgeruht, fokussiert und in einer ruhigen Umgebung bist. Verfolge deine Leistungsmuster, um deine optimalen Trainingszeiten zu ermitteln."
-      },
-      {
-        "question": "Sollte ich mich auf Geschwindigkeit oder Genauigkeit konzentrieren?",
-        "answer": "Priorisiere anfangs die Genauigkeit vor der Geschwindigkeit. Meistere die Grundlagen der präzisen Farbidentifikation und unterdrücke die Lesereaktion, bevor du versuchst, schneller zu werden. Sobald deine Genauigkeit konstant ist, erhöhst du schrittweise das Tempo. Die besten Spieler kombinieren hohe Genauigkeit mit schnellen Reaktionszeiten."
-      },
-      {
-        "question": "Können Kinder von einem Color Memory-Training profitieren?",
-        "answer": "Absolut. Color Memory eignet sich hervorragend für die kognitive Entwicklung von Kindern. Es fördert selektive Aufmerksamkeit, inhibitorische Kontrolle und kognitive Flexibilität – essenzielle Fähigkeiten für schulischen Erfolg und Selbstregulation. Beaufsichtige jüngere Kinder und passe die Schwierigkeitsgrade entsprechend an."
-      },
-      {
-        "question": "Beeinflusst das Alter die Leistung bei Color Memory?",
-        "answer": "Jüngere Personen haben zwar oft Vorteile bei der Verarbeitungsgeschwindigkeit, aber Menschen jeden Alters können ihre kognitive Kontrolle durch Training verbessern. Ältere Erwachsene profitieren signifikant vom Stroop-Training und können dadurch ihre inhibitorischen Kontrollfunktionen aufrechtzuerhalten oder sogar verbessern."
-      },
-      {
-        "question": "Was sollte ich tun, wenn ich mich nicht verbessere?",
-        "answer": "Wenn der Fortschritt ins Stocken gerät, probiere andere Strategien aus: Techniken zur Aufmerksamkeitsfokussierung, langsamere Übungsgeschwindigkeiten oder kurze Pausen zwischen den Sitzungen. Manchmal hilft eine kurze Ruhephase dem Gehirn, das Gelernte zu festigen. Stelle außerdem sicher, dass du ausgeschlafen bist und in einer ablenkungsfreien Umgebung übst."
-      },
-      {
-        "question": "Kann Color Memory bei Aufmerksamkeitsstörungen helfen?",
-        "answer": "Color Memory-Training kann zur Verbesserung der Aufmerksamkeit beitragen, da es einen anhaltenden Fokus und inhibitorische Kontrolle erfordert. Es ist jedoch kein Ersatz für eine professionelle Behandlung. Konsultiere für ein umfassendes Management von Aufmerksamkeitsstörungen medizinisches Fachpersonal."
-      },
-      {
-        "question": "Ist es besser, jeden Tag zur gleichen Zeit zu üben?",
-        "answer": "Obwohl Konsistenz wichtig ist, ist es möglicherweise noch bedeutsamer, zu deiner persönlichen Leistungs-Optimalzeit zu trainieren. Manche Menschen erbringen morgens im frischen Zustand bessere Leistungen, während andere nachmittags ihren Peak haben. Experimentiere, um deine persönliche Bestzeit fürs Training herauszufinden."
-      },
-      {
-        "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Spieler bemerken innerhalb von 1 bis 2 Wochen nach konsequentem Training erste Verbesserungen. Signifikante Fortschritte stellen sich typischerweise nach 4 bis 8 Wochen ein. Bei regelmäßigem Training halten die langfristigen Verbesserungen über Monate an. Vergleiche deine Genauigkeit und Reaktionszeiten, um deinen Fortschritt im Zeitverlauf zu visualisieren."
+        "question": "Farbzuordnung & Stroop-Spiel",
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       }
     ]
   },
@@ -1333,7 +1168,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Spieler bemerken innerhalb von 1-2 Wochen nach konsequentem Training eine Verbesserung. Signifikante Leistungssteigerungen treten typischerweise über einen Zeitraum von 4-8 Wochen auf. Langfristige Verbesserungen setzen sich bei regelmäßiges Training über Monate hinweg fort. Verfolge deine Scores und Genauigkeitsraten, um deinen Fortschritt im Laufe der Zeit zu visualisieren."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       }
     ]
   },
@@ -1529,7 +1364,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Spieler bemerken innerhalb von 1 bis 2 Wochen nach konsequentem Training Verbesserungen. Signifikante Fortschritte stellen sich typischerweise im Zeitraum von 4 bis 8 Wochen ein. Langfristige Steigerungen setzen sich bei regelmäßigem Training über Monate fort. Verfolge deine Zuganzahl, um deine Fortschritte im Laufe der Zeit sichtbar zu machen."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       }
     ]
   },
@@ -1691,7 +1526,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Menschen bemerken innerhalb von 1–2 Wochen nach Beginn des regelmäßigen Trainings Verbesserungen. Signifikante Leistungssteigerungen treten typischerweise nach 4–8 Wochen auf. Langfristige Verbesserungen setzen sich bei regelmäßigem Training über Monate hinweg fort. Verfolge deine durchschnittlichen und besten Reaktionszeiten, um deinen Fortschritt im Laufe der Zeit zu visualisieren."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       }
     ]
   },
@@ -1816,7 +1651,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Menschen bemerken innerhalb von 1–2 Wochen nach dem Start eines konsequenten Trainings Verbesserungen. Signifikante Leistungssteigerungen treten in der Regel über einen Zeitraum von 4–8 Wochen auf. Langfristige Verbesserungen setzen sich bei regelmäßigem Training über Monate hinweg fort. Verfolge deine Reaktionszeiten, um deine Fortschritte zu visualisieren."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       }
     ]
   },
@@ -1941,7 +1776,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man eine Verbesserung sieht?",
-        "answer": "Die meisten Spieler bemerken innerhalb von 1–2 Wochen nach regelmässigem Training eine Verbesserung. Signifikante Leistungssteigerungen treten typischerweise nach 4–8 Wochen auf. Langfristige Verbesserungen setzen sich bei regelmäßigem Training über Monate hinweg fort. Verfolge deine Punktzahlen, um Fortschritte sichtbar zu machen."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       }
     ]
   },
@@ -2066,7 +1901,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man eine Verbesserung sieht?",
-        "answer": "Die meisten Menschen bemerken innerhalb von 1–2 Wochen nach konsequentem Üben eine Verbesserung. Signifikante Zuwächse treten typischerweise über einen Zeitraum von 4–8 Wochen auf. Langfristige Verbesserungen setzen sich bei regelmäßiger Praxis über Monate hinweg fort. Verfolgen Sie Ihre Erkennungsgenauigkeit, um den Fortschritt zu visualisieren."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       }
     ]
   },
@@ -2183,7 +2018,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Menschen bemerken innerhalb von 1 bis 2 Wochen nach konsequentem Üben Verbesserungen. Signifikante Zuwächse treten typischerweise über einen Zeitraum von 4 bis 8 Wochen auf. Langfristige Verbesserungen setzen sich bei regelmässigem Training über Monate fort. Verfolge deine Reaktionszeiten, um den Fortschritt zu visualisieren."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       }
     ]
   },
@@ -2292,7 +2127,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Menschen bemerken innerhalb von 1–2 Wochen regelmäßigen Trainings Verbesserungen. Signifikante Zuwächse treten typischerweise nach 4–8 Wochen auf. Langfristige Verbesserungen setzen sich bei regelmäßigem Training über Monate fort. Verfolge deine Bestleistungen, um den Fortschritt zu visualisieren."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       },
       {
         "question": "Kann der CPS Test Verletzungen verursachen?",
@@ -2446,7 +2281,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Menschen bemerken innerhalb von 1–2 Wochen nach regelmässigem Üben Verbesserungen. Signifikante Fortschritte treten typischerweise nach 4–8 Wochen auf. Langfristige Verbesserungen setzen sich bei regelmäßigem Training über Monate hinweg fort. Verfolge deine WPM und Genauigkeit, um den Fortschritt sichtbar zu machen."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       }
     ]
   },
@@ -2592,7 +2427,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Menschen bemerken innerhalb von 1–2 Wochen nach regelmässigem Üben Verbesserungen. Signifikante Zuwächse treten typischerweise nach 4–8 Wochen auf. Langfristige Verbesserungen setzen sich bei regelmäßigem Training über Monate hinweg fort. Verfolgen Sie Ihre Punkte, um den Fortschritt zu visualisieren."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       },
       {
         "question": "Soll ich mich auf Geschwindigkeit oder Genauigkeit konzentrieren?",
@@ -2601,7 +2436,7 @@
     ]
   },
   "word-accuracy": {
-    "description": "\n            <h2>Über den Wortgenauigkeits-Test</h2>\n            <p>Der Wortgenauigkeits-Test ist ein umfassendes Trainingswerkzeug, das entwickelt wurde, um Ihre Rechtschreibgenauigkeit, Ihre Fähigkeit zur Worterkennung und Ihre Sprachkompetenz herauszufordern und zu verbessern. Dieser fesselnde Test misst Ihre Fähigkeit, korrekt geschriebene Wörter zu identifizieren und Rechtschreibfehler zu erkennen. Er trainiert Ihr Gehirn, geschriebene Sprache präziser zu verarbeiten und stärkere Rechtschreibfähigkeiten zu entwickeln.</p>\n            \n            <h2>Wortgenauigkeit verstehen</h2>\n            <p>Wortgenauigkeit umfasst die Fähigkeit, die richtige Rechtschreibung zu erkennen, Fehler zu identifizieren und Wortmuster zu verstehen. Wenn Sie den Wortgenauigkeits-Test üben, trainieren Sie mehrere kognitive Systeme, darunter die visuelle Worterkennung, die orthografische Verarbeitung (Rechtschreibmuster) und Sprachwissen. Dieses umfassende Training verbessert sowohl die Rechtschreibgenauigkeit als auch die allgemeine Sprachkompetenz.</p>\n            \n            <h3>Die Wissenschaft hinter der Wortgenauigkeit</h3>\n            <p>Untersuchungen zeigen, dass die Rechtschreibgenauigkeit komplexe neuronale Bahnen erfordert, die visuelle Verarbeitung, Sprachzentren und Gedächtnissysteme miteinander verbinden. Regelmäßiges Üben der Worterkennung stärkt diese Bahnen, verbessert das orthografische Bewusstsein und erweitert den Wortschatz. Die Fähigkeit des Gehirns, Rechtschreibmuster zu erkennen und Fehler zu entdecken, verbessert sich durch konsequentes Training erheblich.</p>\n            \n            <h3>Warum Wortgenauigkeit wichtig ist</h3>\n            <p>In unserer von Kommunikation geprägten Welt ist eine genaue Rechtschreibung unerlässlich für eine effektive schriftliche Kommunikation, akademischen Erfolg und berufliche Glaubwürdigkeit. Vom Verfassen von E-Mails und Dokumenten bis hin zu wissenschaftlichen Arbeiten und geschäftlicher Korrespondenz spielt die Rechtschreibgenauigkeit eine entscheidende Rolle für Klarheit und Professionalität. Schüler, Berufstätige und alle, die schreiben, profitieren von verbesserten Rechtschreibfähigkeiten.</p>\n            \n            <h4>Vorteile für Schüler</h4>\n            <p>Schüler können ihre schulischen Leistungen durch die Verbesserung der Wortgenauigkeit drastisch steigern. Ob beim Verfassen von Aufsätzen, dem Schreiben von Diktaten oder dem Erledigen von Hausaufgaben – eine genaue Rechtschreibung ermöglicht eine klarere Kommunikation und bessere Noten. Die Fähigkeiten lassen sich direkt auf die Fächer Deutsch, Fremdsprachen und alle schriftlichen Aufgaben übertragen.</p>\n            \n            <h4>Vorteile für Berufstätige</h4>\n            <p>Berufstätige profitieren erheblich von einer verbesserten Wortgenauigkeit. Eine korrekte Rechtschreibung in E-Mails, Berichten und Dokumenten stärkt Glaubwürdigkeit und Professionalität. Autoren, Redakteure und alle, die schriftliche Inhalte erstellen, sind stark auf solide Rechtschreibfähigkeiten für eine effektive Kommunikation angewiesen.</p>\n            \n            <h2>Wie der Wortgenauigkeits-Test funktioniert</h2>\n            <p>Der Test präsentiert Wörter, die korrekt oder falsch geschrieben sein können. Ihre Aufgabe ist es zu erkennen, welche Wörter richtig geschrieben sind und welche Fehler enthalten. Der Test kann Wörter einzeln oder in Gruppen präsentieren, wobei Sie Rechtschreibmuster erkennen und Fehler aufspüren müssen. Ihr Genauigkeitsprozentsatz wird basierend auf den korrekten Identifizierungen berechnet.</p>\n            \n            <h3>Rechtschreibmuster</h3>\n            <p>Der Wortgenauigkeits-Test umfasst verschiedene Wortarten und Rechtschreibmuster. Häufige Wörter, schwierige W��rter, Homophone und Wörter mit kniffliger Rechtschreibung stellen Ihr Rechtschreibwissen auf die Probe. Diese Vielfalt sorgt für ein umfassendes Training verschiedener Rechtschreibfähigkeiten.</p>\n            \n            <h2>Anwendungen in der Praxis</h2>\n            <p>Die durch das Üben mit dem Wortgenauigkeits-Test entwickelten Fähigkeiten gehen weit über den Test selbst hinaus. Eine verbesserte Rechtschreibgenauigkeit erhöht Ihre Fähigkeit, klar zu schreiben, effektiv zu kommunizieren und sich professionell zu präsentieren. Diese praktischen Anwendungen machen das Training der Wortgenauigkeit für jeden wertvoll.</p>\n        ",
+    "description": "\n            <h2>Über den Wortgenauigkeits-Test</h2>\n            <p>Der Wortgenauigkeits-Test ist ein umfassendes Trainingswerkzeug, das entwickelt wurde, um Ihre Rechtschreibgenauigkeit, Ihre Fähigkeit zur Worterkennung und Ihre Sprachkompetenz herauszufordern und zu verbessern. Dieser fesselnde Test misst Ihre Fähigkeit, korrekt geschriebene Wörter zu identifizieren und Rechtschreibfehler zu erkennen. Er trainiert Ihr Gehirn, geschriebene Sprache präziser zu verarbeiten und stärkere Rechtschreibfähigkeiten zu entwickeln.</p>\n            \n            <h2>Wortgenauigkeit verstehen</h2>\n            <p>Wortgenauigkeit umfasst die Fähigkeit, die richtige Rechtschreibung zu erkennen, Fehler zu identifizieren und Wortmuster zu verstehen. Wenn Sie den Wortgenauigkeits-Test üben, trainieren Sie mehrere kognitive Systeme, darunter die visuelle Worterkennung, die orthografische Verarbeitung (Rechtschreibmuster) und Sprachwissen. Dieses umfassende Training verbessert sowohl die Rechtschreibgenauigkeit als auch die allgemeine Sprachkompetenz.</p>\n            \n            <h3>Die Wissenschaft hinter der Wortgenauigkeit</h3>\n            <p>Untersuchungen zeigen, dass die Rechtschreibgenauigkeit komplexe neuronale Bahnen erfordert, die visuelle Verarbeitung, Sprachzentren und Gedächtnissysteme miteinander verbinden. Regelmäßiges Üben der Worterkennung stärkt diese Bahnen, verbessert das orthografische Bewusstsein und erweitert den Wortschatz. Die Fähigkeit des Gehirns, Rechtschreibmuster zu erkennen und Fehler zu entdecken, verbessert sich durch konsequentes Training erheblich.</p>\n            \n            <h3>Warum Wortgenauigkeit wichtig ist</h3>\n            <p>In unserer von Kommunikation geprägten Welt ist eine genaue Rechtschreibung unerlässlich für eine effektive schriftliche Kommunikation, akademischen Erfolg und berufliche Glaubwürdigkeit. Vom Verfassen von E-Mails und Dokumenten bis hin zu wissenschaftlichen Arbeiten und geschäftlicher Korrespondenz spielt die Rechtschreibgenauigkeit eine entscheidende Rolle für Klarheit und Professionalität. Schüler, Berufstätige und alle, die schreiben, profitieren von verbesserten Rechtschreibfähigkeiten.</p>\n            \n            <h4>Vorteile für Schüler</h4>\n            <p>Schüler können ihre schulischen Leistungen durch die Verbesserung der Wortgenauigkeit drastisch steigern. Ob beim Verfassen von Aufsätzen, dem Schreiben von Diktaten oder dem Erledigen von Hausaufgaben – eine genaue Rechtschreibung ermöglicht eine klarere Kommunikation und bessere Noten. Die Fähigkeiten lassen sich direkt auf die Fächer Deutsch, Fremdsprachen und alle schriftlichen Aufgaben übertragen.</p>\n            \n            <h4>Vorteile für Berufstätige</h4>\n            <p>Berufstätige profitieren erheblich von einer verbesserten Wortgenauigkeit. Eine korrekte Rechtschreibung in E-Mails, Berichten und Dokumenten stärkt Glaubwürdigkeit und Professionalität. Autoren, Redakteure und alle, die schriftliche Inhalte erstellen, sind stark auf solide Rechtschreibfähigkeiten für eine effektive Kommunikation angewiesen.</p>\n            \n            <h2>Wie der Wortgenauigkeits-Test funktioniert</h2>\n            <p>Der Test präsentiert Wörter, die korrekt oder falsch geschrieben sein können. Ihre Aufgabe ist es zu erkennen, welche Wörter richtig geschrieben sind und welche Fehler enthalten. Der Test kann Wörter einzeln oder in Gruppen präsentieren, wobei Sie Rechtschreibmuster erkennen und Fehler aufspüren müssen. Ihr Genauigkeitsprozentsatz wird basierend auf den korrekten Identifizierungen berechnet.</p>\n            \n            <h3>Rechtschreibmuster</h3>\n            <p>Der Wortgenauigkeits-Test umfasst verschiedene Wortarten und Rechtschreibmuster. Häufige Wörter, schwierige Wörter, Homophone und Wörter mit kniffliger Rechtschreibung stellen Ihr Rechtschreibwissen auf die Probe. Diese Vielfalt sorgt für ein umfassendes Training verschiedener Rechtschreibfähigkeiten.</p>\n            \n            <h2>Anwendungen in der Praxis</h2>\n            <p>Die durch das Üben mit dem Wortgenauigkeits-Test entwickelten Fähigkeiten gehen weit über den Test selbst hinaus. Eine verbesserte Rechtschreibgenauigkeit erhöht Ihre Fähigkeit, klar zu schreiben, effektiv zu kommunizieren und sich professionell zu präsentieren. Diese praktischen Anwendungen machen das Training der Wortgenauigkeit für jeden wertvoll.</p>\n        ",
     "howToUse": [
       {
         "title": "Erste Schritte",
@@ -2701,7 +2536,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Menschen bemerken innerhalb von 1–2 Wochen regelmäßigen Übens eine Verbesserung. Signifikante Fortschritte stellen sich in der Regel über einen Zeitraum von 4–8 Wochen ein. Langfristige Verbesserungen halten bei regelmäßigem Training über Monate hinweg an. Verfolgen Sie Ihren Genauigkeitsprozentsatz, um den Fortschritt zu visualisieren."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       },
       {
         "question": "Sollte ich mich auf Geschwindigkeit oder Genauigkeit konzentrieren?",
@@ -2818,7 +2653,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man eine Verbesserung sieht?",
-        "answer": "Die meisten Menschen bemerken innerhalb von 1–2 Wochen nach regelmäßigem Üben eine Verbesserung. Signifikante Fortschritte stellen sich typischerweise nach 4–8 Wochen ein. Langfristige Verbesserungen halten bei regelmäßigem Training über Monate hinweg an. Verfolge deine Punktzahlen, um den Fortschritt zu visualisieren."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       },
       {
         "question": "Sollte ich mich auf Geschwindigkeit oder Genauigkeit konzentrieren?",
@@ -2948,7 +2783,7 @@
       },
       {
         "title": "Körperliche Gesundheitsfaktoren",
-        "content": "Achte auf ausreichend Schlaf, richtige Ernährung und regelmäßige Bewegung. Die kognitive Leistungsfähigkeit ist direkt mit der körperlichen Gesundheit verkn��pft. Ausgeruhte Gehirne und Körper verarbeiten Informationen effizienter und führen Reaktionen schneller aus."
+        "content": "Achte auf ausreichend Schlaf, richtige Ernährung und regelmäßige Bewegung. Die kognitive Leistungsfähigkeit ist direkt mit der körperlichen Gesundheit verknüpft. Ausgeruhte Gehirne und Körper verarbeiten Informationen effizienter und führen Reaktionen schneller aus."
       },
       {
         "title": "Mentale Vorbereitung",
@@ -3002,7 +2837,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Menschen bemerken innerhalb von 1–2 Wochen regelmäßigen Trainings Verbesserungen. Signifikante Leistungssteigerungen treten typischerweise nach 4–8 Wochen auf. Langfristige Verbesserungen setzen sich bei regelmäßigem Training über Monate fort. Verfolge deine Reaktionszeiten, um den Fortschritt zu visualisieren."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       }
     ]
   },
@@ -3161,7 +2996,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Menschen bemerken innerhalb von 1–2 Wochen nach dem Beginn des konsequenten Übens Verbesserungen. Signifikante Leistungssteigerungen treten typischerweise nach 4–8 Wochen auf. Langfristige Verbesserungen setzen sich bei regelmäßigem Training über Monate hinweg fort. Verfolgen Sie Ihre Punktzahlen, um den Fortschritt zu visualisieren."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       },
       {
         "question": "Sollte ich mich auf Geschwindigkeit oder Genauigkeit konzentrieren?",
@@ -3327,7 +3162,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen bemerkt?",
-        "answer": "Die meisten Menschen bemerken innerhalb von 1 bis 2 Wochen regelmäßigen Trainings Fortschritte. Signifikante Leistungssteigerungen stellen sich in der Regel nach 4 bis 8 Wochen ein. Langfristige Verbesserungen setzen sich bei regelmäßigem Training über Monate hinweg fort. Verfolge deine Trefferquote, um deinen Fortschritt sichtbar zu machen."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       },
       {
         "question": "Sollte ich mich auf Schnelligkeit oder Genauigkeit konzentrieren?",
@@ -3498,7 +3333,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Menschen bemerken innerhalb von 1–2 Wochen konsequentem Üben eine Verbesserung. Signifikante Zuwächse treten typischerweise über einen Zeitraum von 4–8 Wochen auf. Langfristige Verbesserungen setzen sich bei regelmäßiger Praxis über Monate fort. Verfolge deine Genauigkeit, um den Fortschritt zu visualisieren."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       },
       {
         "question": "Soll ich mich auf Geschwindigkeit oder Genauigkeit konzentrieren?",
@@ -3700,7 +3535,7 @@
       },
       {
         "question": "Wie lange dauert es, bis man Verbesserungen sieht?",
-        "answer": "Die meisten Menschen bemerken innerhalb von 1–2 Wochen regelmäßigen Trainings erste Verbesserungen. Signifikante Leistungssteigerungen zeigen sich typischerweise nach 4–8 Wochen. Langfristige Fortschritte setzen sich bei kontinuierlichem Training über Monate hinweg fort. Verfolge deine Genauigkeit und Geschwindigkeit, um den Fortschritt zu visualisieren."
+        "answer": "Die Entwicklung unterscheidet sich je nach Person und Gerät. Vergleiche Wiederholungen mit identischen Einstellungen."
       },
       {
         "question": "Kann der Dateneingabe-Test bei anderen Tippaufgaben helfen?",

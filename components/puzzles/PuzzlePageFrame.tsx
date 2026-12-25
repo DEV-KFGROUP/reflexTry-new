@@ -111,7 +111,7 @@ export function PuzzlePageFrame({ id, locale = "en", children }: PuzzlePageFrame
                             href="/puzzles"
                             className="inline-flex items-center gap-1 min-h-[44px] py-1 text-xs font-semibold text-[#1E40AF] hover:text-[#161614] transition-colors whitespace-nowrap touch-manipulation"
                         >
-                            <span>View all 9 games</span>
+                            <span>View all {PUZZLE_LIST.length} games</span>
                             <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                         </Link>
                     </div>

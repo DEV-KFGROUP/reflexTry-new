@@ -135,6 +135,14 @@ const GAME_ROUTES = [
     '/puzzles/crossclimb',
     '/puzzles/mini-crossword',
     '/puzzles/connections',
+    '/puzzles/nonogram',
+    '/puzzles/sudoku',
+    '/puzzles/word-search',
+    '/puzzles/kakuro',
+    '/puzzles/hashi',
+    '/puzzles/minesweeper',
+    '/puzzles/anagram',
+    '/puzzles/print',
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

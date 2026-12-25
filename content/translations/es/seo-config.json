@@ -1,7 +1,7 @@
 {
   "sequence-memory": {
-    "title": "Test de Memoria de Secuencias - Benchmark de Recordatorio de Patrones | Reflextry",
-    "description": "Practica recordando patrones de luces espaciales expansivos con nuestro Test de Memoria de Secuencias gratuito. Lee las reglas de puntuación y compara tus propias sesiones.",
+    "title": "Juego de memoria de secuencias | Reflextry",
+    "description": "Observa qué casillas se iluminan y pulsa las mismas casillas exactamente en ese orden.",
     "keywords": [
       "test de memoria de secuencias",
       "juego de memoria de secuencias",
@@ -74,8 +74,8 @@
     ]
   },
   "color-memory": {
-    "title": "Test de Memoria de Color - Juego de Recuerdo de Secuencias Visuales | Reflextry",
-    "description": "Desafía tu memoria cromática y atención visual. Memoriza secuencias de colores cambiantes y entrena tu flexibilidad cognitiva con nuestro Test de Memoria de Color gratuito.",
+    "title": "Juego de Coincidencia de Color y Stroop | Reflextry",
+    "description": "Elige el color de la tinta o la palabra según la regla activa en nuestro juego Stroop cronometrado.",
     "keywords": [
       "test de memoria de color",
       "test de recuerdo de colores",
@@ -262,8 +262,8 @@
     ]
   },
   "reaction-time": {
-    "title": "Test de Tiempo de Reacción - Benchmark en Milisegundos (ms) | Reflextry",
-    "description": "Pon a prueba y mejora tu tiempo de reacción visual en milisegundos. Realiza nuestro test gratuito de reacción en milisegundos, compárate con jugadores profesionales y sigue el progreso de tus reflejos.",
+    "title": "Test de tiempo de reacción | Reflextry",
+    "description": "Espera a que aparezca la señal verde y pulsa lo antes posible durante 5 intentos.",
     "keywords": [
       "test de tiempo de reacción",
       "test de reacción ms",
@@ -531,8 +531,8 @@
     ]
   },
   "speed-math": {
-    "title": "Prueba de velocidad de cálculo mental - Test rápido | Reflextry",
-    "description": "Agudiza tu aritmética mental y velocidad de cálculo. Resuelve sumas, restas, multiplicaciones y divisiones rápidas bajo temporizador para mejorar tu fluidez matemática.",
+    "title": "Test de cálculo mental | Reflextry",
+    "description": "¿Cuántas operaciones puedes resolver en un minuto? Elige Normal, pulsa Jugar y escribe tus respuestas.",
     "keywords": [
       "prueba de velocidad matemática",
       "test de cálculo mental",
@@ -551,8 +551,8 @@
     ]
   },
   "math-speed": {
-    "title": "Prueba de velocidad de cálculo mental - Test rápido | Reflextry",
-    "description": "Agudiza tu aritmética mental y velocidad de cálculo. Resuelve sumas, restas, multiplicaciones y divisiones rápidas bajo temporizador para mejorar tu fluidez matemática.",
+    "title": "Test de cálculo mental | Reflextry",
+    "description": "¿Cuántas operaciones puedes resolver en un minuto? Elige Normal, pulsa Jugar y escribe tus respuestas.",
     "keywords": [
       "prueba de velocidad matemática",
       "test de cálculo mental",
@@ -571,8 +571,8 @@
     ]
   },
   "typing-speed": {
-    "title": "Test de velocidad de escritura - Benchmark WPM online gratis | Reflextry",
-    "description": "Pon a prueba tus palabras por minuto (WPM) y precisión con nuestro test de velocidad de escritura gratuito de 1 minuto. Evalúa tu velocidad con el teclado y mejora la dactilografía.",
+    "title": "Test de velocidad de escritura | Reflextry",
+    "description": "Escoge una duración, escribe el texto que aparece y consulta tus palabras por minuto y precisión.",
     "keywords": [
       "test de velocidad de escritura",
       "test wpm online gratis",

@@ -1,0 +1,23 @@
+---
+title: 'Tango Puzzle Rules, Explained with an Example'
+description: 'Understand the sun, moon, equality and difference clues in Tango and learn a simple deduction before starting a board.'
+publishedAt: '2026-12-25'
+updatedAt: '2026-12-25'
+author:
+  name: 'Reflextry Editorial'
+category: 'Puzzles'
+tags: ['tango', 'binary-puzzle', 'logic-puzzles']
+readingTime: '3 min read'
+---
+Tango asks you to fill a grid with two symbols, typically suns and moons. Read the displayed rules before playing: they include equal counts across rows and columns, a restriction on repeated neighboring symbols, and relationship clues between some cells.
+
+## Work with pairs first
+An equals clue means the two linked cells have the same symbol. A difference clue means they contain different symbols. If one of those cells already contains a sun, the clue determines its neighbor. This is an easy place to start because the decision does not require guessing.
+
+## Use the row and column balance
+Imagine a six-cell row that already contains three suns. If the rule requires three suns and three moons, every remaining blank in that row must be a moon. Before filling them, check neighboring clues as well. A contradiction means the earlier assumption or placement was wrong.
+
+## Avoid treating clues separately
+The symbols, row counts, column counts and neighbor restrictions must all work together. A forced placement in one row can settle a clue somewhere else. Mark deductions, update the grid and look again.
+
+**Try:** [Tango](/puzzles/tango). **FAQ:** Can I fill a row and ignore columns? No; satisfy the whole grid.

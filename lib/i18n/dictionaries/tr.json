@@ -101,7 +101,7 @@
     "esportsTitle": "Espor Gecikmesi:",
     "esportsText": "Rekabetçi oyunlarda 50 milisaniye, kafaya tıklamak ile lobiye geri gönderilmek arasındaki farktır. Hız ve Refleks alanlarımız; ham biyolojik reaksiyon sürenizi ölçmek için tüm harici oyun mekaniklerini ortadan kaldırır. Saniye Başına Tıklama (CPS) hızınızı, flick-shot isabetinizi ve ham takip hızınızı takip ediyoruz. Donanımınızın ve sinir sisteminizin birlikte çalışmasının gerçek bir ölçümünü size sunmak için test ortamımızı tarayıcı düzeyindeki giriş gecikmesini ortadan kaldıracak şekilde optimize ettik. Dereceli maçlara girmeden önce hızlı kaslarınızı ısıtmak için bu araçları kullanın.",
     "accuracyTitle": "İsabet:",
-    "accuracyText": "Iskalarsanız hızın hiçbir önemi yoktur. İsabet Merkezi (Accuracy Hub), odaklanmanızı ve saf hız yerine hassasiyete öncelik vermenizi sağlar. Uzamsal ızgaralar, açı tahmini ve renk eşleştirme aracılığıyla ince motor becerilerinizi geliştirirsiniz. Hız ve isabeti ayn�� anda çalışmak, merkezi sinir sisteminize karmaşık mekanik hareketleri verimli bir şekilde yapmayı öğretir. Performans eğrinizin zamanla yükseldiğini gerçekten görebilmeniz için tüm oturum verilerinizi kaydediyoruz. Burada yapılan 10 dakikalık odaklanmış pratik, 5 saatlik amaçsız çalışmayı geride bırakır.",
+    "accuracyText": "Iskalarsanız hızın hiçbir önemi yoktur. İsabet Merkezi (Accuracy Hub), odaklanmanızı ve saf hız yerine hassasiyete öncelik vermenizi sağlar. Uzamsal ızgaralar, açı tahmini ve renk eşleştirme aracılığıyla ince motor becerilerinizi geliştirirsiniz. Hız ve isabeti aynı anda çalışmak, merkezi sinir sisteminize karmaşık mekanik hareketleri verimli bir şekilde yapmayı öğretir. Performans eğrinizin zamanla yükseldiğini gerçekten görebilmeniz için tüm oturum verilerinizi kaydediyoruz. Burada yapılan 10 dakikalık odaklanmış pratik, 5 saatlik amaçsız çalışmayı geride bırakır.",
     "clinicalRef": "Klinik Kaynak:",
     "brainTrainingResearch": "beyin egzersizi araştırması",
     "allRightsReserved": "TÜM HAKLARI SAKLIDIR.",
@@ -136,7 +136,7 @@
     "initializeTest": "Testi Başlat",
     "calibrationComplete": "Kalibrasyon Tamamlandı",
     "finalScore": "Son Skor:",
-    "newRecord": "Yeni Rekor!",
+    "newRecord": "Yeni rekor!",
     "recalibrate": "Yeniden Dene",
     "menu": "Menü",
     "seen": "Görüldü",
@@ -147,7 +147,18 @@
     "diffHard": "Zor",
     "diffProfessional": "Profesyonel",
     "diffExpert": "Uzman",
-    "telemetryStream": "TELEMETRİ_AKIŞI"
+    "telemetryStream": "TELEMETRİ_AKIŞI",
+    "play": "Oyna",
+    "playAgain": "Tekrar oyna",
+    "selectLevel": "Seviye seç",
+    "remainingLives": "Kalan can",
+    "accuracy": "Doğruluk",
+    "submit": "Gönder",
+    "roundComplete": "Tur tamamlandı",
+    "roundOver": "Tur bitti",
+    "endRound": "Bitir",
+    "pts": "puan",
+    "mode": "Mod"
   },
   "stats": {
     "score": "Skor",
@@ -211,12 +222,12 @@
       "desc": "Görsel kalıcılığı ve uzamsal desen tanımayı geliştirin. Genişleyen bir matris üzerinde flaş ızgara desenlerini hatırlayarak görsel hafızanızı test edin. Ücretsiz insan kıyaslama aracı."
     },
     "color-memory": {
-      "title": "Renk Hafızası Testi",
-      "desc": "Kromatik hafızanızı ve görsel dikkatinizi zorlayın. Ücretsiz Renk Hafızası Testimizle hızla değişen renk dizilerini ezberleyin ve bilişsel esnekliğinizi çalıştırın."
+      "title": "Renk Eşleştirme ve Stroop Oyunu",
+      "desc": "Etkin kurala göre yazı rengini veya kelimeyi seçerek seçici dikkat odaklı eşleştirme pratiği yapın."
     },
     "color": {
-      "title": "Renk Hafızası Testi",
-      "desc": "Kromatik hafızanızı ve görsel dikkatinizi zorlayın. Ücretsiz Renk Hafızası Testimizle hızla değişen renk dizilerini ezberleyin ve bilişsel esnekliğinizi çalıştırın."
+      "title": "Renk Eşleştirme ve Stroop Oyunu",
+      "desc": "Etkin kurala göre yazı rengini veya kelimeyi seçerek seçici dikkat odaklı eşleştirme pratiği yapın."
     },
     "shape-memory": {
       "title": "Şekil Hafızası Testi",
@@ -320,7 +331,7 @@
     },
     "go-no-go": {
       "title": "Git / Gitme (Go / No",
-      "desc": "Go/No-Go göreviyle yanıt inhibisyonunu öl��ün. Yeşil Git denemelerinde tıklayın, kırmızı Gitme denemelerinde basmayın ve doğruluğu ile reaksiyon süresini takip edin."
+      "desc": "Go/No-Go göreviyle yanıt inhibisyonunu ölçün. Yeşil Git denemelerinde tıklayın, kırmızı Gitme denemelerinde basmayın ve doğruluğu ile reaksiyon süresini takip edin."
     },
     "flanker": {
       "title": "Flanker Testi",
@@ -408,7 +419,7 @@
     },
     "stroop-drop": {
       "title": "Stroop Etkisi Testi",
-      "desc": "İnteraktif Stroop Drop oyunu ile ket vurma kontrolünüze meydan okuyun. Düşen renk kelimeleri ve m��rekkep tonları arasındaki bilişsel çatışmayı çözün."
+      "desc": "İnteraktif Stroop Drop oyunu ile ket vurma kontrolünüze meydan okuyun. Düşen renk kelimeleri ve mürekkep tonları arasındaki bilişsel çatışmayı çözün."
     },
     "target-tracking": {
       "title": "Hedef Takibi Nişan Çalıştırıcısı",
@@ -740,7 +751,7 @@
   "categorySeo": {
     "reflex": {
       "sec0Heading": "Reaksiyon Süresi Nasıl Çalışır",
-      "sec0Text": "Reaksiyon süreniz üç aşama tarafından yönetilir: algılama (uyarıcıyı tespit etme), biliş (ne yapılacağına karar verme) ve motor yürütme (eylemi gerçekleştirme). Her aşama bağımsız olarak eğitilebilir. Algılama hızı, uyarıcı a��inalığıyla artar — yeşil bir parlamaya tepki vermeyi ne kadar çok pratik yaparsanız, görsel korteksiniz onu o kadar hızlı tanır. Bilişsel işleme, karar verme süreci otomatistleştikçe hızlanır. Motor yürütme, sık kullanılan sinir yollarının miyelinlenmesi yoluyla gelişir ve bu, sinyal iletim hızını kelimenin tam anlamıyla artırır.",
+      "sec0Text": "Reaksiyon süreniz üç aşama tarafından yönetilir: algılama (uyarıcıyı tespit etme), biliş (ne yapılacağına karar verme) ve motor yürütme (eylemi gerçekleştirme). Her aşama bağımsız olarak eğitilebilir. Algılama hızı, uyarıcı aşinalığıyla artar — yeşil bir parlamaya tepki vermeyi ne kadar çok pratik yaparsanız, görsel korteksiniz onu o kadar hızlı tanır. Bilişsel işleme, karar verme süreci otomatistleştikçe hızlanır. Motor yürütme, sık kullanılan sinir yollarının miyelinlenmesi yoluyla gelişir ve bu, sinyal iletim hızını kelimenin tam anlamıyla artırır.",
       "sec1Heading": "Reaksiyon Süresini Etkileyen Faktörler",
       "sec1Text": "Birkaç değişken, herhangi bir gündeki reaksiyon sürenizi etkiler. Uyku eksikliği, temel değerinize 20–50ms ekleyebilir — çalışmalar, 24 saat uykusuz kalmanın reaksiyon süresini %0.10 kan alkol seviyesinden daha fazla bozduğunu göstermektedir. Kafein genellikle reaksiyon süresini 3–5 saat boyunca 10–20ms kısaltır. Fiziksel zindelik, daha hızlı işleme hızıyla ilişkilidir. Yaş bir rol oynar: reaksiyon süresi 18–25 yaşları arasında zirve yapar ve ardından kademeli olarak yavaşlar, ancak antrenman bu düşüşü önemli ölçüde telafi edebilir.",
       "sec2Heading": "Gerçek Dünya Uygulamaları",
@@ -825,7 +836,7 @@
       "howToStep4Title": "Aşamalı Olarak Antrenman Yapın",
       "howToStep4Desc": "Hatırlama doğruluğunuz sürekli olarak yüksek olana kadar daha düşük zorluk seviyelerinden başlayın.",
       "shouldPracticeTitle": "Her Gün Pratik Yapmalı mıyım?",
-      "shouldPracticeDesc": "Evet. Tutarlı günl��k stimülasyon, beynin yeni sinir bağlantıları oluşturarak kendini yeniden organize etme yeteneği olan nöroplastisiteyi teşvik etmenin anahtarıdır.",
+      "shouldPracticeDesc": "Evet. Tutarlı günlük stimülasyon, beynin yeni sinir bağlantıları oluşturarak kendini yeniden organize etme yeteneği olan nöroplastisiteyi teşvik etmenin anahtarıdır.",
       "comparisonTitle": "Hafıza Araçları Karşılaştırması",
       "row1Tool": "Sayı Hafızası",
       "row1BestFor": "Matematik öğrencileri, programcılar",
@@ -854,7 +865,7 @@
       "howToStep2Desc": "Fiziksel sınırları aşmak için jitter clicking veya butterfly clicking pratikleri yapın.",
       "howToStep3Title": "Önce Doğruluğa Odaklanın",
       "howToStep3Desc": "Yazım yanlışlarını düzeltmekle vakit geçirdiğinizde yazma hızı çarpıcı biçimde düşer.",
-      "howToStep4Title": "��ncesinde Isının",
+      "howToStep4Title": "Öncesinde Isının",
       "howToStep4Desc": "Soğuk parmaklar daha yavaş motor nöron iletim hızlarına sahiptir.",
       "shouldPracticeTitle": "Her Gün Pratik Yapmalı mıyım?",
       "shouldPracticeDesc": "Evet. 10 dakikalık kısa hız seansları, tekrarlayan zorlanma yaralanmalarına yol açmadan ellerde ve ön kollarda hızlı kasılan kas dayanıklılığı oluşturur.",
@@ -936,9 +947,112 @@
       "benchmarksDesc": "Rekabetçi oyuncular genellikle sıradan kullanıcılara göre daha hızlı duyusal motor tepkileri gösterir ve Ulusal Biyoteknoloji Bilgi Merkezi (NCBI) tarafından kataloglanan araştırmalar, aksiyon oyunu pratiğini görsel dikkat ve motor kontroldeki kazançlarla ilişkilendirir. Reflextry'de Flick Shot ve Target Tracking'i izole mekanik matkaplar olarak ele alın: aynı fare ve zorluk derecesinde kendi temel çizgilerinizi kaydedin, ardından haftalar içinde daha istikrarlı bir doğruluk ve hedefe ulaşmak için daha temiz süreler arayın.",
       "faqTitle": "Sıkça Sorulan Sorular",
       "faq1Q": "Nişan eğitimi oyunumu gerçekten geliştiriyor mu?",
-      "faq1A": "Evet. Ni��an eğitmenleri, takip etme ve nişan alma gibi fareyi kullanmanın fiziksel mekaniklerini izole eder. Bunları oyun hissinden, harita farkındalığından ve stratejiden ayırarak, sadece oyunu tek başına oynamaktan çok daha hızlı ham mekanik kas hafızası oluşturabilirsiniz.",
+      "faq1A": "Evet. Nişan eğitmenleri, takip etme ve nişan alma gibi fareyi kullanmanın fiziksel mekaniklerini izole eder. Bunları oyun hissinden, harita farkındalığından ve stratejiden ayırarak, sadece oyunu tek başına oynamaktan çok daha hızlı ham mekanik kas hafızası oluşturabilirsiniz.",
       "faq2Q": "Dereceli bir maçtan önce ısınmanın en iyi yolu nedir?",
       "faq2A": "Sağlam bir maç öncesi ısınma 5-10 dakika sürmeli ve kademeli olarak daha hızlı hareketler içermelidir. Şu sırayı öneriyoruz: Temel doğruluğu oluşturmak için 2 dakika Aim Trainer, akıcı hareketler için 3 dakika Target Tracking ve hız sınırlarınızı zorlamak için 2 dakika Flick Shot."
     }
+  },
+  "priorityGames": {
+    "speedMath": {
+      "title": "Zihinden işlem testi: 60 saniye",
+      "subtitle": "SÜRELİ ZİHİNDEN İŞLEM",
+      "engineLabel": "SAYAÇ HAZIR",
+      "cardTitle": "Hızlı Zihinden İşlem",
+      "desc": "Bir dakikada kaç işlem çözebilirsin? Normal seviyeyi seç, Oyna'ya dokun ve cevaplarını gir.",
+      "answerPlaceholder": "Cevabı yaz...",
+      "submitBtn": "CEVABI KONTROL ET",
+      "diff_beginner": "Toplama ve çıkarma · 1–10 · 45sn · 5 can",
+      "diff_easy": "Toplama, çıkarma, çarpma · 1–12 · 45sn · 3 can",
+      "diff_normal": "Dört işlem · 1–20 · 60sn · 3 can",
+      "diff_hard": "Çok adımlı işlemler · 1–30 · 60sn · 3 can",
+      "diff_professional": "Denklem çözme (x) · 60sn · 3 can"
+    },
+    "reaction": {
+      "title": "Tepki süresi testi",
+      "subtitle": "GÖRSEL TEPKİ TESTİ (MS)",
+      "cardTitle": "Görsel Tepki Testi",
+      "desc": "Yeşil sinyali bekle ve görünür görünmez 5 denemede olabildiğince hızlı tıkla.",
+      "startBtn": "Oyna",
+      "armPrompt": "Başlamak için dokun veya Boşluk'a bas",
+      "waitPrompt": "Yeşili bekle...",
+      "waitHint": "Sinyal gelmeden tıklama",
+      "fauxTitle": "Bekle — şaşırtma ışığı",
+      "fauxHint": "Yalnızca yeşili bekle",
+      "tapNow": "Şimdi tıkla!",
+      "tapHint": "Tıkla veya Boşluk",
+      "tooEarly": "Çok erken",
+      "earlyPenaltyMsg": "Yeşilden önce basıldı (+1000 ms). Devam için dokun.",
+      "earlyFreeMsg": "Yeşilden önce basıldı. Tekrarlamak için dokun.",
+      "nextTrialHint": "Sonraki deneme için dokun veya Boşluk",
+      "breakdownLabel": "Deneme dökümü",
+      "targetFull": "Tüm alan",
+      "targetDot": "Hareketli hedef",
+      "penaltyNone": "Yok",
+      "diff_beginner": "Her yere tıkla · Uzun bekleme · Ceza yok",
+      "diff_easy": "Her yere tıkla · Standart · Yalnızca uyarı",
+      "diff_normal": "Her yere tıkla · Standart · Hatalar sayılır",
+      "diff_hard": "Sahte ışıklar · Kısa bekleme · Hatalar sayılır",
+      "diff_professional": "Hareketli hedef · Sahte ışıklar · Hızlı"
+    },
+    "typing": {
+      "title": "Klavye yazma hızı testi",
+      "subtitle": "WPM VE DOĞRULUK",
+      "engineLabel": "SAYAÇ HAZIR",
+      "cardTitle": "Yazma Hızı Testi",
+      "desc": "Süreyi seç, ekrandaki metni yaz ve hızınla doğruluğunu kontrol et.",
+      "timeLabel": "Süre",
+      "textLabel": "Metin",
+      "proseLabel": "Düz yazı",
+      "quoteLabel": "Günlük söz",
+      "codeLabel": "Kod",
+      "clickToType": "[ YAZMAK İÇİN TIKLA ]",
+      "wpmLabel": "WPM",
+      "strikesLabel": "Hata",
+      "diff_beginner": "Küçük harfler · 60sn · Hata sınırı yok",
+      "diff_easy": "Basit cümleler · 60sn · Sınır yok",
+      "diff_normal": "Tam paragraflar · 60sn · En fazla 10 hata",
+      "diff_hard": "Kod parçaları · Semboller · 60sn · En fazla 5 hata",
+      "diff_professional": "Karışık sembol & sayı · 45sn · En fazla 3 hata"
+    },
+    "sequence": {
+      "title": "Sıra hafızası oyunu",
+      "subtitle": "SIRALI DESEN HATIRLAMA",
+      "cardTitle": "Sırayı tekrarla",
+      "desc": "Yanan karelerin sırasını hatırla ve aynı sırayla seç.",
+      "watchCarefully": "Dikkatlice izle…",
+      "yourTurn": "Sıra sende!",
+      "stageLabel": "Aşama",
+      "comboLabel": "Seri",
+      "mismatchNote": "Sıra eşleşmedi veya süre doldu.",
+      "diff_beginner": "4 kare · Yavaş · 3 can",
+      "diff_easy": "4 kare · Orta · 2 can",
+      "diff_normal": "4 kare · Hızlı · 1 can",
+      "diff_hard": "9 kare · Süreli · 1 can",
+      "diff_professional": "16 kare · Çok hızlı · Süreli"
+    }
+  },
+  "ui": {
+    "start": "Başla",
+    "playAgain": "Tekrar oyna",
+    "daily": "Günlük",
+    "practice": "Alıştırma",
+    "untimed": "Süre sınırı yok",
+    "difficulty": "Zorluk",
+    "time": "Süre",
+    "correct": "Doğru cevaplar",
+    "accuracy": "Doğruluk",
+    "hints": "İpuçları",
+    "undo": "Geri al",
+    "reset": "Sıfırla",
+    "copyResult": "Sonucu kopyala",
+    "howToPlay": "Nasıl oynanır",
+    "complete": "Tamamlandı",
+    "tryAgain": "Tekrar dene",
+    "copied": "Kopyalandı",
+    "share": "Paylaş",
+    "personalBest": "Kişisel rekor",
+    "spoilerFreeNotice": "Çözüm içermeyen özet paylaşıma hazır.",
+    "clipboardFallback": "Pano erişimi engellendi. Yukarıdaki metni elle kopyalayın.",
+    "storageUnavailable": "Cihaz depolaması kullanılamıyor. Geçmiş kaydedilmeden oynanabilir."
   }
 }

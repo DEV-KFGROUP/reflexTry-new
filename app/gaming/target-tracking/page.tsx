@@ -63,7 +63,7 @@ export default async function Page() {
                                 ]}
                                 howToPlay={[
                                   "Choose your difficulty — Beginner (72px, slow stable) to Professional (24px, fast chaotic, fades, jitter recoil).",
-                                  "Click 'Commence Pursuit Calibration' to start.",
+                                  "Select Play to start.",
                                   "Locate the target sphere inside the tracking console window.",
                                   "Hover and follow the sphere smoothly with your cursor. Hovering fills the Telemetry Health bar.",
                                   "Losing contact with the target drains health. The drain accelerates over time.",

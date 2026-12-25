@@ -1,0 +1,25 @@
+---
+title: 'How to Solve a Queens Logic Puzzle Without Guessing'
+description: 'Learn how rows, columns, colored regions and neighboring cells help you eliminate possibilities in Queens, with a worked deduction.'
+publishedAt: '2026-12-25'
+updatedAt: '2026-12-25'
+author:
+  name: 'Reflextry Editorial'
+category: 'Puzzles'
+tags: ['queens', 'logic-puzzles', 'deduction']
+readingTime: '3 min read'
+---
+A Queens puzzle is easier when you stop looking for a place to put a queen and start identifying where a queen cannot go. The goal is one queen in each row, each column and each colored region. No two queens can touch, even diagonally.
+
+## Start with constrained regions
+Suppose a colored region occupies three squares, all in the same row. Whichever square eventually contains its queen, that row belongs to the region. You can rule out every square of that row outside the region. You haven't placed a queen yet, but you have removed possibilities elsewhere.
+
+If only one square remains in a region after that sort of deduction, it must contain the queen. Mark its row, column, region and immediate neighboring squares as unavailable. Check whether these marks force another placement. Repeat rather than jumping to the emptiest-looking square.
+
+## Know what the diagonal rule means
+Queens in this puzzle cannot touch diagonally, but distant diagonal positions are not automatically forbidden solely because they lie on the same long diagonal. That distinction separates it from a standard chess N-Queens puzzle.
+
+## Try it
+Open the [Queens puzzle](/puzzles/queens), read the current controls and try eliminating cells before placing the first queen. If you use a hint, ask why it works rather than simply following it.
+
+**FAQ:** When should I guess? If the board is advertised as logic-only, seek a forced move; uniqueness and a human-deduction guarantee are different.

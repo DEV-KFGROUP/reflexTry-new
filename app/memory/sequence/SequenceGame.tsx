@@ -5,6 +5,7 @@ import { GameProgressFeedback } from "@/components/GameProgressFeedback";
 import { useGameTimers } from "@/hooks/useGameTimers";
 import { useLatestCallback } from "@/hooks/useLatestCallback";
 import { useToolProgress } from "@/hooks/useToolProgress";
+import { useTranslation } from "@/lib/i18n/context";
 import { safeStorage } from "@/utils/safeStorage";
 
 import { useGameSound } from "@/hooks/useGameSound";
@@ -159,8 +160,11 @@ function DifficultyCard({
   highScore: number;
   disabled: boolean;
 }) {
+  const { t } = useTranslation();
   const d = DIFFICULTIES[diffKey];
   const Icon = DIFF_ICONS[d.icon] || Brain;
+  const label = t(`game.diff${diffKey.charAt(0).toUpperCase()}${diffKey.slice(1)}`, d.label);
+  const desc = t(`priorityGames.sequence.diff_${diffKey}`, d.description);
   return (
     <motion.button
       whileHover={disabled ? {} : { scale: 1.02, y: -2 }}
@@ -181,16 +185,16 @@ function DifficultyCard({
         </div>
         <div className="flex-1 min-w-0">
           <div className="flex items-center gap-2 flex-wrap">
-            <span className="font-mono font-bold text-xs text-[#161614]">{d.label}</span>
+            <span className="font-mono font-bold text-xs text-[#161614]">{label}</span>
             {selected && (
               <span className="text-[10px] font-mono px-2 py-0.5 rounded-full text-white" style={{ background: DIFF_GRADIENT[diffKey] }}>
-                ACTIVE
+                {t("game.active", "ACTIVE")}
               </span>
             )}
           </div>
-          <p className="text-[11px] text-[#57554E] mt-0.5 leading-tight">{d.description}</p>
+          <p className="text-[11px] text-[#57554E] mt-0.5 leading-tight">{desc}</p>
           {highScore > 0 && (
-            <p className={`text-[11px] font-mono font-bold mt-1 ${d.textColor}`}>Best: {highScore}</p>
+            <p className={`text-[11px] font-mono font-bold mt-1 ${d.textColor}`}>{t("stats.best", "Best")}: {highScore}</p>
           )}
         </div>
       </div>
@@ -199,6 +203,7 @@ function DifficultyCard({
 }
 
 export default function SequenceGame() {
+  const { t } = useTranslation();
   const { setTimeout, setInterval, clearInterval, cancelTimers } = useGameTimers();
 
   
@@ -396,9 +401,13 @@ export default function SequenceGame() {
           <div className="inline-flex items-center justify-center gap-4 mb-1">
             <ToolIcon toolId="/memory/sequence" variant="3d-pedestal" size="md" interactive />
             <div className="text-left">
-              <h1 className="font-serif text-3xl md:text-4xl font-semibold tracking-tight text-[#161614]">Memory Sequence</h1>
+              <h1 className="font-serif text-3xl md:text-4xl font-semibold tracking-tight text-[#161614]">
+                {t("priorityGames.sequence.title", "Sequence Memory Test")}
+              </h1>
           <div className="flex items-center gap-2 mt-1">
-            <p className="text-xs font-mono font-medium text-[#57554E] uppercase tracking-[0.2em]">COGNITIVE CALIBRATION SYSTEM</p>
+            <p className="text-xs font-mono font-medium text-[#57554E] uppercase tracking-[0.14em]">
+              {t("priorityGames.sequence.subtitle", "ORDERED PATTERN RECALL")}
+            </p>
           </div>
             </div>
           </div>
@@ -410,7 +419,9 @@ export default function SequenceGame() {
           <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.1 }} className="game-settings flex flex-col gap-4">
             {/* Difficulty Selector */}
             <div className="game-difficulty surface-elevated rounded-2xl p-4">
-              <div className="text-xs font-mono font-semibold text-[#57554E] uppercase tracking-widest mb-3">Difficulty Level</div>
+              <div className="text-xs font-mono font-semibold text-[#57554E] uppercase tracking-widest mb-3">
+                {t("game.difficultyLevel", "Difficulty Level")}
+              </div>
               <div className="flex flex-col gap-2">
                 {(Object.keys(DIFFICULTIES) as DifficultyId[]).map(key => (
                   <DifficultyCard
@@ -427,18 +438,20 @@ export default function SequenceGame() {
 
             {/* Stats Panel */}
             <div className="game-stats surface-elevated rounded-2xl p-4">
-              <div className="text-xs font-mono font-semibold text-[#57554E] uppercase tracking-widest mb-3">Session Stats</div>
+              <div className="text-xs font-mono font-semibold text-[#57554E] uppercase tracking-widest mb-3">
+                {t("game.sessionStats", "Session Stats")}
+              </div>
               <div className="grid grid-cols-2 gap-3">
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Stage</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">{t("priorityGames.sequence.stageLabel", "Stage")}</div>
                   <div className="text-2xl font-mono font-bold text-[#161614] mt-0.5">{score < 10 ? `0${score}` : score}</div>
                 </div>
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Best</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">{t("stats.best", "Best")}</div>
                   <div className={`text-2xl font-mono font-bold mt-0.5 ${diff.textColor}`}>{highScores[diffId]}</div>
                 </div>
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Lives</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">{t("stats.lives", "Lives")}</div>
                   <div className="flex gap-1 mt-1.5 flex-wrap">
                     {Array.from({ length: diff.lives }).map((_, i) => (
                       <Heart key={i} className={`w-4 h-4 ${i < livesLeft ? "text-rose-500 fill-rose-500" : "text-slate-200 fill-slate-200"}`} />
@@ -446,7 +459,7 @@ export default function SequenceGame() {
                   </div>
                 </div>
                 <div className="bg-[#F3F1EB] border border-[#E6E3DB] rounded-xl p-3">
-                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Combo</div>
+                  <div className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">{t("priorityGames.sequence.comboLabel", "Combo")}</div>
                   <div className={`text-xl font-mono font-bold mt-0.5 ${combo >= 3 ? "text-orange-500" : "text-[#161614]"}`}>
                     {combo >= 3 ? `🔥x${combo}` : `x${combo}`}
                   </div>
@@ -456,7 +469,7 @@ export default function SequenceGame() {
               {diff.hasTimer && phase === "playing" && !isShowingSequence && timerLeft > 0 && (
                 <motion.div className="mt-3" initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
                   <div className="flex justify-between items-center mb-1">
-                    <span className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">Time Left</span>
+                    <span className="text-[11px] font-mono font-medium text-[#57554E] uppercase tracking-wider">{t("stats.timeleft", "Time Left")}</span>
                     <span className={`text-sm font-mono font-bold ${timerLeft <= 3 ? "text-red-500" : "text-[#3F3E39]"}`}>{timerLeft}s</span>
                   </div>
                   <div className="h-2 bg-[#F3F1EB] rounded-full overflow-hidden">
@@ -475,7 +488,9 @@ export default function SequenceGame() {
                 className={`mt-3 w-full p-2.5 rounded-xl border transition-all cursor-pointer flex items-center justify-center gap-2 ${muted ? "bg-red-50 border-red-200 text-red-600" : "bg-[#FAF9F6] border-[#E6E3DB] text-[#78756C] hover:text-[#1E40AF] hover:border-[#D8D4C9]"}`}
               >
                 {muted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-                <span className="text-xs font-mono font-medium uppercase tracking-widest">{muted ? "Unmute" : "Sound On"}</span>
+                <span className="text-xs font-mono font-medium uppercase tracking-widest">
+                  {muted ? t("game.unmute", "Unmute") : t("game.soundOn", "Sound On")}
+                </span>
               </button>
             </div>
           </motion.div>
@@ -488,10 +503,10 @@ export default function SequenceGame() {
 
 
               <div className="absolute top-4 left-10 text-[10px] font-mono text-[#78756C] tracking-widest hidden sm:block">
-                {diff.label} Mode
+                {t(`game.diff${diffId.charAt(0).toUpperCase()}${diffId.slice(1)}`, diff.label)} {t("game.mode", "Mode")}
               </div>
               <div className="absolute top-4 right-10 text-[10px] font-mono text-[#78756C] tracking-widest hidden sm:block">
-                GRID_{diff.gridSize}
+                {t("stats.grid", "Grid")}: {diff.gridSize}
               </div>
               <div className="absolute inset-0 pointer-events-none opacity-[0.02] bg-[linear-gradient(rgba(148,163,184,0)_50%,rgba(148,163,184,0.15)_50%)] bg-[size:100%_4px]" />
 
@@ -517,11 +532,15 @@ export default function SequenceGame() {
                         </div>
                       </div>
                       <div className="space-y-2">
-                        <h2 className="text-xl md:text-2xl font-mono font-bold text-[#161614] uppercase tracking-wider">Neural Lock Standby</h2>
+                        <h2 className="text-xl md:text-2xl font-mono font-bold text-[#161614] uppercase tracking-wider">
+                          {t("priorityGames.sequence.cardTitle", "Repeat the Pattern")}
+                        </h2>
                         <p className="text-xs text-[#57554E] max-w-xs mx-auto leading-relaxed">
-                          Select a difficulty on the left, then press Initialize to begin.
+                          {t("priorityGames.sequence.desc", "Watch the squares light up, then tap or click them in the exact same order.")}
                         </p>
-                        <p className={`game-level-description text-xs font-mono font-semibold ${diff.textColor} mt-1`}>{diff.label}: {diff.description}</p>
+                        <p className={`game-level-description text-xs font-mono font-semibold ${diff.textColor} mt-1`}>
+                          {t(`game.diff${diffId.charAt(0).toUpperCase()}${diffId.slice(1)}`, diff.label)}: {t(`priorityGames.sequence.diff_${diffId}`, diff.description)}
+                        </p>
                       </div>
                       <motion.button whileHover={{ translateY: -2 }} whileTap={{ translateY: 6 }} onClick={startGame} className="relative group cursor-pointer focus:outline-none select-none">
                         <div
@@ -533,7 +552,7 @@ export default function SequenceGame() {
                           style={{ background: DIFF_GRADIENT[diffId] }}
                         >
                           <Play className="w-4 h-4 fill-current" />
-                          Play
+                          {t("game.play", "Play")}
                         </div>
                       </motion.button>
                     </motion.div>
@@ -544,7 +563,9 @@ export default function SequenceGame() {
                     <motion.div key="playing" initial={false} animate={{ opacity: 1 }} exit={{ opacity: 0, transition: { duration: 0 } }} className="w-full flex flex-col items-center gap-4">
                       <div className="w-full flex items-center justify-between">
                         <span className="text-xs font-mono text-[#57554E] uppercase tracking-widest">
-                          {isShowingSequence ? "Watch carefully…" : "Your turn!"}
+                          {isShowingSequence
+                            ? t("priorityGames.sequence.watchCarefully", "Watch carefully…")
+                            : t("priorityGames.sequence.yourTurn", "Your turn!")}
                         </span>
                         <span className="text-xs font-mono text-[#57554E]">{userSequence.length}/{sequence.length}</span>
                       </div>
@@ -604,28 +625,28 @@ export default function SequenceGame() {
                         <AlertTriangle className="w-8 h-8 text-red-500" />
                       </div>
                       <div className="space-y-2">
-                        <div className="text-2xl font-mono font-black text-red-600 tracking-wider">PHASE DISRUPT</div>
+                        <div className="text-2xl font-mono font-black text-red-600 tracking-wider">
+                          {t("game.roundOver", "Round Over")}
+                        </div>
                         <div className="text-xs font-mono text-[#78756C]">
-                          {diff.label} mode · Failed at Stage <span className="text-red-500 font-bold">{score}</span>
+                          {t(`game.diff${diffId.charAt(0).toUpperCase()}${diffId.slice(1)}`, diff.label)} · {t("priorityGames.sequence.stageLabel", "Stage")} <span className="text-red-500 font-bold">{score}</span>
                         </div>
                         {score > 0 && score >= highScores[diffId] && (
                           <motion.div initial={{ scale: 0 }} animate={{ scale: 1 }} className="inline-flex items-center gap-1.5 bg-amber-50 border border-amber-200 text-amber-700 rounded-full px-3 py-1 text-[11px] font-mono font-bold">
                             <Trophy className="w-3.5 h-3.5" />
-                            NEW RECORD — {score} stages!
+                            {t("game.newRecord", "New Record!")} — {score}
                           </motion.div>
                         )}
                       </div>
                       <div className="bg-[#FAF9F6] border border-red-100 rounded-xl p-3 font-mono text-[11px] text-red-700 dark:text-red-400 text-left space-y-1 w-full">
-                        <div>&gt; DIAG: SEQ_MISMATCH_REGISTERED</div>
-                        <div>&gt; SECTOR RECEPTOR ECHO COMPROMISED</div>
-                        <div>&gt; SYSTEM STATE: REBOOT_REQUIRED</div>
+                        <div>{t("priorityGames.sequence.mismatchNote", "Sequence ended before matching the full pattern.")}</div>
                       </div>
                       <div className="flex flex-col sm:flex-row gap-3 w-full justify-center">
                         <motion.button whileHover={{ translateY: -2 }} whileTap={{ translateY: 6 }} onClick={startGame} className="relative group cursor-pointer focus:outline-none select-none">
                           <div className="absolute inset-0 rounded-xl bg-red-700 translate-y-1.5" />
                           <div className="relative px-6 py-3 rounded-xl bg-red-500 text-white font-mono font-bold tracking-widest text-xs border border-red-400 group-active:translate-y-1.5 flex items-center justify-center gap-2 shadow-md">
                             <RotateCcw className="w-4 h-4" />
-                            Retry
+                            {t("game.playAgain", "Play again")}
                           </div>
                         </motion.button>
                         <motion.button
@@ -637,7 +658,7 @@ export default function SequenceGame() {
                           <div className="absolute inset-0 rounded-xl bg-slate-500 translate-y-1.5" />
                           <div className="relative px-6 py-3 rounded-xl bg-slate-600 text-white font-mono font-bold tracking-widest text-xs border border-slate-500 group-active:translate-y-1.5 flex items-center justify-center gap-2 shadow-md">
                             <Layers className="w-4 h-4" />
-                            Change Level
+                            {t("game.selectLevel", "Select Level")}
                           </div>
                         </motion.button>
                       </div>
@@ -648,7 +669,7 @@ export default function SequenceGame() {
 
               {/* Telemetry Log */}
               <div className="border-t border-[#EFECE4] bg-[#FAF9F6]/80 px-6 py-3 font-mono text-[11px] text-[#57554E] overflow-hidden relative">
-                <div className="absolute top-2 right-4 text-[10px] text-[#57554E] tracking-wider">TELEMETRY_STREAM</div>
+                <div className="absolute top-2 right-4 text-[10px] text-[#57554E] tracking-wider">{t("game.telemetryStream", "SESSION LOG")}</div>
                 <div className="h-20 overflow-y-auto flex flex-col gap-1 pr-2">
                   {logs.map((log, idx) => (
                     <div key={idx} className={`${idx === 0 ? "text-[#1E40AF] font-bold" : "opacity-50"} transition-opacity duration-200`}>{log}</div>
@@ -663,7 +684,7 @@ export default function SequenceGame() {
                   onClick={() => { gameOverRef.current = true; stopTimer(); setPhase("gameover"); addLog("!! MANUAL ABORT !!"); }}
                   className="text-xs font-mono font-medium text-[#57554E] hover:text-red-500 transition-colors cursor-pointer"
                 >
-                  End round ×
+                  {t("game.endRound", "End round")} ×
                 </button>
               </div>
             )}

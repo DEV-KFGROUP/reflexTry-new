@@ -13,7 +13,9 @@ import {
     Clock,
     ArrowRight,
     Play,
+    Table2,
     Timer,
+    Trash2,
     CheckCircle2,
 } from "lucide-react";
 import {
@@ -47,6 +49,8 @@ export default function StatisticsClient() {
     const { t, getLocalizedHref } = useTranslation();
     const [history, setHistory] = useState<Record<string, ScoreHistoryEntry[]>>({});
     const [selectedTool, setSelectedTool] = useState<string | null>(null);
+    const [showDataTable, setShowDataTable] = useState<boolean>(false);
+    const [confirmClear, setConfirmClear] = useState<boolean>(false);
     const [deepWorkSessions, setDeepWorkSessions] = useState<DeepWorkSession[]>([]);
     const [deepWorkStats, setDeepWorkStats] = useState<DeepWorkStats>(() => ({
         totalSessions: 0,
@@ -160,6 +164,22 @@ export default function StatisticsClient() {
         URL.revokeObjectURL(url);
     };
 
+    const handleClearHistory = () => {
+        if (!confirmClear) {
+            setConfirmClear(true);
+            return;
+        }
+        for (const key of Object.keys(history)) {
+            try {
+                window.localStorage.removeItem(`reflexhub_history_${key}`);
+            } catch {
+                // Ignore storage restriction
+            }
+        }
+        setConfirmClear(false);
+        loadAllData();
+    };
+
     return (
         <div className="bg-[#FAF9F6] text-[#161614] pb-16 min-h-screen">
             {/* Precision Analytics Masthead */}
@@ -183,15 +203,30 @@ export default function StatisticsClient() {
                         </div>
 
                         {hasExportableData && (
-                            <Button
-                                variant="outline"
-                                size="sm"
-                                onClick={handleExport}
-                                className="self-start md:self-auto"
-                            >
-                                <Download className="w-4 h-4" aria-hidden="true" />
-                                <span>{t("statistics.downloadData", "Export JSON")}</span>
-                            </Button>
+                            <div className="flex flex-wrap items-center gap-2 self-start md:self-auto">
+                                <Button
+                                    variant="outline"
+                                    size="sm"
+                                    onClick={handleExport}
+                                >
+                                    <Download className="w-4 h-4" aria-hidden="true" />
+                                    <span>{t("statistics.downloadData", "Export JSON")}</span>
+                                </Button>
+                                {tools.length > 0 && (
+                                    <Button
+                                        variant="outline"
+                                        size="sm"
+                                        onClick={handleClearHistory}
+                                    >
+                                        <Trash2 className="w-4 h-4" aria-hidden="true" />
+                                        <span>
+                                            {confirmClear
+                                                ? "Confirm Clear Local History"
+                                                : t("ui.reset", "Reset")}
+                                        </span>
+                                    </Button>
+                                )}
+                            </div>
                         )}
                     </header>
                 </div>
@@ -533,13 +568,22 @@ export default function StatisticsClient() {
                                         </div>
                                         <div className="px-4 py-2 rounded-xl bg-[#F3F1EB] border border-[#E6E3DB]">
                                             <div className="text-[11px] font-semibold uppercase tracking-wider text-[#6A675F]">
-                                                Average
+                                                Average (Σ ÷ {activeStats.count})
                                             </div>
                                             <div className="text-lg font-mono font-bold text-[#161614] tabular-nums">
                                                 {Math.round(activeStats.average).toLocaleString()}{" "}
                                                 {activeStats.unit}
                                             </div>
                                         </div>
+                                        <button
+                                            type="button"
+                                            aria-pressed={showDataTable}
+                                            onClick={() => setShowDataTable((v) => !v)}
+                                            className="inline-flex items-center gap-1.5 min-h-[40px] px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white hover:bg-[#FAF9F6] text-xs font-semibold text-[#161614] cursor-pointer"
+                                        >
+                                            <Table2 className="w-3.5 h-3.5" aria-hidden="true" />
+                                            <span>{showDataTable ? "Hide Table" : "Data Table"}</span>
+                                        </button>
                                         <Link
                                             href={getLocalizedHref(
                                                 TOOL_MAPPING[activeToolId] || "/tools"
@@ -551,6 +595,38 @@ export default function StatisticsClient() {
                                         </Link>
                                     </div>
                                 </div>
+
+                                <p className="text-xs font-mono text-[#57554E]">
+                                    Comparable subset: {activeStats.count} recorded run{activeStats.count === 1 ? "" : "s"} matching configuration &quot;{activeStats.configuration || activeStats.difficulty || "default"}&quot;. Sessions with incompatible rules are excluded from trend comparison.
+                                </p>
+
+                                {showDataTable && (
+                                    <div className="overflow-x-auto border border-[#E6E3DB] rounded-xl">
+                                        <table className="w-full text-left text-xs font-mono">
+                                            <caption className="sr-only">
+                                                Recorded attempts table for {activeToolId}
+                                            </caption>
+                                            <thead className="bg-[#FAF9F6] border-b border-[#E6E3DB] text-[#57554E] uppercase">
+                                                <tr>
+                                                    <th className="px-3 py-2">Attempt</th>
+                                                    <th className="px-3 py-2">Date</th>
+                                                    <th className="px-3 py-2">Result</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody className="divide-y divide-[#E6E3DB]">
+                                                {chartData.map((row) => (
+                                                    <tr key={row.attempt}>
+                                                        <td className="px-3 py-2">{row.attempt}</td>
+                                                        <td className="px-3 py-2">{row.dateLabel}</td>
+                                                        <td className="px-3 py-2 font-bold">
+                                                            {row.value} {row.unit}
+                                                        </td>
+                                                    </tr>
+                                                ))}
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                )}
 
                                 <div className="w-full h-72">
                                     <ResponsiveContainer width="100%" height="100%">

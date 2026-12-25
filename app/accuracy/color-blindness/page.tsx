@@ -48,24 +48,24 @@ export default async function Page() {
                 <div className="w-full max-w-5xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-900/50 rounded-2xl p-4 md:p-5 flex items-start gap-3 text-amber-900 dark:text-amber-200 text-xs md:text-sm leading-relaxed">
                     <span className="font-bold text-base flex-shrink-0">⚠️</span>
                     <div>
-                        <strong>Medical &amp; Screening Notice:</strong> This online color vision test is designed strictly for educational demonstration and recreational screening. Digital computer monitors vary widely in color calibration, gamma curves, and brightness. This test does <em>not</em> constitute a medical diagnosis. If you suspect you have a color vision deficiency, consult a licensed optometrist or ophthalmologist for clinical Ishihara plate testing.
+                        <strong>Educational &amp; Hardware Notice:</strong> This online color vision game is designed strictly for educational exploration and recreational practice. Digital monitors vary widely in color calibration, gamma curves, brightness, and night-shift filters. This tool does <em>not</em> diagnose or screen for medical conditions. If you have questions about color vision, consult a licensed optometrist or ophthalmologist for clinical Ishihara plate testing.
                     </div>
                 </div>
 
                 <div className="w-full max-w-5xl bg-white dark:bg-slate-800 border border-[#E6E3DB] dark:border-slate-700 shadow-sm rounded-3xl p-6 md:p-8 relative z-10 mt-2">
                     <ToolContent
                         locale={locale}
-                        title="Color Blindness Test"
-                        description="An interactive visual screening tool inspired by classic pseudoisochromatic Ishihara plates. Test your ability to perceive hidden numbers across varying red-green color contrasts."
+                        title="Color Blindness Practice Test"
+                        description="An interactive color-plate practice game inspired by pseudoisochromatic Ishihara charts. Explore how well you spot hidden numbers across red-green dot contrasts."
                         howToUse={content.howToUse}
                         howToImprove={content.howToImprove}
                         faqs={content.faqs}
                         relatedTools={content.relatedTools}
                         benefits={[
-                            "Quickly test for common red-green color vision deficiencies.",
-                            "Identify potential issues with color perception.",
-                            "Engaging interactive format mimicking clinical Ishihara plates.",
-                            "Challenge your visual acuity as the color differences become narrower."
+                            "Explore classic dot-plate number recognition interactively in the browser.",
+                            "Adjust contrast tiers from subtle practice plates to clearer beginner shapes.",
+                            "Notice how display brightness, calibration, and viewing distance affect color perception.",
+                            "Compare repeat runs on the same calibrated screen."
                         ]}
                         howToPlay={[
                             "Select your difficulty to begin.",

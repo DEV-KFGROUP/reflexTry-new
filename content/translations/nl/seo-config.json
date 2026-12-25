@@ -1,7 +1,7 @@
 {
   "sequence-memory": {
-    "title": "Sequentieel Geheugentest - Patroonherkenning Benchmark | Reflextry",
-    "description": "Oefen met het herinneren van uitbreidende ruimtelijke lichtpatronen met onze gratis Sequentieel Geheugentest. Lees de score-regels en vergelijk je eigen sessies.",
+    "title": "Volgorde-geheugenspel | Reflextry",
+    "description": "Onthoud de volgorde waarin de vakjes oplichten en kies ze in exact dezelfde volgorde.",
     "keywords": [
       "sequentieel geheugen test",
       "sequentieel geheugenspel",
@@ -74,8 +74,8 @@
     ]
   },
   "color-memory": {
-    "title": "Kleurgeheugentest - Visueel Kleurreeksen Geheugenspel | Reflextry",
-    "description": "Daag je chromatische geheugen en visuele aandacht uit. Onthoud snel wisselende kleurenreeksen en train je cognitieve flexibiliteit met onze gratis Kleurgeheugentest.",
+    "title": "Kleurmatching & Stroop-spel | Reflextry",
+    "description": "Kies de bijpassende inktkleur of het geschreven woord volgens de actieve regel in dit Stroop-spel.",
     "keywords": [
       "kleurgeheugen test",
       "kleurherinnering test",
@@ -262,8 +262,8 @@
     ]
   },
   "reaction-time": {
-    "title": "Reactietijd Test - Milliseconde Benchmark (ms) | Reflextry",
-    "description": "Test en verbeter je visuele reactietijd in milliseconden. Doe onze gratis milliseconde reactietest, vergelijk met pro gamers en volg je reflexvoortgang.",
+    "title": "Online reactietijdtest | Reflextry",
+    "description": "Wacht tot het groene signaal verschijnt en klik of tik zo snel mogelijk over 5 rondes.",
     "keywords": [
       "reactietijd test",
       "reactietest ms",
@@ -531,8 +531,8 @@
     ]
   },
   "speed-math": {
-    "title": "Hoofdrekenen Snelheidstest - Snelle Rekenquiz | Reflextry",
-    "description": "Scherp je hoofdrekenen en rekensnelheid aan. Los snelle optellingen, aftrekkingen, vermenigvuldigingen en delingen op binnen de tijd om je rekenvaardigheid te verbeteren.",
+    "title": "Hoofdrekenen | Reflextry",
+    "description": "Hoeveel sommen los je in één minuut op? Kies Normaal, klik op Spelen en voer je antwoorden in.",
     "keywords": [
       "reken snelheid test",
       "hoofdrekenen snelheidstest",
@@ -551,8 +551,8 @@
     ]
   },
   "math-speed": {
-    "title": "Hoofdrekenen Snelheidstest - Snelle Rekenquiz | Reflextry",
-    "description": "Scherp je hoofdrekenen en rekensnelheid aan. Los snelle optellingen, aftrekkingen, vermenigvuldigingen en delingen op binnen de tijd om je rekenvaardigheid te verbeteren.",
+    "title": "Hoofdrekenen | Reflextry",
+    "description": "Hoeveel sommen los je in één minuut op? Kies Normaal, klik op Spelen en voer je antwoorden in.",
     "keywords": [
       "reken snelheid test",
       "hoofdrekenen snelheidstest",
@@ -571,8 +571,8 @@
     ]
   },
   "typing-speed": {
-    "title": "Typen Snelheidstest - Gratis Online WPM Benchmark | Reflextry",
-    "description": "Test woorden per minuut (WPM) en nauwkeurigheid met onze gratis typetest van 1 minuut. Benchmark je typesnelheid, houd foutenpercentages bij en verbeter blinde typen.",
+    "title": "Typesnelheidstest | Reflextry",
+    "description": "Kies een testduur, typ de tekst op het scherm en bekijk je snelheid en nauwkeurigheid.",
     "keywords": [
       "typen snelheidstest",
       "wpm test online gratis",

@@ -33,9 +33,10 @@ import {
     type GameProgressData,
     type LevelTier,
 } from "@/lib/puzzles/core";
-import { PUZZLES_META, type PuzzleId } from "@/lib/puzzles/meta";
+import { PUZZLE_LIST, PUZZLES_META, type PuzzleId } from "@/lib/puzzles/meta";
 import { KEYBOARD_NAV_EVENTS } from "@/lib/keyboard-navigation";
 import { ToolIcon } from "@/components/ToolIcon";
+import { ShareCard } from "@/components/ShareCard";
 
 export interface PuzzleWorkspaceProps {
     gameId: PuzzleId;
@@ -153,7 +154,7 @@ export function PuzzleWorkspace({
                     className="inline-flex items-center gap-1.5 min-h-[44px] py-2 text-xs font-semibold text-[#78756C] hover:text-[#161614] transition-colors whitespace-nowrap touch-manipulation"
                 >
                     <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span>All 9 Logic Puzzles</span>
+                    <span>All {PUZZLE_LIST.length} Logic Puzzles</span>
                 </Link>
 
                 <div className="flex items-center gap-2">
@@ -456,6 +457,21 @@ export function PuzzleWorkspace({
                                 >
                                     Replay
                                 </button>
+                            </div>
+                            <div className="pt-2 text-left max-w-lg mx-auto">
+                                <ShareCard
+                                    title={meta.shortTitle}
+                                    modeLabel={isDaily ? "Daily" : "Level"}
+                                    dateOrLevelLabel={isDaily ? getTodayKey() : `#${level}`}
+                                    metrics={[
+                                        { label: "Time", value: formatTime(elapsedSeconds) },
+                                        { label: "Moves", value: String(moves) },
+                                        { label: "Stars", value: `${starsEarned}/3` },
+                                    ]}
+                                    path={meta.path}
+                                    verified={solved}
+                                    customPreviewText={shareText}
+                                />
                             </div>
                         </div>
                     )}

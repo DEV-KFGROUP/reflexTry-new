@@ -136,7 +136,7 @@
     "initializeTest": "Inizia Test",
     "calibrationComplete": "Calibrazione Completata",
     "finalScore": "Punteggio Finale:",
-    "newRecord": "Nuovo Record!",
+    "newRecord": "Nuovo record!",
     "recalibrate": "Ricalibra",
     "menu": "Menu",
     "seen": "Già Visto",
@@ -147,7 +147,18 @@
     "diffHard": "Difficile",
     "diffProfessional": "Professionista",
     "diffExpert": "Esperto",
-    "telemetryStream": "FLUSSO_TELEMETRIA"
+    "telemetryStream": "FLUSSO_TELEMETRIA",
+    "play": "Gioca",
+    "playAgain": "Gioca ancora",
+    "selectLevel": "Scegli livello",
+    "remainingLives": "Vite rimaste",
+    "accuracy": "Precisione",
+    "submit": "Invia",
+    "roundComplete": "Round completato",
+    "roundOver": "Fine round",
+    "endRound": "Termina",
+    "pts": "pt",
+    "mode": "Modalità"
   },
   "stats": {
     "score": "Punteggio",
@@ -211,12 +222,12 @@
       "desc": "Migliora la ritenzione visiva e il riconoscimento di pattern spaziali. Metti alla prova la tua memoria visiva ricordando i pattern di una griglia in espansione. Strumento human benchmark gratuito."
     },
     "color-memory": {
-      "title": "Test di Memoria dei Colori",
-      "desc": "Sfida la tua memoria cromatica e l'attenzione visiva. Memorizza sequenze di colori in rapido cambiamento e allena la flessibilità cognitiva con il nostro Test di Memoria dei Colori gratuito."
+      "title": "Gioco di Abbinamento Colori e Stroop",
+      "desc": "Seleziona il colore dell'inchiostro o la parola secondo la regola attiva nel nostro test Stroop a tempo."
     },
     "color": {
-      "title": "Test di Memoria dei Colori",
-      "desc": "Sfida la tua memoria cromatica e l'attenzione visiva. Memorizza sequenze di colori in rapido cambiamento e allena la flessibilità cognitiva con il nostro Test di Memoria dei Colori gratuito."
+      "title": "Gioco di Abbinamento Colori e Stroop",
+      "desc": "Seleziona il colore dell'inchiostro o la parola secondo la regola attiva nel nostro test Stroop a tempo."
     },
     "shape-memory": {
       "title": "Test di Memoria delle Forme",
@@ -873,7 +884,7 @@
       "faqTitle": "Domande Frequenti",
       "faq1Q": "Come posso aumentare i miei CPS?",
       "faq1A": "Aumentare i clic al secondo richiede lo sviluppo di specifiche fibre muscolari a contrazione rapida nelle dita e negli avambracci. Tecniche come il jitter clicking e il butterfly clicking possono offrire incrementi immediati, ma il miglioramento a lungo termine richiede un allenamento di resistenza costante e quotidiano per sviluppare vigore e prevenire l'affaticamento.",
-      "faq2Q": "Perché il mio WPM (Parole Al Minuto) �� bloccato?",
+      "faq2Q": "Perché il mio WPM (Parole Al Minuto) è bloccato?",
       "faq2A": "I plateau nella velocità di digitazione sono solitamente causati dalla mancanza di precisione, non dalla velocità delle dita. Se usi continuamente il tasto backspace, il tuo WPM calerà significativamente. I nostri strumenti di Test di Digitazione e Precisione delle Parole enfatizzano prima la precisione, il che si traduce naturalmente in velocità grezze più elevate nel tempo."
     },
     "accuracy": {
@@ -940,5 +951,108 @@
       "faq2Q": "Qual è il modo migliore per riscaldarsi prima di una partita competitiva?",
       "faq2A": "Un solido riscaldamento pre-partita dovrebbe durare 5-10 minuti e prevedere movimenti progressivamente più rapidi. Consigliamo questa sequenza: 2 minuti di Aim Trainer per stabilire la precisione di base, 3 minuti di Target Tracking per i movimenti fluidi e 2 minuti di Flick Shot per spingere i tuoi limiti di velocità."
     }
+  },
+  "priorityGames": {
+    "speedMath": {
+      "title": "Test di calcolo mentale: 60 secondi",
+      "subtitle": "ARITMETICA A TEMPO",
+      "engineLabel": "TIMER PRONTO",
+      "cardTitle": "Calcolo Mentale Rapido",
+      "desc": "Quante operazioni riesci a risolvere in un minuto? Scegli Normale, premi Gioca e inserisci le risposte.",
+      "answerPlaceholder": "Inserisci risposta...",
+      "submitBtn": "CONFERMA",
+      "diff_beginner": "Addizione e sottrazione · 1–10 · 45s · 5 vite",
+      "diff_easy": "Più, meno, per · 1–12 · 45s · 3 vite",
+      "diff_normal": "Tutte e 4 le operazioni · 1–20 · 60s · 3 vite",
+      "diff_hard": "Espressioni a più fasi · 1–30 · 60s · 3 vite",
+      "diff_professional": "Equazioni (trova x) · 60s · 3 vite"
+    },
+    "reaction": {
+      "title": "Test dei tempi di reazione",
+      "subtitle": "RISPOSTA VISIVA (MS)",
+      "cardTitle": "Test di Reazione Visiva",
+      "desc": "Aspetta il segnale verde e fai clic o tocca lo schermo appena compare per 5 prove.",
+      "startBtn": "Gioca",
+      "armPrompt": "Tocca o premi Spazio",
+      "waitPrompt": "Attendi il verde...",
+      "waitHint": "Non cliccare prima del verde",
+      "fauxTitle": "Fermo — lampo di disturbo",
+      "fauxHint": "Attendi solo il verde",
+      "tapNow": "Clicca ora!",
+      "tapHint": "Clicca o premi Spazio",
+      "tooEarly": "Troppo presto",
+      "earlyPenaltyMsg": "Clic anticipato (+1000 ms). Tocca per continuare.",
+      "earlyFreeMsg": "Clic anticipato. Tocca per riprovare.",
+      "nextTrialHint": "Tocca o premi Spazio per la prova successiva",
+      "breakdownLabel": "Dettaglio prove",
+      "targetFull": "Intera area",
+      "targetDot": "Bersaglio mobile",
+      "penaltyNone": "Nessuna",
+      "diff_beginner": "Tocca ovunque · Attesa lunga · Nessuna penalità",
+      "diff_easy": "Tocca ovunque · Attesa standard · Solo avviso",
+      "diff_normal": "Tocca ovunque · Standard · Errori conteggiati",
+      "diff_hard": "Falsi lampi · Attesa breve · Errori conteggiati",
+      "diff_professional": "Bersaglio mobile · Falsi lampi · Rapido"
+    },
+    "typing": {
+      "title": "Test di velocità di digitazione",
+      "subtitle": "PPM E PRECISIONE",
+      "engineLabel": "CONTEGGIO ATTIVO",
+      "cardTitle": "Test di Digitazione",
+      "desc": "Scegli la durata, digita il testo mostrato e controlla velocità e precisione.",
+      "timeLabel": "Durata",
+      "textLabel": "Testo",
+      "proseLabel": "Prosa",
+      "quoteLabel": "Citazione",
+      "codeLabel": "Codice",
+      "clickToType": "[ CLICCA QUI PER DIGITARE ]",
+      "wpmLabel": "WPM",
+      "strikesLabel": "Errori",
+      "diff_beginner": "Solo minuscole · 60s · Nessun limite di errori",
+      "diff_easy": "Frasi semplici · 60s · Nessun limite",
+      "diff_normal": "Paragrafi completi · 60s · Max 10 errori",
+      "diff_hard": "Frammenti di codice · 60s · Max 5 errori",
+      "diff_professional": "Simboli e numeri · 45s · Max 3 errori"
+    },
+    "sequence": {
+      "title": "Gioco di memoria sequenziale",
+      "subtitle": "SEQUENZE VISIVE",
+      "cardTitle": "Ripeti la sequenza",
+      "desc": "Memorizza l'ordine in cui si illuminano le caselle e riproducilo esattamente.",
+      "watchCarefully": "Osserva con attenzione…",
+      "yourTurn": "Tocca a te!",
+      "stageLabel": "Livello",
+      "comboLabel": "Serie",
+      "mismatchNote": "Sequenza errata o tempo scaduto.",
+      "diff_beginner": "4 caselle · Lento · 3 vite",
+      "diff_easy": "4 caselle · Medio · 2 vite",
+      "diff_normal": "4 caselle · Veloce · 1 vita",
+      "diff_hard": "9 caselle · Con timer · 1 vita",
+      "diff_professional": "16 caselle · Molto veloce · Con timer"
+    }
+  },
+  "ui": {
+    "start": "Inizia",
+    "playAgain": "Gioca ancora",
+    "daily": "Sfida del giorno",
+    "practice": "Allenamento",
+    "untimed": "Senza limite di tempo",
+    "difficulty": "Difficoltà",
+    "time": "Tempo",
+    "correct": "Risposte corrette",
+    "accuracy": "Precisione",
+    "hints": "Suggerimenti",
+    "undo": "Annulla",
+    "reset": "Azzera",
+    "copyResult": "Copia risultato",
+    "howToPlay": "Come giocare",
+    "complete": "Completato",
+    "tryAgain": "Riprova",
+    "copied": "Copiato",
+    "share": "Condividi",
+    "personalBest": "Record personale",
+    "spoilerFreeNotice": "Riepilogo senza spoiler pronto da condividere.",
+    "clipboardFallback": "Accesso agli appunti bloccato. Copia manualmente il testo sopra.",
+    "storageUnavailable": "Archiviazione non disponibile. Puoi giocare senza salvare la cronologia."
   }
 }

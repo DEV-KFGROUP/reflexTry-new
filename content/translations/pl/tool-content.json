@@ -677,7 +677,7 @@
       },
       {
         "question": "Jak długo trzeba czekać na widoczne postępy?",
-        "answer": "Większość ludzi zauważa poprawę po 1-2 tygodniach. Wyraźne postępy pojawiają się po 4-8 tygodniach. Ćwicz regularnie, aby osiągnąć długotrwałe efekty."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       }
     ]
   },
@@ -945,200 +945,35 @@
       },
       {
         "question": "Jak dużo czasu mija, zanim zauważy się poprawę?",
-        "answer": "Większość graczy zauważa poprawę w ciągu 1-2 tygodni regularnych ćwiczeń. Znaczące postępy pojawiają się zazwyczaj po 4-8 tygodniach. Długofalowy rozwój utrzymuje się przez kolejne miesiące systematycznej pracy. Śledź swoje wyniki, aby wizualizować postępy w czasie."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       }
     ]
   },
   "color-memory": {
     "description": [
       {
-        "title": "O teście Color Memory",
-        "content": "Color Memory, oparty na słynnym efekcie Stroopa, to zaawansowane narzędzie do treningu poznawczego, zaprojektowane tak, aby stanowić wyzwanie i rozwijać zdolność hamowania interferencji poznawczej. Ten wciągający test mierzy zdolność mózgu do przetwarzania informacji o kolorach przy jednoczesnym tłumieniu automatycznej reakcji czytania, trenując uwagę wybiórczą i elastyczność poznawczą."
-      },
-      {
-        "title": "Zrozumienie efektu Stroopa",
-        "content": "Efekt Stroopa demonstruje interferencję w czasie reakcji podczas przetwarzania sprzecznych informacji. Kiedy widzisz słowo „CZERWONY” napisane niebieskim atramentem, twój mózg doświadcza konfliktu między automatyczną reakcją czytania a świadomym zadaniem identyfikacji koloru. Color Memory trenuje cię w pokonywaniu tej interferencji, zwiększając kontrolę poznawczą oraz zdolności uwagi wybiórczej."
-      },
-      {
-        "title": "Nauka stojąca za Color Memory",
-        "content": "Badania z zakresu psychologii poznawczej wykazują, że regularne ćwiczenia z Color Memory wzmacniają ścieżki nerwowe odpowiedzialne za kontrolę hamującą, poprawiając zdolność skupiania uwagi i tłumienia automatycznych reakcji."
-      },
-      {
-        "title": "Dlaczego Color Memory ma znaczenie",
-        "content": "W naszym bogatym w informacje świecie umiejętność filtrowania nieistotnych informacji i skupiania się na tym, co ważne, jest nieoceniona. Trening Color Memory rozwija zdolność uwagi wybiórczej, elastyczności poznawczej i kontroli impulsów – umiejętności niezbędnych przy podejmowaniu decyzji, rozwiązywaniu problemów oraz utrzymywaniu skupienia w rozpraszającym otoczeniu. Profesjonaliści w dziedzinach wymagających szybkiego podejmowania decyzji, takich jak opieka zdrowotna, lotnictwo czy służby ratunkowe, czerpią znaczne korzyści z silnej kontroli poznawczej."
-      },
-      {
-        "title": "Korzyści dla uczniów",
-        "content": "Uczniowie mogą drastycznie poprawić swoje wyniki w nauce, wzmacniając kontrolę poznawczą poprzez trening Color Memory. Niezależnie od tego, czy chodzi o skupianie się na ważnych informacjach przy jednoczesnym ignorowaniu rozpraszaczy, efektywne przełączanie się między zadaniami, czy utrzymywanie uwagi podczas wykładów, silna kontrola poznawcza umożliwia lepszą naukę i sukcesy akademickie we wszystkich przedmiotach."
-      },
-      {
-        "title": "Korzyści dla profesjonalistów",
-        "content": "Profesjonaliści z różnych branż czerpią korzyści z lepszej kontroli poznawczej. Pracownicy służby zdrowia podejmują lepsze decyzje pod presją, piloci zachowują skupienie podczas złożonych operacji, a menedżerowie sprawniej filtrowują istotne informacje. Korzyści poznawcze uzyskane dzięki praktyce Color Memory bezpośrednio przekładają się na wydajność w miejscu pracy i kompetencje zawodowe."
-      },
-      {
-        "title": "Jak działa Color Memory",
-        "content": "Gra wyświetla nazwy kolorów (takie jak „CZERWONY”, „NIEBIESKI”, „ZIELONY”) wypisane różnymi kolorami atramentu. Twoim zadaniem jest zidentyfikowanie koloru atramentu przy jednoczesnym zignorowaniu samego słowa. Tworzy to konflikt poznawczy, który musisz przezwyciężyć za pomocą skupionej uwagi i kontroli hamującej. W miarę postępów wyzwanie rośnie wraz z szybszą prezentacją i bardziej złożonymi kombinacjami słów i kolorów."
-      },
-      {
-        "title": "Poziomy trudności",
-        "content": "Color Memory dostosowuje się do Twojego poziomu umiejętności, zaczynając od wolniejszych prędkości prezentacji i stopniowo zwiększając złożoność. Zaawansowani gracze mogą napotkać szybkie kombinacje słów i kolorów wymagające szybkiej kontroli hamującej i ciągłej uwagi. Ten progresywny poziom trudności zapewnia ciągły rozwój poznawczy i mierzalną poprawę."
-      },
-      {
-        "title": "Zastosowania w prawdziwym świecie",
-        "content": "Umiejętno��ci rozwijane poprzez praktykę Color Memory wykraczają daleko poza samą grę. Lepsza kontrola poznawcza zwiększa Twoją zdolność koncentracji w hałaśliwym otoczeniu, podejmowania decyzji pod presją, filtrowania rozpraszaczy i utrzymywania uwagi podczas złożonych zadań. Te praktyczne zastosowania sprawiają, że trening Color Memory jest cenny dla każdego, niezależnie od wieku czy zawodu."
+        "title": "Dopasowanie kolorów i test Stroopa",
+        "content": "Wybieraj kolor tekstu lub słowo zgodnie z aktywną zasadą w czasowej grze uwagi wybiórczej."
       }
     ],
     "howToUse": [
       {
-        "title": "Rozpoczęcie pracy z Color Memory",
+        "title": "Szybkie liczenie",
         "steps": [
-          "Wybierz grę z sekcji narzędzi pamięciowych",
-          "Interfejs jest intuicyjny i przyjazny dla użytkownika"
-        ]
-      },
-      {
-        "title": "Konfiguracja początkowa",
-        "steps": [
-          "Upewnij się, że znajdujesz się w cichym otoczeniu wolnym od rozpraszaczy",
-          "Usiądź wygodnie, ustawiając urządzenie na wysokości wzroku",
-          "Upewnij się, że masz odpowiednie oświetlenie i dobrą widoczność ekranu"
-        ]
-      },
-      {
-        "title": "Zrozumienie interfejsu",
-        "steps": [
-          "Ekran gry wyświetla nazwy kolorów z kolorowymi przyciskami poniżej",
-          "Każde słowo pojawia się w określonym kolorze atramentu",
-          "Zapoznaj się z kolorowymi przyciskami i ich pozycjami"
-        ]
-      },
-      {
-        "title": "Mechanika rozgrywki",
-        "steps": [
-          "Kliknij „Rozpocznij grę”, aby zacząć",
-          "Kliknij przycisk odpowiadający KOLOROWI ATRAMENTU słowa, a nie samemu słowu",
-          "Stłum automatyczną reakcję czytania i skup się na identyfikacji koloru"
-        ]
-      },
-      {
-        "title": "Strategia progresji",
-        "steps": [
-          "Zacznij powoli i skup się na dokładności, a nie na prędkości",
-          "Nie zrażaj się początkowymi błędami",
-          "W miarę ćwiczeń rozwiniesz lepszą kontrolę hamującą"
-        ]
-      },
-      {
-        "title": "Zalecenia dotyczące treningu",
-        "steps": [
-          "Ćwicz codziennie przez 10–15 minut",
-          "Konsekwencja jest ważniejsza niż długie, pojedyncze sesje",
-          "Śledź swój procent dokładności i czasy reakcji"
-        ]
-      },
-      {
-        "title": "Techniki poznawcze",
-        "steps": [
-          "Skup swoją uwagę na wizualnym wyglądzie liter",
-          "Rozmyj lekko wzrok lub skup się bezpośrednio na kolorze",
-          "Eksperymentuj z różnymi strategiami uwagi"
+          "Wybieraj kolor tekstu lub słowo zgodnie z aktywną zasadą w czasowej grze uwagi wybiórczej."
         ]
       }
     ],
     "howToImprove": [
       {
-        "title": "Strategie poprawy wyników w Color Memory",
-        "content": "Poprawa umiejętności w Color Memory wymaga połączenia techniki, praktyki i zrozumienia zasad poznawczych."
-      },
-      {
-        "title": "Strategie skupienia uwagi",
-        "content": "Wytrenuj się w skupianiu na właściwościach wizualnych tekstu zamiast na jego czytaniu. Patrz na sam kolor, kształt liter lub ogólny wygląd. Niektórym graczom pomaga mentalne „rozmycie” słowa lub skupienie się na kolorze atramentu jako elemencie wizualnym niezależnym od znaczenia tekstu."
-      },
-      {
-        "title": "Trening kontroli hamującej",
-        "content": "Ćwicz tłumienie automatycznej reakcji czytania. Kiedy widzisz słowo określające kolor, świadomie zatrzymaj się przed udzieleniem odpowiedzi i przekieruj swoją uwagę na kolor. Ta pauza pozwala twojemu mózgowi zahamować automatyczny proces czytania i aktywować ścieżkę identyfikacji koloru."
-      },
-      {
-        "title": "Techniki przetwarzania wizualnego",
-        "content": "Rozwijaj szybsze rozpoznawanie kolorów, ćwicząc identyfikację kolorów osobno. Poświęć czas na szybkie identyfikowanie kolorów bez interferencji słów. Wzmacnia to ścieżkę przetwarzania kolorów, czyniąc ją bardziej konkurencyjną wobec ścieżki czytania podczas zadań Stroopa."
-      },
-      {
-        "title": "Skupienie i koncentracja",
-        "content": "Całkowicie wyeliminuj rozpraszacze podczas rozgrywki. Zamknij niepotrzebne karty przeglądarki, wycisz powiadomienia i stwórz dedykowaną przestrzeń do ćwiczeń. Pełna uwaga drastycznie poprawia zarówno dokładność, jak i czas reakcji. Rozpraszacze zwiększają obciążenie poznawcze i utrudniają kontrolę hamującą."
-      },
-      {
-        "title": "Trening progresywny",
-        "content": "Zacznij od wolniejszych prędkości prezentacji i zwiększaj je stopniowo w miarę poprawy umiejętności. Nie śpiesz się z przejściem na zaawansowane poziomy; opanowanie kontroli hamującej przy mniejszych prędkościach tworzy solidne fundamenty dla szybszych wyników. Konsekwentna progresja zapobiega frustracji i zapewnia stałą poprawę."
-      },
-      {
-        "title": "Regularny harmonogram treningów",
-        "content": "Ustanów codzienną rutynę ćwiczeń. Badania pokazują, że 10–15 minut skupionego treningu dziennie przynosi lepsze rezultaty niż dłuższe, rzadsze sesje. Konsekwencja buduje ścieżki kontroli hamującej skuteczniej niż sporadyczne, intensywne treningi."
-      },
-      {
-        "title": "Czynniki zdrowia fizycznego",
-        "content": "Zapewnij sobie odpowiednią ilość snu, właściwe odżywianie i regularną aktywność fizyczną. Wydajność poznawcza jest bezpośrednio powiązana ze zdrowiem fizycznym. Wypoczęte mózgi przetwarzają informacje wydajniej i utrzymują lepszą kontrolę hamującą."
-      },
-      {
-        "title": "Analiza błędów",
-        "content": "Kiedy popełnisz błąd, przeanalizuj, co poszło nie tak. Czy przeczytałeś słowo zamiast zidentyfikować kolor? Czy coś cię rozproszyło? Zrozumienie wzorców twoich błędów pomaga w opracowaniu ukierunkowanych strategii poprawy."
-      },
-      {
-        "title": "Trening skrzyżowany",
-        "content": "Połącz trening Color Memory z innymi ćwiczeniami uwagi i kontroli poznawczej. Trening skrzyżowany rozwija różnorodne umiejętności poznawcze, które się uzupełniają, tworząc ogólnie bardziej niezawodny system kontroli poznawczej."
-      },
-      {
-        "title": "Cierpliwość i wytrwałość",
-        "content": "Poprawa w Color Memory jest stopniowa, ale mierzalna. Bądź cierpliwy wobec swoich postępów i utrzymuj regularność ćwiczeń. W ciągu tygodni i miesięcy zauważysz znaczącą poprawę zarówno pod względem dokładności, jak i czasu reakcji."
+        "title": "Dopasowanie kolorów i test Stroopa",
+        "content": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       }
     ],
     "faqs": [
       {
-        "question": "Dlaczego test Stroopa jest taki trudny?",
-        "answer": "Test Stroopa jest trudny, ponieważ czytanie słów jest automatycznym, dobrze wyćwiczonym procesem, podczas gdy nazywanie kolorów wymaga większego wysiłku świadomego. Twój mózg musi stłumić automatyczną reakcję czytania, aby zidentyfikować kolor, co tworzy interferencję poznawczą. Ten konflikt sprawia, że zadanie jest wymagające, ale można je wytrenować."
-      },
-      {
-        "question": "Jaki wynik dokładności jest dobry?",
-        "answer": "Utrzymywanie dokładności powyżej 95% przy jednoczesnym szybkim odpowiadaniu jest oznaką silnej kontroli poznawczej. Początkowo dokładność może być niższa, gdy uczysz się pokonywać efekt Stroopa. Skup się najpierw na poprawie dokładności, a następnie stopniowo zwiększaj prędkość, zachowując wysoką precyzję."
-      },
-      {
-        "question": "Jak często powinienem ćwiczyć Color Memory?",
-        "answer": "Aby uzyskać optymalne rezultaty, ćwicz przez 10–15 minut dziennie. Konsekwencja jest cenniejsza niż długie, pojedyncze sesje. Regularny, codzienny trening tworzy silniejsze ścieżki kontroli hamującej niż sporadyczne, intensywne sesje. Jeśli ominiesz jeden dzień, nie przejmuj się – po prostu wróc do swojej rutyny następnego dnia."
-      },
-      {
-        "question": "Czy Color Memory może poprawić moje skupienie w życiu codziennym?",
-        "answer": "Tak, badania wykazują, że trening Stroopa przekłada się na zadania związane z uwagą i skupieniem w prawdziwym świecie. Opracowane umiejętności poznawcze – uwaga wybiórcza, kontrola hamująca i elastyczność poznawcza – mają szerokie zastosowanie w sytuacjach wymagających skupienia uwagi i odporności na rozpraszacze."
-      },
-      {
-        "question": "Dlaczego czasami idzie mi lepiej, a czasami gorzej?",
-        "answer": "Wyniki różnią się w zależności od wielu czynników: zmęczenia, poziomu stresu, pory dnia, rozpraszaczy i zdrowia fizycznego. Twoje najlepsze wyniki występują zazwyczaj wtedy, gdy jesteś wypoczęty, skupiony i przebywasz w cichym otoczeniu. Śledź wzorce swoich wyników, aby zidentyfikować optymalne pory do ćwiczeń."
-      },
-      {
-        "question": "Czy powinienem skupić się na prędkości czy dokładności?",
-        "answer": "Początkowo przedkładaj dokładność nad prędkość. Opanuj podstawy dokładnej identyfikacji kolorów przy jednoczesnym tłumieniu reakcji czytania, zanim spróbujesz osiągnąć większą prędkość. Gdy dokładność będzie stabilna, stopniowo zwiększaj tempo. Najlepsi gracze łączą zarówno wysoką dokładność, jak i szybki czas reakcji."
-      },
-      {
-        "question": "Czy dzieci mogą korzystać z treningu Color Memory?",
-        "answer": "Zdecydowanie. Color Memory doskonale sprawdza się w rozwoju poznawczym dzieci. Wzmacnia uwagę wybiórcz��, kontrolę hamującą i elastyczność poznawczą – umiejętności kluczowe dla sukcesów w nauce i samoregulacji. Młodsze dzieci powinny ćwiczyć pod nadzorem, a poziomy trudności należy odpowiednio dostosować."
-      },
-      {
-        "question": "Czy wiek wpływa na wyniki w Color Memory?",
-        "answer": "Chociaż młodsze osoby często mają przewagę w szybkości przetwarzania, osoby w każdym wieku mogą poprawić swoją kontrolę poznawczą poprzez ćwiczenia. Starsze osoby czerpią znaczące korzyści z treningu Stroopa, utrzymując, a nawet poprawiając funkcję kontroli hamującej."
-      },
-      {
-        "question": "Co powinienem zrobić, jeśli nie widzę poprawy?",
-        "answer": "Jeśli postępy utkną w martwym punkcie, wypróbuj różne strategie: techniki skupienia uwagi, wolniejsze prędkości ćwiczeń lub krótkie przerwy między sesjami. Czasami krótki odpoczynek pozwala mózgowi utrwalić wiedzę. Upewnij się również, że jesteś wypoczęty i ćwiczysz w otoczeniu wolnym od rozpraszaczy."
-      },
-      {
-        "question": "Czy Color Memory może pomóc przy zaburzeniach uwagi?",
-        "answer": "Trening Color Memory może być korzystny dla poprawy uwagi, ponieważ wymaga ciągłego skupienia i kontroli hamującej. Nie zastępuje on jednak profesjonalnego leczenia. Skonsultuj się ze specjalistą w celu uzyskania kompleksowej pomocy przy zaburzeniach uwagi."
-      },
-      {
-        "question": "Czy lepiej ćwiczyć o tej samej porze każdego dnia?",
-        "answer": "Chociaż konsekwencja jest cenna, kluczowe może być ćwiczenie w swojej optymalnej porze dnia. Niektórzy ludzie osiągają lepsze wyniki rano, gdy są świeżi, podczas gdy inni mają szczyt formy po południu. Eksperymentuj, aby znaleźć swój najlepszy czas na trening."
-      },
-      {
-        "question": "Jak długo trzeba czekać na poprawę?",
-        "answer": "Większość graczy zauważa poprawę w ciągu 1–2 tygodni regularnych ćwiczeń. Znaczące zyski pojawiają się zazwyczaj po 4–8 tygodniach. Długoterminowa poprawa trwa przez miesiące regularnego treningu. Śledź swoją dokładność i czasy reakcji, aby wizualizować swoje postępy w czasie."
+        "question": "Dopasowanie kolorów i test Stroopa",
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       }
     ]
   },
@@ -1333,7 +1168,7 @@
       },
       {
         "question": "Jak dużo czasu mija, zanim zauważę poprawę?",
-        "answer": "Większa część graczy zauważa poprawę w ciągu 1–2 tygodni regularnych ćwiczeń. Znaczące efekty pojawiają się zazwyczaj po 4��8 tygodniach. Długoterminowy rozwój trwa przez wiele miesięcy systematycznej praktyki. Śledź swoje wyniki i wskaźniki dokładności, aby wizualizować postępy w czasie."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       }
     ]
   },
@@ -1529,7 +1364,7 @@
       },
       {
         "question": "Jak dużo czasu zajmuje zauważenie poprawy?",
-        "answer": "Większość graczy zauważa poprawę w ciągu 1-2 tygodni regularnej praktyki. Znaczące postępy pojawiają się zazwyczaj po 4-8 tygodniach. Długoterminowa poprawa trwa przez miesiące regularnych ćwiczeń. Śledź liczbę swoich ruchów, aby wizualizować swoje postępy w czasie."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       }
     ]
   },
@@ -1691,7 +1526,7 @@
       },
       {
         "question": "Jak dużo czasu zajmuje zauważenie poprawy?",
-        "answer": "Większość ludzi zauważa poprawę w ciągu 1–2 tygodni regularnych ćwiczeń. Znaczące zyski pojawiają się zazwyczaj po 4–8 tygodniach. Długoterminowa poprawa trwa przez miesiące dzięki regularnym treningom. Śledź swoje średnie i najlepsze czasy, aby zwizualizować swoje postępy w czasie."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       }
     ]
   },
@@ -1816,7 +1651,7 @@
       },
       {
         "question": "Jak dużo czasu zajmuje zauważenie poprawy?",
-        "answer": "Większość osób zauważa poprawę w ciągu 1–2 tygodni regularnych ćwiczeń. Znaczne postępy pojawiają się zazwyczaj po 4–8 tygodniach. Długofalowy rozwój utrzymuje się przez miesiące regularnego treningu. Śledź swoje czasy reakcji, aby wizualizować postępy."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       }
     ]
   },
@@ -1941,12 +1776,12 @@
       },
       {
         "question": "Jak dużo czasu zajmuje zauważenie poprawy?",
-        "answer": "Większość graczy zauważa poprawę w ciągu 1-2 tygodni regularnego treningu. Znaczne postępy pojawiają się zazwyczaj w przedziale 4-8 tygodni. Długoterminowy rozwój trwa miesiącami przy zachowaniu regularnych ćwiczeń. Śledź swoje wyniki, aby wizualizować postępy."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       }
     ]
   },
   "peripheral-vision": {
-    "description": "\n            <h2>O teście widzenia peryferyjnego</h2>\n            <p>Test widzenia peryferyjnego (Peripheral Vision Test) to zaawansowane narzędzie treningu poznawczego, zaprojektowane, aby rzucić wyzwanie i usprawnić Twoją zdolność wykrywania bodźców pojawiających się w polu widzenia peryferyjnego oraz reagowania na nie. Ten wciągający test mierzy Twoją świadomość peryferyjną, trenuje mózg w przetwarzaniu informacji z szerszych kątów widzenia i poprawia ogólne wykorzystanie pola widzenia.</p>\n            \n            <h2>Zrozumienie widzenia peryferyjnego</h2>\n            <p>Widzenie peryferyjne to zdolność dostrzegania obiektów i ruchu poza bezpośrednią linią wzroku. Podczas gdy widzenie centralne dostarcza szczegółowych, skoncentrowanych informacji, widzenie peryferyjne wykrywa ruch, kształty i zmiany w polu widzenia. Ćwicząc z Testem Widzenia Peryferyjnego, trenujesz mózg, aby rozszerzał świadomość poza centralny punkt skupienia, co poprawia Twoją zdolność wykrywania ważnych informacji z szerszych kątów.</p>\n            \n            <h3>Nauka stojąca za widzeniem peryferyjnym</h3>\n            <p>Badania wykazują, że trening widzenia peryferyjnego może znacząco poprawić świadomość pola widzenia i wykrywanie ruchu. Siatkówka peryferyjna zawiera więcej komórek pręcikowych, które są wrażliwe na ruch i słabe światło, podczas gdy siatkówka centralna zawiera więcej komórek czopkowych odpowiedzialnych za widzenie szczegółowe. Trening świadomości peryferyjnej wzmacnia ścieżki nerwowe odpowiedzialne za przetwarzanie informacji z szerszych kątów widzenia.</p>\n            \n            <h3>Dlaczego widzenie peryferyjne ma znaczenie</h3>\n            <p>W naszym dynamicznym świecie świadomość peryferyjna ma kluczowe znaczenie dla bezpieczeństwa, osiągów sportowych i codziennego funkcjonowania. Od wykrywania zbliżających się pojazdów podczas jazdy po zauważanie ruchów przeciwników w sporcie – widzenie peryferyjne odgrywa kluczową rolę w świadomości sytuacyjnej. Profesjonaliści w dziedzinach takich jak ochrona, sport czy motoryzacja w dużym stopniu polegają na silnym widzeniu peryferyjnym.</p>\n            \n            <h4>Korzyści dla sportowców</h4>\n            <p>Sportowcy mogą dramatycznie poprawić swoje wyniki, rozwijając widzenie peryferyjne. Niezależnie od śledzenia wielu zawodników, wykrywania ruchu czy utrzymywania świadomości boiska, lepsze widzenie peryferyjne umożliwia lepsze osiągnięcia sportowe i daje przewagę konkurencyjną.</p>\n            \n            <h4>Korzyści dla kierowców</h4>\n            <p>Kierowcy czerpią ogromne korzyści z poprawy widzenia peryferyjnego. Zwiększona świadomość pojazdów, pieszych i zagrożeń w polu peryferyjnym poprawia bezpieczeństwo jazdy i zmniejsza ryzyko wypadków. Umiejętności rozwijane dzięki praktyce z Testem Widzenia Peryferyjnego bezpośrednio przekładają się na bezpieczniejszą jazdę.</p>\n            \n            <h2>Jak działa Test Widzenia Peryferyjnego</h2>\n            <p>Test wyświetla bodźce pojawiające się w Twoim peryferyjnym polu widzenia, podczas gdy Ty utrzymujesz skupienie centralne. Twoim zadaniem jest wykrycie tych bodźców peryferyjnych i zareagowanie na nie bez odrywania wzroku ze środka ekranu. Test mierzy dokładność wykrywania oraz czas reakcji na bodźce znajdujące się pod różnymi kątami od środka.</p>\n            \n            <h3>Trening pola widzenia</h3>\n            <p>Test Widzenia Peryferyjnego trenuje Twoją zdolność wykrywania ruchu i zmian w polu peryferyjnym przy zachowaniu centralnego skupienia. Ta umiejętność podzielnej uwagi ma kluczowe znaczenie w wielu rzeczywistych aktywnościach wymagających świadomości szerokok��tnej.</p>\n            \n            <h2>Zastosowania w rzeczywistości</h2>\n            <p>Umiejętności rozwijane podczas praktyki z Testem Widzenia Peryferyjnego wykraczają daleko poza sam test. Lepsza świadomość peryferyjna zwiększa Twoją zdolność do bezpiecznego prowadzenia pojazdów, efektywnego uprawiania sportu, utrzymywania świadomości sytuacyjnej i wykrywania ważnych informacji z szerszych kątów widzenia. Te praktyczne zastosowania sprawiają, że trening widzenia peryferyjnego jest cenny dla każdego.</p>\n        ",
+    "description": "\n            <h2>O teście widzenia peryferyjnego</h2>\n            <p>Test widzenia peryferyjnego (Peripheral Vision Test) to zaawansowane narzędzie treningu poznawczego, zaprojektowane, aby rzucić wyzwanie i usprawnić Twoją zdolność wykrywania bodźców pojawiających się w polu widzenia peryferyjnego oraz reagowania na nie. Ten wciągający test mierzy Twoją świadomość peryferyjną, trenuje mózg w przetwarzaniu informacji z szerszych kątów widzenia i poprawia ogólne wykorzystanie pola widzenia.</p>\n            \n            <h2>Zrozumienie widzenia peryferyjnego</h2>\n            <p>Widzenie peryferyjne to zdolność dostrzegania obiektów i ruchu poza bezpośrednią linią wzroku. Podczas gdy widzenie centralne dostarcza szczegółowych, skoncentrowanych informacji, widzenie peryferyjne wykrywa ruch, kształty i zmiany w polu widzenia. Ćwicząc z Testem Widzenia Peryferyjnego, trenujesz mózg, aby rozszerzał świadomość poza centralny punkt skupienia, co poprawia Twoją zdolność wykrywania ważnych informacji z szerszych kątów.</p>\n            \n            <h3>Nauka stojąca za widzeniem peryferyjnym</h3>\n            <p>Badania wykazują, że trening widzenia peryferyjnego może znacząco poprawić świadomość pola widzenia i wykrywanie ruchu. Siatkówka peryferyjna zawiera więcej komórek pręcikowych, które są wrażliwe na ruch i słabe światło, podczas gdy siatkówka centralna zawiera więcej komórek czopkowych odpowiedzialnych za widzenie szczegółowe. Trening świadomości peryferyjnej wzmacnia ścieżki nerwowe odpowiedzialne za przetwarzanie informacji z szerszych kątów widzenia.</p>\n            \n            <h3>Dlaczego widzenie peryferyjne ma znaczenie</h3>\n            <p>W naszym dynamicznym świecie świadomość peryferyjna ma kluczowe znaczenie dla bezpieczeństwa, osiągów sportowych i codziennego funkcjonowania. Od wykrywania zbliżających się pojazdów podczas jazdy po zauważanie ruchów przeciwników w sporcie – widzenie peryferyjne odgrywa kluczową rolę w świadomości sytuacyjnej. Profesjonaliści w dziedzinach takich jak ochrona, sport czy motoryzacja w dużym stopniu polegają na silnym widzeniu peryferyjnym.</p>\n            \n            <h4>Korzyści dla sportowców</h4>\n            <p>Sportowcy mogą dramatycznie poprawić swoje wyniki, rozwijając widzenie peryferyjne. Niezależnie od śledzenia wielu zawodników, wykrywania ruchu czy utrzymywania świadomości boiska, lepsze widzenie peryferyjne umożliwia lepsze osiągnięcia sportowe i daje przewagę konkurencyjną.</p>\n            \n            <h4>Korzyści dla kierowców</h4>\n            <p>Kierowcy czerpią ogromne korzyści z poprawy widzenia peryferyjnego. Zwiększona świadomość pojazdów, pieszych i zagrożeń w polu peryferyjnym poprawia bezpieczeństwo jazdy i zmniejsza ryzyko wypadków. Umiejętności rozwijane dzięki praktyce z Testem Widzenia Peryferyjnego bezpośrednio przekładają się na bezpieczniejszą jazdę.</p>\n            \n            <h2>Jak działa Test Widzenia Peryferyjnego</h2>\n            <p>Test wyświetla bodźce pojawiające się w Twoim peryferyjnym polu widzenia, podczas gdy Ty utrzymujesz skupienie centralne. Twoim zadaniem jest wykrycie tych bodźców peryferyjnych i zareagowanie na nie bez odrywania wzroku ze środka ekranu. Test mierzy dokładność wykrywania oraz czas reakcji na bodźce znajdujące się pod różnymi kątami od środka.</p>\n            \n            <h3>Trening pola widzenia</h3>\n            <p>Test Widzenia Peryferyjnego trenuje Twoją zdolność wykrywania ruchu i zmian w polu peryferyjnym przy zachowaniu centralnego skupienia. Ta umiejętność podzielnej uwagi ma kluczowe znaczenie w wielu rzeczywistych aktywnościach wymagających świadomości szerokokątnej.</p>\n            \n            <h2>Zastosowania w rzeczywistości</h2>\n            <p>Umiejętności rozwijane podczas praktyki z Testem Widzenia Peryferyjnego wykraczają daleko poza sam test. Lepsza świadomość peryferyjna zwiększa Twoją zdolność do bezpiecznego prowadzenia pojazdów, efektywnego uprawiania sportu, utrzymywania świadomości sytuacyjnej i wykrywania ważnych informacji z szerszych kątów widzenia. Te praktyczne zastosowania sprawiają, że trening widzenia peryferyjnego jest cenny dla każdego.</p>\n        ",
     "howToUse": [
       {
         "title": "Rozpoczęcie pracy",
@@ -2066,7 +1901,7 @@
       },
       {
         "question": "Jak długo trzeba czekać na poprawę?",
-        "answer": "Większość osób zauważa poprawę w ciągu 1-2 tygodni regularnych ćwiczeń. Znaczne zyski pojawiają się zazwyczaj w ciągu 4-8 tygodni. Długoterminowa poprawa trwa przez miesiące regularnego treningu. Śledź dokładność detekcji, aby wizualizować postępy."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       }
     ]
   },
@@ -2183,7 +2018,7 @@
       },
       {
         "question": "Jak dużo czasu zajmuje zauważenie poprawy?",
-        "answer": "Większość ludzi zauważa poprawę w ciągu 1-2 tygodni regularnych ćwiczeń. Znaczące postępy zazwyczaj pojawiają się w okresie od 4 do 8 tygodni. Długoterminowa poprawa trwa przez miesiące regularnego treningu. Śledź swoje czasy reakcji, aby wizualizować postępy."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       }
     ]
   },
@@ -2292,7 +2127,7 @@
       },
       {
         "question": "Jak długo trzeba czekać na poprawę wyników?",
-        "answer": "Większość osób zauważa poprawę w ciągu 1-2 tygodni regularnych ćwiczeń. Znaczne postępy pojawiają się zazwyczaj po 4-8 tygodniach. Długoterminowa poprawa trwa przez miesiące regularnego treningu. Śledź swoje rekordy, aby wizualizować postępy."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       },
       {
         "question": "Czy test CPS może spowodować kontuzję?",
@@ -2446,7 +2281,7 @@
       },
       {
         "question": "Jak długo trzeba czekać na poprawę wyników?",
-        "answer": "Większość osób zauważa poprawę w ciągu 1–2 tygodni regularnych ćwiczeń. Znaczące postępy zazwyczaj pojawiają się po 4–8 tygodniach. Długoterminowy rozwój trwa przez wiele miesięcy systematycznej pracy. Śledź swoje WPM i dokładność, aby wizualizować swoje postępy."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       }
     ]
   },
@@ -2592,7 +2427,7 @@
       },
       {
         "question": "Jak dużo czasu zajmuje zauważenie poprawy?",
-        "answer": "Większość ludzi zauważa poprawę w ciągu 1-2 tygodni regularnych ćwiczeń. Znaczące zyski pojawiają się zazwyczaj po 4-8 tygodniach. Długoterminowa poprawa trwa przez miesiące regularnych treningów. Śledź swoje wyniki, aby wizualizować postępy."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       },
       {
         "question": "Czy powinienem skupić się na szybkości, czy na dokładności?",
@@ -2701,11 +2536,11 @@
       },
       {
         "question": "Jak dużo czasu zajmuje zauważenie poprawy?",
-        "answer": "Większość osób zauważa poprawę w ciągu 1-2 tygodni systematycznych ćwiczeń. Znaczne postępy zazwyczaj pojawiają się w ciągu 4-8 tygodni. Długoterminowa poprawa trwa przez miesiące dzięki regularnemu treningowi. Śledź swój procent dokładności, aby wizualizować postępy."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       },
       {
         "question": "Czy powinienem skupić się na szybkości czy na dokładności?",
-        "answer": "Początkowo przedkładaj dokładność nad szybko��ć. Wysoka dokładność przy umiarkowanym tempie jest lepsza niż duża prędkość z wieloma błędami. Gdy dokładność wzrośnie (powyżej 90%), możesz stopniowo zwiększać prędkość, zachowując standardy poprawności."
+        "answer": "Początkowo przedkładaj dokładność nad szybkość. Wysoka dokładność przy umiarkowanym tempie jest lepsza niż duża prędkość z wieloma błędami. Gdy dokładność wzrośnie (powyżej 90%), możesz stopniowo zwiększać prędkość, zachowując standardy poprawności."
       },
       {
         "question": "Czy Test dokładności słów może pomóc w testach standaryzowanych?",
@@ -2818,7 +2653,7 @@
       },
       {
         "question": "Jak dużo czasu zajmuje zauważenie poprawy?",
-        "answer": "Większość osób zauważa poprawę w ciągu 1–2 tygodni regularnych ćwiczeń. Znaczące efekty pojawiają się zazwyczaj po 4–8 tygodniach. Długoterminowa poprawa trwa przez miesiące regularnego treningu. Śledź swoje wyniki, aby wizualizować postępy."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       },
       {
         "question": "Czy powinienem skupić się na prędkości, czy na dokładności?",
@@ -2980,7 +2815,7 @@
       },
       {
         "question": "Jak dużo czasu zajmuje zauważenie poprawy?",
-        "answer": "Większość ludzi zauważa poprawę w ciągu 1-2 tygodni regularnych treningów. Znaczące postępy zazwyczaj pojawiają się po 4-8 tygodniach. Długoterminowa poprawa trwa przez miesiące regularnych ćwiczeń. Śledź swoją celność, aby zwizualizować postępy."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       },
       {
         "question": "Czy Aim Trainer może powodować przeciążenie dłoni?",
@@ -3099,7 +2934,7 @@
       },
       {
         "question": "Jak długo trzeba czekać na poprawę?",
-        "answer": "Większość ludzi zauważa poprawę w ciągu 1–2 tygodni regularnych ćwiczeń. Znaczące skoki wydajności zazwyczaj pojawiają się po 4–8 tygodniach. Długoterminowa poprawa trwa przez miesiące regularnego treningu. Śledź swoje czasy reakcji, aby wizualizować postępy."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       }
     ]
   },
@@ -3119,7 +2954,7 @@
       },
       {
         "title": "Dlaczego Math Flash Cards są ważne",
-        "content": "W naszym świecie opartym na danych silne umiejętności matematyczne są niezbędne do sukcesu akademickiego, wydajno��ci zawodowej i codziennego życia. Od szybkiego rozwiązywania problemów po wykonywanie błyskawicznych obliczeń i zrozumienie relacji między liczbami – trening z fiszkami matematycznymi odgrywa kluczową rolę w biegłości matematycznej. Studenci, profesjonaliści i każdy, kto ma do czynienia z liczbami, skorzystają na poprawie swoich umiejętności matematycznych."
+        "content": "W naszym świecie opartym na danych silne umiejętności matematyczne są niezbędne do sukcesu akademickiego, wydajności zawodowej i codziennego życia. Od szybkiego rozwiązywania problemów po wykonywanie błyskawicznych obliczeń i zrozumienie relacji między liczbami – trening z fiszkami matematycznymi odgrywa kluczową rolę w biegłości matematycznej. Studenci, profesjonaliści i każdy, kto ma do czynienia z liczbami, skorzystają na poprawie swoich umiejętności matematycznych."
       },
       {
         "title": "Korzyści dla uczniów",
@@ -3258,7 +3093,7 @@
       },
       {
         "question": "Jak długo trzeba czekać na poprawę wyników?",
-        "answer": "Większość osób zauważa poprawę w ciągu 1–2 tygodni regularnych ćwiczeń. Znaczące postępy zazwyczaj pojawiają się po 4–8 tygodniach. Długoterminowy rozwój trwa przez wiele miesięcy przy regularnej praktyce. Śledź swoje wyniki, aby wizualizować postępy."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       },
       {
         "question": "Czy powinienem skupić się na szybkości, czy na dokładności?",
@@ -3424,7 +3259,7 @@
       },
       {
         "question": "Jak dużo czasu zajmuje zauważenie postępów?",
-        "answer": "Większość osób zauważa poprawę w ciągu 1–2 tygodni regularnych ćwiczeń. Znaczące efekty pojawiają się zazwyczaj po 4–8 tygodniach. Długoterminowa poprawa trwa przez miesiące dzięki regularnym treningom. Śledź swoją dokładność, aby wizualizować postępy."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       },
       {
         "question": "Czy powinienem skupić się na szybkości, czy na dokładności?",
@@ -3595,7 +3430,7 @@
       },
       {
         "question": "Jak dużo czasu mija, zanim zauważą się poprawę?",
-        "answer": "Większość osób zauważa poprawę w ciągu 1–2 tygodni regularnych ćwiczeń. Znaczne postępy zazwyczaj pojawiają się po 4–8 tygodniach. Długoterminowy rozwój trwa przez kolejne miesiące regularnych treningów. Śledź swoją dokładność, aby wizualizować postępy."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       },
       {
         "question": "Czy powinienem skupić się na prędkości, czy na dokładności?",
@@ -3611,7 +3446,7 @@
       },
       {
         "title": "Czym jest wprowadzanie danych?",
-        "content": "Wprowadzanie danych oznacza przepisywanie informacji z papieru lub ekranu do komputera. Ćwicząc, trenujesz trzy umiejętności: szybkie czytanie danych źródłowych, zapamiętywanie przeczytanych tre��ci oraz bezbłędne pisanie."
+        "content": "Wprowadzanie danych oznacza przepisywanie informacji z papieru lub ekranu do komputera. Ćwicząc, trenujesz trzy umiejętności: szybkie czytanie danych źródłowych, zapamiętywanie przeczytanych treści oraz bezbłędne pisanie."
       },
       {
         "title": "Jak pomaga praktyka?",
@@ -3769,7 +3604,7 @@
       },
       {
         "question": "Czy Test Wprowadzania Danych może poprawić moją produktywność zawodową?",
-        "answer": "Tak, lepsze umiejętności wprowadzania danych bezpośrednio zwiększają produktywność zawodową, umożliwiaj��c szybsze i dokładniejsze wprowadzanie danych, redukcję błędów oraz wyższą wydajność przepływu pracy. Umiejętności te bezpośrednio przekładają się na wyniki w pracy."
+        "answer": "Tak, lepsze umiejętności wprowadzania danych bezpośrednio zwiększają produktywność zawodową, umożliwiając szybsze i dokładniejsze wprowadzanie danych, redukcję błędów oraz wyższą wydajność przepływu pracy. Umiejętności te bezpośrednio przekładają się na wyniki w pracy."
       },
       {
         "question": "Dlaczego popełniam błędy podczas pisania?",
@@ -3797,7 +3632,7 @@
       },
       {
         "question": "Jak długo trzeba czekać na poprawę wyników?",
-        "answer": "Większość osób zauważa poprawę w ciągu 1-2 tygodni regularnych ćwiczeń. Znaczne postępy pojawiają się zazwyczaj w okresie 4-8 tygodni. Długofalowy rozwój trwa przez wiele miesięcy systematycznej pracy. Śledź swoją dokładność i prędkość, aby wizualizować postępy."
+        "answer": "Tempo zmian zależy od osoby i sprzętu. Porównuj powtarzane rundy na tym samym poziomie trudności."
       },
       {
         "question": "Czy Test Wprowadzania Danych pomoże mi w innych zadaniach związanych z pisaniem?",
@@ -3821,7 +3656,7 @@
       },
       {
         "title": "Typy instrukcji",
-        "content": "Przyk��ady obejmują kliknięcie wskazanego koloru, kliknięcie elementu odstającego lub kliknięcie celu na określonej pozycji. Reguły zmieniają się w kolejnych rundach."
+        "content": "Przykłady obejmują kliknięcie wskazanego koloru, kliknięcie elementu odstającego lub kliknięcie celu na określonej pozycji. Reguły zmieniają się w kolejnych rundach."
       },
       {
         "title": "Punktacja",
@@ -3841,7 +3676,7 @@
       },
       {
         "title": "Wyszukiwanie wizualne w wyznaczonym czasie",
-        "content": "Nie tylko reagujesz �� szukasz w oparciu o filtr kategoryzacji. Jest to bliższe monitorowaniu deski rozdzielczej niż prostemu kliknięciu na zielone światło."
+        "content": "Nie tylko reagujesz — szukasz w oparciu o filtr kategoryzacji. Jest to bliższe monitorowaniu deski rozdzielczej niż prostemu kliknięciu na zielone światło."
       },
       {
         "title": "Taksonomia błędów",
@@ -4069,7 +3904,7 @@
       },
       {
         "title": "Przebieg",
-        "content": "Analiza błysku → pojawiają się opcje → wybierz dokładne dopasowanie ��� wzorce stają się bardziej złożone / czasy wyświetlania krótsze."
+        "content": "Analiza błysku → pojawiają się opcje → wybierz dokładne dopasowanie → wzorce stają się bardziej złożone / czasy wyświetlania krótsze."
       },
       {
         "title": "Metryki",
@@ -4093,7 +3928,7 @@
       },
       {
         "title": "Higiena Wizualna",
-        "content": "Wyczyść ekran, zwiększ kontrast i siedź w stałej odleg��ości. Drobne różnice w odblaskach stają się decydujące, gdy błyski są krótkie."
+        "content": "Wyczyść ekran, zwiększ kontrast i siedź w stałej odległości. Drobne różnice w odblaskach stają się decydujące, gdy błyski są krótkie."
       }
     ],
     "howToUse": [
@@ -4194,7 +4029,7 @@
       },
       {
         "title": "Przebieg",
-        "content": "Cele się pojawiają → kliknij przed up��ywem czasu → cele maleją w miarę zdobywania punktów → zegar sesji kończy podejście."
+        "content": "Cele się pojawiają → kliknij przed upływem czasu → cele maleją w miarę zdobywania punktów → zegar sesji kończy podejście."
       },
       {
         "title": "Metryki",

@@ -5,9 +5,9 @@ import { PUZZLE_SEO_MAP } from "@/lib/puzzles/meta";
 export const SEO_CONFIGS = {
   // --- MEMORY TOOLS ---
   "sequence-memory": {
-    title: "Sequence Memory Test - Pattern Recall Benchmark | Reflextry",
+    title: "Sequence Memory Test - Pattern Recall Game | Reflextry",
     description:
-      "Practice recalling expanding spatial light patterns with our free Sequence Memory Test. Read the scoring rules and compare your own sessions.",
+      "Watch squares light up and repeat the sequence in the same order. Compare your longest round at a steady grid size and speed.",
     keywords: [
       "sequence memory test",
       "sequence memory game",
@@ -82,27 +82,20 @@ export const SEO_CONFIGS = {
     ],
   },
   "color-memory": {
-    title: "Color Memory Test - Visual Sequence Recall Game | Reflextry",
+    title: "Color Matching & Stroop Game - Focus Test | Reflextry",
     description:
-      "Challenge your chromatic memory and visual attention. Memorize fast-shifting color sequences and train cognitive flexibility with our free Color Memory Test.",
+      "Choose the matching ink color or written word in our timed Stroop-style color game. Compare accuracy and reaction speed cleanly.",
     keywords: [
-      "color memory test",
-      "color recall test",
-      "color memory game",
-      "simon color memory game",
-      "short term color memory",
-      "memorize colors test",
-      "visual color memory",
-      "sequence color memory test",
-      "online color memory game",
-      "color brain training",
-      "simon says color test",
-      "color sequence practice",
-      "exact color recall",
-      "color memory human benchmark",
-      "chromatic memory test",
-      "hue retention game",
-      "visual color span benchmark"
+      "color matching game",
+      "stroop test online",
+      "color word conflict game",
+      "stroop color test",
+      "ink color matching",
+      "selective attention game",
+      "color rule switching game",
+      "online stroop practice",
+      "response inhibition game",
+      "visual attention drill"
     ],
   },
   "shape-memory": {
@@ -281,9 +274,9 @@ export const SEO_CONFIGS = {
 
   // --- REFLEX TOOLS ---
   "reaction-time": {
-    title: "Reaction Time Test - Millisecond Benchmark (ms) | Reflextry",
+    title: "Reaction Time Test Online - Measure in ms | Reflextry",
     description:
-      "Test and improve visual reaction time in milliseconds. Take our free millisecond reaction test, benchmark against esports ranges, and track your reflex gains.",
+      "Wait for the green signal, then click or tap as fast as you can. Repeat multiple trials to compare your median reaction time in ms.",
     keywords: [
       "reaction time test",
       "reaction test ms",
@@ -566,9 +559,9 @@ export const SEO_CONFIGS = {
     ],
   },
   "speed-math": {
-    title: "Mental Math Speed Test - Rapid Calculation Quiz | Reflextry",
+    title: "Mental Math Speed Test - 60s Challenge | Reflextry",
     description:
-      "Sharpen mental arithmetic and calculation speed. Solve rapid addition, subtraction, multiplication, and division under the timer to boost math fluency.",
+      "Solve timed arithmetic problems in Normal mode for 60 seconds with three lives. Practice four operations and compare accuracy.",
     keywords: [
       "speed math test",
       "mental math speed test",
@@ -587,9 +580,9 @@ export const SEO_CONFIGS = {
     ],
   },
   "math-speed": {
-    title: "Mental Math Speed Test - Rapid Calculation Quiz | Reflextry",
+    title: "Mental Math Speed Test - 60s Challenge | Reflextry",
     description:
-      "Sharpen mental arithmetic and calculation speed. Solve rapid addition, subtraction, multiplication, and division under the timer to boost math fluency.",
+      "Solve timed arithmetic problems in Normal mode for 60 seconds with three lives. Practice four operations and compare accuracy.",
     keywords: [
       "speed math test",
       "mental math speed test",
@@ -608,9 +601,9 @@ export const SEO_CONFIGS = {
     ],
   },
   "typing-speed": {
-    title: "Typing Speed Test - Free Online WPM Benchmark | Reflextry",
+    title: "Typing Speed Test - WPM and Accuracy Game | Reflextry",
     description:
-      "Test words per minute (WPM) and accuracy with our free 1-minute Typing Speed Test. Benchmark keyboard speed, track error rates, and improve touch typing.",
+      "Choose a difficulty and type the displayed text to check your words per minute (WPM) and accuracy under matching test conditions.",
     keywords: [
       "typing speed test",
       "wpm test online free",
@@ -857,9 +850,9 @@ export const SEO_CONFIGS = {
     ],
   },
   "color-blindness": {
-    title: "Color Blindness Test - Ishihara Plates Screener | Reflextry",
+    title: "Color Blindness Practice - Dot Plates Game | Reflextry",
     description:
-      "Explore Ishihara-style procedural dot plates in a free educational color-vision game. Screen settings affect results; this is not a diagnostic assessment.",
+      "Explore Ishihara-style dot plates in a free educational color-perception game. Display calibration affects colors; not diagnostic.",
     keywords: [
       "color blindness test",
       "color vision test online",
@@ -919,7 +912,7 @@ export const SEO_CONFIGS = {
   "rpg-reaction": {
     title: "Esports Gamer Reaction Test - Combat Reflexes | Reflextry",
     description:
-      "Test competitive combat reflexes, quick-time event (QTE) parry timing, and esports reaction speeds in millisecond-accurate simulated combat scenarios.",
+      "Practice timed prompt-response reactions and multi-key timing sequences in a browser-based combat reflex drill.",
     keywords: [
       "gamer reaction time test",
       "esports reaction speed test",

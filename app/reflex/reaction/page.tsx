@@ -73,19 +73,17 @@ export default async function Page() {
                                 faqs={content.faqs}
                                 relatedTools={content.relatedTools}
                                 benefits={[
-                                  "Accurately calibrates visual-motor motor reactions down to the millisecond.",
-                                  "Sharpens anticipation speeds and visual attention filtering under stress.",
-                                  "Teaches players to filter out visual distractions (Faux Signals).",
-                                  "Increases accuracy in professional modes requiring cursor target hitting.",
-                                  "Provides historic average speed statistics per difficulty mode.",
+                                  "Records browser click/tap response latency in milliseconds across 5 difficulty levels.",
+                                  "Runs multiple trials per session so you can evaluate your average and best valid time together.",
+                                  "Adds misfire detection and distractor flashes on stricter modes to separate guessing from real responses.",
+                                  "Clarifies device and screen latency factors so you know to compare sessions on the same setup.",
                                 ]}
                                 howToPlay={[
-                                  "Choose a difficulty level — Beginner (6000ms delay, no penalty) to Professional (random target coordinates, faux signals).",
-                                  "Tap the console pad to trigger a wait sequence.",
-                                  "Wait carefully. On Hard/Professional mode, ignore warning flashes of yellow or blue.",
-                                  "On Professional mode, quickly tap the Green Target Dot wherever it appears on the screen.",
-                                  "On other modes, tap anywhere on the screen immediately when it turns green.",
-                                  "Avoid misfires (clicking too early) to prevent score penalties or reset flags.",
+                                  "Choose a difficulty level — Beginner (no misfire penalty) through Normal (5 rounds) to Professional (moved targets and distractor flashes).",
+                                  "Select Start Benchmark and wait while the pad is red.",
+                                  "On Hard/Professional, ignore decoy yellow or blue warning flashes before the real green signal.",
+                                  "Click, tap, or press Space as soon as the signal turns green (or click the green dot in Professional mode).",
+                                  "Avoid clicking early—premature taps trigger a misfire rather than a valid millisecond reading.",
                                 ]}
                               />
                 </div>

@@ -1,7 +1,7 @@
 {
   "sequence-memory": {
-    "title": "Test de mémoire séquentielle - Évaluation de rappel de motifs | Reflextry",
-    "description": "Entraînez-vous à mémoriser des motifs lumineux spatiaux de plus en plus complexes avec notre test gratuit de mémoire séquentielle. Lisez les règles de score et comparez vos sessions.",
+    "title": "Jeu de mémoire de séquences | Reflextry",
+    "description": "Observez l'ordre dans lequel les cases s'allument, puis reproduisez exactement cette séquence.",
     "keywords": [
       "test de mémoire séquentielle",
       "jeu de mémoire séquentielle",
@@ -55,7 +55,7 @@
     "keywords": [
       "test de mémoire visuelle",
       "jeu de mémoire visuelle",
-      "human benchmark m��moire visuelle",
+      "human benchmark mémoire visuelle",
       "test de mémoire de grille gratuit",
       "test de mémoire visuelle à court terme",
       "test de mémoire de travail visuelle",
@@ -74,8 +74,8 @@
     ]
   },
   "color-memory": {
-    "title": "Test de mémoire des couleurs - Jeu de rappel de séquence visuelle | Reflextry",
-    "description": "Mettez au défi votre mémoire chromatique et votre attention visuelle. Mémorisez des séquences de couleurs changeantes et entraînez votre flexibilité cognitive avec notre test de mémoire des couleurs gratuit.",
+    "title": "Jeu de Couleurs et Effet Stroop | Reflextry",
+    "description": "Choisissez la couleur d'encre ou le mot selon la règle active dans notre jeu de concentration Stroop.",
     "keywords": [
       "test de mémoire des couleurs",
       "test de rappel des couleurs",
@@ -262,8 +262,8 @@
     ]
   },
   "reaction-time": {
-    "title": "Test de temps de réaction - Benchmark en millisecondes (ms) | Reflextry",
-    "description": "Testez et améliorez votre temps de réaction visuelle en millisecondes. Passez notre test de réaction gratuit, comparez-vous aux joueurs pro et suivez la progression de vos réflexes.",
+    "title": "Test de temps de réaction | Reflextry",
+    "description": "Attendez le signal vert puis cliquez ou touchez l'écran sur 5 essais mesurés.",
     "keywords": [
       "test de temps de réaction",
       "test de réaction ms",
@@ -531,8 +531,8 @@
     ]
   },
   "speed-math": {
-    "title": "Test de Vitesse de Calcul Mental - Quiz Rapide | Reflextry",
-    "description": "Affûtez votre calcul mental et votre rapidité. Résolvez des additions, soustractions, multiplications et divisions chronométrées pour booster votre aisance en maths.",
+    "title": "Test de calcul mental en 60 secondes | Reflextry",
+    "description": "Combien d'opérations pouvez-vous résoudre en une minute ? Choisissez Normal, cliquez sur Jouer et saisissez vos réponses.",
     "keywords": [
       "test de calcul mental",
       "test de vitesse de calcul mental",
@@ -551,8 +551,8 @@
     ]
   },
   "math-speed": {
-    "title": "Test de Vitesse de Calcul Mental - Quiz Rapide | Reflextry",
-    "description": "Affûtez votre calcul mental et votre rapidité. Résolvez des additions, soustractions, multiplications et divisions chronométrées pour booster votre aisance en maths.",
+    "title": "Test de calcul mental en 60 secondes | Reflextry",
+    "description": "Combien d'opérations pouvez-vous résoudre en une minute ? Choisissez Normal, cliquez sur Jouer et saisissez vos réponses.",
     "keywords": [
       "test de calcul mental",
       "test de vitesse de calcul mental",
@@ -571,8 +571,8 @@
     ]
   },
   "typing-speed": {
-    "title": "Test de Vitesse de Frappe - Benchmark WPM Gratuit en Ligne | Reflextry",
-    "description": "Testez vos mots par minute (WPM) et votre précision avec notre test de frappe gratuit d'1 minute. Évaluez votre vitesse au clavier, suivez vos erreurs et améliorez votre dactylo.",
+    "title": "Test de vitesse de frappe | Reflextry",
+    "description": "Choisissez la durée, tapez le texte affiché et consultez votre vitesse en mots par minute ainsi que votre précision.",
     "keywords": [
       "test de vitesse de frappe",
       "test wpm en ligne gratuit",

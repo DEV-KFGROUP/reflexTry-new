@@ -11,6 +11,7 @@ const MOBILE_PRIMARY_LINKS = [
     { label: "Memory", href: "/memory" },
     { label: "Classics", href: "/classics" },
     { label: "Study & Labs", href: "/productivity" },
+    { label: "Blog", href: "/blog" },
     { label: `All ${TOOL_COUNT} Tools`, href: "/tools" },
 ] as const;
 

@@ -246,7 +246,7 @@
       },
       {
         "title": "Bilişsel Talep",
-        "content": "Karşılaştığınız büyüyen kelime kümesini günceller, proaktif girişimlere direnir ve daha zor modlarda zaman baskısı altında karar verirsiniz. Bu süreç, sözel çalı��ma belleğinizi ve aşinalık takibinizi zorlar."
+        "content": "Karşılaştığınız büyüyen kelime kümesini günceller, proaktif girişimlere direnir ve daha zor modlarda zaman baskısı altında karar verirsiniz. Bu süreç, sözel çalışma belleğinizi ve aşinalık takibinizi zorlar."
       },
       {
         "title": "Oynanış Nasıl Çalışır?",
@@ -677,7 +677,7 @@
       },
       {
         "question": "Gelişimi görmek ne kadar sürer?",
-        "answer": "Çoğu insan 1-2 hafta içinde gelişme görür. Büyük gelişmeler 4-8 hafta içinde gerçekleşir. Uzun vadeli kazançlar için pratik yapmaya devam edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       }
     ]
   },
@@ -711,7 +711,7 @@
       },
       {
         "title": "Hatırla ve Gir",
-        "description": "Sayı kaybolduğunda giri�� alanı etkinleşir. Sayıyı tam olarak gördúğünüz gibi yazın.",
+        "description": "Sayı kaybolduğunda giriş alanı etkinleşir. Sayıyı tam olarak gördúğünüz gibi yazın.",
         "subSteps": [
           "Dikkatlice yazın",
           "Enter tuşuna basın veya Gönder'e tıklayın"
@@ -945,200 +945,35 @@
       },
       {
         "question": "Gelişmeyi görmek ne kadar sürer?",
-        "answer": "Çoğu oyuncu tutarlı pratikle 1-2 hafta içinde gelişme fark eder. Önemli kazançlar tipik olarak 4-8 hafta içinde gerçekleşir. Uzun vadeli gelişim düzenli pratikle aylarca devam eder. Zaman içindeki ilerlemenizi görselleştirmek için skorlarınızı takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       }
     ]
   },
   "color-memory": {
     "description": [
       {
-        "title": "Renk Hafızası Hakkında",
-        "content": "Ünlü Stroop Etkisi'ne dayanan Renk Hafızası, bilişsel müdahaleyi engelleme yeteneğinizi zorlamak ve geliştirmek için tasarlanmış gelişmiş bir bilişsel eğitim aracıdır. Bu ilgi çekici test, otomatik okuma tepkilerini bastırırken beyninizin renk bilgilerini işleme kapasitesini ölçer ve seçici dikkat ile bilişsel esnekliği eğitir."
-      },
-      {
-        "title": "Stroop Etkisini Anlamak",
-        "content": "Stroop Etkisi, çelişkili bilgiler işlenirken reaksiyon süresindeki müdahaleyi gösterir. Mavi mürekkeple yazılmış 'KIRMIZI' kelimesini gördğünüzde, beyniniz otomatik okuma tepkisi ile bilinçli renk tanımlama görevi arasında bir çatışma yaşar. Renk Hafızası, bu mücadelenin üstesinden gelmeniz için sizi eğitir ve bilişsel kontrol ile seçici dikkat yeteneklerinizi geliştirir."
-      },
-      {
-        "title": "Renk Hafızasının Arkasındaki Bilim",
-        "content": "Bilişsel psikoloji alanındaki araştırmalar, Renk Hafızası ile düzenli pratik yapmanın, inhibitör kontrolünden sorumlu sinir yollarını güçlendirdiğini, dikkat odaklanma yeteneğinizi ve otomatik tepkileri bastırma becerinizi geliştirdiğini göstermektedir."
-      },
-      {
-        "title": "Renk Hafızası Neden Önemlidir?",
-        "content": "Bilgi açısından zengin dünyamızda, alakasız bilgileri filtrelemek ve önemli olanlara odaklanabilmek paha biçilemezdir. Renk Hafızası eğitimi; karar verme, problem çözme ve dikkat dağıtıcı ortamlarda odaklanmayı sürdürme için gerekli olan seçici dikkat, bilişsel esneklik ve dürtü kontrolü kapasitenizi geliştirir. Sağlık, havacılık ve acil durum hizmetleri gibi hızlı karar alma gerektiren alanlardaki profesyoneller, güçlü bilişsel kontrolden büyük ölçüde faydalanır."
-      },
-      {
-        "title": "Öğrenciler İçin Faydaları",
-        "content": "Öğrenciler, Renk Hafızası eğitimi yoluyla bilişsel kontrolü geliştirerek akademik performanslarını dramatik ölçüde artırabilirler. Dikkat dağıtıcı unsurları görmezden gelerek önemli bilgilere odaklanmak, görevler arasında verimli bir şekilde geçiş yapmak veya dersler sırasında dikkati korumak olsun, güçlü bilişsel kontrol tüm derslerde daha iyi öğrenme ve akademik başarı sağlar."
-      },
-      {
-        "title": "Profesyoneller İçin Faydaları",
-        "content": "Çeşitli sektörlerdeki profesyoneller gelişmiş bilişsel kontrolden yararlanır. Sağlık çalışanları baskı altında daha iyi kararlar alır, pilotlar karmaşık operasyonlar sırasında odaklarını korur ve yöneticiler ilgili bilgileri daha verimli bir şekilde filtreler. Renk Hafızası pratiğinden elde edilen bilişsel avantajlar doğrudan iş yeri performansına ve mesleki yeterliliğe yansır."
-      },
-      {
-        "title": "Renk Hafızası Nasıl Çalışır?",
-        "content": "Oyun, çeşitli mürekkep renkleriyle görüntülenen renk kelimelerini (örn. 'KIRMIZI', 'MAVİ', 'YEŞİL') sunar. Göreviniz, kelimenin kendisini göz ardı ederek mürekkep rengini tanımlamaktır. Bu, odaklanmış dikkat ve inhibitör kontrol yoluyla üstesinden gelmeniz gereken bilişsel bir çatışma yaratır. İlerledikçe, daha hızlı sunum ve daha karmaşık renk-kelime kombinasyonları ile zorluk artar."
-      },
-      {
-        "title": "Zorluk Seviyeleri",
-        "content": "Renk Hafızası, daha yavaş sunum hızlarıyla başlayıp kademeli olarak karmaşıklığı artırarak beceri seviyenize uyum sağlar. İleri düzey oyuncular, hızlı inhibitör kontrolü ve sürdürülebilir dikkat gerektiren seri renk-kelime kombinasyonlarıyla karşılaşabilir. Bu kademeli zorluk, sürekli bilişsel gelişimi ve ölçülebilir ilerlemeyi garanti eder."
-      },
-      {
-        "title": "Gerçek Dünya Uygulamaları",
-        "content": "Renk Hafızası pratiğiyle geliştirilen beceriler oyunun çok ötesine uzanır. Gelişmiş bilişsel kontrol; gürültülü ortamlarda odaklanma, baskı altında karar verme, dikkat dağıtıcı unsurları filtreleme ve karmaşık görevler sırasında dikkati sürdürme yeteneğinizi artırır. Bu pratik uygulamalar, yaş veya meslek fark etmeksizin Renk Hafızası eğitimini herkes için değerli kılar."
+        "title": "Renk Eşleştirme ve Stroop Oyunu",
+        "content": "Etkin kurala göre yazı rengini veya kelimeyi seçerek seçici dikkat odaklı eşleştirme pratiği yapın."
       }
     ],
     "howToUse": [
       {
-        "title": "Renk Hafızası ile Başlarken",
+        "title": "Hızlı Zihinden İşlem",
         "steps": [
-          "Hafıza araçları bölümünden oyunu seçin",
-          "Arayüz sezgisel ve kullanıcı dostudur"
-        ]
-      },
-      {
-        "title": "İlk Kurulum",
-        "steps": [
-          "Dikkat dağıtıcı unsurlardan uzak, sessiz bir ortamda olduğunuzdan emin olun",
-          "Cihazınız göz seviyenizde olacak şekilde rahatça yerleşin",
-          "Yeterli aydınlatmaya ve iyi bir ekran görüşüne sahip olduğunuzdan emin olun"
-        ]
-      },
-      {
-        "title": "Arayüzü Anlamak",
-        "steps": [
-          "Oyun ekranı, altında renkli düğmeler bulunan renk kelimelerini gösterir",
-          "Her kelime belirli bir mürekkep renginde görünür",
-          "Renk düğmelerine ve konumlarına aşina olun"
-        ]
-      },
-      {
-        "title": "Oynanış Mekaniği",
-        "steps": [
-          "Başlamak için 'Oyuna Başla'ya tıklayın",
-          "Kelimenin kendisine değil, MÜREKKEP RENGİNE uyan düğmeye tıklayın",
-          "Otomatik okuma tepkisini bastırın ve renk tanımlamaya odaklanın"
-        ]
-      },
-      {
-        "title": "İlerleme Stratejisi",
-        "steps": [
-          "Yavaş başlayın ve hızdan ziyade doğruluğa odaklanın",
-          "Erken yapılan hataların sizi pes ettirmesine izin vermeyin",
-          "Pratik yaptıkça daha iyi bir inhibitör kontrolü geliştireceksiniz"
-        ]
-      },
-      {
-        "title": "Pratik Önerileri",
-        "steps": [
-          "Her gün 10-15 dakika pratik yapın",
-          "Tutarlılık, uzatılmış tek seanslardan daha önemlidir",
-          "Doğruluk yüzdenizi ve tepki sürelerinizi takip edin"
-        ]
-      },
-      {
-        "title": "Bilişsel Teknikler",
-        "steps": [
-          "Dikkatinizi harflerin görsel görünümüne odaklayın",
-          "Görüşünüzü hafifçe bulanıklaştırın veya doğrudan rengin kendisine odaklanın",
-          "Farklı dikkat stratejileri deneyin"
+          "Etkin kurala göre yazı rengini veya kelimeyi seçerek seçici dikkat odaklı eşleştirme pratiği yapın."
         ]
       }
     ],
     "howToImprove": [
       {
-        "title": "Renk Hafızası Performansınızı Artıracak Stratejiler",
-        "content": "Renk Hafızası becerilerinizi geliştirmek; teknik, pratik ve bilişsel ilkelerin anlaşılmasının bir kombinasyonunu gerektirir."
-      },
-      {
-        "title": "Dikkat Odaklama Stratejileri",
-        "content": "Kendinizi metni okumak yerine metnin görsel özelliklerine odaklanmak üzere eğitin. Rengin kendisine, harflerin şekline veya genel görünüme bakın. Bazı oyuncular kelimeyi zihinsel olarak 'bulanıklaştırmayı' veya mürekkep rengini metin anlamından ayrı bir görsel öğe olarak ele almayı yararlı bulur."
-      },
-      {
-        "title": "İnhibitör Kontrol Eğitimi",
-        "content": "Otomatik okuma tepkisini bastırma alıştırması yapın. Bir renk kelimesi gördüğünüzde, yanıt vermeden önce bilinçli olarak duraklayın ve dikkatinizi renge yönlendirin. Bu duraklama, beyninizin otomatik okuma sürecini engellemesini ve renk tanımlama yolunu etkinleştirmesini sağlar."
-      },
-      {
-        "title": "Görsel İşleme Teknikleri",
-        "content": "Renk tanımlamasını kelime müdahalesi olmadan ayrı ayrı uygulayarak daha hızlı renk tanıma becerisi geliştirin. Kelime karışması olmadan renkleri hızlı bir şekilde tanımlayarak zaman geçirin. Bu, renk işleme yolunu güçlendirerek Stroop görevleri sırasında okuma yoluyla daha rekabetçi hale getirir."
-      },
-      {
-        "title": "Odaklanma ve Konsantrasyon",
-        "content": "Oynanış sırasında dikkat dağıtıcı unsurları tamamen ortadan kaldırın. Gereksiz tarayıcı sekmesini kapatın, bildirimleri sessize alın ve özel bir çalışma alanı yaratın. Tam dikkat, hem doğruluğu hem de reaksiyon süresini büyük ölçüde artırır. Dikkat dağıtıcı unsurlar bilişsel yükü artırır ve inhibitör kontrolü zorlaştırır."
-      },
-      {
-        "title": "Kademeli Eğitim",
-        "content": "Daha yavaş sunum hızlarıyla başlayın ve becerileriniz geliştirdikçe kademeli olarak artırın. İleri seviyelere acele etmeyin; daha düşük hızlarda inhibitör kontrolünde ustalaşmak, daha hızlı performans için sağlam bir temel oluşturur. Tutarlı ilerleme hayal kırıklığını önler ve istikrarlı bir gelişme sağlar."
-      },
-      {
-        "title": "Düzenli Pratik Takvimi",
-        "content": "Günlük bir pratik rutini oluşturun. Araştırmalar, her gün 10-15 dakikalık odaklanmış pratiğin, daha uzun ama daha seyrek seanslardan daha iyi sonuçlar verdiğini göstermektedir. Tutarlılık, ara sıra yapılan yoğun pratiklere kıyasla inhibitör kontrol yollarını daha etkili bir şekilde oluşturur."
-      },
-      {
-        "title": "Fiziksel Sağlık Faktörleri",
-        "content": "Yeterli uyku, uygun beslenme ve düzenli egzersiz sağlayın. Bilişsel performans doğrudan fiziksel sağlıkla bağlantılıdır. İyi dinlenmiş beyinler bilgiyi daha verimli işler ve daha iyi inhibitör kontrolü sağlar."
-      },
-      {
-        "title": "Hata Analizi",
-        "content": "Hata yaptığınızda, neyin yanlış gittiğini analiz edin. Rengi tanımlamak yerine kelimeyi mi okudunuz? Dikkatiniz mi dağıldı? Hata kalıplarınızı anlamak, hedef odaklı geliştirme stratejileri geliştirmenize yardımcı olur."
-      },
-      {
-        "title": "Çapraz Antrenman",
-        "content": "Renk Hafızası pratiğini diğer dikkat ve bilişsel kontrol egzersizleriyle birleştirin. Çapraz antrenman, birbirini tamamlayan çeşitli bilişsel beceriler geliştirerek genel olarak daha sağlam bir bilişsel kontrol sistemi oluşturur."
-      },
-      {
-        "title": "Sabır ve Azim",
-        "content": "Renk Hafızasındaki gelişim kademeli ancak ölçülebilirdir. İlerlemeniz konusunda sabırlı olun ve tutarlı pratik yapmaya devam edin. Haftalar ve aylar içinde hem doğrulukta hem de reaksiyon süresinde önemli gelişmeler fark edeceksiniz."
+        "title": "Renk Eşleştirme ve Stroop Oyunu",
+        "content": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       }
     ],
     "faqs": [
       {
-        "question": "Stroop Testi neden bu kadar zor?",
-        "answer": "Stroop Testi zordur çünkü kelimeleri okumak otomatik ve üzerinde çok çalışılmış bir süreçtir, oysa renkleri adlandırmak daha fazla bilinçli çaba gerektirir. Beyniniz, rengi belirlemek için otomatik okuma tepkisini bastırmalı ve bu da bilişsel bir çatışma yaratır. Bu çatışma görevi zorlu hale getirir ancak eğitilebilir."
-      },
-      {
-        "question": "İyi bir doğruluk puanı nedir?",
-        "answer": "Hızlı yanıt verirken %95'in üzerinde doğruluğu korumak, güçlü bilişsel kontrolün bir işaretidir. Başlangıçta, Stroop Etkisi'nin üstesinden gelmeyi öğrenirken doğruluk daha düşük olabilir. Önce doğruluğu artırmaya odaklanın, ardından yüksek doğruluğu korurken hızı kademeli olarak artırın."
-      },
-      {
-        "question": "Renk Hafızası pratiğini ne sıklıkla yapmalıyım?",
-        "answer": "En iyi sonuçlar için her gün 10-15 dakika pratik yapın. Tutarlılık, uzatılmış tek seanslardan daha değerlidir. Düzenli günlük pratik, ara sıra yapılan yoğun pratiklere göre daha güçlü inhibitör kontrol yolları oluşturur. Bir günü kaçırırsanız endişelenmeyin; ertesi gün rutininize devam edin."
-      },
-      {
-        "question": "Renk Hafızası günlük yaşamdaki odaklanmamı geliştirebilir mi?",
-        "answer": "Evet, araştırmalar Stroop eğitiminin gerçek dünyadaki dikkat ve odaklanma görevlerine aktarıldığını göstermektedir. Geliştirilen bilişsel beceriler — seçici dikkat, inhibitör kontrol ve bilişsel esneklik — odaklanmış dikkat ve dikkat dağıtıcı unsurlara direnç gerektiren durumlara geniş ölçüde uygulanır."
-      },
-      {
-        "question": "Neden bazen diğer zamanlardan daha iyi performans gösteriyorum?",
-        "answer": "Performans çeşitli faktörlere bağlı olarak değişir: yorgunluk, stres seviyeleri, günün saati, dikkat dağıtıcı unsurlar ve fiziksel sağlık. En iyi performansınız genellikle iyi dinlenmiş, odaklanmış ve sessiz bir ortamda olduğunuzda gerçekleşir. En uygun pratik zamanlarını belirlemek için performans kalıplarınızı takip edin."
-      },
-      {
-        "question": "Hıza mı yoksa doğruluğa mı odaklanmalıyım?",
-        "answer": "Başlangıçta hıza değil doğruluğa öncelik verin. Daha hızlı performans denemeden önce, okuma tepkilerini bastırırken doğru renk tanımlamanın temellerinde ustalaşın. Doğruluk tutarlı hale geldikten sonra hızı kademeli olarak artırın. En iyi performans gösterenler hem yüksek doğruluğu hem de hızlı reaksiyon sürelerini birleştirir."
-      },
-      {
-        "question": "Çocuklar Renk Hafızası eğitiminden faydalanabilir mi?",
-        "answer": "Kesinlikle. Renk Hafızası çocukların bilişsel gelişimi için mükemmeldir. Akademik başarı ve öz düzenleme için çok önemli beceriler olan seçici dikkat, inhibitör kontrol ve bilişsel esnekliği geliştirir. Küçük çocukları denetleyin ve zorluk seviyelerini buna göre ayarlayın."
-      },
-      {
-        "question": "Yaş, Renk Hafızası performansını etkiler mi?",
-        "answer": "Genç bireyler genellikle işlem hızında avantajlara sahip olsa da, her yaştan insan pratik yaparak bilişsel kontrolünü geliştirebilir. Yaşlı yetişkinler Stroop eğitiminden büyük ölçüde yararlanır, inhibitör kontrol işlevini korur ve hatta geliştirir."
-      },
-      {
-        "question": "Gelişme kaydetmiyorsam ne yapmalıyım?",
-        "answer": "İlerleme durursa farklı stratejiler deneyin: dikkat odaklama teknikleri, daha yavaş pratik hızları veya seanslar arasında kısa molalar vermek. Bazen kısa bir dinlenme süresi beyninizin öğrenmeyi pekiştirmesine izin verir. Ayrıca iyi dinlendiğinizden ve dikkat dağıtıcı olmayan bir ortamda pratik yaptığınızdan emin olun."
-      },
-      {
-        "question": "Renk Hafızası dikkat bozukluklarına yardımcı olabilir mi?",
-        "answer": "Renk Hafızası eğitimi, sürekli odaklanma ve inhibitör kontrol gerektirdiğinden dikkat gelişimi için faydalı olabilir. Ancak profesyonel tedavinin yerini tutmaz. Kapsamlı dikkat bozukluğu yönetimi için sağlık uzmanlarına danışın."
-      },
-      {
-        "question": "Her gün aynı saatte pratik yapmak daha mı iyidir?",
-        "answer": "Tutarlılık değerli olsa da, günün en verimli olduğunuz saatinde pratik yapmak daha önemli olabilir. Bazı insanlar sabahları zindeyken daha iyi performans gösterirken, diğerleri öğleden sonra zirve yapar. Kişisel en iyi pratik zamanınızı bulmak için deneyler yapın."
-      },
-      {
-        "question": "Gelişmeyi fark etmek ne kadar sürer?",
-        "answer": "Çoğu oyuncu, tutarlı pratiğin 1-2 haftası içinde gelişme fark eder. Önemli kazanımlar genellikle 4-8 hafta içinde gerçekleşir. Düzenli pratikle uzun vadeli gelişim aylarca devam eder. Zaman içindeki ilerlemenizi görselleştirmek için doğruluk ve tepki sürelerinizi takip edin."
+        "question": "Renk Eşleştirme ve Stroop Oyunu",
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       }
     ]
   },
@@ -1173,7 +1008,7 @@
         "content": "Oyun, ekranın üst kısmında bir hedef şekil ve ardından karışık şekillerle dolu bir ızgara sunar. Göreviniz, benzer dikkat dağıtıcı unsurlardan kaçınırken hedef şeklin tüm örneklerini hızlı bir şekilde bulup tıklamaktır. Tüm hedef şekilleri temizlediğinizde, ızgara yeni bir hedefle yenilenir. Meydan okuma, daha hızlı ızgara yenilemeleri ve daha benzer dikkat dağıtıcı unsurlarla artarak daha büyük görsel işleme hızı ve seçici dikkat gerektirir."
       },
       {
-        "title": "Zorluk Aşamalar��",
+        "title": "Zorluk Aşamaları",
         "content": "Şekil Hafızası, kolayca ayırt edilebilir şekillerle başlayıp kademeli olarak daha benzer dikkat dağıtıcı unsurlar sunarak beceri seviyenize uyum sağlar. İleri düzey oyuncular, dikkatli bir görsel ayrım gerektiren ince farklara sahip şekillerle karşılaşabilir. Bu ilerici zorluk, sürekli bilişsel gelişimi sağlar ve katılımı sürdürür."
       },
       {
@@ -1333,7 +1168,7 @@
       },
       {
         "question": "Gelişimi görmek ne kadar sürer?",
-        "content": "Çoğu oyuncu tutarlı pratikle 1-2 hafta içinde gelişme fark eder. Önemli kazanımlar tipik olarak 4-8 hafta içinde gerçekleşir. Düzenli pratikle uzun vadeli gelişme aylarca devam eder. Zaman içindeki ilerlemenizi görselleştirmek için skorlarınızı ve doğruluk oranlarınızı takip edin."
+        "content": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       }
     ]
   },
@@ -1387,7 +1222,7 @@
       {
         "title": "İlk Kurulum",
         "steps": [
-          "Dikkat dağıtıc�� unsurlardan uzak, sessiz bir ortamda olduğunuzdan emin olun",
+          "Dikkat dağıtıcı unsurlardan uzak, sessiz bir ortamda olduğunuzdan emin olun",
           "Cihazınız göz hizanızda olacak şekilde rahatça yerleşin",
           "Yeterli aydınlatmaya sahip olduğunuzdan emin olun"
         ]
@@ -1443,7 +1278,7 @@
       },
       {
         "title": "Mekansal Hafıza Stratejileri",
-        "content": "Izgaran��n zihinsel bir haritasını oluşturun ve sembolleri pozisyonlarıyla ilişkilendirin. Izgaranın koordinatlara sahip olduğunu düşünün ('sol üst', 'orta sağ' gibi). Bu mekansal organizasyon, hatırlamayı daha verimli hale getirir."
+        "content": "Izgaranın zihinsel bir haritasını oluşturun ve sembolleri pozisyonlarıyla ilişkilendirin. Izgaranın koordinatlara sahip olduğunu düşünün ('sol üst', 'orta sağ' gibi). Bu mekansal organizasyon, hatırlamayı daha verimli hale getirir."
       },
       {
         "title": "Sistematik Keşif",
@@ -1471,7 +1306,7 @@
       },
       {
         "title": "Hata Analizi",
-        "content": "Hata yaptığınızda neyin yanlış gittiğini analiz edin. Bir sembolün konumunu mu unuttunuz? Benzer sembolleri mi karıştırıp yanıldınız? Verimsiz hamleler mi yaptınız? Hata kalıplarınızı anlamak, hedef odaklı geli��tirme stratejileri geliştirmenize yardımcı olur."
+        "content": "Hata yaptığınızda neyin yanlış gittiğini analiz edin. Bir sembolün konumunu mu unuttunuz? Benzer sembolleri mi karıştırıp yanıldınız? Verimsiz hamleler mi yaptınız? Hata kalıplarınızı anlamak, hedef odaklı geliştirme stratejileri geliştirmenize yardımcı olur."
       },
       {
         "title": "Çapraz Antrenman",
@@ -1529,7 +1364,7 @@
       },
       {
         "question": "Gelişme kaydetmek ne kadar sürer?",
-        "answer": "Çoğu oyuncu tutarlı pratikle 1-2 hafta içinde gelişme fark eder. Önemli kazanımlar genellikle 4-8 hafta içinde gerçekleşir. Düzenli pratikle uzun vadeli gelişim aylarca devam eder. Zaman içindeki ilerlemenizi görselleştirmek için hamle sayılarınızı takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       }
     ]
   },
@@ -1691,7 +1526,7 @@
       },
       {
         "question": "Gelişimi görmek ne kadar sürer?",
-        "answer": "Çoğu insan tutarlı pratiğin 1-2 haftası içinde gelişme fark eder. Önemli kazançlar genellikle 4-8 hafta içinde gerçekleşir. Düzenli pratikle uzun vadeli gelişme aylarca devam eder. Zaman içindeki ilerlemenizi görselleştirmek için ortalama ve en iyi reaksiyon sürelerinizi takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       }
     ]
   },
@@ -1730,7 +1565,7 @@
     "howToImprove": [
       {
         "title": "Düzenli Pratik",
-        "content": "Tutarlı günlük pratik, ses reaksiyon süresini iyileştirmenin en etkili yoludur. Düzenli antrenman işitsel sinir yollarını güçlendirir, sinyal iletim hızın�� artırır ve motor koordinasyonunu geliştirir. Günlük 5-10 dakikalık odaklanmış pratikler hedefleyin."
+        "content": "Tutarlı günlük pratik, ses reaksiyon süresini iyileştirmenin en etkili yoludur. Düzenli antrenman işitsel sinir yollarını güçlendirir, sinyal iletim hızını artırır ve motor koordinasyonunu geliştirir. Günlük 5-10 dakikalık odaklanmış pratikler hedefleyin."
       },
       {
         "title": "İşitsel Antrenman",
@@ -1816,7 +1651,7 @@
       },
       {
         "question": "Gelişimi görmek ne kadar sürer?",
-        "answer": "Çoğu insan tutarlı pratikle 1-2 hafta içinde gelişme fark eder. Önemli kazanımlar tipik olarak 4-8 hafta içinde gerçekleşir. Düzenli pratikle uzun vadeli gelişim aylarca devam eder. İlerlemeyi görselleştirmek için reaksiyon sürelerinizi takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       }
     ]
   },
@@ -1941,7 +1776,7 @@
       },
       {
         "question": "Gelişmeyi görmek ne kadar sürer?",
-        "answer": "Çoğu oyuncu, tutarlı pratiğin 1-2 haftası içinde gelişme fark eder. Önemli kazançlar genellikle 4-8 hafta içinde gerçekleşir. Düzenli pratik ile uzun vadeli gelişim aylarca devam eder. İlerlemeyi görselleştirmek için puanlarınızı takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       }
     ]
   },
@@ -2066,7 +1901,7 @@
       },
       {
         "question": "İlerleme görmek ne kadar sürer?",
-        "answer": "Çoğu insan tutarlı pratikten sonraki 1-2 hafta içinde gelişme fark eder. Önemli kazanımlar tipik olarak 4-8 hafta içinde gerçekleşir. Düzenli pratikle uzun vadeli gelişme aylarca devam eder. İlerlemeyi görselleştirmek için algılama doğruluğunuzu takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       }
     ]
   },
@@ -2099,7 +1934,7 @@
       },
       {
         "title": "İdeal Koşullar",
-        "content": "İyi dinlenmiş ve uyanık olduğunuzda test yapın. Ekranın net g��rünmesini ve giriş cihazınızın rahat konumlandırılmasını sağlayın. Yorgunken veya dikkatiniz dağınıkken test yapmaktan kaçının, çünkü bu faktörler yönsel işleme hızını önemli ölçüde etkiler."
+        "content": "İyi dinlenmiş ve uyanık olduğunuzda test yapın. Ekranın net görünmesini ve giriş cihazınızın rahat konumlandırılmasını sağlayın. Yorgunken veya dikkatiniz dağınıkken test yapmaktan kaçının, çünkü bu faktörler yönsel işleme hızını önemli ölçüde etkiler."
       }
     ],
     "howToImprove": [
@@ -2160,7 +1995,7 @@
       },
       {
         "question": "Yönleri neden bazen karıştırıyorum?",
-        "answer": "Yön karışıklığı çe��itli faktörler nedeniyle ortaya çıkabilir: çok fazla acele etmek, mekansal işleme zorlukları veya pratik eksikliği. Yavaşlayın, doğruluğa odaklanın ve karışıklığı azaltmak için düzenli pratik yapın."
+        "answer": "Yön karışıklığı çeşitli faktörler nedeniyle ortaya çıkabilir: çok fazla acele etmek, mekansal işleme zorlukları veya pratik eksikliği. Yavaşlayın, doğruluğa odaklanın ve karışıklığı azaltmak için düzenli pratik yapın."
       },
       {
         "question": "Yönsel Refleks Testi navigasyona yardımcı olabilir mi?",
@@ -2184,7 +2019,7 @@
       },
       {
         "question": "İlerleme kaydetmek ne kadar sürer?",
-        "answer": "Çoğu insan düzenli pratiğin 1-2 haftası içinde gelişme fark eder. Önemli kazançlar genellikle 4-8 hafta içinde gerçekleşir. Düzenli pratikle uzun vadeli gelişme aylarca devam eder. İlerlemeyi görselleştirmek için tepki sürelerinizi takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       }
     ]
   },
@@ -2239,7 +2074,7 @@
       },
       {
         "title": "Ritim ve Tutarlılık",
-        "content": "İstikrarlı bir tıklama ritmi geliştirin. Düzensiz ani patlamalar, genellikle tutarlı ve hızlı bir tempodan genel olarak daha yavaştır. Test süresi boyunca en yüksek hızın��zı koruma alıştırması yapın."
+        "content": "İstikrarlı bir tıklama ritmi geliştirin. Düzensiz ani patlamalar, genellikle tutarlı ve hızlı bir tempodan genel olarak daha yavaştır. Test süresi boyunca en yüksek hızınızı koruma alıştırması yapın."
       },
       {
         "title": "El Pozisyonu",
@@ -2257,7 +2092,7 @@
       },
       {
         "question": "CPS Testini ne sıklıkla pratik etmeliyim?",
-        "answer": "En iyi sonuçlar için her gün 5-10 dakika pratik yapın. Tutarlılık, uzun tekli seanslardan daha değerlidir. Düzenli günlük pratik, aralıklı yo��un pratiğe göre daha güçlü kas hafızası oluşturur. Zorlanmayı önlemek için aşırı antrenmandan kaçının."
+        "answer": "En iyi sonuçlar için her gün 5-10 dakika pratik yapın. Tutarlılık, uzun tekli seanslardan daha değerlidir. Düzenli günlük pratik, aralıklı yoğun pratiğe göre daha güçlü kas hafızası oluşturur. Zorlanmayı önlemek için aşırı antrenmandan kaçının."
       },
       {
         "question": "CPS Testi oyun performansımı artırabilir mi?",
@@ -2293,7 +2128,7 @@
       },
       {
         "question": "Gelişimi görmek ne kadar sürer?",
-        "answer": "Çoğu insan düzenli pratikle 1-2 hafta içinde gelişme fark eder. Önemli kazançlar genellikle 4-8 hafta içinde gerçekleşir. Düzenli pratikle uzun vadeli gelişim aylarca devam eder. İlerlemeyi görselleştirmek için en iyi puanlarınızı takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       },
       {
         "question": "CPS Testi yaralanmaya neden olabilir mi?",
@@ -2372,7 +2207,7 @@
         "title": "Pratik Rutini",
         "steps": [
           "Her gün 15-20 dakika pratik yapın",
-          "Uyan��k ve odaklanmış olduğunuzda test olun",
+          "Uyanık ve odaklanmış olduğunuzda test olun",
           "İyi aydınlatma ve ergonomi sağlayın",
           "Zaman içindeki WPM ve doğruluk oranınızı takip edin"
         ]
@@ -2447,7 +2282,7 @@
       },
       {
         "question": "Gelişme kaydetmek ne kadar sürer?",
-        "answer": "Çoğu insan düzenli pratiğin 1-2 hafta içinde gelişme fark ettiğini görür. Önemli kazançlar genellikle 4-8 hafta içinde gerçekleşir. Düzenli pratikle uzun vadeli gelişim aylarca devam eder. İlerlemenizi g��rselleştirmek için WPM ve doğruluk oranınızı takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       }
     ]
   },
@@ -2487,7 +2322,7 @@
       },
       {
         "title": "Gerçek Dünya Uygulamaları",
-        "content": "Speed Math pratiğiyle geliştirilen beceriler oyunun çok ötesine uzan��r. Gelişmiş zihinsel aritmetik; bahşiş hesaplama, maliyetleri tahmin etme, problemleri çabucak çözme, hızlı kararlar verme ve sayılarla güvenle çalışabilme yeteneğinizi geliştirir. Bu pratik uygulamalar, yaş veya meslek fark etmeksizin speed math antrenmanını herkes için değerli kılar."
+        "content": "Speed Math pratiğiyle geliştirilen beceriler oyunun çok ötesine uzanır. Gelişmiş zihinsel aritmetik; bahşiş hesaplama, maliyetleri tahmin etme, problemleri çabucak çözme, hızlı kararlar verme ve sayılarla güvenle çalışabilme yeteneğinizi geliştirir. Bu pratik uygulamalar, yaş veya meslek fark etmeksizin speed math antrenmanını herkes için değerli kılar."
       }
     ],
     "howToUse": [
@@ -2593,7 +2428,7 @@
       },
       {
         "question": "Gelişimi görmek ne kadar sürer?",
-        "answer": "Çoğu insan tutarlı pratikle 1-2 hafta içinde gelişme fark eder. Önemli kazançlar tipik olarak 4-8 hafta içinde ortaya çıkar. Düzenli pratikle uzun vadeli gelişme aylarca devam eder. İlerlemeyi görselleştirmek için skorlarınızı takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       },
       {
         "question": "Hıza mı yoksa doğruluğa mı odaklanmalıyım?",
@@ -2682,7 +2517,7 @@
       },
       {
         "question": "Çocuklar Kelime Doğruluğu Testi antrenmanından fayda sağlayabilir mi?",
-        "answer": "Kesinlikle. Kelime Doğruluğu Testi çocukların dil gelişimleri için mükemmeldir. Yaz��m becerilerini geliştirir, kelime dağarcığını zenginleştirir ve yazılı iletişimde öz güven oluşturur. Yaşa uygun zorluk seviyeleriyle başlayın."
+        "answer": "Kesinlikle. Kelime Doğruluğu Testi çocukların dil gelişimleri için mükemmeldir. Yazım becerilerini geliştirir, kelime dağarcığını zenginleştirir ve yazılı iletişimde öz güven oluşturur. Yaşa uygun zorluk seviyeleriyle başlayın."
       },
       {
         "question": "Okumak kelime doğruluğuna yardımcı olur mı?",
@@ -2702,7 +2537,7 @@
       },
       {
         "question": "Gelişmeyi görmek ne kadar sürer?",
-        "answer": "Çoğu insan, tutarlı pratikle 1-2 hafta içinde gelişme fark eder. Önemli kazançlar genellikle 4-8 hafta içinde gerçekleşir. Düzenli pratikle uzun vadeli gelişim aylarca devam eder. İlerlemeyi görselleştirmek için doğruluk yüzdenizi takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       },
       {
         "question": "Hıza mı yoksa doğruluğa mı odaklanmalıyım?",
@@ -2806,7 +2641,7 @@
         "answer": "Ekran boyutu görünürlüğü ve arama verimliliğini etkileyebilir. Daha büyük ekranlar daha gerçekçi bir çevresel görüş testi sağlayabilir, ancak test çeşitli ekran boyutlarında çalışacak şekilde tasarlanmıştır. İyi bir ekran görünürlüğü ve uygun izleme mesafesi sağlayın."
       },
       {
-        "question": "Doğruluğum geli��miyorsa ne yapmalıyım?",
+        "question": "Doğruluğum gelişmiyorsa ne yapmalıyım?",
         "answer": "İlerleme durursa yavaşlayın ve hızdan ziyade doğruluğa odaklanın. Sistematik arama kalıpları kullandığınızdan, dikkat dağıtıcı unsurları ortadan kaldırdığınızdan ve düzenli olarak pratik yaptığınızdan emin olun. Bazen kısa bir mola, görsel sisteminizin öğrenmeyi pekiştirmesini sağlar."
       },
       {
@@ -2819,7 +2654,7 @@
       },
       {
         "question": "İlerleme kaydetmek ne kadar sürer?",
-        "answer": "Çoğu insan tutarlı pratikle 1-2 hafta içinde gelişme fark eder. Önemli kazançlar genellikle 4-8 hafta içinde gerçekleşir. Düzenli pratikle uzun vadeli gelişme aylarca devam eder. İlerlemeyi görselleştirmek için skorlarınızı takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       },
       {
         "question": "Hıza mı yoksa doğruluğa mı odaklanmalıyım?",
@@ -2981,7 +2816,7 @@
       },
       {
         "question": "Gelişimi görmek ne kadar sürer?",
-        "answer": "Çoğu insan tutarlı pratiğin 1-2 haftası içinde gelişme fark eder. Önemli kazançlar tipik olarak 4-8 hafta içinde gerçekleşir. Düzenli pratikle uzun vadeli gelişme aylarca devam eder. İlerlemeyi görselleştirmek için doğruluğunuzu takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       },
       {
         "question": "Aim Trainer el zorlanmasına neden olabilir mi?",
@@ -3100,7 +2935,7 @@
       },
       {
         "question": "Gelişimi görmek ne kadar sürer?",
-        "answer": "Çoğu insan düzenli pratikle 1-2 hafta içinde gelişme fark eder. Önemli kazançlar genellikle 4-8 hafta içinde gerçekleşir. Düzenli pratikle uzun vadeli gelişim aylarca devam eder. Görsel olarak ilerlemeyi görmek için reaksiyon sürelerinizi takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       }
     ]
   },
@@ -3259,7 +3094,7 @@
       },
       {
         "question": "Gelişimi görmek ne kadar sürer?",
-        "answer": "Çoğu insan tutarlı pratiğin 1-2 haftası içinde gelişme fark eder. Önemli kazançlar genellikle 4-8 hafta içinde ortaya çıkar. Uzun vadeli gelişim düzenli pratikle aylarca devam eder. İlerlemeyi görselleştirmek için puanlarınızı takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       },
       {
         "question": "Hıza mı yoksa doğruluğa mı odaklanmalıyım?",
@@ -3425,7 +3260,7 @@
       },
       {
         "question": "Gelişme kaydetmek ne kadar sürer?",
-        "answer": "Çoğu insan düzenli pratikle 1-2 hafta içinde gelişme fark eder. Önemli kazanımlar genellikle 4-8 hafta içinde ortaya çıkar. Düzenli pratikle uzun vadeli gelişim aylarca devam eder. İlerlemeyi görselleştirmek için doğruluğunuzu takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       },
       {
         "question": "Hıza mı yoksa doğruluğa mı odaklanmalıyım?",
@@ -3596,7 +3431,7 @@
       },
       {
         "question": "Gelişmeyi görmek ne kadar sürer?",
-        "answer": "Çoğu insan, düzenli pratiğin 1-2 haftası içinde gelişme fark eder. Önemli kazançlar tipik olarak 4-8 hafta içinde gerçekleşir. Düzenli pratikle uzun vadeli gelişim aylarca devam eder. İlerlemeyi görselleştirmek için doğruluğunuzu takip edin."
+        "answer": "İlerleme kişiye ve cihaza göre değişir. Tekrarlanan denemeleri aynı zorluk ve ayarda karşılaştırın."
       },
       {
         "question": "Hıza mı yoksa doğruluğa mı odaklanmalıyım?",
@@ -3930,7 +3765,7 @@
         "content": "Flaş sırasında değil, flaştan sonra göz kırpın."
       },
       {
-        "title": "G��nlük Hassasiyet Çalışması",
+        "title": "Günlük Hassasiyet Çalışması",
         "content": "Kısa ve doğru oturumlar, uzun ve saldap saldap (özensiz) olanları alt eder."
       }
     ],
@@ -4420,7 +4255,7 @@
     "howToImprove": [
       {
         "title": "Referans Noktası Takibi",
-        "content": "Tüm bulutu aynı anda değil, tek bir ��zelliği döndürün."
+        "content": "Tüm bulutu aynı anda değil, tek bir özelliği döndürün."
       },
       {
         "title": "Kiralite (El Yönü) Kontrolü",
@@ -4454,7 +4289,7 @@
       },
       {
         "question": "Derinlik neden daha zor?",
-        "answer": "Gizli yapı ve k��saltma (perspektif) hafızaya yük bindirir."
+        "answer": "Gizli yapı ve kısaltma (perspektif) hafızaya yük bindirir."
       },
       {
         "question": "Hız mı doğruluk mu?",
@@ -4506,7 +4341,7 @@
       },
       {
         "title": "Yük Altında Güncelleme",
-        "content": "Eski bir harf düşerken her yeni harf arabelleğe girmelidir. N-Back'in statik rakam dizilerine kıyasla benzersiz bir şekilde zorlayıcı hissettirmesinin nedeni, ham depolama alan�� değil, bu güncelleme işlemidir."
+        "content": "Eski bir harf düşerken her yeni harf arabelleğe girmelidir. N-Back'in statik rakam dizilerine kıyasla benzersiz bir şekilde zorlayıcı hissettirmesinin nedeni, ham depolama alanı değil, bu güncelleme işlemidir."
       },
       {
         "title": "Sinyal Algılama Zihniyeti",

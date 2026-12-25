@@ -35,6 +35,7 @@ export interface ContentSection {
 export interface StepSection {
     title: string;
     description?: string;
+    content?: string;
     subSteps?: string[];
     steps?: string[];
 }
@@ -113,9 +114,9 @@ export function ToolContent({
                                 {step.title}
                             </h4>
                         </div>
-                        {step.description && (
+                        {(step.description || step.content) && (
                             <p className="text-[#57554E] text-xs sm:text-sm leading-relaxed">
-                                {step.description}
+                                {step.description || step.content}
                             </p>
                         )}
                         {(step.subSteps || step.steps) && (

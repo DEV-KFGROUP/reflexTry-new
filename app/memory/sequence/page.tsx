@@ -48,29 +48,23 @@ export default async function Page() {
                 <div className="w-full max-w-5xl relative z-10">
                     <ToolContent
                         locale={locale}
-                                title="Sequence Memory Calibration"
+                                title="Sequence Memory Test"
                                 description={content.description}
                                 howToUse={content.howToUse}
                                 howToImprove={content.howToImprove}
                                 faqs={content.faqs}
                                 relatedTools={content.relatedTools}
                                 benefits={[
-                                  "Trains working memory and sequential recall across 5 difficulty tiers.",
-                                  "Scales from 4-button Beginner grids up to 16-button Professional grids.",
-                                  "Builds pattern recognition speed under increasing cognitive load.",
-                                  "Develops mental discipline through timed pressure on Hard & Professional.",
-                                  "Lives system on Beginner/Easy lets beginners learn without frustration.",
-                                  "Combo streak rewards sustained accuracy and builds competitive motivation.",
-                                  "Per-difficulty high scores provide clear, trackable progress milestones.",
+                                  "Tests ordered recall across 5 presets—from a 4-button Beginner layout up to a 16-button Professional grid.",
+                                  "Beginner and Easy include lives so you can learn the sequence rules comfortably; Normal removes mistakes margin.",
+                                  "Hard and Professional add an input timer so speed and order accuracy are tracked together.",
+                                  "Stores your longest cleared sequence per difficulty locally for like-for-like comparison.",
                                 ]}
                                 howToPlay={[
-                                  "Pick a difficulty — Beginner (4 buttons, 3 lives) to Professional (16 buttons, ultra-fast, timed).",
-                                  "Watch the sequence of flashing colored buttons carefully — each lights up one at a time.",
-                                  "Once the sequence stops, click each button in the exact same order from memory.",
-                                  "Complete the full sequence correctly to advance to the next stage (one more button added).",
-                                  "A wrong click costs a life on Beginner/Easy; on Normal+ it ends the round immediately.",
-                                  "Hard & Professional modes show a countdown timer — you must finish inputting before it expires.",
-                                  "Chain 3+ correct rounds in a row to trigger a 🔥 Combo streak bonus.",
+                                  "Pick a difficulty — Beginner (4 buttons, 3 lives) up to Normal (4 buttons, fast flash, 1 life) or Professional (16 buttons, timed).",
+                                  "Select Play and watch which squares light up in order.",
+                                  "Tap or click the squares in the exact same order after the sequence finishes.",
+                                  "For comparison across rounds, stick to the same grid layout and display speed.",
                                 ]}
                               />
                 </div>

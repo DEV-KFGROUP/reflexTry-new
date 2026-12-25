@@ -1,7 +1,7 @@
 {
   "sequence-memory": {
-    "title": "Sequenzen-Gedächtnistest - Muster-Erinnerungs-Benchmark | Reflextry",
-    "description": "Übe das Abrufen größer werdender räumlicher Lichtmuster mit unserem kostenlosen Sequenzen-Gedächtnistest. Lies die Regeln und vergleiche deine Sitzungen.",
+    "title": "Sequenzgedächtnis trainieren | Reflextry",
+    "description": "Merke dir die Reihenfolge der aufleuchtenden Felder und wähle sie genau so wieder aus.",
     "keywords": [
       "sequenzen gedächtnistest",
       "sequenz gedächtnis spiel",
@@ -74,8 +74,8 @@
     ]
   },
   "color-memory": {
-    "title": "Farb-Gedächtnistest - Visuelles Sequenz-Erinnerungsspiel | Reflextry",
-    "description": "Fordere dein chromatisches Gedächtnis und deine visuelle Aufmerksamkeit heraus. Merke dir schnell wechselnde Farbsequenzen und trainiere die kognitive Flexibilität mit unserem kostenlosen Farb-Gedächtnistest.",
+    "title": "Farbzuordnung & Stroop-Spiel | Reflextry",
+    "description": "Wähle je nach Regel die passende Schriftfarbe oder das geschriebene Wort im zeitgesteuerten Stroop-Test.",
     "keywords": [
       "farb gedächtnistest",
       "farb abruf test",
@@ -262,8 +262,8 @@
     ]
   },
   "reaction-time": {
-    "title": "Reaktionstest - Millisekunden-Benchmark (ms) | Reflextry",
-    "description": "Teste und verbessere deine visuelle Reaktionszeit in Millisekunden. Mach unseren kostenlosen Millisekunden-Reaktionstest, vergleiche dich mit Pro-Gamern und verfolge deinen Reflexfortschritt.",
+    "title": "Reaktionszeit-Test online | Reflextry",
+    "description": "Warte auf das grüne Signal und klicke oder tippe in 5 Durchgängen so schnell wie möglich.",
     "keywords": [
       "reaktionstest",
       "reaktionstest ms",
@@ -531,8 +531,8 @@
     ]
   },
   "speed-math": {
-    "title": "Kopfrechnen-Geschwindigkeitstest – Schnelles Rechen-Quiz | Reflextry",
-    "description": "Schärfe dein Kopfrechnen und deine Rechengeschwindigkeit. Löse schnelle Additionen, Subtraktionen, Multiplikationen und Divisionen unter Zeitdruck, um deine mathematische Gewandtheit zu verbessern.",
+    "title": "Kopfrechnen | Reflextry",
+    "description": "Wie viele Aufgaben schaffst du in einer Minute? Wähle Normal, starte das Spiel und gib deine Antworten ein.",
     "keywords": [
       "mathe geschwindigkeitstest",
       "kopfrechnen geschwindigkeitstest",
@@ -551,8 +551,8 @@
     ]
   },
   "math-speed": {
-    "title": "Kopfrechnen-Geschwindigkeitstest – Schnelles Rechen-Quiz | Reflextry",
-    "description": "Schärfe dein Kopfrechnen und deine Rechengeschwindigkeit. Löse schnelle Additionen, Subtraktionen, Multiplikationen und Divisionen unter Zeitdruck, um deine mathematische Gewandtheit zu verbessern.",
+    "title": "Kopfrechnen | Reflextry",
+    "description": "Wie viele Aufgaben schaffst du in einer Minute? Wähle Normal, starte das Spiel und gib deine Antworten ein.",
     "keywords": [
       "mathe geschwindigkeitstest",
       "kopfrechnen geschwindigkeitstest",
@@ -571,8 +571,8 @@
     ]
   },
   "typing-speed": {
-    "title": "Tippgeschwindigkeitstest – Kostenloser Online-WPM-Benchmark | Reflextry",
-    "description": "Teste Wörter pro Minute (WPM) und Genauigkeit mit unserem kostenlosen 1-Minuten-Tippgeschwindigkeitstest. Benchmarke deine Tastaturgeschwindigkeit, verfolge Fehlerquoten und verbessere das Zehnfingersystem.",
+    "title": "Tippgeschwindigkeit testen | Reflextry",
+    "description": "Wähle die Testdauer, tippe den angezeigten Text und prüfe Wörter pro Minute sowie Genauigkeit.",
     "keywords": [
       "tippgeschwindigkeitstest",
       "wpm test online kostenlos",

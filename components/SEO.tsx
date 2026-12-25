@@ -158,7 +158,13 @@ export function generateSEOMetadata({
         ...(type === "article" && modifiedTime ? { modifiedTime } : {}),
     };
 
-    const isNoIndex = robots?.index === false;
+    const effectiveRobots =
+        robots ||
+        (activeLocale !== DEFAULT_LOCALE && !resolved.isLocallyTranslated
+            ? { index: false, follow: true }
+            : undefined);
+
+    const isNoIndex = effectiveRobots?.index === false;
 
     return {
         metadataBase: getBaseUrlObject(),
@@ -170,7 +176,7 @@ export function generateSEOMetadata({
         authors: [{ name: authorName || "Reflextry" }],
         creator: "Reflextry",
         publisher: "Reflextry",
-        robots: robots || {
+        robots: effectiveRobots || {
             index: true,
             follow: true,
             googleBot: {

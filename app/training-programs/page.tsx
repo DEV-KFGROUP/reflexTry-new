@@ -21,8 +21,8 @@ export default async function TrainingPrograms() {
     ], locale);
 
     const webPageSchema = generateWebPageSchema(
-        'Daily Brain Training Programs & Routines',
-        'Follow structured 10-15 minute daily cognitive routines designed to sharpen focus, memory retention, processing speed, and reflexes.',
+        'Practical Brain Game Practice Routines | Reflextry',
+        'Build a manageable practice schedule around reaction, memory, typing and logic games. Record your baseline and compare repeat sessions.',
         '/training-programs',
         locale
     );

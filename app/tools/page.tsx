@@ -42,7 +42,7 @@ export default async function AllToolsPage() {
         { position: 8, name: "2-Player Battle Arena", url: "/multiplayer", description: "Split-screen reaction duel, math tug-of-war, and gravity cannon battles." },
         { position: 9, name: "Student & Work Suite", url: "/productivity", description: "Graphing calculator, unit converter, GPA solver, flashcards, 10-key, and speed reading." },
         { position: 10, name: "Flagship Classic Games", url: "/classics", description: "Authentic browser Wordle, 60fps SRS Tetris, and Chess vs Alpha-Beta AI." },
-        { position: 11, name: "Mensa Logic & Word Puzzles", url: "/puzzles", description: "Nine Mensa-grade logic and word puzzles (Queens, Tango, Zip, Mini Sudoku, Patches, Sumbreak, Wend, Pinpoint, Crossclimb) with 1,200+ levels each." },
+        { position: 11, name: "Daily Logic & Word Puzzles", url: "/puzzles", description: "Nine daily logic and word puzzles (Queens, Tango, Zip, Mini Sudoku, Patches, Sumbreak, Wend, Pinpoint, Crossclimb) with 1,200+ deterministic levels each." },
     ]);
 
     return (

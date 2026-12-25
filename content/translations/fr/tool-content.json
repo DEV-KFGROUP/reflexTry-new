@@ -40,7 +40,7 @@
         "steps": [
           "Cliquez sur une deuxième carte pour tester une correspondance.",
           "Si les symboles correspondent, les deux cartes restent face visible.",
-          "Si les symboles diffèrent, elles se retournent �� nouveau face cachée après un bref délai d'affichage."
+          "Si les symboles diffèrent, elles se retournent à nouveau face cachée après un bref délai d'affichage."
         ]
       },
       {
@@ -274,7 +274,7 @@
       },
       {
         "title": "Lien Pratique pour l'Étude",
-        "content": "Cette même capacité de suivi aide lors de la relecture de notes : repérer ce qui est réellement nouveau par rapport à ce qui est r��pété. Associez ce jeu à de véritables exercices de récupération (cartes mémoire, rappel sans notes) pour atteindre vos objectifs académiques."
+        "content": "Cette même capacité de suivi aide lors de la relecture de notes : repérer ce qui est réellement nouveau par rapport à ce qui est répété. Associez ce jeu à de véritables exercices de récupération (cartes mémoire, rappel sans notes) pour atteindre vos objectifs académiques."
       }
     ],
     "howToUse": [
@@ -677,7 +677,7 @@
       },
       {
         "question": "Combien de temps faut-il pour voir des progrès ?",
-        "answer": "La plupart des gens constatent des progrès en 1 à 2 semaines. Des améliorations significatives apparaissent en 4 à 8 semaines. Continuez à vous entraîner pour des gains à long terme."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       }
     ]
   },
@@ -794,7 +794,7 @@
         "content": "La Mémoire Visuelle est un outil d'entraînement cognitif avancé conçu pour stimuler et améliorer votre capacité de mémoire spatiale, vos compétences en reconnaissance de motifs et vos aptitudes de traitement visuel. Ce jeu captivant présente aux joueurs des motifs en grille de plus en plus complexes qui doivent être mémorisés et reproduits avec précision, testant ainsi votre capacité à retenir des informations spatiales et des détails visuels."
       },
       {
-        "title": "Comprendre la M��moire Visuelle",
+        "title": "Comprendre la Mémoire Visuelle",
         "content": "La Mémoire Visuelle repose sur le principe fondamental de l'entraînement de la mémoire de travail spatiale. La mémoire spatiale est le système cognitif responsable du stockage temporaire et de la manipulation des informations visuelles et spatiales lors de tâches complexes. Lorsque vous jouez à la Mémoire Visuelle, vous sollicitez activement plusieurs régions du cerveau, notamment le lobe occipital (qui traite les informations visuelles), le lobe pariétal (qui gère la conscience spatiale) et l'hippocampe (crucial pour la formation de la mémoire)."
       },
       {
@@ -952,193 +952,28 @@
   "color-memory": {
     "description": [
       {
-        "title": "À propos de Color Memory",
-        "content": "Color Memory, basé sur le célèbre effet Stroop, est un outil d'entraînement cognitif avancé conçu pour mettre au défi et améliorer votre capacité à inhiber les interférences cognitives. Ce test captivant mesure la capacité de votre cerveau à traiter les informations de couleur tout en réprimant les réponses automatiques de lecture, entraînant ainsi l'attention sélective et la flexibilité cognitive."
-      },
-      {
-        "title": "Comprendre l'effet Stroop",
-        "content": "L'effet Stroop met en évidence une interférence au niveau du temps de réaction lors du traitement d'informations contradictoires. Lorsque vous voyez le mot « ROUGE » écrit en encre bleue, votre cerveau subit un conflit entre la réponse de lecture automatique et la tâche consciente d'identification de la couleur. Color Memory vous entraîne à surmonter cette interférence, améliorant ainsi votre contrôle cognitif et vos capacités d'attention sélective."
-      },
-      {
-        "title": "La science derrière Color Memory",
-        "content": "La recherche en psychologie cognitive démontre qu'une pratique régulière de Color Memory renforce les voies neurales responsables du contrôle inhibiteur, améliorant votre capacité à focaliser votre attention et à supprimer les réponses automatiques."
-      },
-      {
-        "title": "Pourquoi Color Memory est important",
-        "content": "Dans notre monde riche en informations, la capacité à filtrer les données non pertinentes et à se concentrer sur l'essentiel est inestimable. L'entraînement à Color Memory développe votre capacité d'attention sélective, de flexibilité cognitive et de contrôle des impulsions — des compétences essentielles pour la prise de décision, la résolution de problèmes et le maintien de la concentration dans des environnements distrayants. Les professionnels exerçant dans des domaines nécessitant des décisions rapides, tels que la santé, l'aviation et les services d'urgence, bénéficient grandement d'un fort contrôle cognitif."
-      },
-      {
-        "title": "Avantages pour les étudiants",
-        "content": "Les étudiants peuvent améliorer considérablement leurs performances académiques en renforçant leur contrôle cognitif grâce à l'entraînement de Color Memory. Qu'il s'agisse de se concentrer sur des informations importantes tout en faisant abstraction des distractions, de basculer efficacement entre les tâches ou de maintenir son attention pendant les cours, un contrôle cognitif solide permet un meilleur apprentissage et une réussite scolaire accrue dans toutes les matières."
-      },
-      {
-        "title": "Avantages pour les professionnels",
-        "content": "Les professionnels de divers secteurs bénéficient d'un meilleur contrôle cognitif. Le personnel soignant prend de meilleures décisions sous pression, les pilotes maintiennent leur concentration lors d'opérations complexes et les managers filtrent les informations pertinentes plus efficacement. Les avantages cognitifs acquis grâce à la pratique de Color Memory se traduisent directement par de meilleures performances au travail et une plus grande compétence professionnelle."
-      },
-      {
-        "title": "Comment fonctionne Color Memory",
-        "content": "Le jeu présente des mots de couleur (tels que « ROUGE », « BLEU », « VERT ») affichés avec différentes couleurs d'encre. Votre tâche consiste à identifier la couleur de l'encre tout en ignorant le mot lui-même. Cela crée un conflit cognitif que vous devez surmonter grâce à une attention soutenue et à un contrôle inhibiteur. Au fur et à mesure que vous progressez, le défi s'intensifie avec une présentation plus rapide et des combinaisons mot-couleur plus complexes."
-      },
-      {
-        "title": "Niveaux de difficulté",
-        "content": "Color Memory s'adapte à votre niveau, en commençant par des vitesses de présentation plus lentes pour augmenter progressivement la complexité. Les joueurs avancés peuvent rencontrer des combinaisons mot-couleur en rafale nécessitant un contrôle inhibiteur rapide et une attention soutenue. Cette difficulté progressive garantit un développement cognitif continu et des progrès mesurables."
-      },
-      {
-        "title": "Applications dans le monde réel",
-        "content": "Les compétences développées grâce à la pratique de Color Memory vont bien au-delà du jeu lui-même. Un meilleur contrôle cognitif améliore votre capacité à vous concentrer dans des environnements bruyants, à prendre des décisions sous pression, à filtrer les distractions et à maintenir votre attention lors de tâches complexes. Ces applications pratiques rendent l'entraînement à Color Memory précieux pour tout le monde, quels que soient l'âge ou la profession."
+        "title": "Jeu de Couleurs et Effet Stroop",
+        "content": "Choisissez la couleur d'encre ou le mot selon la règle active dans notre jeu de concentration Stroop."
       }
     ],
     "howToUse": [
       {
-        "title": "Bien démarrer avec Color Memory",
+        "title": "Calcul mental rapide",
         "steps": [
-          "Sélectionnez le jeu dans la section des outils de mémoire",
-          "L'interface est intuitive et ergonomique"
-        ]
-      },
-      {
-        "title": "Configuration initiale",
-        "steps": [
-          "Assurez-vous de vous trouver dans un environnement calme et exempt de distractions",
-          "Installez-vous confortablement avec votre appareil placé à hauteur des yeux",
-          "Vérifiez que vous disposez d'un éclairage adéquat et d'une bonne visibilité de l'écran"
-        ]
-      },
-      {
-        "title": "Comprendre l'interface",
-        "steps": [
-          "L'écran de jeu affiche des mots de couleur avec des boutons de couleur en dessous",
-          "Chaque mot apparaît dans une couleur d'encre spécifique",
-          "Familiarisez-vous avec les boutons de couleur et leur disposition"
-        ]
-      },
-      {
-        "title": "Mécanismes de jeu",
-        "steps": [
-          "Cliquez sur « Démarrer le jeu » pour commencer",
-          "Cliquez sur le bouton correspondant à la COULEUR DE L'ENCRE du mot, et non sur le mot lui-même",
-          "Supprimez la réponse de lecture automatique et concentrez-vous sur l'identification de la couleur"
-        ]
-      },
-      {
-        "title": "Stratégie de progression",
-        "steps": [
-          "Commencez lentement et privilégiez la précision plutôt que la vitesse",
-          "Ne vous découragez pas face aux premi��res erreurs",
-          "Au fil de votre entraînement, vous développerez un meilleur contrôle inhibiteur"
-        ]
-      },
-      {
-        "title": "Recommandations d'entraînement",
-        "steps": [
-          "Pratiquez 10 à 15 minutes par jour",
-          "La régularité est plus importante que de longues sessions isolées",
-          "Suivez votre pourcentage de précision et vos temps de réaction"
-        ]
-      },
-      {
-        "title": "Techniques cognitives",
-        "steps": [
-          "Focalisez votre attention sur l'apparence visuelle des lettres",
-          "Floutez légèrement votre vision ou concentrez-vous uniquement sur la couleur",
-          "Expérimentez différentes stratégies d'attention"
+          "Choisissez la couleur d'encre ou le mot selon la règle active dans notre jeu de concentration Stroop."
         ]
       }
     ],
     "howToImprove": [
       {
-        "title": "Stratégies pour améliorer vos performances à Color Memory",
-        "content": "Améliorer vos compétences sur Color Memory nécessite une combinaison de technique, de pratique et de compréhension des principes cognitifs."
-      },
-      {
-        "title": "Stratégies de focalisation de l'attention",
-        "content": "Entraînez-vous à vous concentrer sur les propriétés visuelles du texte plutôt qu'à le lire. Regardez la couleur elle-même, la forme des lettres ou l'apparence globale. Certains joueurs trouvent utile de « flouter » mentalement le mot ou de se concentrer sur la couleur de l'encre en tant qu'élément visuel distinct du sens du texte."
-      },
-      {
-        "title": "Entraînement au contrôle inhibiteur",
-        "content": "Exercez-vous à supprimer la réponse de lecture automatique. Lorsque vous voyez un mot de couleur, faites une pause consciente avant de répondre et redirigez votre attention vers la couleur. Cette pause permet à votre cerveau d'inhiber le processus de lecture automatique et d'activer la voie d'identification de la couleur."
-      },
-      {
-        "title": "Techniques de traitement visuel",
-        "content": "Développez une reconnaissance des couleurs plus rapide en pratiquant l'identification des couleurs de manière isolée. Prenez le temps d'identifier rapidement les couleurs sans interférence de mots. Cela renforce la voie de traitement des couleurs, la rendant plus compétitive face à la voie de lecture lors des tâches de type Stroop."
-      },
-      {
-        "title": "Focalisation et concentration",
-        "content": "Éliminez complètement les distractions pendant le jeu. Fermez les onglets de navigateur inutiles, désactivez les notifications et créez un espace de pratique dédié. Une attention totale améliore considérablement à la fois la précision et le temps de réaction. Les distractions augmentent la charge cognitive et rendent le contrôle inhibiteur plus difficile."
-      },
-      {
-        "title": "Entraînement progressif",
-        "content": "Commencez par des vitesses de présentation plus lentes et augmentez progressivement à mesure que vos compétences s'améliorent. Ne vous précipitez pas vers les niveaux avancés ; maîtriser le contrôle inhibiteur à des vitesses plus lentes crée une base solide pour des performances plus rapides. Une progression constante évite la frustration et garantit une amélioration régulière."
-      },
-      {
-        "title": "Programme d'entraînement régulier",
-        "content": "Établissez une routine d'entraînement quotidienne. Les recherches montrent que 10 à 15 minutes de pratique ciblée par jour donnent de meilleurs résultats que des sessions plus longues et moins fréquentes. La régularité renforce les voies du contrôle inhibiteur plus efficacement qu'une pratique intensive et sporadique."
-      },
-      {
-        "title": "Facteurs de santé physique",
-        "content": "Veillez à un sommeil adéquat, à une bonne nutrition et à une activité physique régulière. Les performances cognitives sont directement liées à la santé physique. Un cerveau bien reposé traite l'information plus efficacement et maintient un meilleur contrôle inhibiteur."
-      },
-      {
-        "title": "Analyse des erreurs",
-        "content": "Lorsque vous commettez des erreurs, analysez ce qui n'a pas fonctionné. Avez-vous lu le mot au lieu d'identifier la couleur ? Étiez-vous distrait ? Comprendre vos schémas d'erreur vous aide à développer des stratégies d'amélioration ciblées."
-      },
-      {
-        "title": "Entraînement croisé",
-        "content": "Associez la pratique de Color Memory à d'autres exercices d'attention et de contrôle cognitif. L'entraînement croisé développe diverses compétences cognitives qui se complètent mutuellement, créant un système de contrôle cognitif global plus robuste."
-      },
-      {
-        "title": "Patience et persévérance",
-        "content": "L'amélioration à Color Memory est graduelle mais mesurable. Restez patient face à vos progrès et maintenez une pratique constante. Au fil des semaines et des mois, vous remarquerez des améliorations significatives tant en termes de précision que de temps de réaction."
+        "title": "Jeu de Couleurs et Effet Stroop",
+        "content": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       }
     ],
     "faqs": [
       {
-        "question": "Pourquoi le test de Stroop est-il si difficile ?",
-        "answer": "Le test de Stroop est difficile parce que la lecture des mots est un processus automatique et bien ancré, tandis que la désignation des couleurs demande un effort plus conscient. Votre cerveau doit supprimer la réponse de lecture automatique pour identifier la couleur, ce qui crée une interférence cognitive. Ce conflit rend la tâche ardue mais entraînable."
-      },
-      {
-        "question": "Quel est un bon score de précision ?",
-        "answer": "Maintenir une précision supérieure à 95 % tout en répondant rapidement est le signe d'un fort contrôle cognitif. Au début, la précision peut être plus faible le temps d'apprendre à surmonter l'effet Stroop. Concentrez-vous d'abord sur l'amélioration de la précision, puis augmentez progressivement la vitesse tout en conservant un taux de réussite élevé."
-      },
-      {
-        "question": "À quelle fréquence dois-je pratiquer Color Memory ?",
-        "answer": "Pour des résultats optimaux, pratiquez 10 à 15 minutes par jour. La régularité est plus précieuse que de longues sessions isolées. Une pratique quotidienne régulière crée des voies de contrôle inhibiteur plus solides qu'une pratique intensive sporadique. Si vous ratez un jour, ne vous inquiétez pas — reprenez simplement votre routine le lendemain."
-      },
-      {
-        "question": "Color Memory peut-il améliorer ma concentration au quotidien ?",
-        "answer": "Oui, la recherche démontre que l'entraînement de type Stroop se transfère aux tâches d'attention et de concentration du monde réel. Les compétences cognitives développées — attention sélective, contrôle inhibiteur et flexibilité cognitive — s'appliquent largement aux situations nécessitant une attention soutenue et une résistance aux distractions."
-      },
-      {
-        "question": "Pourquoi ai-je parfois de meilleures performances que d'autres ?",
-        "answer": "Les performances varient en fonction de multiples facteurs : fatigue, niveaux de stress, moment de la journée, distractions et santé physique. Vos meilleures performances surviennent généralement lorsque vous êtes bien reposé, concentré et dans un environnement calme. Suivez vos schémas de performance pour identifier vos moments d'entraînement optimaux."
-      },
-      {
-        "question": "Dois-je me concentrer sur la vitesse ou sur la précision ?",
-        "answer": "Au début, privilégiez la précision à la vitesse. Maîtrisez les fondamentaux d'une identification précise des couleurs tout en réprimant les réponses de lecture avant de chercher à aller plus vite. Une fois la précision acquise et constante, augmentez progressivement la vitesse. Les meilleurs joueurs combinent à la fois une haute précision et des temps de réaction rapides."
-      },
-      {
-        "question": "Les enfants peuvent-ils bénéficier de l'entraînement à Color Memory ?",
-        "answer": "Absolument. Color Memory est excellent pour le développement cognitif des enfants. Il améliore l'attention sélective, le contrôle inhibiteur et la flexibilité cognitive — des compétences cruciales pour la réussite scolaire et l'autorégulation. Supervisez les plus jeunes et ajustez les niveaux de difficulté de manière appropriée."
-      },
-      {
-        "question": "L'âge affecte-t-il les performances à Color Memory ?",
-        "answer": "Bien que les jeunes individus aient souvent l'avantage en matière de vitesse de traitement, les personnes de tous âges peuvent améliorer leur contrôle cognitif par la pratique. Les adultes plus âgés bénéficient grandement de l'entraînement de type Stroop, ce qui leur permet de maintenir, voire d'améliorer, leur fonction de contrôle inhibiteur."
-      },
-      {
-        "question": "Que dois-je faire si je ne progresse pas ?",
-        "answer": "Si vos progrès stagnent, essayez différentes stratégies : techniques de focalisation de l'attention, vitesses d'entraînement plus lentes ou courtes pauses entre les sessions. Parfois, une brève période de repos permet à votre cerveau de consolider les apprentissages. Assurez-vous également d'être bien reposé et de pratiquer dans un environnement sans distractions."
-      },
-      {
-        "question": "Color Memory peut-il aider en cas de troubles de l'attention ?",
-        "answer": "L'entraînement à Color Memory peut être bénéfique pour améliorer l'attention, car il requiert une concentration soutenue et un contrôle inhibiteur. Cependant, il ne remplace pas un traitement professionnel. Consultez des professionnels de santé pour une prise en charge globale des troubles de l'attention."
-      },
-      {
-        "question": "Est-il préférable de s'entraîner à la même heure chaque jour ?",
-        "answer": "Bien que la régularité soit une bonne chose, vous entraîner à votre moment de forme optimal de la journée est peut-être plus important. Certaines personnes obtiennent de meilleurs résultats le matin lorsqu'elles sont fraîches, tandis que d'autres atteignent leur pic l'après-midi. Expérimentez pour trouver votre meilleur moment personnel de pratique."
-      },
-      {
-        "question": "Combien de temps faut-il pour constater des progrès ?",
-        "answer": "La plupart des joueurs remarquent des améliorations au bout de 1 à 2 semaines de pratique régulière. Des gains significatifs se produisent généralement sur une période de 4 à 8 semaines. Les progrès à long terme se poursuivent pendant des mois avec une pratique régulière. Suivez votre précision et vos temps de réaction pour visualiser vos progrès au fil du temps."
+        "question": "Jeu de Couleurs et Effet Stroop",
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       }
     ]
   },
@@ -1691,7 +1526,7 @@
       },
       {
         "question": "Combien de temps faut-il pour voir des progrès ?",
-        "answer": "La plupart des gens constatent une amélioration après 1 à 2 semaines de pratique régulière. Des gains significatifs se manifestent généralement sur une période de 4 à 8 semaines. Les progrès à long terme se poursuivent pendant des mois grâce à un entraînement régulier. Suivez vos temps moyens et records pour visualiser vos progrès au fil du temps."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       }
     ]
   },
@@ -1700,7 +1535,7 @@
     "howToUse": [
       {
         "title": "Pour Commencer",
-        "content": "Pour débuter votre Test de R��action Sonore, commencez par sélectionner le test dans la section des outils de réflexes. Assurez-vous d'avoir activé le son et d'entendre clairement. L'interface est conçue pour être simple et épurée, vous permettant de vous concentrer entièrement sur une réponse aussi rapide que possible aux stimuli audio."
+        "content": "Pour débuter votre Test de Réaction Sonore, commencez par sélectionner le test dans la section des outils de réflexes. Assurez-vous d'avoir activé le son et d'entendre clairement. L'interface est conçue pour être simple et épurée, vous permettant de vous concentrer entièrement sur une réponse aussi rapide que possible aux stimuli audio."
       },
       {
         "title": "Configuration Initiale",
@@ -1816,7 +1651,7 @@
       },
       {
         "question": "Combien de temps faut-il pour voir des améliorations ?",
-        "answer": "La plupart des gens constatent des progrès en l'espace de 1 à 2 semaines de pratique régulière. Des gains significatifs surviennent généralement sur une période de 4 à 8 semaines. Les améliorations à long terme se poursuivent pendant des mois avec une pratique assidue. Suivez vos temps de réaction pour visualiser vos progrès."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       }
     ]
   },
@@ -1941,7 +1776,7 @@
       },
       {
         "question": "Combien de temps faut-il pour voir des progrès ?",
-        "answer": "La plupart des joueurs constatent des améliorations en 1 à 2 semaines de pratique régulière. Des gains significatifs apparaissent généralement au bout de 4 à 8 semaines. Les progrès à long terme se poursuivent pendant des mois avec un entraînement régulier. Suivez vos scores pour visualiser votre progression."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       }
     ]
   },
@@ -2066,7 +1901,7 @@
       },
       {
         "question": "Combien de temps faut-il pour voir des améliorations ?",
-        "answer": "La plupart des gens remarquent des améliorations dans les 1 à 2 semaines de pratique constante. Des gains significatifs se produisent généralement sur une période de 4 à 8 semaines. L'amélioration à long terme se poursuit pendant des mois avec une pratique régulière. Suivez votre précision de détection pour visualiser vos progrès."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       }
     ]
   },
@@ -2183,7 +2018,7 @@
       },
       {
         "question": "Combien de temps faut-il pour voir des progrès ?",
-        "answer": "La plupart des gens constatent des améliorations en l'espace de 1 à 2 semaines de pratique régulière. Des gains significatifs se produisent généralement sur une période de 4 à 8 semaines. Les améliorations à long terme se poursuivent pendant des mois avec une pratique régulière. Suivez vos temps de réaction pour visualiser vos progrès."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       }
     ]
   },
@@ -2292,7 +2127,7 @@
       },
       {
         "question": "Combien de temps faut-il pour voir des progrès ?",
-        "answer": "La plupart des gens remarquent des améliorations en 1 à 2 semaines de pratique régulière. Des gains significatifs se produisent généralement sur 4 à 8 semaines. L'amélioration à long terme se poursuit pendant des mois avec un entraînement régulier. Suivez vos meilleurs scores pour visualiser votre progression."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       },
       {
         "question": "Le Test CPS peut-il causer des blessures ?",
@@ -2446,7 +2281,7 @@
       },
       {
         "question": "Combien de temps faut-il pour voir des progrès ?",
-        "answer": "La plupart des gens constatent des améliorations en 1 à 2 semaines de pratique régulière. Des gains significatifs se produisent généralement sur une période de 4 à 8 semaines. L'amélioration à long terme se poursuit pendant des mois avec une pratique régulière. Suivez vos WPM et votre précision pour visualiser vos progrès."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       }
     ]
   },
@@ -2592,7 +2427,7 @@
       },
       {
         "question": "Combien de temps faut-il pour voir des progrès ?",
-        "answer": "La plupart des gens remarquent des améliorations en 1 à 2 semaines de pratique constante. Des gains significatifs se produisent généralement sur 4 à 8 semaines. L'amélioration à long terme se poursuit pendant des mois avec une pratique régulière. Suivez vos scores pour visualiser votre progression."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       },
       {
         "question": "Dois-je me concentrer sur la vitesse ou sur la précision ?",
@@ -2701,7 +2536,7 @@
       },
       {
         "question": "Combien de temps faut-il pour voir des progrès ?",
-        "answer": "La plupart des gens constatent des améliorations en 1 à 2 semaines de pratique régulière. Des gains significatifs se produisent généralement sur 4 à 8 semaines. Les progrès à long terme se poursuivent pendant des mois avec une pratique régulière. Suivez votre pourcentage de précision pour visualiser vos progrès."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       },
       {
         "question": "Dois-je me concentrer sur la vitesse ou sur la précision ?",
@@ -2818,7 +2653,7 @@
       },
       {
         "question": "Combien de temps faut-il pour voir des progrès ?",
-        "answer": "La plupart des gens constatent des améliorations en 1 à 2 semaines de pratique régulière. Des gains significatifs se produisent généralement sur 4 à 8 semaines. L'amélioration à long terme se poursuit pendant des mois avec une pratique régulière. Suivez vos scores pour visualiser vos progrès."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       },
       {
         "question": "Dois-je me concentrer sur la vitesse ou sur la précision ?",
@@ -2980,7 +2815,7 @@
       },
       {
         "question": "Combien de temps faut-il pour voir des progrès ?",
-        "answer": "La plupart des gens constatent des améliorations en 1 à 2 semaines de pratique régulière. Des gains significatifs surviennent généralement sur une période de 4 à 8 semaines. L'amélioration à long terme se poursuit pendant des mois avec un entraînement régulier. Suivez votre précision pour visualiser vos progrès."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       },
       {
         "question": "Aim Trainer peut-il provoquer des tensions dans les mains ?",
@@ -3258,7 +3093,7 @@
       },
       {
         "question": "Combien de temps faut-il pour voir des progrès ?",
-        "answer": "La plupart des gens remarquent des progrès en 1 à 2 semaines de pratique constante. Des gains significatifs se manifestent généralement sur 4 à 8 semaines. L'amélioration à long terme se poursuit pendant des mois avec une pratique régulière. Suivez vos scores pour visualiser vos progrès."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       },
       {
         "question": "Dois-je me concentrer sur la vitesse ou sur la précision ?",
@@ -3424,7 +3259,7 @@
       },
       {
         "question": "Combien de temps faut-il pour voir des progrès ?",
-        "answer": "La plupart des gens constatent des améliorations après 1 à 2 semaines de pratique régulière. Des gains significatifs se produisent généralement sur 4 à 8 semaines. Les améliorations à long terme se poursuivent pendant des mois avec une pratique régulière. Suivez votre précision pour visualiser vos progrès."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       },
       {
         "question": "Dois-je me concentrer sur la vitesse ou sur la précision ?",
@@ -3595,7 +3430,7 @@
       },
       {
         "question": "Combien de temps faut-il pour constater des améliorations ?",
-        "answer": "La plupart des gens constatent des progrès en 1 à 2 semaines de pratique régulière. Des gains significatifs se produisent généralement sur 4 à 8 semaines. Les améliorations à long terme se poursuivent pendant des mois avec une pratique régulière. Suivez votre précision pour visualiser vos progrès."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       },
       {
         "question": "Dois-je me concentrer sur la vitesse ou sur la précision ?",
@@ -3797,7 +3632,7 @@
       },
       {
         "question": "Combien de temps faut-il pour voir des progrès ?",
-        "answer": "La plupart des gens constatent des améliorations en 1 à 2 semaines de pratique régulière. Des gains significatifs surviennent généralement sur une période de 4 à 8 semaines. Les progrès à long terme se poursuivent pendant des mois avec une pratique régulière. Suivez votre précision et votre vitesse pour visualiser vos progrès."
+        "answer": "L'évolution varie selon chaque personne et le matériel utilisé. Comparez vos sessions dans des conditions identiques."
       },
       {
         "question": "Le test de saisie de données peut-il aider pour d'autres tâches de frappe ?",
@@ -4457,7 +4292,7 @@
       },
       {
         "title": "Motifs Protan vs Deutan",
-        "content": "Différentes déficiences rouge-vert modifient les planches qui échouent. Cet outil ne d��terminera pas précisément le sous-type, mais un cabinet médical le peut. Utilisez nos résultats comme une incitation à vous faire tester si vous échouez régulièrement aux planches."
+        "content": "Différentes déficiences rouge-vert modifient les planches qui échouent. Cet outil ne déterminera pas précisément le sous-type, mais un cabinet médical le peut. Utilisez nos résultats comme une incitation à vous faire tester si vous échouez régulièrement aux planches."
       },
       {
         "title": "Empathie en matière de design",
@@ -4957,7 +4792,7 @@
       },
       {
         "title": "Suivi des conflits",
-        "content": "Les essais incongruents activent deux plans de réponse. Vos systèmes préfrontaux et attentionnels doivent supprimer le plan des flankers pour exprimer celui du centre. Ce co��t de conflit se traduit par un temps de réaction plus lent et davantage d'erreurs."
+        "content": "Les essais incongruents activent deux plans de réponse. Vos systèmes préfrontaux et attentionnels doivent supprimer le plan des flankers pour exprimer celui du centre. Ce coût de conflit se traduit par un temps de réaction plus lent et davantage d'erreurs."
       },
       {
         "title": "Discipline du regard",
@@ -5272,7 +5107,7 @@
       },
       {
         "question": "Quelle est la taille Professionnelle ?",
-        "answer": "7×7 (1��49)."
+        "answer": "7×7 (1–49)."
       },
       {
         "question": "Les mauvais clics mettent-ils fin à la partie ?",

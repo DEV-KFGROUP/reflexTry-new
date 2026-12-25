@@ -45,7 +45,7 @@ export const SITE_CATEGORIES: SiteCategoryEntry[] = [
         shortLabel: "Puzzles",
         href: "/puzzles",
         group: "puzzles-classics",
-        description: "9 Mensa-grade daily logic & word games with 1,200+ levels each.",
+        description: "Daily logic, number, and native word games with verified unique solutions.",
         toolCount: countToolsForCategory("/puzzles"),
     },
     {
@@ -221,9 +221,9 @@ export const RESEARCH_LINKS: SiteNavLink[] = [
         translationKey: "footer.trainingPrograms",
     },
     {
-        label: "Research Journal",
+        label: "Blog & Guides",
         href: "/blog",
-        description: "Guides on latency, memory, and fair scoring.",
+        description: "Articles on latency, memory, puzzles, and fair scoring.",
         translationKey: "nav.blog",
     },
     {
@@ -257,6 +257,7 @@ export function buildAllPagesDirectory(): QuickDirectoryItem[] {
         { label: "Home", href: "/", group: "Overview" },
         { label: "All Tools Directory", href: "/tools", group: "Overview" },
         { label: "All Pages & Languages", href: "/site-map", group: "Overview" },
+        { label: "Printable Puzzle Packs", href: "/puzzles/print", group: "Puzzles" },
     ];
 
     for (const cat of SITE_CATEGORIES) {

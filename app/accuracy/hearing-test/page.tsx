@@ -75,13 +75,23 @@ export default function HearingTestPage() {
                 <QuickHowItWorksBar href="/accuracy/hearing-test" />
                 <HearingTestClient />
 
-                <section className="max-w-4xl mx-auto rounded-2xl border border-[#E6E3DB] bg-white p-6 sm:p-8 space-y-3">
+                <section className="max-w-4xl mx-auto rounded-2xl border border-[#E6E3DB] bg-white p-6 sm:p-8 space-y-4">
                     <h2 className="font-serif text-2xl font-medium text-[#161614]">
-                        Calibration Note &amp; Disclaimer
+                        Safe Volume, Hardware Limits &amp; FAQ
                     </h2>
                     <p className="text-sm text-[#57554E] leading-relaxed">
-                        Built-in phone and laptop speakers naturally roll off high frequencies above 12–15 kHz, so over-ear or in-ear headphones provide the clearest frequency sweep. This interactive lab is designed for educational calibration and ear training rather than medical audiometry.
+                        Start with your device at a comfortably low volume and stop immediately if any tone feels sharp or uncomfortable. Built-in phone and laptop speakers naturally roll off high frequencies above 12–15 kHz, so over-ear or in-ear headphones provide the clearest frequency sweep. This interactive lab is strictly for educational calibration and musical pitch training—never a clinical audiogram or medical age assessment.
                     </p>
+                    <div className="grid sm:grid-cols-2 gap-4 pt-2 border-t border-[#F0EDE6] text-sm">
+                        <div>
+                            <h3 className="font-semibold text-[#161614]">Does age or speaker hardware change cutoff scores?</h3>
+                            <p className="text-[#57554E] text-xs sm:text-sm leading-relaxed mt-1">Yes. Small speakers, Bluetooth codecs, room noise, and volume settings all affect upper-frequency audibility. Consult a qualified audiologist for any hearing concerns.</p>
+                        </div>
+                        <div>
+                            <h3 className="font-semibold text-[#161614]">How does the Pitch Ear Test work?</h3>
+                            <p className="text-[#57554E] text-xs sm:text-sm leading-relaxed mt-1">Listen to Tone A followed by Tone B, then judge whether Tone B is higher or lower as intervals narrow down toward finer cent differences.</p>
+                        </div>
+                    </div>
                 </section>
             </main>
         </div>
